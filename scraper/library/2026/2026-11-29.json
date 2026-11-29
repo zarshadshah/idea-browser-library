@@ -1,0 +1,1115 @@
+{
+  "id": "2026-11-29",
+  "date": "2026-11-29",
+  "title": "Platform that preflights competition music files and tracks versions across dance seasons",
+  "tagline": "A US competitive dance studio runs 25 to 100 routines across 5 to 10 competitions a year. The teacher cuts the music in GarageBand between day-job classes, then...",
+  "badges": [],
+  "description": "A US competitive dance studio runs 25 to 100 routines across 5 to 10 competitions a year. The teacher cuts the music in GarageBand between day-job classes, then uploads it to DanceComp Genie, DanceBug, or Dance360 under a 14 to 21 day deadline. On r/CompetitionDanceTalk (7,400 followers) studios admit the failures are often on their side: wrong file attached, routines uploaded in the wrong order, a mix that fades out instead of landing an ending.",
+  "scores": {
+    "opportunity": {
+      "score": null,
+      "label": ""
+    },
+    "problem": {
+      "score": null,
+      "label": ""
+    },
+    "feasibility": {
+      "score": null,
+      "label": ""
+    },
+    "whyNow": {
+      "score": null,
+      "label": ""
+    }
+  },
+  "keywords": [],
+  "marketGap": "",
+  "executionPlan": "",
+  "executionDifficulty": {
+    "score": null,
+    "note": ""
+  },
+  "categorization": {
+    "type": null,
+    "market": null,
+    "target": null,
+    "competitor": null
+  },
+  "communitySignals": {},
+  "communitySignalsDetail": "",
+  "communitySignalsRich": {},
+  "otherCommunitiesExtra": {},
+  "businessFitDeep": {},
+  "scoreCardsDeep": {},
+  "valueEquation": "",
+  "marketMatrix": "",
+  "acpFramework": "",
+  "valueLadderDetail": "",
+  "proofSignals": "",
+  "whyNowDetail": "",
+  "keywordAnalysisDetail": "",
+  "newLayoutSections": {
+    "At a Glance": "Addressable studios\n~4K-5K US\nPricing\n$0 to 15 to 20% rev share\nYear one\n$15K-$45K\nCeiling\n$500K-$900K ARR\n\nWHAT YOU SELL\n\nSeason Studio Plus$199 per season\n\nBIGGEST RISK\n\nDanceComp Genie, DanceBug, or Dance360 ships a free preflight preview in-portal. They already enforce the rules at upload; adding a client-side check is one sp\u2026\n\nInterested?\nAdd to project\nBuild this idea",
+    "Why Now": "Three portals tightened music rules for 2025-26\n\nAT A GLANCE\n\nAddressable studios\n~4K-5K US\nPricing\n$0 to 15 to 20% rev share\nYear one\n$15K-$45K\nCeiling\n$500K-$900K ARR\n\nWHAT YOU SELL\n\nSeason Studio Plus$199 per season\n\nBIGGEST RISK\n\nDanceComp Genie, DanceBug, or Dance360 ships a free preflight preview in-portal. They already enforce the rules at upload; adding a client-side check is one sp\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nThree portals tightened music rules for 2025-26\n\nThe 2025-26 competition season brought real rule changes, but they do not point where a third-party preflight tool would want them to point. The Dance Awards, JUMP, Nuvo, 24 Seven, and Radix all moved their uploads onto Dance360, and Dance360 added a NEW THIS SEASON rule that rejects any music file longer than the routine time limit at the moment of upload. A solo capped at 2 minutes 45 seconds with a 15 second grace period gets a hard block at 3 minutes 1 second. The same conventions stopped accepting USB backups on-site. If the file is wrong at the portal, the studio fixes it on the portal, not on a separate app.\n\nAdd the two incumbents already mapped and the picture is clear. DanceComp Genie runs uploads for 300+ competitions and blocks mismatched length, format, and size. DanceBug does the same. Dance360 now runs 500+ events on the same model. Three portals touch almost every North American competition a studio enters, and each one is doing more preflight this season, not less. The real timing story for 2025-26 is not that studios need a new tool. It is that the portals are closing the gaps a tool would have filled.",
+    "Proof & Signals": "US dance studios estimated at 13,000 to 16,000 commercial operators in 2026 (IBISWorld-based triangulation). An older source cites 31% offer competitive dance programs, implying roughly 4,000 to 5,000 US studios running competition routines (the addressable market for this idea).\n\nKITSUNE PASS / ZIPDO INDUSTRY REPORTS\n\nStudios typically attend 5 to 10 competitions per year with the same routines, which bounds how many unique music files and versions a studio handles across a season.\n\nWIKIPEDIA, COMPETITIVE DANCE\n\nDanceBug and DanceComp Genie between them handle registration and music upload for the overwhelming majority of North American competitions, and both already enforce the core preflight rules (file format, size, deadline lock, play-through check). A standalone preflight tool has to add value the upload portal does not already provide at the moment the studio clicks submit.\n\nDANCEBUG SUPPORT\n\nDIY is the dominant alternative for cost-sensitive studios: a widely shared blog spells out that most studios either do the edits in-house or pay a pro, and recommends studios charge parents an annual music fee ($10 to $50 per student) to cover the cost rather than absorb it. That annual-fee pattern is what any new tool has to fit inside.\n\nSQUIRREL TRENCH AUDIO\nExplore the evidence",
+    "Market Snapshot": "The receipts.\n\nPAIN\n\n6/10 SEVERITY\n\n\u201cPlease verify that each routines length is the same as the song length or the system will not allow you to upload the music for the specified routine. Please verify that all music uploads are the correct versions of the song as pitch and speed cannot be\u2026\u201d\n\nDance Champs Elite\n\n\u201cI deal with submitting music to dance competitions. Many use a system called dance comp genie to manage routine submissions and uploading music.\u201d\n\nr/livesound\n\n\u201cMusic issues are also not always the competitions fault. Sometimes studios submit bad cuts, wrong file, a skipped CD, etc.\u201d\n\nr/CompetitionDanceTalk\n\nAll 9 receipts, and where these people gather",
+    "Whitespace": "MARKET GAP\n\nFour tiers own this market, and the preflight job is already inside the upload portal\n\nUnderstand the opening\n\nTHE WEDGE\n\nCross-competition preflight and organized exports using audio inspection, versioning, and deadline tracking. Sits beside incumbents like DanceStudio-Pro, Jackrabbit, and the music edit services (Studio Strategy Co, SMR Music Edits) instead of replacing them.\n\nThe incumbent to beat: DanceComp Genie\n\nPROOF & SIGNALS\n\nUS dance studios estimated at 13,000 to 16,000 commercial operators in 2026 (IBISWorld-based triangulation). An older source cites 31% offer competitive dance programs, implying roughly 4,000 to 5,000 US studios running competition routines (the addressable market for this idea).\n\nKITSUNE PASS / ZIPDO INDUSTRY REPORTS\n\nStudios typically attend 5 to 10 competitions per year with the same routines, which bounds how many unique music files and versions a studio handles across a season.\n\nWIKIPEDIA, COMPETITIVE DANCE\n\nDanceBug and DanceComp Genie between them handle registration and music upload for the overwhelming majority of North American competitions, and both already enforce the core preflight rules (file format, size, deadline lock, play-through check). A standalone preflight tool has to add value the upload portal does not already provide at the moment the studio clicks submit.\n\nDANCEBUG SUPPORT\n\nDIY is the dominant alternative for cost-sensitive studios: a widely shared blog spells out that most studios either do the edits in-house or pay a pro, and recommends studios charge parents an annual music fee ($10 to $50 per student) to cover the cost rather than absorb it. That annual-fee pattern is what any new tool has to fit inside.\n\nSQUIRREL TRENCH AUDIO\nExplore the evidence",
+    "Who You're Up Against": "8 PLAYERS\n\nDance Comp Genie (via competition rules pages)\n\nDance Comp Genie is the de facto music upload layer across North American competitions.\n\nDanceStudio-Pro\n\nThe flat-rate studio management incumbent at $45/mo Essentials, $75/mo Premier, $150/mo Elite, with unlimited students.\n\nJackrabbit Dance\n\nThe mid-to-large studio management incumbent at $49/mo starting (tiered by student count), $93/mo Plus with branded app, $245/mo Enterprise, with 748 Capterra reviews at 4.6.\n\nDanceComp Genie\n\nINCUMBENT\n\nThe dominant North American competition registration and media platform, sold to over 300 competitions.\n\nDanceBug\n\nThe other dominant North American competition registration and music upload platform, run by DRC Video Productions out of King City, Ontario, with 11-50 employees.\n\nDanceCuts\n\nA dancer-built web music editor at $11.99/mo or $119.99/yr, with a $9.99 single-export option and a 7-day free trial.\n\nGrooveCut\n\nA dance music web editor bundled free with a PBT (Progressing Ballet Technique) online membership, explicitly positioned against DanceCuts: same core tools, included vs $11.99/mo.\n\nELS Productions\n\nOffers online professional dance music cuts starting at $10 per cut, a 30-year independent edit service.",
+    "People Are Asking For It": "REDDIT\n\n\u201cI've heard all the stories of the music from one studio being digitally uploaded in the wrong order, then it goes out of sequence.\u201d\n\nr/CompetitionDanceTalk\n\n\u201cI'm a dance teacher and for years I've been purchasing songs on iTunes/music and cutting them in Garage Band. Since Apple has changed song...\u201d\n\nr/DanceTeachers\n\n\u201cA lot of competition mixes just fade out, and a fade out is not an ending. The dancers built a whole story, and then the music falls flat at the...\u201d\n\nr/DanceTeachers",
+    "The Verdict": "Should you build this?\n\nREASONS TO BUILD\n\nThe pain is real and recurring: studios on r/CompetitionDanceTalk admit they ship bad cuts and upload files in the wrong order, and teachers describe cutting music in GarageBand at midnight between day jobs.\nThe code is a weekend with an AI coding agent: audio inspection, a rules table for Dance360 and DanceComp Genie and DanceBug, versioning, and signed export links. Nothing here needs a team.\nThere is a clean affiliate play hiding inside the free-checker idea: route scared studios to ELS Productions ($10/cut), SMR, or Studio Strategy Co and take 15 to 20 percent, with no SaaS billing friction.\nA dance-insider founder with 20 studio owners on speed dial could get to 50 paying studios in 12 months on comment-first distribution alone, and that is a real $10K to $30K side income.\n\nREASONS TO NOT BUILD\n\nDanceComp Genie, DanceBug, and Dance360 already block the wrong file at upload, and Dance360 added a NEW THIS SEASON block on over-length music. The portals are eating the preflight job, not leaving it on the table.\nZero search demand across every buyer-language keyword, and not one thread in r/DanceTeachers or r/CompetitionDanceTalk asks for a preflight tool. Studios ask for cheaper cuts, not smarter checkers.\nThe honest revenue ceiling is $500K to $900K ARR with full execution, and year one is a $15K to $45K grind that requires being a dance insider to even get started.\nThe real competitor is a $10 per cut from ELS Productions or a $11.99/mo DanceCuts subscription, both of which solve a job studios already know they have, while a $99 season SaaS solves one they do not name.\nRoast it with your agent\n\nPOTENTIAL PIVOT\n\nIf you must build in this market, flip the model: free preflight checker as a lead magnet, revenue from affiliate referrals to ELS Productions, SMR, and Studio Strategy Co for the cuts studios actually pay for.\n\nRun this angle with your agent",
+    "Founder Fit": "Not every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo studio operators or former administrators who know competition-season wo...\nTechnical founders able to build reliable file handling and recruit studio pi...\nSmall teams pairing dance-industry relationships with B2B SaaS product skills\nFounders without access to competitive studios or industry networks\nAudio engineers focused on editing tools rather than workflow coordination\n\nA former competitive dancer, studio owner, or dance teacher who already posts in r/DanceTeachers and knows 20 studio owners by first name. Someone with 3 to 5 years inside the comp circuit who has felt the 2 a.m. file panic themselves. The code is 2 weekends with an AI coding agent. The hard part is sounding like one of them in a Facebook group, getting invited to the private group chats, and shaking hands at Dance Teacher Summit. A generalist SaaS founder cannot fake that in under 18 months, and by then the window has closed further as portals absorb more preflight work.\n\nWHAT IT DEMANDS\n\nDomain depth\n9\nDistribution\n9\nSales grit\n7\nBuild\n3\nContent\n6\n\nTHE REALITY\n\nFIRST REVENUE\n\n90 to 180 days\n\nCAPITAL IN\n\n$2K to $10K\n\nDIFFICULTY\n\nHigh\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card",
+    "What You'd Sell": "The value ladder.\n\nFree preflight web tool. $99 per studio per season covers the library, versioning, shared links, and export packs for up to 60 routines. $199 per studio per season for 61 to 150 routines, team seats, and competition deadline tracking.\n\n1\n\nLEAD MAGNET\n\nFree Preflight Checker($0)\n\nDrop in a file, get a pass/fail against Dance360, DCG, DanceBug, and SDA rules. Email to save.\n\n2\n\nFRONTEND\n\nSeason Studio($99 per season)\n\nMaster-file library, version history, shared links, export packs, up to 60 routines.\n\n3\n\nCORE\n\nSeason Studio Plus($199 per season)\n\nUp to 150 routines, team seats, deadline tracker across every competition on the schedule.\n\n4\n\nCONTINUITY\n\nManaged Cut Referrals(15 to 20% rev share)\n\nView the full value ladder",
+    "The Plan": "If you started today.\nFirst up.\n\nNobody types \"dance competition music software\" into Google. The exact phrase shows 0 US searches per month, and every adjacent query sits near zero. Google Trends for the broader studio software category is seasonal, not rising. So forget paid search, forget SEO as the first channel, and forget content marketing as the opening move. The first 100 customers come from showing up where the pain actually lives: private dance teacher Facebook groups, r/DanceTeachers (active, 50+ comments on recent studio software threads), and r/CompetitionDanceTalk (7,400 followers, consistent weekly threads). You answer the music-cut questions for free for 6 months before you ever pitch the paid tier.\n\nSee the detailed plan\nYear one, on a napkin.",
+    "Napkin Math": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nCompetitive US dance studios (triangulated)\n4,000 to 5,000\nReachable via subs + FB groups + events (assumption)\n1,500\nFree preflight signups from 12 months of comment grind (assumption)\n600\nFree to paid conversion rate (assumption)\n8%\nPaid studios in year one\n48\nBlended season price (mix of $99 and $199)\n$125\nYear-one subscription revenue\n$6,000\nAffiliate revenue from cut referrals (assumption)\n$3,000 to $8,000\nAdd inbound from one viral thread or podcast (assumption)\n+$6,000 to $30,000\nYear-one revenue, realistic range\n$15K to $45K\n\nMost rows are assumptions because the search signal is zero and nobody in the active subs asks for this tool. Year one is a trust build, not a revenue year. If the comment grind lands, year two can 3x off word of mouth and the affiliate rails.\n\nTHE CEILING IF IT COMPOUNDS\n$500K-$900K ARR\nRun the model on your numbers\n\nTHE AGENTS\n\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 6/10 for \"Platform that preflights competition music fi\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nProblem\nI'd like a reply"
+  },
+  "newLayoutExpandedSections": {
+    "The Full Timing Case": {
+      "text": "2\n/10\nTIMING\n\n2025-26 rule changes moved preflight enforcement into Dance360, DanceComp Genie, and DanceBug, shrinking the standalone window each season.\n\nThe 2025-26 competition season brought real rule changes, but they do not point where a third-party preflight tool would want them to point. The Dance Awards, JUMP, Nuvo, 24 Seven, and Radix all moved their uploads onto Dance360, and Dance360 added a NEW THIS SEASON rule that rejects any music file longer than the routine time limit at the moment of upload. A solo capped at 2 minutes 45 seconds with a 15 second grace period gets a hard block at 3 minutes 1 second. The same conventions stopped accepting USB backups on-site. If the file is wrong at the portal, the studio fixes it on the portal, not on a separate app.\n\nAdd the two incumbents already mapped and the picture is clear. DanceComp Genie runs uploads for 300+ competitions and blocks mismatched length, format, and size. DanceBug does the same. Dance360 now runs 500+ events on the same model. Three portals touch almost every North American competition a studio enters, and each one is doing more preflight this season, not less. The real timing story for 2025-26 is not that studios need a new tool. It is that the portals are closing the gaps a tool would have filled.\n\nTHE SIGNALS\n\nDance360 added a NEW THIS SEASON block on music longer than the routine time limit, across The Dance Awards, JUMP, Nuvo, 24 Seven, and Radix.\nJUMP, Nuvo, and 24 Seven stopped accepting USBs on-site for 2025-26. Backup must come from a phone, iPod, or laptop.\nStar Dance Alliance published 2026-27 rules 68 days ago: still 21 days upload lock, still entries confirm only when music is uploaded. Deadline pressure is stable, not newly spiking.\nZero Reddit threads found where studios talk about the 2025-26 rule changes as a new problem they want to pay to solve. The pain in the subs is still DIY cutting and wrong files, not portal rejections.\nHonest counter: if the portals keep eating preflight at the upload moment, the window for a standalone preflight SaaS shrinks each season instead of opening.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "DanceComp Genie": "https://www.dancecompgenie.com/",
+        "Dance360": "https://dance360.com/",
+        "The Dance Awards": "https://thedanceawards.com/competition",
+        "JUMP Dance Convention": "https://jumptour.com/competition-info/",
+        "Star Dance Alliance": "https://www.stardancealliance.com/sda-document/2025-2026-sda-rules-regulations/",
+        "\u201cPlease verify that each routines length is the same as the song length or the system will not allow you to upload the music for the specified routine. Please verify that all music uploads are the cor": "https://dancechamps.net/dance-competition-rules-and-regulations/",
+        "\u201cI deal with submitting music to dance competitions. Many use a system called dance comp genie to manage routine submissions and uploading music.\u201d\n\nr/livesound": "https://www.reddit.com/r/livesound/comments/1hkcbot/i_have_an_upcoming_event_where_50_people_bring/",
+        "\u201cMusic issues are also not always the competitions fault. Sometimes studios submit bad cuts, wrong file, a skipped CD, etc.\u201d\n\nr/CompetitionDanceTalk": "https://www.reddit.com/r/CompetitionDanceTalk/comments/1cvpm8v/music_cut_off_during_ballet_solo/",
+        "KITSUNE PASS / ZIPDO INDUSTRY REPORTS": "https://www.kitsunepass.com/blog/dance-studio-usa-market-analysis-2026",
+        "WIKIPEDIA, COMPETITIVE DANCE": "https://en.wikipedia.org/wiki/Competitive_dance",
+        "DANCEBUG SUPPORT": "https://support.dancebug.com/975709-Registration",
+        "SQUIRREL TRENCH AUDIO": "https://blog.squirreltrench.com/how-to-avoid-taking-a-loss-on-music-at-your-dance-studio/",
+        "Dance Comp Genie (via competition rules pages)\n\nDance Comp Genie is the de facto music upload layer across North American competitions.": "https://dancechamps.net/dance-competition-rules-and-regulations/",
+        "DanceStudio-Pro\n\nThe flat-rate studio management incumbent at $45/mo Essentials, $75/mo Premier, $150/mo Elite, with unlimited students.": "https://info.dancestudio-pro.com/features",
+        "Jackrabbit Dance\n\nThe mid-to-large studio management incumbent at $49/mo starting (tiered by student count), $93/mo Plus with branded app, $245/mo Enterprise, with 748 Capterra reviews at 4.6.": "https://www.jackrabbitdance.com/compare/",
+        "DanceComp Genie\n\nINCUMBENT\n\nThe dominant North American competition registration and media platform, sold to over 300 competitions.": "https://www.dancecompgenie.com/",
+        "DanceBug\n\nThe other dominant North American competition registration and music upload platform, run by DRC Video Productions out of King City, Ontario, with 11-50 employees.": "https://dancebug.com/",
+        "DanceCuts\n\nA dancer-built web music editor at $11.99/mo or $119.99/yr, with a $9.99 single-export option and a 7-day free trial.": "https://www.dancecuts.com/premium",
+        "GrooveCut\n\nA dance music web editor bundled free with a PBT (Progressing Ballet Technique) online membership, explicitly positioned against DanceCuts: same core tools, included vs $11.99/mo.": "https://groovecut.pbt.dance/features",
+        "ELS Productions\n\nOffers online professional dance music cuts starting at $10 per cut, a 30-year independent edit service.": "https://elsproductions.com/dancecuts/",
+        "\u201cI've heard all the stories of the music from one studio being digitally uploaded in the wrong order, then it goes out of sequence.\u201d\n\nr/CompetitionDanceTalk": "https://www.reddit.com/r/CompetitionDanceTalk/comments/1jn347u/what_happens_when_the_wrong_music_is_played_do/",
+        "\u201cI'm a dance teacher and for years I've been purchasing songs on iTunes/music and cutting them in Garage Band. Since Apple has changed song...\u201d\n\nr/DanceTeachers": "https://www.reddit.com/r/DanceTeachers/comments/1dkmjku/how_will_dance_teachers_cut_music/",
+        "\u201cA lot of competition mixes just fade out, and a fade out is not an ending. The dancers built a whole story, and then the music falls flat at the...\u201d\n\nr/DanceTeachers": "https://www.reddit.com/r/DanceTeachers/comments/1y32ue9/the_5_mistakes_i_hear_in_diy_competition_mixes/"
+      }
+    },
+    "Proof & Signals (Full)": {
+      "text": "THE HARD NUMBERS\n\nUS dance studios estimated at 13,000 to 16,000 commercial operators in 2026 (IBISWorld-based triangulation). An older source cites 31% offer competitive dance programs, implying roughly 4,000 to 5,000 US studios running competition routines (the addressable market for this idea).\n\nKITSUNE PASS / ZIPDO INDUSTRY REPORTS\n\nStudios typically attend 5 to 10 competitions per year with the same routines, which bounds how many unique music files and versions a studio handles across a season.\n\nWIKIPEDIA, COMPETITIVE DANCE\n\nDanceBug and DanceComp Genie between them handle registration and music upload for the overwhelming majority of North American competitions, and both already enforce the core preflight rules (file format, size, deadline lock, play-through check). A standalone preflight tool has to add value the upload portal does not already provide at the moment the studio clicks submit.\n\nDANCEBUG SUPPORT\n\nDIY is the dominant alternative for cost-sensitive studios: a widely shared blog spells out that most studios either do the edits in-house or pay a pro, and recommends studios charge parents an annual music fee ($10 to $50 per student) to cover the cost rather than absorb it. That annual-fee pattern is what any new tool has to fit inside.\n\nSQUIRREL TRENCH AUDIO\n\nPEOPLE ARE ASKING FOR IT\n\n\u201cI've heard all the stories of the music from one studio being digitally uploaded in the wrong order, then it goes out of sequence.\u201d\n\nr/CompetitionDanceTalk\n\n\u201cI'm a dance teacher and for years I've been purchasing songs on iTunes/music and cutting them in Garage Band. Since Apple has changed song...\u201d\n\nr/DanceTeachers\n\n\u201cA lot of competition mixes just fade out, and a fade out is not an ending. The dancers built a whole story, and then the music falls flat at the...\u201d\n\nr/DanceTeachers\n\nWHAT THE RESEARCH SAYS\n\nCompetition music uploads are already part of digital event workflows\nEvidence validates the task more strongly than demand for a separate paid tool\n\nThe clearest demand signal is workflow adoption: competition platforms already support music uploads, and some competitors market music management as part of their event software. That confirms studios and organizers handle digital submissions, but does not prove studios want a separate preflight product. The analyses also identify plausible recurring pain\u2014revisions, file checks, deadlines, naming, and handoffs\u2014but provide no verified customer interviews, paid pilots, or measured error rates. Treat this as a focused hypothesis for paid pilots, not a validated SaaS market.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "DanceComp Genie": "https://www.dancecompgenie.com/",
+        "Dance360": "https://dance360.com/",
+        "The Dance Awards": "https://thedanceawards.com/competition",
+        "JUMP Dance Convention": "https://jumptour.com/competition-info/",
+        "Star Dance Alliance": "https://www.stardancealliance.com/sda-document/2025-2026-sda-rules-regulations/",
+        "\u201cPlease verify that each routines length is the same as the song length or the system will not allow you to upload the music for the specified routine. Please verify that all music uploads are the cor": "https://dancechamps.net/dance-competition-rules-and-regulations/",
+        "\u201cI deal with submitting music to dance competitions. Many use a system called dance comp genie to manage routine submissions and uploading music.\u201d\n\nr/livesound": "https://www.reddit.com/r/livesound/comments/1hkcbot/i_have_an_upcoming_event_where_50_people_bring/",
+        "\u201cMusic issues are also not always the competitions fault. Sometimes studios submit bad cuts, wrong file, a skipped CD, etc.\u201d\n\nr/CompetitionDanceTalk": "https://www.reddit.com/r/CompetitionDanceTalk/comments/1cvpm8v/music_cut_off_during_ballet_solo/",
+        "KITSUNE PASS / ZIPDO INDUSTRY REPORTS": "https://www.kitsunepass.com/blog/dance-studio-usa-market-analysis-2026",
+        "WIKIPEDIA, COMPETITIVE DANCE": "https://en.wikipedia.org/wiki/Competitive_dance",
+        "DANCEBUG SUPPORT": "https://support.dancebug.com/975709-Registration",
+        "SQUIRREL TRENCH AUDIO": "https://blog.squirreltrench.com/how-to-avoid-taking-a-loss-on-music-at-your-dance-studio/",
+        "Dance Comp Genie (via competition rules pages)\n\nDance Comp Genie is the de facto music upload layer across North American competitions.": "https://dancechamps.net/dance-competition-rules-and-regulations/",
+        "DanceStudio-Pro\n\nThe flat-rate studio management incumbent at $45/mo Essentials, $75/mo Premier, $150/mo Elite, with unlimited students.": "https://info.dancestudio-pro.com/features",
+        "Jackrabbit Dance\n\nThe mid-to-large studio management incumbent at $49/mo starting (tiered by student count), $93/mo Plus with branded app, $245/mo Enterprise, with 748 Capterra reviews at 4.6.": "https://www.jackrabbitdance.com/compare/",
+        "DanceComp Genie\n\nINCUMBENT\n\nThe dominant North American competition registration and media platform, sold to over 300 competitions.": "https://www.dancecompgenie.com/",
+        "DanceBug\n\nThe other dominant North American competition registration and music upload platform, run by DRC Video Productions out of King City, Ontario, with 11-50 employees.": "https://dancebug.com/",
+        "DanceCuts\n\nA dancer-built web music editor at $11.99/mo or $119.99/yr, with a $9.99 single-export option and a 7-day free trial.": "https://www.dancecuts.com/premium",
+        "GrooveCut\n\nA dance music web editor bundled free with a PBT (Progressing Ballet Technique) online membership, explicitly positioned against DanceCuts: same core tools, included vs $11.99/mo.": "https://groovecut.pbt.dance/features",
+        "ELS Productions\n\nOffers online professional dance music cuts starting at $10 per cut, a 30-year independent edit service.": "https://elsproductions.com/dancecuts/",
+        "\u201cI've heard all the stories of the music from one studio being digitally uploaded in the wrong order, then it goes out of sequence.\u201d\n\nr/CompetitionDanceTalk": "https://www.reddit.com/r/CompetitionDanceTalk/comments/1jn347u/what_happens_when_the_wrong_music_is_played_do/",
+        "\u201cI'm a dance teacher and for years I've been purchasing songs on iTunes/music and cutting them in Garage Band. Since Apple has changed song...\u201d\n\nr/DanceTeachers": "https://www.reddit.com/r/DanceTeachers/comments/1dkmjku/how_will_dance_teachers_cut_music/",
+        "\u201cA lot of competition mixes just fade out, and a fade out is not an ending. The dancers built a whole story, and then the music falls flat at the...\u201d\n\nr/DanceTeachers": "https://www.reddit.com/r/DanceTeachers/comments/1y32ue9/the_5_mistakes_i_hear_in_diy_competition_mixes/"
+      }
+    },
+    "The Opening (Full Market Analysis)": {
+      "text": "The dance studio music market splits into four clean tiers, and a preflight tool has to prove it adds value to all four at once. Tier one is studio management: DanceStudio-Pro at $49 to $165 per month and Jackrabbit Dance at $49 to $245 per month. Both own the billing relationship with the studio and both ship recital music tools. Neither ships a preflight or versioning module. They could in one sprint, but after many years in market, they have not.\n\nTier three is the self-serve music editor. DanceCuts charges $11.99 per month, $119.99 per year, or $9.99 for a single export. GrooveCut bundles the same tools free with a PBT membership. These are the tools dance teachers actually open at midnight. A preflight SaaS competes for the same credit card.\n\nStudio management tier, DanceStudio-Pro $49 to $165/mo, Jackrabbit Dance $49 to $245/mo. Own the billing relationship. No music preflight module. Could ship one if they wanted to, but have not.\n\nCompetition upload tier, DanceComp Genie (300+ competitions) and DanceBug. Already enforce format, size, length match, deadline lock. DCG's Studio Center already stores routines and dancers across all DCG competitions, free.\n\nSelf-serve music editor tier, DanceCuts $11.99/mo and $9.99 per single export, GrooveCut free with PBT membership. Compete for the same credit card as a preflight tool and already serve 7,400+ followers of the main subreddit well enough that nobody asks for more.\n\nManaged edit service tier, ELS Productions from $10 per cut, SMR and Studio Strategy Co in the $15 to $40 band, Just Music and others at the top. Studios pay for finished audio, not for a checker.\n\nThe actual gap: a cross-platform preflight, loudness normalizer, and naming or versioning layer for the subset of competitions NOT on DCG or DanceBug, AND a master-file version history studios keep locally. It is a real gap, but it is narrow and the willingness to pay is unproven.\n\nYour way in: Cross-competition preflight and organized exports using audio inspection, versioning, and deadline tracking. Sits beside incumbents like DanceStudio-Pro, Jackrabbit, and the music edit services (Studio Strategy Co, SMR Music Edits) instead of replacing them.\n\nThe incumbent to beat: DanceComp Genie\n\nWHO\u2019S ALREADY IN THE MARKET\n\nDance Comp Genie (via competition rules pages)\n\nDance Comp Genie is the de facto music upload layer across North American competitions.\n\nDanceStudio-Pro\n\nThe flat-rate studio management incumbent at $45/mo Essentials, $75/mo Premier, $150/mo Elite, with unlimited students.\n\nJackrabbit Dance\n\nThe mid-to-large studio management incumbent at $49/mo starting (tiered by student count), $93/mo Plus with branded app, $245/mo Enterprise, with 748 Capterra reviews at 4.6.\n\nDanceComp Genie\n\nINCUMBENT\n\nThe dominant North American competition registration and media platform, sold to over 300 competitions.\n\nDanceBug\n\nThe other dominant North American competition registration and music upload platform, run by DRC Video Productions out of King City, Ontario, with 11-50 employees.\n\nDanceCuts\n\nA dancer-built web music editor at $11.99/mo or $119.99/yr, with a $9.99 single-export option and a 7-day free trial.\n\nGrooveCut\n\nA dance music web editor bundled free with a PBT (Progressing Ballet Technique) online membership, explicitly positioned against DanceCuts: same core tools, included vs $11.99/mo.\n\nELS Productions\n\nOffers online professional dance music cuts starting at $10 per cut, a 30-year independent edit service.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "DanceComp Genie": "https://www.dancecompgenie.com/",
+        "Dance360": "https://dance360.com/",
+        "The Dance Awards": "https://thedanceawards.com/competition",
+        "JUMP Dance Convention": "https://jumptour.com/competition-info/",
+        "Star Dance Alliance": "https://www.stardancealliance.com/sda-document/2025-2026-sda-rules-regulations/",
+        "\u201cPlease verify that each routines length is the same as the song length or the system will not allow you to upload the music for the specified routine. Please verify that all music uploads are the cor": "https://dancechamps.net/dance-competition-rules-and-regulations/",
+        "\u201cI deal with submitting music to dance competitions. Many use a system called dance comp genie to manage routine submissions and uploading music.\u201d\n\nr/livesound": "https://www.reddit.com/r/livesound/comments/1hkcbot/i_have_an_upcoming_event_where_50_people_bring/",
+        "\u201cMusic issues are also not always the competitions fault. Sometimes studios submit bad cuts, wrong file, a skipped CD, etc.\u201d\n\nr/CompetitionDanceTalk": "https://www.reddit.com/r/CompetitionDanceTalk/comments/1cvpm8v/music_cut_off_during_ballet_solo/",
+        "KITSUNE PASS / ZIPDO INDUSTRY REPORTS": "https://www.kitsunepass.com/blog/dance-studio-usa-market-analysis-2026",
+        "WIKIPEDIA, COMPETITIVE DANCE": "https://en.wikipedia.org/wiki/Competitive_dance",
+        "DANCEBUG SUPPORT": "https://support.dancebug.com/975709-Registration",
+        "SQUIRREL TRENCH AUDIO": "https://blog.squirreltrench.com/how-to-avoid-taking-a-loss-on-music-at-your-dance-studio/",
+        "Dance Comp Genie (via competition rules pages)\n\nDance Comp Genie is the de facto music upload layer across North American competitions.": "https://dancechamps.net/dance-competition-rules-and-regulations/",
+        "DanceStudio-Pro\n\nThe flat-rate studio management incumbent at $45/mo Essentials, $75/mo Premier, $150/mo Elite, with unlimited students.": "https://info.dancestudio-pro.com/features",
+        "Jackrabbit Dance\n\nThe mid-to-large studio management incumbent at $49/mo starting (tiered by student count), $93/mo Plus with branded app, $245/mo Enterprise, with 748 Capterra reviews at 4.6.": "https://www.jackrabbitdance.com/compare/",
+        "DanceComp Genie\n\nINCUMBENT\n\nThe dominant North American competition registration and media platform, sold to over 300 competitions.": "https://www.dancecompgenie.com/",
+        "DanceBug\n\nThe other dominant North American competition registration and music upload platform, run by DRC Video Productions out of King City, Ontario, with 11-50 employees.": "https://dancebug.com/",
+        "DanceCuts\n\nA dancer-built web music editor at $11.99/mo or $119.99/yr, with a $9.99 single-export option and a 7-day free trial.": "https://www.dancecuts.com/premium",
+        "GrooveCut\n\nA dance music web editor bundled free with a PBT (Progressing Ballet Technique) online membership, explicitly positioned against DanceCuts: same core tools, included vs $11.99/mo.": "https://groovecut.pbt.dance/features",
+        "ELS Productions\n\nOffers online professional dance music cuts starting at $10 per cut, a 30-year independent edit service.": "https://elsproductions.com/dancecuts/",
+        "\u201cI've heard all the stories of the music from one studio being digitally uploaded in the wrong order, then it goes out of sequence.\u201d\n\nr/CompetitionDanceTalk": "https://www.reddit.com/r/CompetitionDanceTalk/comments/1jn347u/what_happens_when_the_wrong_music_is_played_do/",
+        "\u201cI'm a dance teacher and for years I've been purchasing songs on iTunes/music and cutting them in Garage Band. Since Apple has changed song...\u201d\n\nr/DanceTeachers": "https://www.reddit.com/r/DanceTeachers/comments/1dkmjku/how_will_dance_teachers_cut_music/",
+        "\u201cA lot of competition mixes just fade out, and a fade out is not an ending. The dancers built a whole story, and then the music falls flat at the...\u201d\n\nr/DanceTeachers": "https://www.reddit.com/r/DanceTeachers/comments/1y32ue9/the_5_mistakes_i_hear_in_diy_competition_mixes/"
+      }
+    },
+    "The Detailed Plan": {
+      "text": "Launch a portal-neutral SaaS that batch-checks competition music and organizes routine versions, approvals, deadlines, and downloadable exports\u2014without replacing editors or studio-management tools. Start with a free browser-based file checker, then validate the paid seasonal workflow with 3\u20135 studio pilots and measure time saved and renewal intent. Next, grow through studio referrals and editor partnerships; can it reach 25 renewing studios within 12 months?\n\nTHE FIRST MOVES\n\n1\nWithin 7 days, schedule 10 discovery interviews with studio owners or administrators and ask about real recent submission problems, existing tools, and spending.\n2\nWithin 7 days, create a one-page paid pilot offer with clear scope and test $79, $199, and $399 seasonal price points.\n3\nWithin 7 days, prototype a batch preflight flow using sample audio files and show it to at least three qualified studios for specific feedback.\n\nTHE MVP\n\nBuild a secure web SaaS for batch file checks, routine-level versions and approvals, deadlines, naming templates, downloadable exports, and backups. Keep it portal-neutral; exclude audio editing, direct integrations, and studio-management features until paid pilots demonstrate demand.\n\nWHERE THE FIRST USERS COME FROM\n\nFounder-led email and phone outreach \u00b7 Direct search demand is weak, so reach studio decision-makers directly.\n\nStudio-owner networks and regional dance groups \u00b7 Studio peers and trusted industry contacts can provide qualified referrals.\n\nMusic editors and studio consultants \u00b7 Music editors may encounter the handoff and version problems directly and refer studios.\n\nTIMELINE\n\n1\u20132 weeks\n\nBUDGET\n\n$0\u201310K\n\nTHE MILESTONE\n\nWithin 12 months, reach 25 paying studios and demonstrate repeated use across multiple competitions, measurable time saved, and strong paid renewal intent.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "DanceComp Genie": "https://www.dancecompgenie.com/",
+        "Dance360": "https://dance360.com/",
+        "The Dance Awards": "https://thedanceawards.com/competition",
+        "JUMP Dance Convention": "https://jumptour.com/competition-info/",
+        "Star Dance Alliance": "https://www.stardancealliance.com/sda-document/2025-2026-sda-rules-regulations/",
+        "\u201cPlease verify that each routines length is the same as the song length or the system will not allow you to upload the music for the specified routine. Please verify that all music uploads are the cor": "https://dancechamps.net/dance-competition-rules-and-regulations/",
+        "\u201cI deal with submitting music to dance competitions. Many use a system called dance comp genie to manage routine submissions and uploading music.\u201d\n\nr/livesound": "https://www.reddit.com/r/livesound/comments/1hkcbot/i_have_an_upcoming_event_where_50_people_bring/",
+        "\u201cMusic issues are also not always the competitions fault. Sometimes studios submit bad cuts, wrong file, a skipped CD, etc.\u201d\n\nr/CompetitionDanceTalk": "https://www.reddit.com/r/CompetitionDanceTalk/comments/1cvpm8v/music_cut_off_during_ballet_solo/",
+        "KITSUNE PASS / ZIPDO INDUSTRY REPORTS": "https://www.kitsunepass.com/blog/dance-studio-usa-market-analysis-2026",
+        "WIKIPEDIA, COMPETITIVE DANCE": "https://en.wikipedia.org/wiki/Competitive_dance",
+        "DANCEBUG SUPPORT": "https://support.dancebug.com/975709-Registration",
+        "SQUIRREL TRENCH AUDIO": "https://blog.squirreltrench.com/how-to-avoid-taking-a-loss-on-music-at-your-dance-studio/",
+        "Dance Comp Genie (via competition rules pages)\n\nDance Comp Genie is the de facto music upload layer across North American competitions.": "https://dancechamps.net/dance-competition-rules-and-regulations/",
+        "DanceStudio-Pro\n\nThe flat-rate studio management incumbent at $45/mo Essentials, $75/mo Premier, $150/mo Elite, with unlimited students.": "https://info.dancestudio-pro.com/features",
+        "Jackrabbit Dance\n\nThe mid-to-large studio management incumbent at $49/mo starting (tiered by student count), $93/mo Plus with branded app, $245/mo Enterprise, with 748 Capterra reviews at 4.6.": "https://www.jackrabbitdance.com/compare/",
+        "DanceComp Genie\n\nINCUMBENT\n\nThe dominant North American competition registration and media platform, sold to over 300 competitions.": "https://www.dancecompgenie.com/",
+        "DanceBug\n\nThe other dominant North American competition registration and music upload platform, run by DRC Video Productions out of King City, Ontario, with 11-50 employees.": "https://dancebug.com/",
+        "DanceCuts\n\nA dancer-built web music editor at $11.99/mo or $119.99/yr, with a $9.99 single-export option and a 7-day free trial.": "https://www.dancecuts.com/premium",
+        "GrooveCut\n\nA dance music web editor bundled free with a PBT (Progressing Ballet Technique) online membership, explicitly positioned against DanceCuts: same core tools, included vs $11.99/mo.": "https://groovecut.pbt.dance/features",
+        "ELS Productions\n\nOffers online professional dance music cuts starting at $10 per cut, a 30-year independent edit service.": "https://elsproductions.com/dancecuts/",
+        "\u201cI've heard all the stories of the music from one studio being digitally uploaded in the wrong order, then it goes out of sequence.\u201d\n\nr/CompetitionDanceTalk": "https://www.reddit.com/r/CompetitionDanceTalk/comments/1jn347u/what_happens_when_the_wrong_music_is_played_do/",
+        "\u201cI'm a dance teacher and for years I've been purchasing songs on iTunes/music and cutting them in Garage Band. Since Apple has changed song...\u201d\n\nr/DanceTeachers": "https://www.reddit.com/r/DanceTeachers/comments/1dkmjku/how_will_dance_teachers_cut_music/",
+        "\u201cA lot of competition mixes just fade out, and a fade out is not an ending. The dancers built a whole story, and then the music falls flat at the...\u201d\n\nr/DanceTeachers": "https://www.reddit.com/r/DanceTeachers/comments/1y32ue9/the_5_mistakes_i_hear_in_diy_competition_mixes/"
+      }
+    },
+    "The Full Value Ladder": {
+      "text": "1\n\nLEAD MAGNET\n\nFree Preflight Checker($0)\n\nDrop in a file, get a pass/fail against Dance360, DCG, DanceBug, and SDA rules. Email to save.\n\n2\n\nFRONTEND\n\nSeason Studio($99 per season)\n\nMaster-file library, version history, shared links, export packs, up to 60 routines.\n\n3\n\nCORE\n\nSeason Studio Plus($199 per season)\n\nUp to 150 routines, team seats, deadline tracker across every competition on the schedule.\n\n4\n\nCONTINUITY\n\nManaged Cut Referrals(15 to 20% rev share)\n\nIn-app referral to ELS, SMR, or Studio Strategy Co. You route the studio, they deliver the cut.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "DanceComp Genie": "https://www.dancecompgenie.com/",
+        "Dance360": "https://dance360.com/",
+        "The Dance Awards": "https://thedanceawards.com/competition",
+        "JUMP Dance Convention": "https://jumptour.com/competition-info/",
+        "Star Dance Alliance": "https://www.stardancealliance.com/sda-document/2025-2026-sda-rules-regulations/",
+        "\u201cPlease verify that each routines length is the same as the song length or the system will not allow you to upload the music for the specified routine. Please verify that all music uploads are the cor": "https://dancechamps.net/dance-competition-rules-and-regulations/",
+        "\u201cI deal with submitting music to dance competitions. Many use a system called dance comp genie to manage routine submissions and uploading music.\u201d\n\nr/livesound": "https://www.reddit.com/r/livesound/comments/1hkcbot/i_have_an_upcoming_event_where_50_people_bring/",
+        "\u201cMusic issues are also not always the competitions fault. Sometimes studios submit bad cuts, wrong file, a skipped CD, etc.\u201d\n\nr/CompetitionDanceTalk": "https://www.reddit.com/r/CompetitionDanceTalk/comments/1cvpm8v/music_cut_off_during_ballet_solo/",
+        "KITSUNE PASS / ZIPDO INDUSTRY REPORTS": "https://www.kitsunepass.com/blog/dance-studio-usa-market-analysis-2026",
+        "WIKIPEDIA, COMPETITIVE DANCE": "https://en.wikipedia.org/wiki/Competitive_dance",
+        "DANCEBUG SUPPORT": "https://support.dancebug.com/975709-Registration",
+        "SQUIRREL TRENCH AUDIO": "https://blog.squirreltrench.com/how-to-avoid-taking-a-loss-on-music-at-your-dance-studio/",
+        "Dance Comp Genie (via competition rules pages)\n\nDance Comp Genie is the de facto music upload layer across North American competitions.": "https://dancechamps.net/dance-competition-rules-and-regulations/",
+        "DanceStudio-Pro\n\nThe flat-rate studio management incumbent at $45/mo Essentials, $75/mo Premier, $150/mo Elite, with unlimited students.": "https://info.dancestudio-pro.com/features",
+        "Jackrabbit Dance\n\nThe mid-to-large studio management incumbent at $49/mo starting (tiered by student count), $93/mo Plus with branded app, $245/mo Enterprise, with 748 Capterra reviews at 4.6.": "https://www.jackrabbitdance.com/compare/",
+        "DanceComp Genie\n\nINCUMBENT\n\nThe dominant North American competition registration and media platform, sold to over 300 competitions.": "https://www.dancecompgenie.com/",
+        "DanceBug\n\nThe other dominant North American competition registration and music upload platform, run by DRC Video Productions out of King City, Ontario, with 11-50 employees.": "https://dancebug.com/",
+        "DanceCuts\n\nA dancer-built web music editor at $11.99/mo or $119.99/yr, with a $9.99 single-export option and a 7-day free trial.": "https://www.dancecuts.com/premium",
+        "GrooveCut\n\nA dance music web editor bundled free with a PBT (Progressing Ballet Technique) online membership, explicitly positioned against DanceCuts: same core tools, included vs $11.99/mo.": "https://groovecut.pbt.dance/features",
+        "ELS Productions\n\nOffers online professional dance music cuts starting at $10 per cut, a 30-year independent edit service.": "https://elsproductions.com/dancecuts/",
+        "\u201cI've heard all the stories of the music from one studio being digitally uploaded in the wrong order, then it goes out of sequence.\u201d\n\nr/CompetitionDanceTalk": "https://www.reddit.com/r/CompetitionDanceTalk/comments/1jn347u/what_happens_when_the_wrong_music_is_played_do/",
+        "\u201cI'm a dance teacher and for years I've been purchasing songs on iTunes/music and cutting them in Garage Band. Since Apple has changed song...\u201d\n\nr/DanceTeachers": "https://www.reddit.com/r/DanceTeachers/comments/1dkmjku/how_will_dance_teachers_cut_music/",
+        "\u201cA lot of competition mixes just fade out, and a fade out is not an ending. The dancers built a whole story, and then the music falls flat at the...\u201d\n\nr/DanceTeachers": "https://www.reddit.com/r/DanceTeachers/comments/1y32ue9/the_5_mistakes_i_hear_in_diy_competition_mixes/"
+      }
+    }
+  },
+  "glancePopups": {
+    "THE CEILING IF IT COMPOUNDS $500K-$900K ARR": {
+      "text": "Where the ceiling comes from.\nWHAT $500K ARR TAKES\nTotal US competitive studios\nRealistic serviceable share at maturity\n25% to 35%\nPaying studios at ceiling\n1,000 to 1,750\nBlended ARPU (season price + add-ons)\n$175\nSaaS season revenue at ceiling\n$175K to $306K\nAffiliate rev share from managed cuts (assumption)\n$80K to $160K\nInternational (Canada, UK, Australia) upside\n+30%\nEnterprise multi-studio chains (rare)\n$20K to $60K\nThe honest ceiling is $500K to $900K ARR, not the $1M top of the brief. The addressable buyer is 4,000 to 5,000 studios, the price ceiling is capped by DanceCuts at $120/yr, and the portals keep absorbing the preflight job. This is a lifestyle business, not a venture one.\nTHE CEILING\nTHE NEXT STEP\nIf you're serious about building a cash-flowing business.",
+      "links": {
+        "DanceComp Genie": "https://www.dancecompgenie.com/",
+        "Dance360": "https://dance360.com/",
+        "The Dance Awards": "https://thedanceawards.com/competition",
+        "JUMP Dance Convention": "https://jumptour.com/competition-info/",
+        "Star Dance Alliance": "https://www.stardancealliance.com/sda-document/2025-2026-sda-rules-regulations/",
+        "\u201cPlease verify that each routines length is the same as the song length or the system will not allow you to upload the music for the specified routine. Please verify that all music uploads are the cor": "https://dancechamps.net/dance-competition-rules-and-regulations/",
+        "\u201cI deal with submitting music to dance competitions. Many use a system called dance comp genie to manage routine submissions and uploading music.\u201d\n\nr/livesound": "https://www.reddit.com/r/livesound/comments/1hkcbot/i_have_an_upcoming_event_where_50_people_bring/",
+        "\u201cMusic issues are also not always the competitions fault. Sometimes studios submit bad cuts, wrong file, a skipped CD, etc.\u201d\n\nr/CompetitionDanceTalk": "https://www.reddit.com/r/CompetitionDanceTalk/comments/1cvpm8v/music_cut_off_during_ballet_solo/",
+        "KITSUNE PASS / ZIPDO INDUSTRY REPORTS": "https://www.kitsunepass.com/blog/dance-studio-usa-market-analysis-2026",
+        "WIKIPEDIA, COMPETITIVE DANCE": "https://en.wikipedia.org/wiki/Competitive_dance",
+        "DANCEBUG SUPPORT": "https://support.dancebug.com/975709-Registration",
+        "SQUIRREL TRENCH AUDIO": "https://blog.squirreltrench.com/how-to-avoid-taking-a-loss-on-music-at-your-dance-studio/",
+        "Dance Comp Genie (via competition rules pages)\n\nDance Comp Genie is the de facto music upload layer across North American competitions.": "https://dancechamps.net/dance-competition-rules-and-regulations/",
+        "DanceStudio-Pro\n\nThe flat-rate studio management incumbent at $45/mo Essentials, $75/mo Premier, $150/mo Elite, with unlimited students.": "https://info.dancestudio-pro.com/features",
+        "Jackrabbit Dance\n\nThe mid-to-large studio management incumbent at $49/mo starting (tiered by student count), $93/mo Plus with branded app, $245/mo Enterprise, with 748 Capterra reviews at 4.6.": "https://www.jackrabbitdance.com/compare/",
+        "DanceComp Genie\n\nINCUMBENT\n\nThe dominant North American competition registration and media platform, sold to over 300 competitions.": "https://www.dancecompgenie.com/",
+        "DanceBug\n\nThe other dominant North American competition registration and music upload platform, run by DRC Video Productions out of King City, Ontario, with 11-50 employees.": "https://dancebug.com/",
+        "DanceCuts\n\nA dancer-built web music editor at $11.99/mo or $119.99/yr, with a $9.99 single-export option and a 7-day free trial.": "https://www.dancecuts.com/premium",
+        "GrooveCut\n\nA dance music web editor bundled free with a PBT (Progressing Ballet Technique) online membership, explicitly positioned against DanceCuts: same core tools, included vs $11.99/mo.": "https://groovecut.pbt.dance/features",
+        "ELS Productions\n\nOffers online professional dance music cuts starting at $10 per cut, a 30-year independent edit service.": "https://elsproductions.com/dancecuts/",
+        "\u201cI've heard all the stories of the music from one studio being digitally uploaded in the wrong order, then it goes out of sequence.\u201d\n\nr/CompetitionDanceTalk": "https://www.reddit.com/r/CompetitionDanceTalk/comments/1jn347u/what_happens_when_the_wrong_music_is_played_do/",
+        "\u201cI'm a dance teacher and for years I've been purchasing songs on iTunes/music and cutting them in Garage Band. Since Apple has changed song...\u201d\n\nr/DanceTeachers": "https://www.reddit.com/r/DanceTeachers/comments/1dkmjku/how_will_dance_teachers_cut_music/",
+        "\u201cA lot of competition mixes just fade out, and a fade out is not an ending. The dancers built a whole story, and then the music falls flat at the...\u201d\n\nr/DanceTeachers": "https://www.reddit.com/r/DanceTeachers/comments/1y32ue9/the_5_mistakes_i_hear_in_diy_competition_mixes/"
+      }
+    }
+  },
+  "overallScore": null,
+  "painScore": null,
+  "timingScore": null,
+  "layoutDetected": "new",
+  "siteView": {
+    "version": "v3",
+    "dateLabel": "NOV 29, 2026",
+    "title": "Platform that preflights competition music files and tracks versions across dance seasons",
+    "ibIndex": "3.8",
+    "tags": [
+      "B2B",
+      "SaaS",
+      "$500K-$900K ARR"
+    ],
+    "painSeverity": "6",
+    "hero": [
+      {
+        "label": "ADDRESSABLE STUDIOS",
+        "lines": [
+          "~4K-5K US",
+          "~31% of 13K-16K commercial studios run comp programs"
+        ],
+        "prose": false
+      },
+      {
+        "label": "WHAT IT DEMANDS",
+        "lines": [
+          "Domain depth",
+          "Distribution",
+          "Sales grit",
+          "Build",
+          "Content"
+        ],
+        "prose": false
+      },
+      {
+        "label": "THE REALITY",
+        "lines": [
+          "FIRST REVENUE",
+          "90 to 180 days",
+          "CAPITAL IN",
+          "$2K to $10K",
+          "DIFFICULTY",
+          "High"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "FIRST REVENUE",
+            "value": "90 to 180 days"
+          },
+          {
+            "label": "CAPITAL IN",
+            "value": "$2K to $10K"
+          },
+          {
+            "label": "DIFFICULTY",
+            "value": "High"
+          }
+        ]
+      },
+      {
+        "label": "UP AGAINST",
+        "lines": [
+          "DanceComp Genie",
+          "The dominant North American competition registration and media platform, sold to over 300 competitions.",
+          "+ 7 more mapped"
+        ],
+        "prose": false,
+        "href": "https://www.dancecompgenie.com/"
+      },
+      {
+        "label": "THE PITCH",
+        "lines": [
+          "A US competitive dance studio runs 25 to 100 routines across 5 to 10 competitions a year. The teacher cuts the music in GarageBand between day-job classes, then uploads it to DanceComp Genie, DanceBug, or Dance360 under a 14 to 21 day deadline. On r/CompetitionDanceTalk (7,400 followers) studios admit the failures are often on their side: wrong file attached, routines uploaded in the wrong order, a mix that fades out instead of landing an ending."
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHO IT'S FOR",
+        "lines": [
+          "US competitive dance studio owner or administrator with 25\u2013100 routines and multiple annual competitions per season."
+        ],
+        "prose": true
+      },
+      {
+        "label": "THE GAP",
+        "lines": [
+          "Four tiers own this market, and the preflight job is already inside the upload portal"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHY NOW",
+        "lines": [
+          "Three portals tightened music rules for 2025-26"
+        ],
+        "prose": true
+      },
+      {
+        "label": "AT A GLANCE",
+        "lines": [
+          "Addressable studios",
+          "~4K-5K US",
+          "Pricing",
+          "$0 to 15 to 20% rev share",
+          "Year one",
+          "$15K-$45K",
+          "Ceiling",
+          "$500K-$900K ARR"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "Addressable studios",
+            "value": "~4K-5K US"
+          },
+          {
+            "label": "Pricing",
+            "value": "$0 to 15 to 20% rev share"
+          },
+          {
+            "label": "Year one",
+            "value": "$15K-$45K"
+          },
+          {
+            "label": "Ceiling",
+            "value": "$500K-$900K ARR"
+          }
+        ]
+      },
+      {
+        "label": "WHAT YOU SELL",
+        "lines": [
+          "Season Studio Plus$199 per season"
+        ],
+        "prose": false,
+        "name": "Season Studio Plus",
+        "price": "$199 per season"
+      },
+      {
+        "label": "BIGGEST RISK",
+        "lines": [
+          "DanceComp Genie, DanceBug, or Dance360 ships a free preflight preview in-portal. They already enforce the rules at upload; adding a client-side check is one sp\u2026"
+        ],
+        "prose": true
+      }
+    ],
+    "heroMore": null,
+    "sections": [
+      {
+        "id": "whyNow",
+        "kicker": "Why now",
+        "data": {
+          "headline": "Three portals tightened music rules for 2025-26",
+          "paragraphs": [
+            "The 2025-26 competition season brought real rule changes, but they do not point where a third-party preflight tool would want them to point. The Dance Awards, JUMP, Nuvo, 24 Seven, and Radix all moved their uploads onto Dance360, and Dance360 added a NEW THIS SEASON rule that rejects any music file longer than the routine time limit at the moment of upload. A solo capped at 2 minutes 45 seconds with a 15 second grace period gets a hard block at 3 minutes 1 second. The same conventions stopped accepting USB backups on-site. If the file is wrong at the portal, the studio fixes it on the portal, not on a separate app.",
+            "Add the two incumbents already mapped and the picture is clear. DanceComp Genie runs uploads for 300+ competitions and blocks mismatched length, format, and size. DanceBug does the same. Dance360 now runs 500+ events on the same model. Three portals touch almost every North American competition a studio enters, and each one is doing more preflight this season, not less. The real timing story for 2025-26 is not that studios need a new tool. It is that the portals are closing the gaps a tool would have filled."
+          ],
+          "sources": [
+            {
+              "label": "Dance360",
+              "href": "https://dance360.com/"
+            },
+            {
+              "label": "The Dance Awards",
+              "href": "https://thedanceawards.com/competition"
+            },
+            {
+              "label": "JUMP Dance Convention",
+              "href": "https://jumptour.com/competition-info/"
+            },
+            {
+              "label": "Star Dance Alliance",
+              "href": "https://www.stardancealliance.com/sda-document/2025-2026-sda-rules-regulations/"
+            }
+          ]
+        },
+        "more": {
+          "label": "See the full timing case",
+          "title": "The full timing case.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "/10"
+            },
+            {
+              "type": "h",
+              "text": "TIMING"
+            },
+            {
+              "type": "p",
+              "text": "2025-26 rule changes moved preflight enforcement into Dance360, DanceComp Genie, and DanceBug, shrinking the standalone window each season."
+            },
+            {
+              "type": "h",
+              "text": "THE SIGNALS"
+            },
+            {
+              "type": "p",
+              "text": "Dance360 added a NEW THIS SEASON block on music longer than the routine time limit, across The Dance Awards, JUMP, Nuvo, 24 Seven, and Radix."
+            },
+            {
+              "type": "p",
+              "text": "JUMP, Nuvo, and 24 Seven stopped accepting USBs on-site for 2025-26. Backup must come from a phone, iPod, or laptop."
+            },
+            {
+              "type": "p",
+              "text": "Star Dance Alliance published 2026-27 rules 68 days ago: still 21 days upload lock, still entries confirm only when music is uploaded. Deadline pressure is stable, not newly spiking."
+            },
+            {
+              "type": "p",
+              "text": "Zero Reddit threads found where studios talk about the 2025-26 rule changes as a new problem they want to pay to solve. The pain in the subs is still DIY cutting and wrong files, not portal rejections."
+            },
+            {
+              "type": "p",
+              "text": "Honest counter: if the portals keep eating preflight at the upload moment, the window for a standalone preflight SaaS shrinks each season instead of opening."
+            }
+          ]
+        }
+      },
+      {
+        "id": "marketSnapshot",
+        "kicker": "Market snapshot",
+        "data": {
+          "title": "The receipts.",
+          "painSeverity": "6",
+          "quotes": [
+            {
+              "quote": "\u201cPlease verify that each routines length is the same as the song length or the system will not allow you to upload the music for the specified routine. Please verify that all music uploads are the correct versions of the song as pitch and speed cannot be\u2026\u201d",
+              "source": "Dance Champs Elite",
+              "href": "https://dancechamps.net/dance-competition-rules-and-regulations/",
+              "platform": null
+            },
+            {
+              "quote": "\u201cI deal with submitting music to dance competitions. Many use a system called dance comp genie to manage routine submissions and uploading music.\u201d",
+              "source": "r/livesound",
+              "href": "https://www.reddit.com/r/livesound/comments/1hkcbot/i_have_an_upcoming_event_where_50_people_bring/",
+              "platform": null
+            },
+            {
+              "quote": "\u201cMusic issues are also not always the competitions fault. Sometimes studios submit bad cuts, wrong file, a skipped CD, etc.\u201d",
+              "source": "r/CompetitionDanceTalk",
+              "href": "https://www.reddit.com/r/CompetitionDanceTalk/comments/1cvpm8v/music_cut_off_during_ballet_solo/",
+              "platform": null
+            }
+          ],
+          "receiptsLabel": "All 9 receipts, and where these people gather"
+        },
+        "more": {
+          "label": "All receipts",
+          "title": "Where the pain lives.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "\u201cHi all I'm looking for any tips and apps best for cutting music/ making mixes. Recital season is upon us and I'm wanting to get better!\u201d"
+            },
+            {
+              "type": "p",
+              "text": "\u201cMany use a system called dance comp genie to manage routine submissions and uploading music. going to be a nightmare waiting to happen.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "\u201cWe will no longer be accepting USBs on-site. If by chance a backup file is needed, please be prepared to play the music file off an ipod, phone or laptop.\u201d"
+            },
+            {
+              "type": "h",
+              "text": "WHERE THEY GATHER"
+            },
+            {
+              "type": "p",
+              "text": "r/CompetitionDanceTalk has about 7,400 followers, the main online hub for competitive dance studio owners and parents. A thread titled \"How are you keeping your competition season organized?\" drew only 2 comments two months ago, and a direct \"What happens when the wrong music is played?\" thread drew 7 comments over a year, light discussion volume for a claimed acute pain.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/DanceTeachers is an active forum for studio owners and instructors, with a 7-month-old thread \"What software do you use to manage your studio\" pulling over 50 comments.Visit"
+            },
+            {
+              "type": "p",
+              "text": "A r/CompetitionDanceTalk thread titled \"What's the most stressful or frustrating part of a competition day for you?\" drew over 50 comments from studio owners, parents, and teachers in the last 7 months.Visit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "whitespace",
+        "kicker": "Whitespace",
+        "data": {
+          "gap": "Four tiers own this market, and the preflight job is already inside the upload portal",
+          "wedge": [
+            "Cross-competition preflight and organized exports using audio inspection, versioning, and deadline tracking. Sits beside incumbents like DanceStudio-Pro, Jackrabbit, and the music edit services (Studio Strategy Co, SMR Music Edits) instead of replacing them."
+          ],
+          "incumbent": {
+            "name": "DanceComp Genie",
+            "href": "https://www.dancecompgenie.com/"
+          },
+          "other": []
+        },
+        "more": {
+          "label": "Understand the opening",
+          "title": "The opening.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The dance studio music market splits into four clean tiers, and a preflight tool has to prove it adds value to all four at once. Tier one is studio management: DanceStudio-Pro at $49 to $165 per month and Jackrabbit Dance at $49 to $245 per month. Both own the billing relationship with the studio and both ship recital music tools. Neither ships a preflight or versioning module. They could in one sprint, but after many years in market, they have not."
+            },
+            {
+              "type": "p",
+              "text": "Tier three is the self-serve music editor. DanceCuts charges $11.99 per month, $119.99 per year, or $9.99 for a single export. GrooveCut bundles the same tools free with a PBT membership. These are the tools dance teachers actually open at midnight. A preflight SaaS competes for the same credit card."
+            },
+            {
+              "type": "p",
+              "text": "Studio management tier, DanceStudio-Pro $49 to $165/mo, Jackrabbit Dance $49 to $245/mo. Own the billing relationship. No music preflight module. Could ship one if they wanted to, but have not."
+            },
+            {
+              "type": "p",
+              "text": "Competition upload tier, DanceComp Genie (300+ competitions) and DanceBug. Already enforce format, size, length match, deadline lock. DCG's Studio Center already stores routines and dancers across all DCG competitions, free."
+            },
+            {
+              "type": "p",
+              "text": "Self-serve music editor tier, DanceCuts $11.99/mo and $9.99 per single export, GrooveCut free with PBT membership. Compete for the same credit card as a preflight tool and already serve 7,400+ followers of the main subreddit well enough that nobody asks for more."
+            },
+            {
+              "type": "p",
+              "text": "Managed edit service tier, ELS Productions from $10 per cut, SMR and Studio Strategy Co in the $15 to $40 band, Just Music and others at the top. Studios pay for finished audio, not for a checker."
+            },
+            {
+              "type": "p",
+              "text": "The actual gap: a cross-platform preflight, loudness normalizer, and naming or versioning layer for the subset of competitions NOT on DCG or DanceBug, AND a master-file version history studios keep locally. It is a real gap, but it is narrow and the willingness to pay is unproven."
+            },
+            {
+              "type": "p",
+              "text": "Your way in: Cross-competition preflight and organized exports using audio inspection, versioning, and deadline tracking. Sits beside incumbents like DanceStudio-Pro, Jackrabbit, and the music edit services (Studio Strategy Co, SMR Music Edits) instead of replacing them."
+            },
+            {
+              "type": "h",
+              "text": "WHO\u2019S ALREADY IN THE MARKET"
+            }
+          ]
+        }
+      },
+      {
+        "id": "proof",
+        "kicker": "Proof & signals",
+        "data": {
+          "items": [
+            {
+              "text": "US dance studios estimated at 13,000 to 16,000 commercial operators in 2026 (IBISWorld-based triangulation). An older source cites 31% offer competitive dance programs, implying roughly 4,000 to 5,000 US studios running competition routines (the addressable market for this idea).",
+              "source": "KITSUNE PASS / ZIPDO INDUSTRY REPORTS",
+              "href": "https://www.kitsunepass.com/blog/dance-studio-usa-market-analysis-2026"
+            },
+            {
+              "text": "Studios typically attend 5 to 10 competitions per year with the same routines, which bounds how many unique music files and versions a studio handles across a season.",
+              "source": "WIKIPEDIA, COMPETITIVE DANCE",
+              "href": "https://en.wikipedia.org/wiki/Competitive_dance"
+            },
+            {
+              "text": "DanceBug and DanceComp Genie between them handle registration and music upload for the overwhelming majority of North American competitions, and both already enforce the core preflight rules (file format, size, deadline lock, play-through check). A standalone preflight tool has to add value the upload portal does not already provide at the moment the studio clicks submit.",
+              "source": "DANCEBUG SUPPORT",
+              "href": "https://support.dancebug.com/975709-Registration"
+            },
+            {
+              "text": "DIY is the dominant alternative for cost-sensitive studios: a widely shared blog spells out that most studios either do the edits in-house or pay a pro, and recommends studios charge parents an annual music fee ($10 to $50 per student) to cover the cost rather than absorb it. That annual-fee pattern is what any new tool has to fit inside.",
+              "source": "SQUIRREL TRENCH AUDIO",
+              "href": "https://blog.squirreltrench.com/how-to-avoid-taking-a-loss-on-music-at-your-dance-studio/"
+            }
+          ]
+        },
+        "more": {
+          "label": "Explore the evidence",
+          "title": "Proof & signals.",
+          "blocks": [
+            {
+              "type": "h",
+              "text": "THE HARD NUMBERS"
+            },
+            {
+              "type": "h",
+              "text": "WHAT THE RESEARCH SAYS"
+            },
+            {
+              "type": "p",
+              "text": "Competition music uploads are already part of digital event workflows"
+            },
+            {
+              "type": "p",
+              "text": "Evidence validates the task more strongly than demand for a separate paid tool"
+            },
+            {
+              "type": "p",
+              "text": "The clearest demand signal is workflow adoption: competition platforms already support music uploads, and some competitors market music management as part of their event software. That confirms studios and organizers handle digital submissions, but does not prove studios want a separate preflight product. The analyses also identify plausible recurring pain\u2014revisions, file checks, deadlines, naming, and handoffs\u2014but provide no verified customer interviews, paid pilots, or measured error rates. Treat this as a focused hypothesis for paid pilots, not a validated SaaS market."
+            }
+          ]
+        }
+      },
+      {
+        "id": "competitors",
+        "kicker": "Who you're up against",
+        "data": {
+          "count": 8,
+          "players": [
+            {
+              "name": "Dance Comp Genie (via competition rules pages)",
+              "incumbent": false,
+              "description": "Dance Comp Genie is the de facto music upload layer across North American competitions.",
+              "href": "https://dancechamps.net/dance-competition-rules-and-regulations/"
+            },
+            {
+              "name": "DanceStudio-Pro",
+              "incumbent": false,
+              "description": "The flat-rate studio management incumbent at $45/mo Essentials, $75/mo Premier, $150/mo Elite, with unlimited students.",
+              "href": "https://info.dancestudio-pro.com/features"
+            },
+            {
+              "name": "Jackrabbit Dance",
+              "incumbent": false,
+              "description": "The mid-to-large studio management incumbent at $49/mo starting (tiered by student count), $93/mo Plus with branded app, $245/mo Enterprise, with 748 Capterra reviews at 4.6.",
+              "href": "https://www.jackrabbitdance.com/compare/"
+            },
+            {
+              "name": "DanceComp Genie",
+              "incumbent": true,
+              "description": "The dominant North American competition registration and media platform, sold to over 300 competitions.",
+              "href": "https://www.dancecompgenie.com/"
+            },
+            {
+              "name": "DanceBug",
+              "incumbent": false,
+              "description": "The other dominant North American competition registration and music upload platform, run by DRC Video Productions out of King City, Ontario, with 11-50 employees.",
+              "href": "https://dancebug.com/"
+            },
+            {
+              "name": "DanceCuts",
+              "incumbent": false,
+              "description": "A dancer-built web music editor at $11.99/mo or $119.99/yr, with a $9.99 single-export option and a 7-day free trial.",
+              "href": "https://www.dancecuts.com/premium"
+            },
+            {
+              "name": "GrooveCut",
+              "incumbent": false,
+              "description": "A dance music web editor bundled free with a PBT (Progressing Ballet Technique) online membership, explicitly positioned against DanceCuts: same core tools, included vs $11.99/mo.",
+              "href": "https://groovecut.pbt.dance/features"
+            },
+            {
+              "name": "ELS Productions",
+              "incumbent": false,
+              "description": "Offers online professional dance music cuts starting at $10 per cut, a 30-year independent edit service.",
+              "href": "https://elsproductions.com/dancecuts/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asking",
+        "kicker": "People are asking for it",
+        "data": {
+          "quotes": [
+            {
+              "quote": "\u201cI've heard all the stories of the music from one studio being digitally uploaded in the wrong order, then it goes out of sequence.\u201d",
+              "source": "r/CompetitionDanceTalk",
+              "href": "https://www.reddit.com/r/CompetitionDanceTalk/comments/1jn347u/what_happens_when_the_wrong_music_is_played_do/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cI'm a dance teacher and for years I've been purchasing songs on iTunes/music and cutting them in Garage Band. Since Apple has changed song...\u201d",
+              "source": "r/DanceTeachers",
+              "href": "https://www.reddit.com/r/DanceTeachers/comments/1dkmjku/how_will_dance_teachers_cut_music/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cA lot of competition mixes just fade out, and a fade out is not an ending. The dancers built a whole story, and then the music falls flat at the...\u201d",
+              "source": "r/DanceTeachers",
+              "href": "https://www.reddit.com/r/DanceTeachers/comments/1y32ue9/the_5_mistakes_i_hear_in_diy_competition_mixes/",
+              "platform": "REDDIT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "verdict",
+        "kicker": "The verdict",
+        "data": {
+          "title": "Should you build this?",
+          "build": [
+            "The pain is real and recurring: studios on r/CompetitionDanceTalk admit they ship bad cuts and upload files in the wrong order, and teachers describe cutting music in GarageBand at midnight between day jobs.",
+            "The code is a weekend with an AI coding agent: audio inspection, a rules table for Dance360 and DanceComp Genie and DanceBug, versioning, and signed export links. Nothing here needs a team.",
+            "There is a clean affiliate play hiding inside the free-checker idea: route scared studios to ELS Productions ($10/cut), SMR, or Studio Strategy Co and take 15 to 20 percent, with no SaaS billing friction.",
+            "A dance-insider founder with 20 studio owners on speed dial could get to 50 paying studios in 12 months on comment-first distribution alone, and that is a real $10K to $30K side income."
+          ],
+          "notBuild": [
+            "DanceComp Genie, DanceBug, and Dance360 already block the wrong file at upload, and Dance360 added a NEW THIS SEASON block on over-length music. The portals are eating the preflight job, not leaving it on the table.",
+            "Zero search demand across every buyer-language keyword, and not one thread in r/DanceTeachers or r/CompetitionDanceTalk asks for a preflight tool. Studios ask for cheaper cuts, not smarter checkers.",
+            "The honest revenue ceiling is $500K to $900K ARR with full execution, and year one is a $15K to $45K grind that requires being a dance insider to even get started.",
+            "The real competitor is a $10 per cut from ELS Productions or a $11.99/mo DanceCuts subscription, both of which solve a job studios already know they have, while a $99 season SaaS solves one they do not name.",
+            "POTENTIAL PIVOT",
+            "If you must build in this market, flip the model: free preflight checker as a lead magnet, revenue from affiliate referrals to ELS Productions, SMR, and Studio Strategy Co for the cuts studios actually pay for."
+          ]
+        }
+      },
+      {
+        "id": "founderFit",
+        "kicker": "Founder fit",
+        "data": {
+          "title": "Not every good idea is good for you.",
+          "bestFor": [
+            "Solo studio operators or former administrators who know competition-season wo...",
+            "Technical founders able to build reliable file handling and recruit studio pi...",
+            "Small teams pairing dance-industry relationships with B2B SaaS product skills",
+            "Founders without access to competitive studios or industry networks",
+            "Audio engineers focused on editing tools rather than workflow coordination"
+          ],
+          "persona": [
+            "A former competitive dancer, studio owner, or dance teacher who already posts in r/DanceTeachers and knows 20 studio owners by first name. Someone with 3 to 5 years inside the comp circuit who has felt the 2 a.m. file panic themselves. The code is 2 weekends with an AI coding agent. The hard part is sounding like one of them in a Facebook group, getting invited to the private group chats, and shaking hands at Dance Teacher Summit. A generalist SaaS founder cannot fake that in under 18 months, and by then the window has closed further as portals absorb more preflight work."
+          ],
+          "demands": [
+            {
+              "label": "Domain depth",
+              "score": 9.0
+            },
+            {
+              "label": "Distribution",
+              "score": 9.0
+            },
+            {
+              "label": "Sales grit",
+              "score": 7.0
+            },
+            {
+              "label": "Build",
+              "score": 3.0
+            },
+            {
+              "label": "Content",
+              "score": 6.0
+            }
+          ],
+          "reality": [
+            {
+              "label": "FIRST REVENUE",
+              "value": "90 to 180 days"
+            },
+            {
+              "label": "CAPITAL IN",
+              "value": "$2K to $10K"
+            },
+            {
+              "label": "DIFFICULTY",
+              "value": "High"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valueLadder",
+        "kicker": "What you'd sell",
+        "data": {
+          "title": "The value ladder.",
+          "intro": [
+            "Free preflight web tool. $99 per studio per season covers the library, versioning, shared links, and export packs for up to 60 routines. $199 per studio per season for 61 to 150 routines, team seats, and competition deadline tracking."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "tier": "LEAD MAGNET",
+              "name": "Free Preflight Checker",
+              "price": "$0",
+              "description": "Drop in a file, get a pass/fail against Dance360, DCG, DanceBug, and SDA rules. Email to save."
+            },
+            {
+              "step": 2,
+              "tier": "FRONTEND",
+              "name": "Season Studio",
+              "price": "$99 per season",
+              "description": "Master-file library, version history, shared links, export packs, up to 60 routines."
+            },
+            {
+              "step": 3,
+              "tier": "CORE",
+              "name": "Season Studio Plus",
+              "price": "$199 per season",
+              "description": "Up to 150 routines, team seats, deadline tracker across every competition on the schedule."
+            },
+            {
+              "step": 4,
+              "tier": "CONTINUITY",
+              "name": "Managed Cut Referrals",
+              "price": "15 to 20% rev share",
+              "description": ""
+            }
+          ]
+        },
+        "more": {
+          "label": "View the full value ladder",
+          "title": "The full value ladder.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "In-app referral to ELS, SMR, or Studio Strategy Co. You route the studio, they deliver the cut."
+            }
+          ]
+        }
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "data": {
+          "title": "If you started today.",
+          "subtitle": "First up.",
+          "paragraphs": [
+            "Nobody types \"dance competition music software\" into Google. The exact phrase shows 0 US searches per month, and every adjacent query sits near zero. Google Trends for the broader studio software category is seasonal, not rising. So forget paid search, forget SEO as the first channel, and forget content marketing as the opening move. The first 100 customers come from showing up where the pain actually lives: private dance teacher Facebook groups, r/DanceTeachers (active, 50+ comments on recent studio software threads), and r/CompetitionDanceTalk (7,400 followers, consistent weekly threads). You answer the music-cut questions for free for 6 months before you ever pitch the paid tier."
+          ]
+        },
+        "more": {
+          "label": "See the detailed plan",
+          "title": null,
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Launch a portal-neutral SaaS that batch-checks competition music and organizes routine versions, approvals, deadlines, and downloadable exports\u2014without replacing editors or studio-management tools. Start with a free browser-based file checker, then validate the paid seasonal workflow with 3\u20135 studio pilots and measure time saved and renewal intent. Next, grow through studio referrals and editor partnerships; can it reach 25 renewing studios within 12 months?"
+            },
+            {
+              "type": "h",
+              "text": "THE FIRST MOVES"
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, schedule 10 discovery interviews with studio owners or administrators and ask about real recent submission problems, existing tools, and spending."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, create a one-page paid pilot offer with clear scope and test $79, $199, and $399 seasonal price points."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, prototype a batch preflight flow using sample audio files and show it to at least three qualified studios for specific feedback."
+            },
+            {
+              "type": "h",
+              "text": "THE MVP"
+            },
+            {
+              "type": "p",
+              "text": "Build a secure web SaaS for batch file checks, routine-level versions and approvals, deadlines, naming templates, downloadable exports, and backups. Keep it portal-neutral; exclude audio editing, direct integrations, and studio-management features until paid pilots demonstrate demand."
+            },
+            {
+              "type": "h",
+              "text": "WHERE THE FIRST USERS COME FROM"
+            },
+            {
+              "type": "p",
+              "text": "Founder-led email and phone outreach \u00b7 Direct search demand is weak, so reach studio decision-makers directly."
+            },
+            {
+              "type": "p",
+              "text": "Studio-owner networks and regional dance groups \u00b7 Studio peers and trusted industry contacts can provide qualified referrals."
+            },
+            {
+              "type": "p",
+              "text": "Music editors and studio consultants \u00b7 Music editors may encounter the handoff and version problems directly and refer studios."
+            },
+            {
+              "type": "h",
+              "text": "TIMELINE"
+            },
+            {
+              "type": "p",
+              "text": "1\u20132 weeks"
+            },
+            {
+              "type": "h",
+              "text": "BUDGET"
+            },
+            {
+              "type": "p",
+              "text": "$0\u201310K"
+            },
+            {
+              "type": "h",
+              "text": "THE MILESTONE"
+            },
+            {
+              "type": "p",
+              "text": "Within 12 months, reach 25 paying studios and demonstrate repeated use across multiple competitions, measurable time saved, and strong paid renewal intent."
+            }
+          ]
+        }
+      },
+      {
+        "id": "napkin",
+        "kicker": "Napkin math",
+        "data": {
+          "title": "Year one, on a napkin.",
+          "intro": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.",
+          "rows": [
+            {
+              "label": "Competitive US dance studios (triangulated)",
+              "value": "4,000 to 5,000"
+            },
+            {
+              "label": "Reachable via subs + FB groups + events (assumption)",
+              "value": "1,500"
+            },
+            {
+              "label": "Free preflight signups from 12 months of comment grind (assumption)",
+              "value": "600"
+            },
+            {
+              "label": "Free to paid conversion rate (assumption)",
+              "value": "8%"
+            },
+            {
+              "label": "Paid studios in year one",
+              "value": "48"
+            },
+            {
+              "label": "Blended season price (mix of $99 and $199)",
+              "value": "$125"
+            },
+            {
+              "label": "Year-one subscription revenue",
+              "value": "$6,000"
+            },
+            {
+              "label": "Affiliate revenue from cut referrals (assumption)",
+              "value": "$3,000 to $8,000"
+            },
+            {
+              "label": "Add inbound from one viral thread or podcast (assumption)",
+              "value": "+$6,000 to $30,000"
+            },
+            {
+              "label": "Year-one revenue, realistic range",
+              "value": "$15K to $45K"
+            }
+          ],
+          "summary": [
+            "Most rows are assumptions because the search signal is zero and nobody in the active subs asks for this tool. Year one is a trust build, not a revenue year. If the comment grind lands, year two can 3x off word of mouth and the affiliate rails."
+          ],
+          "ceiling": "$500K-$900K ARR"
+        }
+      }
+    ],
+    "popups": [
+      {
+        "label": "THE CEILING IF IT COMPOUNDS $500K-$900K ARR",
+        "title": "Where the ceiling comes from.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "WHAT $500K ARR TAKES"
+          },
+          {
+            "type": "p",
+            "text": "Total US competitive studios"
+          },
+          {
+            "type": "p",
+            "text": "Realistic serviceable share at maturity"
+          },
+          {
+            "type": "p",
+            "text": "25% to 35%"
+          },
+          {
+            "type": "p",
+            "text": "Paying studios at ceiling"
+          },
+          {
+            "type": "p",
+            "text": "1,000 to 1,750"
+          },
+          {
+            "type": "p",
+            "text": "Blended ARPU (season price + add-ons)"
+          },
+          {
+            "type": "p",
+            "text": "$175"
+          },
+          {
+            "type": "p",
+            "text": "SaaS season revenue at ceiling"
+          },
+          {
+            "type": "p",
+            "text": "$175K to $306K"
+          },
+          {
+            "type": "p",
+            "text": "Affiliate rev share from managed cuts (assumption)"
+          },
+          {
+            "type": "p",
+            "text": "$80K to $160K"
+          },
+          {
+            "type": "p",
+            "text": "International (Canada, UK, Australia) upside"
+          },
+          {
+            "type": "p",
+            "text": "+30%"
+          },
+          {
+            "type": "p",
+            "text": "Enterprise multi-studio chains (rare)"
+          },
+          {
+            "type": "p",
+            "text": "$20K to $60K"
+          },
+          {
+            "type": "p",
+            "text": "The honest ceiling is $500K to $900K ARR, not the $1M top of the brief. The addressable buyer is 4,000 to 5,000 studios, the price ceiling is capped by DanceCuts at $120/yr, and the portals keep absorbing the preflight job. This is a lifestyle business, not a venture one."
+          },
+          {
+            "type": "h",
+            "text": "THE CEILING"
+          }
+        ]
+      }
+    ],
+    "inlineLinks": [
+      {
+        "text": "DanceComp Genie",
+        "href": "https://www.dancecompgenie.com/"
+      },
+      {
+        "text": "Dance360",
+        "href": "https://dance360.com/"
+      },
+      {
+        "text": "The Dance Awards",
+        "href": "https://thedanceawards.com/competition"
+      },
+      {
+        "text": "JUMP Dance Convention",
+        "href": "https://jumptour.com/competition-info/"
+      },
+      {
+        "text": "Star Dance Alliance",
+        "href": "https://www.stardancealliance.com/sda-document/2025-2026-sda-rules-regulations/"
+      },
+      {
+        "text": "KITSUNE PASS / ZIPDO INDUSTRY REPORTS",
+        "href": "https://www.kitsunepass.com/blog/dance-studio-usa-market-analysis-2026"
+      },
+      {
+        "text": "WIKIPEDIA, COMPETITIVE DANCE",
+        "href": "https://en.wikipedia.org/wiki/Competitive_dance"
+      },
+      {
+        "text": "DANCEBUG SUPPORT",
+        "href": "https://support.dancebug.com/975709-Registration"
+      },
+      {
+        "text": "SQUIRREL TRENCH AUDIO",
+        "href": "https://blog.squirreltrench.com/how-to-avoid-taking-a-loss-on-music-at-your-dance-studio/"
+      },
+      {
+        "text": "The Startup Ideas Podcast",
+        "href": "https://www.youtube.com/@GregIsenberg"
+      },
+      {
+        "text": "Visit",
+        "href": "https://www.reddit.com/r/CompetitionDanceTalk/"
+      }
+    ],
+    "linkCount": 37,
+    "sourceUrl": "https://www.ideabrowser.com/hub/ideas/today"
+  },
+  "rawText": "Home\nBrowse\nAgents\nMy Stuff\nAbout me\nAccelerator\nProjects\nExample project\nConnect your AI\nTool deals\nAbout Ideabrowser\nHelp & training\n\u00a9 2026 Ideabrowser\n\u00b7\nLegal\nToggle Sidebar\nIdea of the Day\n1\nGo Pro\nS\n\nIDEA OF THE DAY\u00b7NOV 29, 2026\n\nPrevious\nBrowse all\nPlatform that preflights competition music files and tracks versions across dance seasons\n\nIB Index 3.8\n\u00b7\nB2B \u00b7 SaaS\n\u00b7\n$500K-$900K ARR\n\nCONCEPT MOCKUP\n\nADDRESSABLE STUDIOS\n\n~4K-5K US\n\n~31% of 13K-16K commercial studios run comp programs\n\nWHAT IT DEMANDS\n\nDomain depth\nDistribution\nSales grit\nBuild\nContent\n\nTHE REALITY\n\nFIRST REVENUE\n90 to 180 days\nCAPITAL IN\n$2K to $10K\nDIFFICULTY\nHigh\n\nUP AGAINST\n\nDanceComp Genie\n\nThe dominant North American competition registration and media platform, sold to over 300 competitions.\n\n+ 7 more mapped\n\nTHE PITCH\n\nA US competitive dance studio runs 25 to 100 routines across 5 to 10 competitions a year. The teacher cuts the music in GarageBand between day-job classes, then uploads it to DanceComp Genie, DanceBug, or Dance360 under a 14 to 21 day deadline. On r/CompetitionDanceTalk (7,400 followers) studios admit the failures are often on their side: wrong file attached, routines uploaded in the wrong order, a mix that fades out instead of landing an ending.\n\nWHO IT'S FOR\n\nUS competitive dance studio owner or administrator with 25\u2013100 routines and multiple annual competitions per season.\n\nTHE GAP\n\nFour tiers own this market, and the preflight job is already inside the upload portal\n\nWHY NOW\n\nThree portals tightened music rules for 2025-26\n\nAT A GLANCE\n\nAddressable studios\n~4K-5K US\nPricing\n$0 to 15 to 20% rev share\nYear one\n$15K-$45K\nCeiling\n$500K-$900K ARR\n\nWHAT YOU SELL\n\nSeason Studio Plus$199 per season\n\nBIGGEST RISK\n\nDanceComp Genie, DanceBug, or Dance360 ships a free preflight preview in-portal. They already enforce the rules at upload; adding a client-side check is one sp\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nThree portals tightened music rules for 2025-26\n\nThe 2025-26 competition season brought real rule changes, but they do not point where a third-party preflight tool would want them to point. The Dance Awards, JUMP, Nuvo, 24 Seven, and Radix all moved their uploads onto Dance360, and Dance360 added a NEW THIS SEASON rule that rejects any music file longer than the routine time limit at the moment of upload. A solo capped at 2 minutes 45 seconds with a 15 second grace period gets a hard block at 3 minutes 1 second. The same conventions stopped accepting USB backups on-site. If the file is wrong at the portal, the studio fixes it on the portal, not on a separate app.\n\nAdd the two incumbents already mapped and the picture is clear. DanceComp Genie runs uploads for 300+ competitions and blocks mismatched length, format, and size. DanceBug does the same. Dance360 now runs 500+ events on the same model. Three portals touch almost every North American competition a studio enters, and each one is doing more preflight this season, not less. The real timing story for 2025-26 is not that studios need a new tool. It is that the portals are closing the gaps a tool would have filled.\n\nSOURCES\nDance360\nThe Dance Awards\nJUMP Dance Convention\nStar Dance Alliance\nSee the full timing case\n\nMARKET SNAPSHOT\n\nThe receipts.\n\nPAIN\n\n6/10 SEVERITY\n\n\u201cPlease verify that each routines length is the same as the song length or the system will not allow you to upload the music for the specified routine. Please verify that all music uploads are the correct versions of the song as pitch and speed cannot be\u2026\u201d\n\nDance Champs Elite\n\n\u201cI deal with submitting music to dance competitions. Many use a system called dance comp genie to manage routine submissions and uploading music.\u201d\n\nr/livesound\n\n\u201cMusic issues are also not always the competitions fault. Sometimes studios submit bad cuts, wrong file, a skipped CD, etc.\u201d\n\nr/CompetitionDanceTalk\n\nAll 9 receipts, and where these people gather\n\nWHITESPACE\n\nMARKET GAP\n\nFour tiers own this market, and the preflight job is already inside the upload portal\n\nUnderstand the opening\n\nTHE WEDGE\n\nCross-competition preflight and organized exports using audio inspection, versioning, and deadline tracking. Sits beside incumbents like DanceStudio-Pro, Jackrabbit, and the music edit services (Studio Strategy Co, SMR Music Edits) instead of replacing them.\n\nThe incumbent to beat: DanceComp Genie\n\nPROOF & SIGNALS\n\nUS dance studios estimated at 13,000 to 16,000 commercial operators in 2026 (IBISWorld-based triangulation). An older source cites 31% offer competitive dance programs, implying roughly 4,000 to 5,000 US studios running competition routines (the addressable market for this idea).\n\nKITSUNE PASS / ZIPDO INDUSTRY REPORTS\n\nStudios typically attend 5 to 10 competitions per year with the same routines, which bounds how many unique music files and versions a studio handles across a season.\n\nWIKIPEDIA, COMPETITIVE DANCE\n\nDanceBug and DanceComp Genie between them handle registration and music upload for the overwhelming majority of North American competitions, and both already enforce the core preflight rules (file format, size, deadline lock, play-through check). A standalone preflight tool has to add value the upload portal does not already provide at the moment the studio clicks submit.\n\nDANCEBUG SUPPORT\n\nDIY is the dominant alternative for cost-sensitive studios: a widely shared blog spells out that most studios either do the edits in-house or pay a pro, and recommends studios charge parents an annual music fee ($10 to $50 per student) to cover the cost rather than absorb it. That annual-fee pattern is what any new tool has to fit inside.\n\nSQUIRREL TRENCH AUDIO\nExplore the evidence\n\nWHO YOU'RE UP AGAINST\n\n8 PLAYERS\n\nDance Comp Genie (via competition rules pages)\n\nDance Comp Genie is the de facto music upload layer across North American competitions.\n\nDanceStudio-Pro\n\nThe flat-rate studio management incumbent at $45/mo Essentials, $75/mo Premier, $150/mo Elite, with unlimited students.\n\nJackrabbit Dance\n\nThe mid-to-large studio management incumbent at $49/mo starting (tiered by student count), $93/mo Plus with branded app, $245/mo Enterprise, with 748 Capterra reviews at 4.6.\n\nDanceComp Genie\n\nINCUMBENT\n\nThe dominant North American competition registration and media platform, sold to over 300 competitions.\n\nDanceBug\n\nThe other dominant North American competition registration and music upload platform, run by DRC Video Productions out of King City, Ontario, with 11-50 employees.\n\nDanceCuts\n\nA dancer-built web music editor at $11.99/mo or $119.99/yr, with a $9.99 single-export option and a 7-day free trial.\n\nGrooveCut\n\nA dance music web editor bundled free with a PBT (Progressing Ballet Technique) online membership, explicitly positioned against DanceCuts: same core tools, included vs $11.99/mo.\n\nELS Productions\n\nOffers online professional dance music cuts starting at $10 per cut, a 30-year independent edit service.\n\nPEOPLE ARE ASKING FOR IT\n\nREDDIT\n\n\u201cI've heard all the stories of the music from one studio being digitally uploaded in the wrong order, then it goes out of sequence.\u201d\n\nr/CompetitionDanceTalk\n\n\u201cI'm a dance teacher and for years I've been purchasing songs on iTunes/music and cutting them in Garage Band. Since Apple has changed song...\u201d\n\nr/DanceTeachers\n\n\u201cA lot of competition mixes just fade out, and a fade out is not an ending. The dancers built a whole story, and then the music falls flat at the...\u201d\n\nr/DanceTeachers\n\nTHE VERDICT\n\nShould you build this?\n\nREASONS TO BUILD\n\nThe pain is real and recurring: studios on r/CompetitionDanceTalk admit they ship bad cuts and upload files in the wrong order, and teachers describe cutting music in GarageBand at midnight between day jobs.\nThe code is a weekend with an AI coding agent: audio inspection, a rules table for Dance360 and DanceComp Genie and DanceBug, versioning, and signed export links. Nothing here needs a team.\nThere is a clean affiliate play hiding inside the free-checker idea: route scared studios to ELS Productions ($10/cut), SMR, or Studio Strategy Co and take 15 to 20 percent, with no SaaS billing friction.\nA dance-insider founder with 20 studio owners on speed dial could get to 50 paying studios in 12 months on comment-first distribution alone, and that is a real $10K to $30K side income.\n\nREASONS TO NOT BUILD\n\nDanceComp Genie, DanceBug, and Dance360 already block the wrong file at upload, and Dance360 added a NEW THIS SEASON block on over-length music. The portals are eating the preflight job, not leaving it on the table.\nZero search demand across every buyer-language keyword, and not one thread in r/DanceTeachers or r/CompetitionDanceTalk asks for a preflight tool. Studios ask for cheaper cuts, not smarter checkers.\nThe honest revenue ceiling is $500K to $900K ARR with full execution, and year one is a $15K to $45K grind that requires being a dance insider to even get started.\nThe real competitor is a $10 per cut from ELS Productions or a $11.99/mo DanceCuts subscription, both of which solve a job studios already know they have, while a $99 season SaaS solves one they do not name.\nRoast it with your agent\n\nPOTENTIAL PIVOT\n\nIf you must build in this market, flip the model: free preflight checker as a lead magnet, revenue from affiliate referrals to ELS Productions, SMR, and Studio Strategy Co for the cuts studios actually pay for.\n\nRun this angle with your agent\n\nFOUNDER FIT\n\nNot every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo studio operators or former administrators who know competition-season wo...\nTechnical founders able to build reliable file handling and recruit studio pi...\nSmall teams pairing dance-industry relationships with B2B SaaS product skills\nFounders without access to competitive studios or industry networks\nAudio engineers focused on editing tools rather than workflow coordination\n\nA former competitive dancer, studio owner, or dance teacher who already posts in r/DanceTeachers and knows 20 studio owners by first name. Someone with 3 to 5 years inside the comp circuit who has felt the 2 a.m. file panic themselves. The code is 2 weekends with an AI coding agent. The hard part is sounding like one of them in a Facebook group, getting invited to the private group chats, and shaking hands at Dance Teacher Summit. A generalist SaaS founder cannot fake that in under 18 months, and by then the window has closed further as portals absorb more preflight work.\n\nWHAT IT DEMANDS\n\nDomain depth\n9\nDistribution\n9\nSales grit\n7\nBuild\n3\nContent\n6\n\nTHE REALITY\n\nFIRST REVENUE\n\n90 to 180 days\n\nCAPITAL IN\n\n$2K to $10K\n\nDIFFICULTY\n\nHigh\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card\n\nWHAT YOU'D SELL\n\nThe value ladder.\n\nFree preflight web tool. $99 per studio per season covers the library, versioning, shared links, and export packs for up to 60 routines. $199 per studio per season for 61 to 150 routines, team seats, and competition deadline tracking.\n\n1\n\nLEAD MAGNET\n\nFree Preflight Checker($0)\n\nDrop in a file, get a pass/fail against Dance360, DCG, DanceBug, and SDA rules. Email to save.\n\n2\n\nFRONTEND\n\nSeason Studio($99 per season)\n\nMaster-file library, version history, shared links, export packs, up to 60 routines.\n\n3\n\nCORE\n\nSeason Studio Plus($199 per season)\n\nUp to 150 routines, team seats, deadline tracker across every competition on the schedule.\n\n4\n\nCONTINUITY\n\nManaged Cut Referrals(15 to 20% rev share)\n\nView the full value ladder\n\nTHE PLAN\n\nIf you started today.\nFirst up.\n\nNobody types \"dance competition music software\" into Google. The exact phrase shows 0 US searches per month, and every adjacent query sits near zero. Google Trends for the broader studio software category is seasonal, not rising. So forget paid search, forget SEO as the first channel, and forget content marketing as the opening move. The first 100 customers come from showing up where the pain actually lives: private dance teacher Facebook groups, r/DanceTeachers (active, 50+ comments on recent studio software threads), and r/CompetitionDanceTalk (7,400 followers, consistent weekly threads). You answer the music-cut questions for free for 6 months before you ever pitch the paid tier.\n\nSee the detailed plan\nYear one, on a napkin.\nNAPKIN MATH\n\nWhat the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nCompetitive US dance studios (triangulated)\n4,000 to 5,000\nReachable via subs + FB groups + events (assumption)\n1,500\nFree preflight signups from 12 months of comment grind (assumption)\n600\nFree to paid conversion rate (assumption)\n8%\nPaid studios in year one\n48\nBlended season price (mix of $99 and $199)\n$125\nYear-one subscription revenue\n$6,000\nAffiliate revenue from cut referrals (assumption)\n$3,000 to $8,000\nAdd inbound from one viral thread or podcast (assumption)\n+$6,000 to $30,000\nYear-one revenue, realistic range\n$15K to $45K\n\nMost rows are assumptions because the search signal is zero and nobody in the active subs asks for this tool. Year one is a trust build, not a revenue year. If the comment grind lands, year two can 3x off word of mouth and the affiliate rails.\n\nTHE CEILING IF IT COMPOUNDS\n$500K-$900K ARR\nRun the model on your numbers\n\nTHE AGENTS\n\nJam on it with your agent.\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 6/10 for \"Platform that preflights competition music fi\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nWhat'd you think of this idea?\nChef's kiss\nPretty interesting\nYou didn't bring the heat\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nFeature request\nProblem\nI'd like a reply\nSend feedback\nHide this widget on this device\nFeedback",
+  "status": "not_started",
+  "notes": "",
+  "_source_url": "https://www.ideabrowser.com/hub/ideas/today",
+  "_scraped_at": "2026-11-29T15:55:22.240503+00:00",
+  "_crawl_had_errors": true
+}
