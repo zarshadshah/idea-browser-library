@@ -1,0 +1,1214 @@
+{
+  "id": "2026-12-02",
+  "date": "2026-12-02",
+  "title": "SaaS platform that enables meal preorders for youth sports tournaments",
+  "tagline": "It is Saturday at 11:14am at a Phoenix volleyball complex. A mom has 48 minutes between pool-play games to feed a 10-year-old. The concession line is 20 deep fo...",
+  "badges": [],
+  "description": "It is Saturday at 11:14am at a Phoenix volleyball complex. A mom has 48 minutes between pool-play games to feed a 10-year-old. The concession line is 20 deep for a $9 hotdog that one r/Homeplate parent called 'overpriced crappy food.' She packed a cooler the night before. Multiply that by 117,000 athletes at the AAU Junior Nationals alone, and youth sports is now a $40B market growing 8-10% a year, with families spending $1,016 per kid.",
+  "scores": {
+    "opportunity": {
+      "score": null,
+      "label": ""
+    },
+    "problem": {
+      "score": null,
+      "label": ""
+    },
+    "feasibility": {
+      "score": null,
+      "label": ""
+    },
+    "whyNow": {
+      "score": null,
+      "label": ""
+    }
+  },
+  "keywords": [],
+  "marketGap": "",
+  "executionPlan": "",
+  "executionDifficulty": {
+    "score": null,
+    "note": ""
+  },
+  "categorization": {
+    "type": null,
+    "market": null,
+    "target": null,
+    "competitor": null
+  },
+  "communitySignals": {},
+  "communitySignalsDetail": "",
+  "communitySignalsRich": {},
+  "otherCommunitiesExtra": {},
+  "businessFitDeep": {},
+  "scoreCardsDeep": {},
+  "valueEquation": "",
+  "marketMatrix": "",
+  "acpFramework": "",
+  "valueLadderDetail": "",
+  "proofSignals": "",
+  "whyNowDetail": "",
+  "keywordAnalysisDetail": "",
+  "newLayoutSections": {
+    "At a Glance": "Direct competitor\n8 downloads/mo\nPricing\nFree\nYear one\n$80K-$180K\nCeiling\n$3M-$5M ARR\n\nWHAT YOU SELL\n\nSeason Director License$2,400 per season + 10%\u2026\n\nBIGGEST RISK\n\nIncumbent ships it as a feature. SportsEngine Tourney, TeamSnap, and Playbook365 all own the registration page. Any one of them can add a preorder tab and rout\u2026\n\nInterested?\nAdd to project\nBuild this idea",
+    "Why Now": "PE put $2.11B into youth sports in 5 months; platforms need new revenue per family\n\nAT A GLANCE\n\nDirect competitor\n8 downloads/mo\nPricing\nFree\nYear one\n$80K-$180K\nCeiling\n$3M-$5M ARR\n\nWHAT YOU SELL\n\nSeason Director License$2,400 per season + 10%\u2026\n\nBIGGEST RISK\n\nIncumbent ships it as a feature. SportsEngine Tourney, TeamSnap, and Playbook365 all own the registration page. Any one of them can add a preorder tab and rout\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nPE put $2.11B into youth sports in 5 months; platforms need new revenue per family\n\nFour things moved at once in 2025 and 2026, and they point at the same seam. Youth sports participation hit a 12-year high in 2025, with 41% of US kids ages 6-17 playing team sports regularly. Private equity put $2.11 billion into amateur sports in the first five months of 2026, more than four times the total for all of 2025. The capital went into the infrastructure, not the teams: tournament operators (Unrivaled Sports raised $120M led by Dick's), facility roll-ups (GTCR bought LiveBarn for about $400M), and the registration software layer (Genstar merged PlayMetrics with Stack Sports, LeagueApps bought RecTimes and Mod11). Those new owners need more revenue per family on the same registration, and the obvious unsold line item is food.\n\nAt the same time, mobile ordering stopped being a novelty. By 2026 most large sports venues had moved to card and mobile payments only, and pre-ordering for future events is a standard capability sold by stadium F&B platforms. Youth-facility concession tools (FanFood, BlazeBite, Snack Shack App) already run the same pattern at a smaller scale. The behavior parents need to learn, scan a QR, order on a phone, pick up at a window, is the default they already use at the pro game and the high school football game. The tournament weekend is the one place the preorder has not been stitched into the schedule.",
+    "Proof & Signals": "US youth sports is a $40 billion annual market growing 8-10% per year, with about 27 million American children in organized sports and average family spending of $1,016 per child per year (up 46% since 2019, per Project Play 2025).\n\nWHITE & CASE / PROJECT PLAY 2025\n\nThe 2024 AAU Junior National Volleyball Championships in Orlando drew 117,000 athletes and coaches over 24 days, used 95,000 hotel room nights, and generated $760.8 million in economic impact. This is the scale of the single biggest youth tournament in the country.\n\nWIKIPEDIA (SPORTS TOURISM)\n\nMany youth tournament venues explicitly ban outside food and drink and sell day/weekend passes ($6-$10/adult, $25 weekend) plus concessions; other venues explicitly allow team coolers. The food-rights ground truth is split venue by venue, which means any white-label meal-preorder deal must be negotiated at the facility level, not the organizer level.\n\nSPORTSENGINE TOURNEY LISTINGS\n\nPayment processing fees across youth sports management platforms vary from about 2.7% to 5.5%; on $200,000 in annual payments that gap is $5,600. This is a meaningful margin lever for any add-on that wants to piggyback on the registration flow.\n\nTHE FUTURES APP\nExplore the evidence",
+    "Market Snapshot": "The receipts.\n\nPAIN\n\n6/10 SEVERITY\n\n\u201cTeam lunch: Good luck getting players and parents (30+ people) to order and eat in under 1 hour. Fast food: Maybe as a last resort, but we want our players and families to be fueled for success. The solution...group ordering!\u201d\n\nMy Coop Kit blog \u00b7 mycoopkit.com\n\n\u201cTeams may need assigned pickup windows, tickets, or preorders so meals do not conflict with warmups and games.\u201d\n\nGrilly Cheese blog \u00b7 Grilly Cheese food truck\n\n\u201cTravel soccer has cost us $4,180 this season. Last night, the coach asked for $120 more for jackets. My son is 10. The fee in August was $2,950, and then came tournament entries, two hotel weekends, and an $85 \"team bonding dinner.\"\u201d\n\nX \u00b7 essa_muse\n\nAll 9 receipts, and where these people gather",
+    "Whitespace": "MARKET GAP\n\nThe food side is crowded. The tournament side is quote-only. The bridge is empty\n\nUnderstand the opening\n\nTHE WEDGE\n\nWhite-label, event-integrated preorder and pickup using the organizer's existing approved vendors and registration page, instead of a standalone marketplace like ezCater or a direct competitor like Sprezza Sports.\n\nThe incumbent to beat: FanFood\n\nPROOF & SIGNALS\n\nUS youth sports is a $40 billion annual market growing 8-10% per year, with about 27 million American children in organized sports and average family spending of $1,016 per child per year (up 46% since 2019, per Project Play 2025).\n\nWHITE & CASE / PROJECT PLAY 2025\n\nThe 2024 AAU Junior National Volleyball Championships in Orlando drew 117,000 athletes and coaches over 24 days, used 95,000 hotel room nights, and generated $760.8 million in economic impact. This is the scale of the single biggest youth tournament in the country.\n\nWIKIPEDIA (SPORTS TOURISM)\n\nMany youth tournament venues explicitly ban outside food and drink and sell day/weekend passes ($6-$10/adult, $25 weekend) plus concessions; other venues explicitly allow team coolers. The food-rights ground truth is split venue by venue, which means any white-label meal-preorder deal must be negotiated at the facility level, not the organizer level.\n\nSPORTSENGINE TOURNEY LISTINGS\n\nPayment processing fees across youth sports management platforms vary from about 2.7% to 5.5%; on $200,000 in annual payments that gap is $5,600. This is a meaningful margin lever for any add-on that wants to piggyback on the registration flow.\n\nTHE FUTURES APP\nExplore the evidence",
+    "Who You're Up Against": "10 PLAYERS\n\nApp Store\n\nGameday Meals, a direct competitor doing exactly this thesis (youth team meal preorder app with coach/parent/restaurant roles for soccer, baseball, basketball, football, volleyball, hockey), launched ~August 2025 and shows zero traction: 0 reviews, 0 ratings on Apple, 8 estimated monthly downloads on Google Play, $0 estimated revenue.\n\nPlaybook365\n\n, a tournament-management platform, already ships a built-in storefront for registration add-ons (merch, parking, VIP, tickets with roster-based gating) but NOT meal preorder.\n\nezCater\n\nThe national catering marketplace already serving pro and college athletic teams (San Francisco 49ers, Giants, Texas A&M, TCU, Northeastern, Jacksonville State, Crown Legacy FC), with 100,000+ restaurants and a sports-specific landing page; the use case is team meals on the road, not parent-facing tournament preorder.\n\nSportsEngine Tourney\n\n(formerly Tourney Machine, now part of NBC Sports / PlayMetrics) is the dominant tournament scheduling, registration, and bracket platform; pricing is quote-only (email pricingtourneymachine.com), teams follow along in a free fan app, and real tournament listings show basket-level entry fees of $250-$1,195 per team.\n\nFanFood\n\nINCUMBENT\n\nA mobile-ordering and POS platform explicitly built for youth sports facilities, K-12 schools, and sports concessions with \"catering and pre order system\" listed as a feature; hardware tiers go $0 mobile-only, $149 card reader, $449 handheld POS per unit.\n\nBlazeBite\n\nAn all-in-one concession POS and mobile-ordering platform explicitly pitching tournaments (\"perfect for pop-up events, tournaments, and temporary concessions, setup takes just 15 minutes\") with no-app QR ordering, pre-orders, fundraising, and self-checkout kiosks, serving pro, minor league, and high-school venues.\n\nSnack Shack App\n\nA youth-sports-and-booster-club concession stand mobile ordering app positioning around 501(c)(3) booster clubs; free download, order-from-your-seat, text-when-ready; narrower youth-sports-concession niche but clear direct adjacency.\n\nGameday Meals\n\n(Unicode LLC / Zetaton) is the single direct competitor shipping the exact brief thesis: a team meal planning and ordering app for soccer, baseball, basketball, football, volleyball, hockey youth teams and tournaments with coach, parent, and restaurant roles.",
+    "People Are Asking For It": "REDDIT\n\n\u201cWe have a tournament this weekend as I'm sure many others do. What do you feed the kids between multiple games? 8-9 year olds.\u201d\n\nr/Homeplate \u00b7 r/Homeplate parent\n\n\u201cWe got to the semis of Surf Cup this weekend and played an intense semi-final, which we won. The boys never lost their concentration or intensity against...\u201d\n\nr/youthsoccer \u00b7 r/youthsoccer parent\n\n\u201cDon't forget to prime the cooler the night before by putting some sort of freezer pack in it so that it's already cold when you load it in the...\u201d\n\nr/Homeplate \u00b7 r/Homeplate commenter",
+    "The Verdict": "Should you build this?\n\nREASONS TO BUILD\n\nThe pain is named out loud by the exact buyers: r/Homeplate parents call tournament concessions 'overpriced crappy food' and r/youthsoccer parents post the between-games food question every season, so the wedge has a real audience waiting.\nThe timing is loud: PE put $2.11B into amateur sports in the first 5 months of 2026 (4x all of 2025) and the registration software layer (PlayMetrics, LeagueApps, SportsEngine Tourney) is consolidating under owners who need new revenue per family.\nThe incumbent set is split and none of them ship bracket-aware preorder: ezCater owns catering at 15%+2.99%, FanFood and BlazeBite own venue concessions, and TeamSnap owns the free fan app. The seam between them is unowned.\nAn AI-agent solo founder with 6-8 weeks of build and a scraped list of 300 directors from public Tourney Machine pages can clear $10K in 90 days on per-event pilots, without needing parent search demand to exist.\n\nREASONS TO NOT BUILD\n\nSomeone already shipped the exact product. Gameday Meals has been live 4 months on both app stores and gets ~8 Google Play downloads a month with 0 Apple reviews. Parents did not come, which is the single loudest signal in the whole run.\nThe incumbents can kill this with a feature flag. SportsEngine Tourney, TeamSnap, and Playbook365 already own the registration page; any one of them can bolt a preorder tab onto FanFood or BlazeBite in a quarter and the white-label pitch evaporates.\nExact-match search demand is near zero: 18 buyer-language keywords returned 0/mo except 'sports team catering' at 10/mo. You will be doing cold phone and email sales to tournament directors for the first 12 months with no inbound safety net.\nPolitical heat on parent fees is real: the Let Kids Play Act was introduced May 13, 2026 and the House 'Field of Fees' hearing was June 30, 2026. A new $16 line item on a $4,180 soccer season is the exact thing regulators are looking at.\nRoast it with your agent\n\nPOTENTIAL PIVOT\n\nFlip the customer and the pitch. Stop selling a consumer app to parents; sell a white-label revenue tool to tournament directors and facility operators. Charge $199 per event + 10-12% take rate, with a $2,400 season license for repeat directors. Lead with a free \"Tournament Food Revenue Audit\" as the lead magnet. Beachhead on volleyball and travel baseball in Phoenix, Dallas, Orlando, Charlotte, and Indianapolis where facilities run near-weekly tournaments. Target independent directors who control food rights, not PE-owned mega-venues with exclusive concession contracts.\n\nRun this angle with your agent",
+    "Founder Fit": "Not every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo founder with tournament or youth-sports operations experience and strong...\nTechnical-business duo: one builds ordering tools, the other sells to organiz...\nFirst-time software founders without access to tournament directors or food-r...\nFounders seeking a pure software business with little hands-on vendor and eve...\n\nThe founder who wins here has spent weekends at a concrete tournament. Ideal profile: a former tournament director, a youth sports facility operations manager, or a regional restaurant catering lead who already knows 30 directors by first name. The code is not the hard part (coding agents ship this in 6-8 weeks). The hard part is a cold-email that a tournament director opens, and knowing which vendors a venue will actually approve. A technical founder without that network builds Gameday Meals v2 and gets 8 downloads a month.\n\nWHAT IT DEMANDS\n\nDirect sales\n9\nDomain depth\n9\nContent\n4\nTechnical build\n3\nCapital\n3\n\nTHE REALITY\n\nFIRST REVENUE\n\n60-90 days\n\nCAPITAL IN\n\n$5K-$15K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card",
+    "What You'd Sell": "The value ladder.\n\nAverage order size: $16 (brief). Per-event setup fee: $199 anchors R2 Sports' $30 activation + per-player model and gives a floor when attach is weak. Season contract: $2,400 per director per season (10-15 weekends) + take-rate upside; priced under a typical TeamSnap Business tier.\n\n1\n\nLEAD MAGNET\n\nTournament Food Revenue Audit(Free)\n\nDirector uploads next weekend's schedule and team count. The tool shows projected food GMV, lost revenue vs. open-cooler policy, and a draft vendor lineup.\n\n2\n\nFRONTEND\n\nSingle Weekend Activation($199 per event + 12% of food GMV)\n\nOne-tournament license: branded preorder page tied to the bracket, 2-3 approved vendors, timed pickup windows, 4% rev-share paid to organizer.\n\n3\n\nCORE\n\nSeason Director License($2,400 per season + 10% of food GMV)\n\nUnlimited weekends across one director's calendar, API link into SportsEngine Tourney / TeamSnap / Playbook365 registration pages, vendor onboarding support.\n\n4\n\nCONTINUITY\n\nVenue Food-Rights Partner(Rev-share only, 15% of food GMV)\n\nView the full value ladder",
+    "The Plan": "If you started today.\nFirst up.\n\nNobody searches for this. Exact-match search for tournament meal preorder is near zero, and the one direct clone (Gameday Meals) proves the parent side does not pull. The first 100 customers are tournament directors you find by name, one weekend at a time, in the cities where travel ball lives.\n\nSee the detailed plan\nYear one, on a napkin.",
+    "Napkin Math": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nDirectors cold-emailed in 90 days\n300\nReply rate (assumption)\n15%\nFree weekend audits booked\n45\nPaid pilot conversion (assumption)\n20%\nPaid single-weekend pilots\n9\nPer-event activation fee\n$199\nTeams per pilot weekend (avg, assumption)\n40\nPlayers per team\n10\nAttach rate on orders (assumption)\n15%\nMeals per attached player per weekend\n2.5\nOrders per pilot weekend\n150\nAvg order value (brief)\n$16\nFood GMV per pilot weekend\n$2,400\nNet take after 4% organizer share\n8%\nTake-rate revenue per pilot\n$192\nTotal pilot revenue (9 x $391)\n$3,519\nSeason upgrades (assumption, 3 of 9)\n3 x $2,400\n90-day total booked revenue\n$10,719\n\nFive of nine premises are assumptions. The honest read: a solo founder with an AI-agent list-builder can clear $10K in 90 days IF 1 in 5 pilots converts to a season contract. The attach rate is the single biggest risk: if parents behave like Gameday Meals users, 15% attach drops to 3% and GMV per weekend falls to $480.\n\nTHE CEILING IF IT COMPOUNDS\n$3M-$5M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cTiming scored 7/10 for \"SaaS platform that enables meal preorders for\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nProblem\nI'd like a reply"
+  },
+  "newLayoutExpandedSections": {
+    "The Full Timing Case": {
+      "text": "7\n/10\nTIMING\n\nPE put $2.11B into amateur sports in 5 months of 2026 (4x all of 2025), software is consolidating, and mobile preorder is default, but the June 2026 Field of Fees hearing puts any new parent line item under a microscope.\n\nFour things moved at once in 2025 and 2026, and they point at the same seam. Youth sports participation hit a 12-year high in 2025, with 41% of US kids ages 6-17 playing team sports regularly. Private equity put $2.11 billion into amateur sports in the first five months of 2026, more than four times the total for all of 2025. The capital went into the infrastructure, not the teams: tournament operators (Unrivaled Sports raised $120M led by Dick's), facility roll-ups (GTCR bought LiveBarn for about $400M), and the registration software layer (Genstar merged PlayMetrics with Stack Sports, LeagueApps bought RecTimes and Mod11). Those new owners need more revenue per family on the same registration, and the obvious unsold line item is food.\n\nAt the same time, mobile ordering stopped being a novelty. By 2026 most large sports venues had moved to card and mobile payments only, and pre-ordering for future events is a standard capability sold by stadium F&B platforms. Youth-facility concession tools (FanFood, BlazeBite, Snack Shack App) already run the same pattern at a smaller scale. The behavior parents need to learn, scan a QR, order on a phone, pick up at a window, is the default they already use at the pro game and the high school football game. The tournament weekend is the one place the preorder has not been stitched into the schedule.\n\nTHE SIGNALS\n\nParticipation is at a 12-year high. SFIA data analyzed by the Aspen Institute shows 41% of US kids 6-17 played team sports regularly in 2025, up 4% year over year. Volleyball and boys volleyball show the sharpest growth ages 8-14; tennis grew 72% among 6-12 year olds from 2019 to 2025. More tournaments, more weekends, more between-game gaps.\nMoney is pouring in, but into the plumbing. Private equity put $2.11B into amateur sports in 5 months of 2026 (4x all of 2025, per S&P Global). It flowed to facility operators, tournament brands, and the registration software stack. Those owners need new revenue per family, and food is the biggest unsold line on the weekend.\nTournament software is consolidating. Genstar merged PlayMetrics with Stack Sports in June 2025. LeagueApps (Accel-KKR + Arctos) bought RecTimes and Mod11 the same two months. SportsEngine Tourney now sits inside NBC Sports / PlayMetrics. The registration page the parent already uses is being owned by three or four players, and none of them sell a paid meal today.\nMobile preorder is the default pattern of 2026, not an ask. Industry coverage reports most large venues have moved to card and mobile payments only, with teams seeing higher per-cap spend after mobile ordering launches. The parent muscle memory already exists.\nThe honest counter: this is a parent-fee moment under a microscope. The Let Kids Play Act was introduced in Congress on May 13, 2026, and a June 30 House subcommittee hearing (Field of Fees) drew bipartisan concern about rising youth-sports costs. A new $16 line item on a $4,180 season sits in a hostile political room. 'Now' is only right if the product saves parents money or time against the packed cooler, not if it just adds another receipt.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "FanFood": "https://www.fanfoodapp.com/",
+        "Youth Sports Business Report": "https://youthsportsbusinessreport.com/youth-sports-participation-hits-12-year-high-as-tennis-and-golf-lead-2025-gains/",
+        "S&P Global Market Intelligence": "https://sportsplanningguide.com/follow-the-money-private-equitys-bet-on-youth-sports/",
+        "Stout": "https://www.stout.com/en/insights/article/youth-sports-operators-capital-here-next-move-yours",
+        "TicketFairy": "https://www.ticketfairy.com/blog/sports-stadium-tech-in-2026-elevating-fan-engagement-the-live-game-experience",
+        "\u201cTeam lunch: Good luck getting players and parents (30+ people) to order and eat in under 1 hour. Fast food: Maybe as a last resort, but we want our players and families to be fueled for success. The": "https://mycoopkit.com/blogs/news/feeding-the-team-on-game-day",
+        "\u201cTeams may need assigned pickup windows, tickets, or preorders so meals do not conflict with warmups and games.\u201d\n\nGrilly Cheese blog \u00b7 Grilly Cheese food truck": "https://www.grillycheese.net/blog/food-truck-catering-sports-tournaments",
+        "\u201cTravel soccer has cost us $4,180 this season. Last night, the coach asked for $120 more for jackets. My son is 10. The fee in August was $2,950, and then came tournament entries, two hotel weekends,": "https://x.com/essa_muse/status/2123024281718194509",
+        "WHITE & CASE / PROJECT PLAY 2025": "https://www.whitecase.com/insight-alert/private-equitys-expanding-role-youth-sports",
+        "WIKIPEDIA (SPORTS TOURISM)": "https://en.wikipedia.org/wiki/Sports_tourism",
+        "SPORTSENGINE TOURNEY LISTINGS": "https://tourneymachine.com/Public/Results/Division.aspx?IDTournament=h20210405003436644c21fba8c455849&IDDivision=h202104050154492379cd5bba0d0924d",
+        "THE FUTURES APP": "https://www.thefuturesapp.com/news/the-best-youth-sports-management-software-in-2026",
+        "App Store\n\nGameday Meals, a direct competitor doing exactly this thesis (youth team meal preorder app with coach/parent/restaurant roles for soccer, baseball, basketball, football, volleyball, hockey)": "https://apps.apple.com/us/app/gameday-meals-team-planning/id6768551069",
+        "Playbook365\n\n, a tournament-management platform, already ships a built-in storefront for registration add-ons (merch, parking, VIP, tickets with roster-based gating) but NOT meal preorder.": "https://www.playbook365.com/tournament-software",
+        "ezCater\n\nThe national catering marketplace already serving pro and college athletic teams (San Francisco 49ers, Giants, Texas A&M, TCU, Northeastern, Jacksonville State, Crown Legacy FC), with 100,000": "https://www.ezcater.com/company/lp/sports/",
+        "SportsEngine Tourney\n\n(formerly Tourney Machine, now part of NBC Sports / PlayMetrics) is the dominant tournament scheduling, registration, and bracket platform; pricing is quote-only (email pricingto": "https://www.tourneymachine.com",
+        "FanFood\n\nINCUMBENT\n\nA mobile-ordering and POS platform explicitly built for youth sports facilities, K-12 schools, and sports concessions with \"catering and pre order system\" listed as a feature; hard": "https://www.fanfoodapp.com/",
+        "BlazeBite\n\nAn all-in-one concession POS and mobile-ordering platform explicitly pitching tournaments (\"perfect for pop-up events, tournaments, and temporary concessions, setup takes just 15 minutes\")": "https://www.blazebite.com/",
+        "Snack Shack App\n\nA youth-sports-and-booster-club concession stand mobile ordering app positioning around 501(c)(3) booster clubs; free download, order-from-your-seat, text-when-ready; narrower youth-s": "https://snackshackapp.com/",
+        "Gameday Meals\n\n(Unicode LLC / Zetaton) is the single direct competitor shipping the exact brief thesis: a team meal planning and ordering app for soccer, baseball, basketball, football, volleyball, ho": "https://play.google.com/store/apps/details?id=com.zetaton.game_day_meals",
+        "\u201cWe have a tournament this weekend as I'm sure many others do. What do you feed the kids between multiple games? 8-9 year olds.\u201d\n\nr/Homeplate \u00b7 r/Homeplate parent": "https://www.reddit.com/r/Homeplate/comments/1kzlxjp/food_in_between_games/",
+        "\u201cWe got to the semis of Surf Cup this weekend and played an intense semi-final, which we won. The boys never lost their concentration or intensity against...\u201d\n\nr/youthsoccer \u00b7 r/youthsoccer parent": "https://www.reddit.com/r/youthsoccer/comments/1m6juza/what_to_eat_between_tournament_games/",
+        "\u201cDon't forget to prime the cooler the night before by putting some sort of freezer pack in it so that it's already cold when you load it in the...\u201d\n\nr/Homeplate \u00b7 r/Homeplate commenter": "https://www.reddit.com/r/Homeplate/comments/1flojcp/unprepared_travel_ball_parent_sos/"
+      }
+    },
+    "Proof & Signals (Full)": {
+      "text": "THE HARD NUMBERS\n\nUS youth sports is a $40 billion annual market growing 8-10% per year, with about 27 million American children in organized sports and average family spending of $1,016 per child per year (up 46% since 2019, per Project Play 2025).\n\nWHITE & CASE / PROJECT PLAY 2025\n\nThe 2024 AAU Junior National Volleyball Championships in Orlando drew 117,000 athletes and coaches over 24 days, used 95,000 hotel room nights, and generated $760.8 million in economic impact. This is the scale of the single biggest youth tournament in the country.\n\nWIKIPEDIA (SPORTS TOURISM)\n\nMany youth tournament venues explicitly ban outside food and drink and sell day/weekend passes ($6-$10/adult, $25 weekend) plus concessions; other venues explicitly allow team coolers. The food-rights ground truth is split venue by venue, which means any white-label meal-preorder deal must be negotiated at the facility level, not the organizer level.\n\nSPORTSENGINE TOURNEY LISTINGS\n\nPayment processing fees across youth sports management platforms vary from about 2.7% to 5.5%; on $200,000 in annual payments that gap is $5,600. This is a meaningful margin lever for any add-on that wants to piggyback on the registration flow.\n\nTHE FUTURES APP\n\nPEOPLE ARE ASKING FOR IT\n\n\u201cWe have a tournament this weekend as I'm sure many others do. What do you feed the kids between multiple games? 8-9 year olds.\u201d\n\nr/Homeplate \u00b7 r/Homeplate parent\n\n\u201cWe got to the semis of Surf Cup this weekend and played an intense semi-final, which we won. The boys never lost their concentration or intensity against...\u201d\n\nr/youthsoccer \u00b7 r/youthsoccer parent\n\n\u201cDon't forget to prime the cooler the night before by putting some sort of freezer pack in it so that it's already cold when you load it in the...\u201d\n\nr/Homeplate \u00b7 r/Homeplate commenter\n\nWHAT THE RESEARCH SAYS\n\nParents reportedly work around tournament food by packing meals; complaints point to friction, not yet willingness to pay.\nA large recurring youth-sports audience and mature digital ordering tools make a focused pilot feasible\u2014but no tournament-specific timing catalyst is proven.\nWeak exact-match search demand, venue food-rights restrictions, strong substitutes, and thin per-order economics are material hurdles.\nAdjacent sports-venue ordering companies have attracted funding and partnerships, validating the broader workflow\u2014not this tournament preorder product.\n\nThe evidence validates a plausible pain and a practical pilot opportunity, not product-market fit. The clearest signals are reported workarounds and complaints around tournament food, a substantial recurring organized-sports audience, and adjacent investment in digital sports-venue ordering. Counter-signals are significant: supplied research reports only 10 monthly US searches for \u201csports team catering\u201d and zero for \u201ctournament catering\u201d; packed meals, concessions, restaurants, and manual group orders are substitutes; venue rights may block sales; and a hypothetical $16 order at a 15% take rate generates only $2.40 before costs. No paid tournament pilot, parent conversion, repeat use, or positive contribution margin is established.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "FanFood": "https://www.fanfoodapp.com/",
+        "Youth Sports Business Report": "https://youthsportsbusinessreport.com/youth-sports-participation-hits-12-year-high-as-tennis-and-golf-lead-2025-gains/",
+        "S&P Global Market Intelligence": "https://sportsplanningguide.com/follow-the-money-private-equitys-bet-on-youth-sports/",
+        "Stout": "https://www.stout.com/en/insights/article/youth-sports-operators-capital-here-next-move-yours",
+        "TicketFairy": "https://www.ticketfairy.com/blog/sports-stadium-tech-in-2026-elevating-fan-engagement-the-live-game-experience",
+        "\u201cTeam lunch: Good luck getting players and parents (30+ people) to order and eat in under 1 hour. Fast food: Maybe as a last resort, but we want our players and families to be fueled for success. The": "https://mycoopkit.com/blogs/news/feeding-the-team-on-game-day",
+        "\u201cTeams may need assigned pickup windows, tickets, or preorders so meals do not conflict with warmups and games.\u201d\n\nGrilly Cheese blog \u00b7 Grilly Cheese food truck": "https://www.grillycheese.net/blog/food-truck-catering-sports-tournaments",
+        "\u201cTravel soccer has cost us $4,180 this season. Last night, the coach asked for $120 more for jackets. My son is 10. The fee in August was $2,950, and then came tournament entries, two hotel weekends,": "https://x.com/essa_muse/status/2123024281718194509",
+        "WHITE & CASE / PROJECT PLAY 2025": "https://www.whitecase.com/insight-alert/private-equitys-expanding-role-youth-sports",
+        "WIKIPEDIA (SPORTS TOURISM)": "https://en.wikipedia.org/wiki/Sports_tourism",
+        "SPORTSENGINE TOURNEY LISTINGS": "https://tourneymachine.com/Public/Results/Division.aspx?IDTournament=h20210405003436644c21fba8c455849&IDDivision=h202104050154492379cd5bba0d0924d",
+        "THE FUTURES APP": "https://www.thefuturesapp.com/news/the-best-youth-sports-management-software-in-2026",
+        "App Store\n\nGameday Meals, a direct competitor doing exactly this thesis (youth team meal preorder app with coach/parent/restaurant roles for soccer, baseball, basketball, football, volleyball, hockey)": "https://apps.apple.com/us/app/gameday-meals-team-planning/id6768551069",
+        "Playbook365\n\n, a tournament-management platform, already ships a built-in storefront for registration add-ons (merch, parking, VIP, tickets with roster-based gating) but NOT meal preorder.": "https://www.playbook365.com/tournament-software",
+        "ezCater\n\nThe national catering marketplace already serving pro and college athletic teams (San Francisco 49ers, Giants, Texas A&M, TCU, Northeastern, Jacksonville State, Crown Legacy FC), with 100,000": "https://www.ezcater.com/company/lp/sports/",
+        "SportsEngine Tourney\n\n(formerly Tourney Machine, now part of NBC Sports / PlayMetrics) is the dominant tournament scheduling, registration, and bracket platform; pricing is quote-only (email pricingto": "https://www.tourneymachine.com",
+        "FanFood\n\nINCUMBENT\n\nA mobile-ordering and POS platform explicitly built for youth sports facilities, K-12 schools, and sports concessions with \"catering and pre order system\" listed as a feature; hard": "https://www.fanfoodapp.com/",
+        "BlazeBite\n\nAn all-in-one concession POS and mobile-ordering platform explicitly pitching tournaments (\"perfect for pop-up events, tournaments, and temporary concessions, setup takes just 15 minutes\")": "https://www.blazebite.com/",
+        "Snack Shack App\n\nA youth-sports-and-booster-club concession stand mobile ordering app positioning around 501(c)(3) booster clubs; free download, order-from-your-seat, text-when-ready; narrower youth-s": "https://snackshackapp.com/",
+        "Gameday Meals\n\n(Unicode LLC / Zetaton) is the single direct competitor shipping the exact brief thesis: a team meal planning and ordering app for soccer, baseball, basketball, football, volleyball, ho": "https://play.google.com/store/apps/details?id=com.zetaton.game_day_meals",
+        "\u201cWe have a tournament this weekend as I'm sure many others do. What do you feed the kids between multiple games? 8-9 year olds.\u201d\n\nr/Homeplate \u00b7 r/Homeplate parent": "https://www.reddit.com/r/Homeplate/comments/1kzlxjp/food_in_between_games/",
+        "\u201cWe got to the semis of Surf Cup this weekend and played an intense semi-final, which we won. The boys never lost their concentration or intensity against...\u201d\n\nr/youthsoccer \u00b7 r/youthsoccer parent": "https://www.reddit.com/r/youthsoccer/comments/1m6juza/what_to_eat_between_tournament_games/",
+        "\u201cDon't forget to prime the cooler the night before by putting some sort of freezer pack in it so that it's already cold when you load it in the...\u201d\n\nr/Homeplate \u00b7 r/Homeplate commenter": "https://www.reddit.com/r/Homeplate/comments/1flojcp/unprepared_travel_ball_parent_sos/"
+      }
+    },
+    "The Opening (Full Market Analysis)": {
+      "text": "Four player types fight for this same meal dollar, and none of them own the tournament-weekend preorder workflow end to end.\n\nFirst, the tournament software layer. SportsEngine Tourney (formerly Tourney Machine, now bundled under PlayMetrics) and TeamSnap run registration, brackets, schedules, and the free fan app parents already use. SportsEngine prices by quote. TeamSnap ships an Assignments feature (built on the old Refreshments) that lets managers assign a parent to bring snacks. Organizers get millions of free volunteer sign-ups. Neither platform sells a paid meal. Playbook365 ships a storefront for merch, parking, and VIP add-ons but not food. R2 Sports publishes transparent pricing at $30 per event plus a per-player fee, still no meal module.\n\nThird, the concession-ordering layer. This is the real competitive set a founder will meet in the parking lot. FanFood sells POS plus mobile ordering built for youth sports facilities and K-12 schools with pre-order listed as a feature, hardware at $149 to $449 per unit, and a free parent-facing mobile tier. BlazeBite pitches tournaments directly (setup in 15 minutes, QR codes, pre-orders, fundraising, self-checkout kiosks). Snack Shack App targets 501(c)(3) booster clubs with order-from-your-seat mobile. Concessions.io covers runner delivery. These vendors already sit inside the venue, already process the card, already own the food relationship with the facility.\n\nFourth, the direct thesis clone. Gameday Meals shipped the exact brief (team meal preorder app with coach, parent, restaurant roles for soccer, baseball, basketball, football, volleyball, hockey) four months ago. The app is public on both stores with 0 Apple reviews and about 8 Google Play downloads per month. A real founder already tried this product and the market is not pulling.\n\nThe gap, stated concretely: no one has stitched the tournament schedule to the venue's existing concession vendors with a time-slotted, bracket-aware preorder inside the registration flow parents already use. FanFood sells the vendor. SportsEngine owns the schedule. Nobody owns the bridge. The real question is whether the bridge is a product or a feature. If the next FanFood release ships a 'link to your tournament bracket' integration, or SportsEngine turns on a food add-on inside the fan app, the gap closes in one quarter.\n\nDirect thesis clone (Gameday Meals): live for 4 months, ~8 Google Play downloads per month, 0 Apple reviews. Someone already built the exact product and the parents did not come.\n\nTournament software incumbents (SportsEngine Tourney, TeamSnap, Playbook365, R2 Sports): own the schedule, registration, and the fan app. None sell a paid meal today. All could ship one.\n\nYouth-sports concession layer (FanFood, BlazeBite, Snack Shack App, Concessions.io): already sit inside venues selling mobile-order and preorder to K-12, booster clubs, and tournaments. This is the real incumbent set, not Sprezza Meals (a Phoenix meal-prep brand with a side 'Sprezza Sports' line, not a tournament tool).\n\nThe only unowned seam is the bracket-aware, time-slotted preorder stitched into the organizer's existing registration page. Whoever ships that integration first owns it, including the incumbents who already sit on both sides.\n\nYour way in: White-label, event-integrated preorder and pickup using the organizer's existing approved vendors and registration page, instead of a standalone marketplace like ezCater or a direct competitor like Sprezza Sports.\n\nThe incumbent to beat: FanFood\n\nWHO\u2019S ALREADY IN THE MARKET\n\nApp Store\n\nGameday Meals, a direct competitor doing exactly this thesis (youth team meal preorder app with coach/parent/restaurant roles for soccer, baseball, basketball, football, volleyball, hockey), launched ~August 2025 and shows zero traction: 0 reviews, 0 ratings on Apple, 8 estimated monthly downloads on Google Play, $0 estimated revenue.\n\nPlaybook365\n\n, a tournament-management platform, already ships a built-in storefront for registration add-ons (merch, parking, VIP, tickets with roster-based gating) but NOT meal preorder.\n\nezCater\n\nThe national catering marketplace already serving pro and college athletic teams (San Francisco 49ers, Giants, Texas A&M, TCU, Northeastern, Jacksonville State, Crown Legacy FC), with 100,000+ restaurants and a sports-specific landing page; the use case is team meals on the road, not parent-facing tournament preorder.\n\nSportsEngine Tourney\n\n(formerly Tourney Machine, now part of NBC Sports / PlayMetrics) is the dominant tournament scheduling, registration, and bracket platform; pricing is quote-only (email pricingtourneymachine.com), teams follow along in a free fan app, and real tournament listings show basket-level entry fees of $250-$1,195 per team.\n\nFanFood\n\nINCUMBENT\n\nA mobile-ordering and POS platform explicitly built for youth sports facilities, K-12 schools, and sports concessions with \"catering and pre order system\" listed as a feature; hardware tiers go $0 mobile-only, $149 card reader, $449 handheld POS per unit.\n\nBlazeBite\n\nAn all-in-one concession POS and mobile-ordering platform explicitly pitching tournaments (\"perfect for pop-up events, tournaments, and temporary concessions, setup takes just 15 minutes\") with no-app QR ordering, pre-orders, fundraising, and self-checkout kiosks, serving pro, minor league, and high-school venues.\n\nSnack Shack App\n\nA youth-sports-and-booster-club concession stand mobile ordering app positioning around 501(c)(3) booster clubs; free download, order-from-your-seat, text-when-ready; narrower youth-sports-concession niche but clear direct adjacency.\n\nGameday Meals\n\n(Unicode LLC / Zetaton) is the single direct competitor shipping the exact brief thesis: a team meal planning and ordering app for soccer, baseball, basketball, football, volleyball, hockey youth teams and tournaments with coach, parent, and restaurant roles.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "FanFood": "https://www.fanfoodapp.com/",
+        "Youth Sports Business Report": "https://youthsportsbusinessreport.com/youth-sports-participation-hits-12-year-high-as-tennis-and-golf-lead-2025-gains/",
+        "S&P Global Market Intelligence": "https://sportsplanningguide.com/follow-the-money-private-equitys-bet-on-youth-sports/",
+        "Stout": "https://www.stout.com/en/insights/article/youth-sports-operators-capital-here-next-move-yours",
+        "TicketFairy": "https://www.ticketfairy.com/blog/sports-stadium-tech-in-2026-elevating-fan-engagement-the-live-game-experience",
+        "\u201cTeam lunch: Good luck getting players and parents (30+ people) to order and eat in under 1 hour. Fast food: Maybe as a last resort, but we want our players and families to be fueled for success. The": "https://mycoopkit.com/blogs/news/feeding-the-team-on-game-day",
+        "\u201cTeams may need assigned pickup windows, tickets, or preorders so meals do not conflict with warmups and games.\u201d\n\nGrilly Cheese blog \u00b7 Grilly Cheese food truck": "https://www.grillycheese.net/blog/food-truck-catering-sports-tournaments",
+        "\u201cTravel soccer has cost us $4,180 this season. Last night, the coach asked for $120 more for jackets. My son is 10. The fee in August was $2,950, and then came tournament entries, two hotel weekends,": "https://x.com/essa_muse/status/2123024281718194509",
+        "WHITE & CASE / PROJECT PLAY 2025": "https://www.whitecase.com/insight-alert/private-equitys-expanding-role-youth-sports",
+        "WIKIPEDIA (SPORTS TOURISM)": "https://en.wikipedia.org/wiki/Sports_tourism",
+        "SPORTSENGINE TOURNEY LISTINGS": "https://tourneymachine.com/Public/Results/Division.aspx?IDTournament=h20210405003436644c21fba8c455849&IDDivision=h202104050154492379cd5bba0d0924d",
+        "THE FUTURES APP": "https://www.thefuturesapp.com/news/the-best-youth-sports-management-software-in-2026",
+        "App Store\n\nGameday Meals, a direct competitor doing exactly this thesis (youth team meal preorder app with coach/parent/restaurant roles for soccer, baseball, basketball, football, volleyball, hockey)": "https://apps.apple.com/us/app/gameday-meals-team-planning/id6768551069",
+        "Playbook365\n\n, a tournament-management platform, already ships a built-in storefront for registration add-ons (merch, parking, VIP, tickets with roster-based gating) but NOT meal preorder.": "https://www.playbook365.com/tournament-software",
+        "ezCater\n\nThe national catering marketplace already serving pro and college athletic teams (San Francisco 49ers, Giants, Texas A&M, TCU, Northeastern, Jacksonville State, Crown Legacy FC), with 100,000": "https://www.ezcater.com/company/lp/sports/",
+        "SportsEngine Tourney\n\n(formerly Tourney Machine, now part of NBC Sports / PlayMetrics) is the dominant tournament scheduling, registration, and bracket platform; pricing is quote-only (email pricingto": "https://www.tourneymachine.com",
+        "FanFood\n\nINCUMBENT\n\nA mobile-ordering and POS platform explicitly built for youth sports facilities, K-12 schools, and sports concessions with \"catering and pre order system\" listed as a feature; hard": "https://www.fanfoodapp.com/",
+        "BlazeBite\n\nAn all-in-one concession POS and mobile-ordering platform explicitly pitching tournaments (\"perfect for pop-up events, tournaments, and temporary concessions, setup takes just 15 minutes\")": "https://www.blazebite.com/",
+        "Snack Shack App\n\nA youth-sports-and-booster-club concession stand mobile ordering app positioning around 501(c)(3) booster clubs; free download, order-from-your-seat, text-when-ready; narrower youth-s": "https://snackshackapp.com/",
+        "Gameday Meals\n\n(Unicode LLC / Zetaton) is the single direct competitor shipping the exact brief thesis: a team meal planning and ordering app for soccer, baseball, basketball, football, volleyball, ho": "https://play.google.com/store/apps/details?id=com.zetaton.game_day_meals",
+        "\u201cWe have a tournament this weekend as I'm sure many others do. What do you feed the kids between multiple games? 8-9 year olds.\u201d\n\nr/Homeplate \u00b7 r/Homeplate parent": "https://www.reddit.com/r/Homeplate/comments/1kzlxjp/food_in_between_games/",
+        "\u201cWe got to the semis of Surf Cup this weekend and played an intense semi-final, which we won. The boys never lost their concentration or intensity against...\u201d\n\nr/youthsoccer \u00b7 r/youthsoccer parent": "https://www.reddit.com/r/youthsoccer/comments/1m6juza/what_to_eat_between_tournament_games/",
+        "\u201cDon't forget to prime the cooler the night before by putting some sort of freezer pack in it so that it's already cold when you load it in the...\u201d\n\nr/Homeplate \u00b7 r/Homeplate commenter": "https://www.reddit.com/r/Homeplate/comments/1flojcp/unprepared_travel_ball_parent_sos/"
+      }
+    },
+    "The Detailed Plan": {
+      "text": "Launch a mobile-friendly SaaS platform for tournament organizers to offer branded, prepaid meal ordering from venue-approved vendors\u2014with schedule-aware pickup, capacity limits, and consolidated orders, without owning a kitchen. Start with payment processing and trackable event links, then prove conversion and reliable fulfillment in a paid pilot. Next, turn repeat events into subscriptions and expand across venue clusters\u2014ready to scale?\n\nTHE FIRST MOVES\n\n1\nWithin 7 days, contact 10 tournament directors and venue decision-makers; document food-rights requirements and request one written pilot approval.\n2\nInterview at least 5 approved vendors and 10 parents or team managers about menus, timing, price sensitivity, and alternatives; record evidence separately from assumptions.\n3\nCreate a clickable mobile checkout prototype and a one-page paid-pilot offer with clear SaaS pricing hypotheses, event responsibilities, and measurement criteria.\n\nTHE MVP\n\nBuild a mobile-friendly, self-serve SaaS product with event-branded ordering links, approved-vendor menus, payment and refunds, pickup windows, capacity limits, order exports, and basic reporting. Start with one venue-approved vendor and manual schedule overrides; defer deep integrations until paid pilots establish demand.\n\nWHERE THE FIRST USERS COME FROM\n\nFounder-led outreach to tournament directors \u00b7 The tournament operator controls event access and can promote ordering to registered families.\n\nOrganizer registration pages, event emails, and schedule links \u00b7 Registration and schedule pages reach parents and managers with event-specific intent.\n\nVendor and venue referral partnerships \u00b7 Approved vendors and venues have trusted relationships with organizers and can refer qualified events.\n\nTIMELINE\n\n1-2 weeks\n\nBUDGET\n\n$0-10K\n\nTHE MILESTONE\n\nBy month 18, reach 25 paying organizer accounts with repeat-event usage, positive software gross margin, and documented venue approval and renewal evidence.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "FanFood": "https://www.fanfoodapp.com/",
+        "Youth Sports Business Report": "https://youthsportsbusinessreport.com/youth-sports-participation-hits-12-year-high-as-tennis-and-golf-lead-2025-gains/",
+        "S&P Global Market Intelligence": "https://sportsplanningguide.com/follow-the-money-private-equitys-bet-on-youth-sports/",
+        "Stout": "https://www.stout.com/en/insights/article/youth-sports-operators-capital-here-next-move-yours",
+        "TicketFairy": "https://www.ticketfairy.com/blog/sports-stadium-tech-in-2026-elevating-fan-engagement-the-live-game-experience",
+        "\u201cTeam lunch: Good luck getting players and parents (30+ people) to order and eat in under 1 hour. Fast food: Maybe as a last resort, but we want our players and families to be fueled for success. The": "https://mycoopkit.com/blogs/news/feeding-the-team-on-game-day",
+        "\u201cTeams may need assigned pickup windows, tickets, or preorders so meals do not conflict with warmups and games.\u201d\n\nGrilly Cheese blog \u00b7 Grilly Cheese food truck": "https://www.grillycheese.net/blog/food-truck-catering-sports-tournaments",
+        "\u201cTravel soccer has cost us $4,180 this season. Last night, the coach asked for $120 more for jackets. My son is 10. The fee in August was $2,950, and then came tournament entries, two hotel weekends,": "https://x.com/essa_muse/status/2123024281718194509",
+        "WHITE & CASE / PROJECT PLAY 2025": "https://www.whitecase.com/insight-alert/private-equitys-expanding-role-youth-sports",
+        "WIKIPEDIA (SPORTS TOURISM)": "https://en.wikipedia.org/wiki/Sports_tourism",
+        "SPORTSENGINE TOURNEY LISTINGS": "https://tourneymachine.com/Public/Results/Division.aspx?IDTournament=h20210405003436644c21fba8c455849&IDDivision=h202104050154492379cd5bba0d0924d",
+        "THE FUTURES APP": "https://www.thefuturesapp.com/news/the-best-youth-sports-management-software-in-2026",
+        "App Store\n\nGameday Meals, a direct competitor doing exactly this thesis (youth team meal preorder app with coach/parent/restaurant roles for soccer, baseball, basketball, football, volleyball, hockey)": "https://apps.apple.com/us/app/gameday-meals-team-planning/id6768551069",
+        "Playbook365\n\n, a tournament-management platform, already ships a built-in storefront for registration add-ons (merch, parking, VIP, tickets with roster-based gating) but NOT meal preorder.": "https://www.playbook365.com/tournament-software",
+        "ezCater\n\nThe national catering marketplace already serving pro and college athletic teams (San Francisco 49ers, Giants, Texas A&M, TCU, Northeastern, Jacksonville State, Crown Legacy FC), with 100,000": "https://www.ezcater.com/company/lp/sports/",
+        "SportsEngine Tourney\n\n(formerly Tourney Machine, now part of NBC Sports / PlayMetrics) is the dominant tournament scheduling, registration, and bracket platform; pricing is quote-only (email pricingto": "https://www.tourneymachine.com",
+        "FanFood\n\nINCUMBENT\n\nA mobile-ordering and POS platform explicitly built for youth sports facilities, K-12 schools, and sports concessions with \"catering and pre order system\" listed as a feature; hard": "https://www.fanfoodapp.com/",
+        "BlazeBite\n\nAn all-in-one concession POS and mobile-ordering platform explicitly pitching tournaments (\"perfect for pop-up events, tournaments, and temporary concessions, setup takes just 15 minutes\")": "https://www.blazebite.com/",
+        "Snack Shack App\n\nA youth-sports-and-booster-club concession stand mobile ordering app positioning around 501(c)(3) booster clubs; free download, order-from-your-seat, text-when-ready; narrower youth-s": "https://snackshackapp.com/",
+        "Gameday Meals\n\n(Unicode LLC / Zetaton) is the single direct competitor shipping the exact brief thesis: a team meal planning and ordering app for soccer, baseball, basketball, football, volleyball, ho": "https://play.google.com/store/apps/details?id=com.zetaton.game_day_meals",
+        "\u201cWe have a tournament this weekend as I'm sure many others do. What do you feed the kids between multiple games? 8-9 year olds.\u201d\n\nr/Homeplate \u00b7 r/Homeplate parent": "https://www.reddit.com/r/Homeplate/comments/1kzlxjp/food_in_between_games/",
+        "\u201cWe got to the semis of Surf Cup this weekend and played an intense semi-final, which we won. The boys never lost their concentration or intensity against...\u201d\n\nr/youthsoccer \u00b7 r/youthsoccer parent": "https://www.reddit.com/r/youthsoccer/comments/1m6juza/what_to_eat_between_tournament_games/",
+        "\u201cDon't forget to prime the cooler the night before by putting some sort of freezer pack in it so that it's already cold when you load it in the...\u201d\n\nr/Homeplate \u00b7 r/Homeplate commenter": "https://www.reddit.com/r/Homeplate/comments/1flojcp/unprepared_travel_ball_parent_sos/"
+      }
+    },
+    "The Full Value Ladder": {
+      "text": "1\n\nLEAD MAGNET\n\nTournament Food Revenue Audit(Free)\n\nDirector uploads next weekend's schedule and team count. The tool shows projected food GMV, lost revenue vs. open-cooler policy, and a draft vendor lineup.\n\n2\n\nFRONTEND\n\nSingle Weekend Activation($199 per event + 12% of food GMV)\n\nOne-tournament license: branded preorder page tied to the bracket, 2-3 approved vendors, timed pickup windows, 4% rev-share paid to organizer.\n\n3\n\nCORE\n\nSeason Director License($2,400 per season + 10% of food GMV)\n\nUnlimited weekends across one director's calendar, API link into SportsEngine Tourney / TeamSnap / Playbook365 registration pages, vendor onboarding support.\n\n4\n\nCONTINUITY\n\nVenue Food-Rights Partner(Rev-share only, 15% of food GMV)\n\nMulti-director deal with a facility operator or PE-owned tournament brand. No per-event fee; the SaaS owns the food concession tech stack for the venue year-round.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "FanFood": "https://www.fanfoodapp.com/",
+        "Youth Sports Business Report": "https://youthsportsbusinessreport.com/youth-sports-participation-hits-12-year-high-as-tennis-and-golf-lead-2025-gains/",
+        "S&P Global Market Intelligence": "https://sportsplanningguide.com/follow-the-money-private-equitys-bet-on-youth-sports/",
+        "Stout": "https://www.stout.com/en/insights/article/youth-sports-operators-capital-here-next-move-yours",
+        "TicketFairy": "https://www.ticketfairy.com/blog/sports-stadium-tech-in-2026-elevating-fan-engagement-the-live-game-experience",
+        "\u201cTeam lunch: Good luck getting players and parents (30+ people) to order and eat in under 1 hour. Fast food: Maybe as a last resort, but we want our players and families to be fueled for success. The": "https://mycoopkit.com/blogs/news/feeding-the-team-on-game-day",
+        "\u201cTeams may need assigned pickup windows, tickets, or preorders so meals do not conflict with warmups and games.\u201d\n\nGrilly Cheese blog \u00b7 Grilly Cheese food truck": "https://www.grillycheese.net/blog/food-truck-catering-sports-tournaments",
+        "\u201cTravel soccer has cost us $4,180 this season. Last night, the coach asked for $120 more for jackets. My son is 10. The fee in August was $2,950, and then came tournament entries, two hotel weekends,": "https://x.com/essa_muse/status/2123024281718194509",
+        "WHITE & CASE / PROJECT PLAY 2025": "https://www.whitecase.com/insight-alert/private-equitys-expanding-role-youth-sports",
+        "WIKIPEDIA (SPORTS TOURISM)": "https://en.wikipedia.org/wiki/Sports_tourism",
+        "SPORTSENGINE TOURNEY LISTINGS": "https://tourneymachine.com/Public/Results/Division.aspx?IDTournament=h20210405003436644c21fba8c455849&IDDivision=h202104050154492379cd5bba0d0924d",
+        "THE FUTURES APP": "https://www.thefuturesapp.com/news/the-best-youth-sports-management-software-in-2026",
+        "App Store\n\nGameday Meals, a direct competitor doing exactly this thesis (youth team meal preorder app with coach/parent/restaurant roles for soccer, baseball, basketball, football, volleyball, hockey)": "https://apps.apple.com/us/app/gameday-meals-team-planning/id6768551069",
+        "Playbook365\n\n, a tournament-management platform, already ships a built-in storefront for registration add-ons (merch, parking, VIP, tickets with roster-based gating) but NOT meal preorder.": "https://www.playbook365.com/tournament-software",
+        "ezCater\n\nThe national catering marketplace already serving pro and college athletic teams (San Francisco 49ers, Giants, Texas A&M, TCU, Northeastern, Jacksonville State, Crown Legacy FC), with 100,000": "https://www.ezcater.com/company/lp/sports/",
+        "SportsEngine Tourney\n\n(formerly Tourney Machine, now part of NBC Sports / PlayMetrics) is the dominant tournament scheduling, registration, and bracket platform; pricing is quote-only (email pricingto": "https://www.tourneymachine.com",
+        "FanFood\n\nINCUMBENT\n\nA mobile-ordering and POS platform explicitly built for youth sports facilities, K-12 schools, and sports concessions with \"catering and pre order system\" listed as a feature; hard": "https://www.fanfoodapp.com/",
+        "BlazeBite\n\nAn all-in-one concession POS and mobile-ordering platform explicitly pitching tournaments (\"perfect for pop-up events, tournaments, and temporary concessions, setup takes just 15 minutes\")": "https://www.blazebite.com/",
+        "Snack Shack App\n\nA youth-sports-and-booster-club concession stand mobile ordering app positioning around 501(c)(3) booster clubs; free download, order-from-your-seat, text-when-ready; narrower youth-s": "https://snackshackapp.com/",
+        "Gameday Meals\n\n(Unicode LLC / Zetaton) is the single direct competitor shipping the exact brief thesis: a team meal planning and ordering app for soccer, baseball, basketball, football, volleyball, ho": "https://play.google.com/store/apps/details?id=com.zetaton.game_day_meals",
+        "\u201cWe have a tournament this weekend as I'm sure many others do. What do you feed the kids between multiple games? 8-9 year olds.\u201d\n\nr/Homeplate \u00b7 r/Homeplate parent": "https://www.reddit.com/r/Homeplate/comments/1kzlxjp/food_in_between_games/",
+        "\u201cWe got to the semis of Surf Cup this weekend and played an intense semi-final, which we won. The boys never lost their concentration or intensity against...\u201d\n\nr/youthsoccer \u00b7 r/youthsoccer parent": "https://www.reddit.com/r/youthsoccer/comments/1m6juza/what_to_eat_between_tournament_games/",
+        "\u201cDon't forget to prime the cooler the night before by putting some sort of freezer pack in it so that it's already cold when you load it in the...\u201d\n\nr/Homeplate \u00b7 r/Homeplate commenter": "https://www.reddit.com/r/Homeplate/comments/1flojcp/unprepared_travel_ball_parent_sos/"
+      }
+    }
+  },
+  "glancePopups": {
+    "THE CEILING IF IT COMPOUNDS $3M-$5M ARR": {
+      "text": "Where the ceiling comes from.\nWHAT $3M ARR TAKES\nIndependent US youth tournament directors (est.)\n8,000\nReachable share in 5 years (assumption)\n10%\nPaying directors at steady state\n800\nAvg weekends per director per season\n12\nPaid weekends per year\n9,600\nFood GMV per weekend (blended)\n$4,000\nAnnual food GMV through platform\n$38.4M\nNet take rate (10% + processing drag)\nTake-rate ARR\n$3.07M\nSeason license revenue (800 x $2,400)\n$1.92M\nVenue partner rev-share (5 venues, assumption)\n$500K\nTotal annual revenue ceiling\n$5.49M\nThree stacked streams (per-event SaaS, season licenses, venue partnerships) get this to the top of the brief's $100K-$1M range and slightly above. The ceiling is capped by the number of independent directors not already owned by a PE-rolled platform; if SportsEngine Tourney or TeamSnap ships this as a feature, the ceiling halves.\nTHE CEILING\nTHE NEXT STEP\nIf you're serious about building a cash-flowing business.",
+      "links": {
+        "FanFood": "https://www.fanfoodapp.com/",
+        "Youth Sports Business Report": "https://youthsportsbusinessreport.com/youth-sports-participation-hits-12-year-high-as-tennis-and-golf-lead-2025-gains/",
+        "S&P Global Market Intelligence": "https://sportsplanningguide.com/follow-the-money-private-equitys-bet-on-youth-sports/",
+        "Stout": "https://www.stout.com/en/insights/article/youth-sports-operators-capital-here-next-move-yours",
+        "TicketFairy": "https://www.ticketfairy.com/blog/sports-stadium-tech-in-2026-elevating-fan-engagement-the-live-game-experience",
+        "\u201cTeam lunch: Good luck getting players and parents (30+ people) to order and eat in under 1 hour. Fast food: Maybe as a last resort, but we want our players and families to be fueled for success. The": "https://mycoopkit.com/blogs/news/feeding-the-team-on-game-day",
+        "\u201cTeams may need assigned pickup windows, tickets, or preorders so meals do not conflict with warmups and games.\u201d\n\nGrilly Cheese blog \u00b7 Grilly Cheese food truck": "https://www.grillycheese.net/blog/food-truck-catering-sports-tournaments",
+        "\u201cTravel soccer has cost us $4,180 this season. Last night, the coach asked for $120 more for jackets. My son is 10. The fee in August was $2,950, and then came tournament entries, two hotel weekends,": "https://x.com/essa_muse/status/2123024281718194509",
+        "WHITE & CASE / PROJECT PLAY 2025": "https://www.whitecase.com/insight-alert/private-equitys-expanding-role-youth-sports",
+        "WIKIPEDIA (SPORTS TOURISM)": "https://en.wikipedia.org/wiki/Sports_tourism",
+        "SPORTSENGINE TOURNEY LISTINGS": "https://tourneymachine.com/Public/Results/Division.aspx?IDTournament=h20210405003436644c21fba8c455849&IDDivision=h202104050154492379cd5bba0d0924d",
+        "THE FUTURES APP": "https://www.thefuturesapp.com/news/the-best-youth-sports-management-software-in-2026",
+        "App Store\n\nGameday Meals, a direct competitor doing exactly this thesis (youth team meal preorder app with coach/parent/restaurant roles for soccer, baseball, basketball, football, volleyball, hockey)": "https://apps.apple.com/us/app/gameday-meals-team-planning/id6768551069",
+        "Playbook365\n\n, a tournament-management platform, already ships a built-in storefront for registration add-ons (merch, parking, VIP, tickets with roster-based gating) but NOT meal preorder.": "https://www.playbook365.com/tournament-software",
+        "ezCater\n\nThe national catering marketplace already serving pro and college athletic teams (San Francisco 49ers, Giants, Texas A&M, TCU, Northeastern, Jacksonville State, Crown Legacy FC), with 100,000": "https://www.ezcater.com/company/lp/sports/",
+        "SportsEngine Tourney\n\n(formerly Tourney Machine, now part of NBC Sports / PlayMetrics) is the dominant tournament scheduling, registration, and bracket platform; pricing is quote-only (email pricingto": "https://www.tourneymachine.com",
+        "FanFood\n\nINCUMBENT\n\nA mobile-ordering and POS platform explicitly built for youth sports facilities, K-12 schools, and sports concessions with \"catering and pre order system\" listed as a feature; hard": "https://www.fanfoodapp.com/",
+        "BlazeBite\n\nAn all-in-one concession POS and mobile-ordering platform explicitly pitching tournaments (\"perfect for pop-up events, tournaments, and temporary concessions, setup takes just 15 minutes\")": "https://www.blazebite.com/",
+        "Snack Shack App\n\nA youth-sports-and-booster-club concession stand mobile ordering app positioning around 501(c)(3) booster clubs; free download, order-from-your-seat, text-when-ready; narrower youth-s": "https://snackshackapp.com/",
+        "Gameday Meals\n\n(Unicode LLC / Zetaton) is the single direct competitor shipping the exact brief thesis: a team meal planning and ordering app for soccer, baseball, basketball, football, volleyball, ho": "https://play.google.com/store/apps/details?id=com.zetaton.game_day_meals",
+        "\u201cWe have a tournament this weekend as I'm sure many others do. What do you feed the kids between multiple games? 8-9 year olds.\u201d\n\nr/Homeplate \u00b7 r/Homeplate parent": "https://www.reddit.com/r/Homeplate/comments/1kzlxjp/food_in_between_games/",
+        "\u201cWe got to the semis of Surf Cup this weekend and played an intense semi-final, which we won. The boys never lost their concentration or intensity against...\u201d\n\nr/youthsoccer \u00b7 r/youthsoccer parent": "https://www.reddit.com/r/youthsoccer/comments/1m6juza/what_to_eat_between_tournament_games/",
+        "\u201cDon't forget to prime the cooler the night before by putting some sort of freezer pack in it so that it's already cold when you load it in the...\u201d\n\nr/Homeplate \u00b7 r/Homeplate commenter": "https://www.reddit.com/r/Homeplate/comments/1flojcp/unprepared_travel_ball_parent_sos/"
+      }
+    }
+  },
+  "overallScore": null,
+  "painScore": null,
+  "timingScore": null,
+  "layoutDetected": "new",
+  "siteView": {
+    "version": "v3",
+    "dateLabel": "DEC 2, 2026",
+    "title": "SaaS platform that enables meal preorders for youth sports tournaments",
+    "ibIndex": "6.0",
+    "tags": [
+      "B2C",
+      "Marketplace",
+      "$3M-$5M ARR"
+    ],
+    "painSeverity": "6",
+    "hero": [
+      {
+        "label": "DIRECT COMPETITOR",
+        "lines": [
+          "8 downloads/mo",
+          "Gameday Meals app, Google Play"
+        ],
+        "prose": false
+      },
+      {
+        "label": "WHAT IT DEMANDS",
+        "lines": [
+          "Direct sales",
+          "Domain depth",
+          "Content",
+          "Technical build",
+          "Capital"
+        ],
+        "prose": false
+      },
+      {
+        "label": "THE REALITY",
+        "lines": [
+          "FIRST REVENUE",
+          "60-90 days",
+          "CAPITAL IN",
+          "$5K-$15K",
+          "DIFFICULTY",
+          "Moderate"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "FIRST REVENUE",
+            "value": "60-90 days"
+          },
+          {
+            "label": "CAPITAL IN",
+            "value": "$5K-$15K"
+          },
+          {
+            "label": "DIFFICULTY",
+            "value": "Moderate"
+          }
+        ]
+      },
+      {
+        "label": "UP AGAINST",
+        "lines": [
+          "FanFood",
+          "A mobile-ordering and POS platform explicitly built for youth sports facilities, K-12 schools, and sports con\u2026",
+          "+ 9 more mapped"
+        ],
+        "prose": false,
+        "href": "https://www.fanfoodapp.com/"
+      },
+      {
+        "label": "THE PITCH",
+        "lines": [
+          "It is Saturday at 11:14am at a Phoenix volleyball complex. A mom has 48 minutes between pool-play games to feed a 10-year-old. The concession line is 20 deep for a $9 hotdog that one r/Homeplate parent called 'overpriced crappy food.' She packed a cooler the night before. Multiply that by 117,000 athletes at the AAU Junior Nationals alone, and youth sports is now a $40B market growing 8-10% a year, with families spending $1,016 per kid."
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHO IT'S FOR",
+        "lines": [
+          "Independent US youth sports tournament directors (basketball, volleyball, baseball) who control venue food rights; the first dollar comes from a parent or team manager preordering a timed meal between games."
+        ],
+        "prose": true
+      },
+      {
+        "label": "THE GAP",
+        "lines": [
+          "The food side is crowded. The tournament side is quote-only. The bridge is empty"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHY NOW",
+        "lines": [
+          "PE put $2.11B into youth sports in 5 months; platforms need new revenue per family"
+        ],
+        "prose": true
+      },
+      {
+        "label": "AT A GLANCE",
+        "lines": [
+          "Direct competitor",
+          "8 downloads/mo",
+          "Pricing",
+          "Free",
+          "Year one",
+          "$80K-$180K",
+          "Ceiling",
+          "$3M-$5M ARR"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "Direct competitor",
+            "value": "8 downloads/mo"
+          },
+          {
+            "label": "Pricing",
+            "value": "Free"
+          },
+          {
+            "label": "Year one",
+            "value": "$80K-$180K"
+          },
+          {
+            "label": "Ceiling",
+            "value": "$3M-$5M ARR"
+          }
+        ]
+      },
+      {
+        "label": "WHAT YOU SELL",
+        "lines": [
+          "Season Director License$2,400 per season + 10%\u2026"
+        ],
+        "prose": false,
+        "name": "Season Director License",
+        "price": "$2,400 per season + 10%\u2026"
+      },
+      {
+        "label": "BIGGEST RISK",
+        "lines": [
+          "Incumbent ships it as a feature. SportsEngine Tourney, TeamSnap, and Playbook365 all own the registration page. Any one of them can add a preorder tab and rout\u2026"
+        ],
+        "prose": true
+      }
+    ],
+    "heroMore": null,
+    "sections": [
+      {
+        "id": "whyNow",
+        "kicker": "Why now",
+        "data": {
+          "headline": "PE put $2.11B into youth sports in 5 months; platforms need new revenue per family",
+          "paragraphs": [
+            "Four things moved at once in 2025 and 2026, and they point at the same seam. Youth sports participation hit a 12-year high in 2025, with 41% of US kids ages 6-17 playing team sports regularly. Private equity put $2.11 billion into amateur sports in the first five months of 2026, more than four times the total for all of 2025. The capital went into the infrastructure, not the teams: tournament operators (Unrivaled Sports raised $120M led by Dick's), facility roll-ups (GTCR bought LiveBarn for about $400M), and the registration software layer (Genstar merged PlayMetrics with Stack Sports, LeagueApps bought RecTimes and Mod11). Those new owners need more revenue per family on the same registration, and the obvious unsold line item is food.",
+            "At the same time, mobile ordering stopped being a novelty. By 2026 most large sports venues had moved to card and mobile payments only, and pre-ordering for future events is a standard capability sold by stadium F&B platforms. Youth-facility concession tools (FanFood, BlazeBite, Snack Shack App) already run the same pattern at a smaller scale. The behavior parents need to learn, scan a QR, order on a phone, pick up at a window, is the default they already use at the pro game and the high school football game. The tournament weekend is the one place the preorder has not been stitched into the schedule."
+          ],
+          "sources": [
+            {
+              "label": "Youth Sports Business Report",
+              "href": "https://youthsportsbusinessreport.com/youth-sports-participation-hits-12-year-high-as-tennis-and-golf-lead-2025-gains/"
+            },
+            {
+              "label": "S&P Global Market Intelligence",
+              "href": "https://sportsplanningguide.com/follow-the-money-private-equitys-bet-on-youth-sports/"
+            },
+            {
+              "label": "Stout",
+              "href": "https://www.stout.com/en/insights/article/youth-sports-operators-capital-here-next-move-yours"
+            },
+            {
+              "label": "TicketFairy",
+              "href": "https://www.ticketfairy.com/blog/sports-stadium-tech-in-2026-elevating-fan-engagement-the-live-game-experience"
+            }
+          ]
+        },
+        "more": {
+          "label": "See the full timing case",
+          "title": "The full timing case.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "7"
+            },
+            {
+              "type": "p",
+              "text": "/10"
+            },
+            {
+              "type": "h",
+              "text": "TIMING"
+            },
+            {
+              "type": "p",
+              "text": "PE put $2.11B into amateur sports in 5 months of 2026 (4x all of 2025), software is consolidating, and mobile preorder is default, but the June 2026 Field of Fees hearing puts any new parent line item under a microscope."
+            },
+            {
+              "type": "h",
+              "text": "THE SIGNALS"
+            },
+            {
+              "type": "p",
+              "text": "Participation is at a 12-year high. SFIA data analyzed by the Aspen Institute shows 41% of US kids 6-17 played team sports regularly in 2025, up 4% year over year. Volleyball and boys volleyball show the sharpest growth ages 8-14; tennis grew 72% among 6-12 year olds from 2019 to 2025. More tournaments, more weekends, more between-game gaps."
+            },
+            {
+              "type": "p",
+              "text": "Money is pouring in, but into the plumbing. Private equity put $2.11B into amateur sports in 5 months of 2026 (4x all of 2025, per S&P Global). It flowed to facility operators, tournament brands, and the registration software stack. Those owners need new revenue per family, and food is the biggest unsold line on the weekend."
+            },
+            {
+              "type": "p",
+              "text": "Tournament software is consolidating. Genstar merged PlayMetrics with Stack Sports in June 2025. LeagueApps (Accel-KKR + Arctos) bought RecTimes and Mod11 the same two months. SportsEngine Tourney now sits inside NBC Sports / PlayMetrics. The registration page the parent already uses is being owned by three or four players, and none of them sell a paid meal today."
+            },
+            {
+              "type": "p",
+              "text": "Mobile preorder is the default pattern of 2026, not an ask. Industry coverage reports most large venues have moved to card and mobile payments only, with teams seeing higher per-cap spend after mobile ordering launches. The parent muscle memory already exists."
+            },
+            {
+              "type": "p",
+              "text": "The honest counter: this is a parent-fee moment under a microscope. The Let Kids Play Act was introduced in Congress on May 13, 2026, and a June 30 House subcommittee hearing (Field of Fees) drew bipartisan concern about rising youth-sports costs. A new $16 line item on a $4,180 season sits in a hostile political room. 'Now' is only right if the product saves parents money or time against the packed cooler, not if it just adds another receipt."
+            }
+          ]
+        }
+      },
+      {
+        "id": "marketSnapshot",
+        "kicker": "Market snapshot",
+        "data": {
+          "title": "The receipts.",
+          "painSeverity": "6",
+          "quotes": [
+            {
+              "quote": "\u201cTeam lunch: Good luck getting players and parents (30+ people) to order and eat in under 1 hour. Fast food: Maybe as a last resort, but we want our players and families to be fueled for success. The solution...group ordering!\u201d",
+              "source": "My Coop Kit blog \u00b7 mycoopkit.com",
+              "href": "https://mycoopkit.com/blogs/news/feeding-the-team-on-game-day",
+              "platform": null
+            },
+            {
+              "quote": "\u201cTeams may need assigned pickup windows, tickets, or preorders so meals do not conflict with warmups and games.\u201d",
+              "source": "Grilly Cheese blog \u00b7 Grilly Cheese food truck",
+              "href": "https://www.grillycheese.net/blog/food-truck-catering-sports-tournaments",
+              "platform": null
+            },
+            {
+              "quote": "\u201cTravel soccer has cost us $4,180 this season. Last night, the coach asked for $120 more for jackets. My son is 10. The fee in August was $2,950, and then came tournament entries, two hotel weekends, and an $85 \"team bonding dinner.\"\u201d",
+              "source": "X \u00b7 essa_muse",
+              "href": "https://x.com/essa_muse/status/2123024281718194509",
+              "platform": null
+            }
+          ],
+          "receiptsLabel": "All 9 receipts, and where these people gather"
+        },
+        "more": {
+          "label": "All receipts",
+          "title": "Where the pain lives.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "\u201cEvery sports parent or grandparent knows the struggle is real. You have practices, games, tournaments, and as if that isn't enough, you're toting along gear, pop-up tents, bag chairs, coolers, snacks, and sometimes even a wagon so you can cheer them on from\u2026\u201d"
+            },
+            {
+              "type": "p",
+              "text": "Fox News \u00b7 Fox News Deals"
+            },
+            {
+              "type": "p",
+              "text": "\u201cWe learned what to do and some things not to do - like sell food at event-style high prices. A hamburger at Eau Clare cost $4 US and it wasn't even a good hamburger. They received many food-related complaints.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "SportsTurf (industry trade journal) \u00b7 Tom Clancy, tournament organizer"
+            },
+            {
+              "type": "p",
+              "text": "\u201cA younger kid might do well with a banana and a string cheese between games. A middle schooler might want half a bagel, a yogurt drink, and grapes. An older teen often needs a bigger snack, such as a turkey sandwich, pretzels, and fruit.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "Youth Athlete Performance \u00b7 Youth Athlete Performance"
+            },
+            {
+              "type": "h",
+              "text": "WHERE THEY GATHER"
+            },
+            {
+              "type": "p",
+              "text": "A real ultimate frisbee tournament organizer running a ~60-team annual event posted on r/ultimate 10 months ago asking players directly for food feedback (\"what food options do you want to see at ultimate tournaments\"), with 20+ comments. This is a tournament director actively asking the food question.Visit"
+            },
+            {
+              "type": "p",
+              "text": "In r/Homeplate (youth baseball parents), the top-listed complaints about weekend tournaments include \"expensive admission fees and overpriced crappy food\". The pain is real and specifically named by paying parents.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/Homeplate (youth baseball parents and travel ball community) is the main gathering place where travel-ball parents complain about weekend tournaments; threads about food between games, \"how do you pay for it all?\", and overpriced concessions each draw tens to hundreds of comments from first-person parents.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/youthsoccer is another active gathering place for youth sports parents; a July 2025 thread \"What to eat between tournament games?\" from a Surf Cup semifinal parent drew 10+ parent replies, and a 2025 thread \"WTF. Are you serious?\" about out-of-town tournament costs drew 150+ comments.Visit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "whitespace",
+        "kicker": "Whitespace",
+        "data": {
+          "gap": "The food side is crowded. The tournament side is quote-only. The bridge is empty",
+          "wedge": [
+            "White-label, event-integrated preorder and pickup using the organizer's existing approved vendors and registration page, instead of a standalone marketplace like ezCater or a direct competitor like Sprezza Sports."
+          ],
+          "incumbent": {
+            "name": "FanFood",
+            "href": "https://www.fanfoodapp.com/"
+          },
+          "other": []
+        },
+        "more": {
+          "label": "Understand the opening",
+          "title": "The opening.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Four player types fight for this same meal dollar, and none of them own the tournament-weekend preorder workflow end to end."
+            },
+            {
+              "type": "p",
+              "text": "First, the tournament software layer. SportsEngine Tourney (formerly Tourney Machine, now bundled under PlayMetrics) and TeamSnap run registration, brackets, schedules, and the free fan app parents already use. SportsEngine prices by quote. TeamSnap ships an Assignments feature (built on the old Refreshments) that lets managers assign a parent to bring snacks. Organizers get millions of free volunteer sign-ups. Neither platform sells a paid meal. Playbook365 ships a storefront for merch, parking, and VIP add-ons but not food. R2 Sports publishes transparent pricing at $30 per event plus a per-player fee, still no meal module."
+            },
+            {
+              "type": "p",
+              "text": "Third, the concession-ordering layer. This is the real competitive set a founder will meet in the parking lot. FanFood sells POS plus mobile ordering built for youth sports facilities and K-12 schools with pre-order listed as a feature, hardware at $149 to $449 per unit, and a free parent-facing mobile tier. BlazeBite pitches tournaments directly (setup in 15 minutes, QR codes, pre-orders, fundraising, self-checkout kiosks). Snack Shack App targets 501(c)(3) booster clubs with order-from-your-seat mobile. Concessions.io covers runner delivery. These vendors already sit inside the venue, already process the card, already own the food relationship with the facility."
+            },
+            {
+              "type": "p",
+              "text": "Fourth, the direct thesis clone. Gameday Meals shipped the exact brief (team meal preorder app with coach, parent, restaurant roles for soccer, baseball, basketball, football, volleyball, hockey) four months ago. The app is public on both stores with 0 Apple reviews and about 8 Google Play downloads per month. A real founder already tried this product and the market is not pulling."
+            },
+            {
+              "type": "p",
+              "text": "The gap, stated concretely: no one has stitched the tournament schedule to the venue's existing concession vendors with a time-slotted, bracket-aware preorder inside the registration flow parents already use. FanFood sells the vendor. SportsEngine owns the schedule. Nobody owns the bridge. The real question is whether the bridge is a product or a feature. If the next FanFood release ships a 'link to your tournament bracket' integration, or SportsEngine turns on a food add-on inside the fan app, the gap closes in one quarter."
+            },
+            {
+              "type": "p",
+              "text": "Direct thesis clone (Gameday Meals): live for 4 months, ~8 Google Play downloads per month, 0 Apple reviews. Someone already built the exact product and the parents did not come."
+            },
+            {
+              "type": "p",
+              "text": "Tournament software incumbents (SportsEngine Tourney, TeamSnap, Playbook365, R2 Sports): own the schedule, registration, and the fan app. None sell a paid meal today. All could ship one."
+            },
+            {
+              "type": "p",
+              "text": "Youth-sports concession layer (FanFood, BlazeBite, Snack Shack App, Concessions.io): already sit inside venues selling mobile-order and preorder to K-12, booster clubs, and tournaments. This is the real incumbent set, not Sprezza Meals (a Phoenix meal-prep brand with a side 'Sprezza Sports' line, not a tournament tool)."
+            },
+            {
+              "type": "p",
+              "text": "The only unowned seam is the bracket-aware, time-slotted preorder stitched into the organizer's existing registration page. Whoever ships that integration first owns it, including the incumbents who already sit on both sides."
+            },
+            {
+              "type": "p",
+              "text": "Your way in: White-label, event-integrated preorder and pickup using the organizer's existing approved vendors and registration page, instead of a standalone marketplace like ezCater or a direct competitor like Sprezza Sports."
+            },
+            {
+              "type": "h",
+              "text": "WHO\u2019S ALREADY IN THE MARKET"
+            }
+          ]
+        }
+      },
+      {
+        "id": "proof",
+        "kicker": "Proof & signals",
+        "data": {
+          "items": [
+            {
+              "text": "US youth sports is a $40 billion annual market growing 8-10% per year, with about 27 million American children in organized sports and average family spending of $1,016 per child per year (up 46% since 2019, per Project Play 2025).",
+              "source": "WHITE & CASE / PROJECT PLAY 2025",
+              "href": "https://www.whitecase.com/insight-alert/private-equitys-expanding-role-youth-sports"
+            },
+            {
+              "text": "The 2024 AAU Junior National Volleyball Championships in Orlando drew 117,000 athletes and coaches over 24 days, used 95,000 hotel room nights, and generated $760.8 million in economic impact. This is the scale of the single biggest youth tournament in the country.",
+              "source": "WIKIPEDIA (SPORTS TOURISM)",
+              "href": "https://en.wikipedia.org/wiki/Sports_tourism"
+            },
+            {
+              "text": "Many youth tournament venues explicitly ban outside food and drink and sell day/weekend passes ($6-$10/adult, $25 weekend) plus concessions; other venues explicitly allow team coolers. The food-rights ground truth is split venue by venue, which means any white-label meal-preorder deal must be negotiated at the facility level, not the organizer level.",
+              "source": "SPORTSENGINE TOURNEY LISTINGS",
+              "href": "https://tourneymachine.com/Public/Results/Division.aspx?IDTournament=h20210405003436644c21fba8c455849&IDDivision=h202104050154492379cd5bba0d0924d"
+            },
+            {
+              "text": "Payment processing fees across youth sports management platforms vary from about 2.7% to 5.5%; on $200,000 in annual payments that gap is $5,600. This is a meaningful margin lever for any add-on that wants to piggyback on the registration flow.",
+              "source": "THE FUTURES APP",
+              "href": "https://www.thefuturesapp.com/news/the-best-youth-sports-management-software-in-2026"
+            }
+          ]
+        },
+        "more": {
+          "label": "Explore the evidence",
+          "title": "Proof & signals.",
+          "blocks": [
+            {
+              "type": "h",
+              "text": "THE HARD NUMBERS"
+            },
+            {
+              "type": "h",
+              "text": "WHAT THE RESEARCH SAYS"
+            },
+            {
+              "type": "p",
+              "text": "Parents reportedly work around tournament food by packing meals; complaints point to friction, not yet willingness to pay."
+            },
+            {
+              "type": "p",
+              "text": "A large recurring youth-sports audience and mature digital ordering tools make a focused pilot feasible\u2014but no tournament-specific timing catalyst is proven."
+            },
+            {
+              "type": "p",
+              "text": "Weak exact-match search demand, venue food-rights restrictions, strong substitutes, and thin per-order economics are material hurdles."
+            },
+            {
+              "type": "p",
+              "text": "Adjacent sports-venue ordering companies have attracted funding and partnerships, validating the broader workflow\u2014not this tournament preorder product."
+            },
+            {
+              "type": "p",
+              "text": "The evidence validates a plausible pain and a practical pilot opportunity, not product-market fit. The clearest signals are reported workarounds and complaints around tournament food, a substantial recurring organized-sports audience, and adjacent investment in digital sports-venue ordering. Counter-signals are significant: supplied research reports only 10 monthly US searches for \u201csports team catering\u201d and zero for \u201ctournament catering\u201d; packed meals, concessions, restaurants, and manual group orders are substitutes; venue rights may block sales; and a hypothetical $16 order at a 15% take rate generates only $2.40 before costs. No paid tournament pilot, parent conversion, repeat use, or positive contribution margin is established."
+            }
+          ]
+        }
+      },
+      {
+        "id": "competitors",
+        "kicker": "Who you're up against",
+        "data": {
+          "count": 10,
+          "players": [
+            {
+              "name": "App Store",
+              "incumbent": false,
+              "description": "Gameday Meals, a direct competitor doing exactly this thesis (youth team meal preorder app with coach/parent/restaurant roles for soccer, baseball, basketball, football, volleyball, hockey), launched ~August 2025 and shows zero traction: 0 reviews, 0 ratings on Apple, 8 estimated monthly downloads on Google Play, $0 estimated revenue.",
+              "href": "https://apps.apple.com/us/app/gameday-meals-team-planning/id6768551069"
+            },
+            {
+              "name": "Playbook365",
+              "incumbent": false,
+              "description": ", a tournament-management platform, already ships a built-in storefront for registration add-ons (merch, parking, VIP, tickets with roster-based gating) but NOT meal preorder.",
+              "href": "https://www.playbook365.com/tournament-software"
+            },
+            {
+              "name": "ezCater",
+              "incumbent": false,
+              "description": "The national catering marketplace already serving pro and college athletic teams (San Francisco 49ers, Giants, Texas A&M, TCU, Northeastern, Jacksonville State, Crown Legacy FC), with 100,000+ restaurants and a sports-specific landing page; the use case is team meals on the road, not parent-facing tournament preorder.",
+              "href": "https://www.ezcater.com/company/lp/sports/"
+            },
+            {
+              "name": "SportsEngine Tourney",
+              "incumbent": false,
+              "description": "(formerly Tourney Machine, now part of NBC Sports / PlayMetrics) is the dominant tournament scheduling, registration, and bracket platform; pricing is quote-only (email pricingtourneymachine.com), teams follow along in a free fan app, and real tournament listings show basket-level entry fees of $250-$1,195 per team.",
+              "href": "https://www.tourneymachine.com"
+            },
+            {
+              "name": "FanFood",
+              "incumbent": true,
+              "description": "A mobile-ordering and POS platform explicitly built for youth sports facilities, K-12 schools, and sports concessions with \"catering and pre order system\" listed as a feature; hardware tiers go $0 mobile-only, $149 card reader, $449 handheld POS per unit.",
+              "href": "https://www.fanfoodapp.com/"
+            },
+            {
+              "name": "BlazeBite",
+              "incumbent": false,
+              "description": "An all-in-one concession POS and mobile-ordering platform explicitly pitching tournaments (\"perfect for pop-up events, tournaments, and temporary concessions, setup takes just 15 minutes\") with no-app QR ordering, pre-orders, fundraising, and self-checkout kiosks, serving pro, minor league, and high-school venues.",
+              "href": "https://www.blazebite.com/"
+            },
+            {
+              "name": "Snack Shack App",
+              "incumbent": false,
+              "description": "A youth-sports-and-booster-club concession stand mobile ordering app positioning around 501(c)(3) booster clubs; free download, order-from-your-seat, text-when-ready; narrower youth-sports-concession niche but clear direct adjacency.",
+              "href": "https://snackshackapp.com/"
+            },
+            {
+              "name": "Gameday Meals",
+              "incumbent": false,
+              "description": "(Unicode LLC / Zetaton) is the single direct competitor shipping the exact brief thesis: a team meal planning and ordering app for soccer, baseball, basketball, football, volleyball, hockey youth teams and tournaments with coach, parent, and restaurant roles.",
+              "href": "https://play.google.com/store/apps/details?id=com.zetaton.game_day_meals"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asking",
+        "kicker": "People are asking for it",
+        "data": {
+          "quotes": [
+            {
+              "quote": "\u201cWe have a tournament this weekend as I'm sure many others do. What do you feed the kids between multiple games? 8-9 year olds.\u201d",
+              "source": "r/Homeplate \u00b7 r/Homeplate parent",
+              "href": "https://www.reddit.com/r/Homeplate/comments/1kzlxjp/food_in_between_games/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cWe got to the semis of Surf Cup this weekend and played an intense semi-final, which we won. The boys never lost their concentration or intensity against...\u201d",
+              "source": "r/youthsoccer \u00b7 r/youthsoccer parent",
+              "href": "https://www.reddit.com/r/youthsoccer/comments/1m6juza/what_to_eat_between_tournament_games/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cDon't forget to prime the cooler the night before by putting some sort of freezer pack in it so that it's already cold when you load it in the...\u201d",
+              "source": "r/Homeplate \u00b7 r/Homeplate commenter",
+              "href": "https://www.reddit.com/r/Homeplate/comments/1flojcp/unprepared_travel_ball_parent_sos/",
+              "platform": "REDDIT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "verdict",
+        "kicker": "The verdict",
+        "data": {
+          "title": "Should you build this?",
+          "build": [
+            "The pain is named out loud by the exact buyers: r/Homeplate parents call tournament concessions 'overpriced crappy food' and r/youthsoccer parents post the between-games food question every season, so the wedge has a real audience waiting.",
+            "The timing is loud: PE put $2.11B into amateur sports in the first 5 months of 2026 (4x all of 2025) and the registration software layer (PlayMetrics, LeagueApps, SportsEngine Tourney) is consolidating under owners who need new revenue per family.",
+            "The incumbent set is split and none of them ship bracket-aware preorder: ezCater owns catering at 15%+2.99%, FanFood and BlazeBite own venue concessions, and TeamSnap owns the free fan app. The seam between them is unowned.",
+            "An AI-agent solo founder with 6-8 weeks of build and a scraped list of 300 directors from public Tourney Machine pages can clear $10K in 90 days on per-event pilots, without needing parent search demand to exist."
+          ],
+          "notBuild": [
+            "Someone already shipped the exact product. Gameday Meals has been live 4 months on both app stores and gets ~8 Google Play downloads a month with 0 Apple reviews. Parents did not come, which is the single loudest signal in the whole run.",
+            "The incumbents can kill this with a feature flag. SportsEngine Tourney, TeamSnap, and Playbook365 already own the registration page; any one of them can bolt a preorder tab onto FanFood or BlazeBite in a quarter and the white-label pitch evaporates.",
+            "Exact-match search demand is near zero: 18 buyer-language keywords returned 0/mo except 'sports team catering' at 10/mo. You will be doing cold phone and email sales to tournament directors for the first 12 months with no inbound safety net.",
+            "Political heat on parent fees is real: the Let Kids Play Act was introduced May 13, 2026 and the House 'Field of Fees' hearing was June 30, 2026. A new $16 line item on a $4,180 soccer season is the exact thing regulators are looking at.",
+            "POTENTIAL PIVOT",
+            "Flip the customer and the pitch. Stop selling a consumer app to parents; sell a white-label revenue tool to tournament directors and facility operators. Charge $199 per event + 10-12% take rate, with a $2,400 season license for repeat directors. Lead with a free \"Tournament Food Revenue Audit\" as the lead magnet. Beachhead on volleyball and travel baseball in Phoenix, Dallas, Orlando, Charlotte, and Indianapolis where facilities run near-weekly tournaments. Target independent directors who control food rights, not PE-owned mega-venues with exclusive concession contracts."
+          ]
+        }
+      },
+      {
+        "id": "founderFit",
+        "kicker": "Founder fit",
+        "data": {
+          "title": "Not every good idea is good for you.",
+          "bestFor": [
+            "Solo founder with tournament or youth-sports operations experience and strong...",
+            "Technical-business duo: one builds ordering tools, the other sells to organiz...",
+            "First-time software founders without access to tournament directors or food-r...",
+            "Founders seeking a pure software business with little hands-on vendor and eve..."
+          ],
+          "persona": [
+            "The founder who wins here has spent weekends at a concrete tournament. Ideal profile: a former tournament director, a youth sports facility operations manager, or a regional restaurant catering lead who already knows 30 directors by first name. The code is not the hard part (coding agents ship this in 6-8 weeks). The hard part is a cold-email that a tournament director opens, and knowing which vendors a venue will actually approve. A technical founder without that network builds Gameday Meals v2 and gets 8 downloads a month."
+          ],
+          "demands": [
+            {
+              "label": "Direct sales",
+              "score": 9.0
+            },
+            {
+              "label": "Domain depth",
+              "score": 9.0
+            },
+            {
+              "label": "Content",
+              "score": 4.0
+            },
+            {
+              "label": "Technical build",
+              "score": 3.0
+            },
+            {
+              "label": "Capital",
+              "score": 3.0
+            }
+          ],
+          "reality": [
+            {
+              "label": "FIRST REVENUE",
+              "value": "60-90 days"
+            },
+            {
+              "label": "CAPITAL IN",
+              "value": "$5K-$15K"
+            },
+            {
+              "label": "DIFFICULTY",
+              "value": "Moderate"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valueLadder",
+        "kicker": "What you'd sell",
+        "data": {
+          "title": "The value ladder.",
+          "intro": [
+            "Average order size: $16 (brief). Per-event setup fee: $199 anchors R2 Sports' $30 activation + per-player model and gives a floor when attach is weak. Season contract: $2,400 per director per season (10-15 weekends) + take-rate upside; priced under a typical TeamSnap Business tier."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "tier": "LEAD MAGNET",
+              "name": "Tournament Food Revenue Audit",
+              "price": "Free",
+              "description": "Director uploads next weekend's schedule and team count. The tool shows projected food GMV, lost revenue vs. open-cooler policy, and a draft vendor lineup."
+            },
+            {
+              "step": 2,
+              "tier": "FRONTEND",
+              "name": "Single Weekend Activation",
+              "price": "$199 per event + 12% of food GMV",
+              "description": "One-tournament license: branded preorder page tied to the bracket, 2-3 approved vendors, timed pickup windows, 4% rev-share paid to organizer."
+            },
+            {
+              "step": 3,
+              "tier": "CORE",
+              "name": "Season Director License",
+              "price": "$2,400 per season + 10% of food GMV",
+              "description": "Unlimited weekends across one director's calendar, API link into SportsEngine Tourney / TeamSnap / Playbook365 registration pages, vendor onboarding support."
+            },
+            {
+              "step": 4,
+              "tier": "CONTINUITY",
+              "name": "Venue Food-Rights Partner",
+              "price": "Rev-share only, 15% of food GMV",
+              "description": ""
+            }
+          ]
+        },
+        "more": {
+          "label": "View the full value ladder",
+          "title": "The full value ladder.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Multi-director deal with a facility operator or PE-owned tournament brand. No per-event fee; the SaaS owns the food concession tech stack for the venue year-round."
+            }
+          ]
+        }
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "data": {
+          "title": "If you started today.",
+          "subtitle": "First up.",
+          "paragraphs": [
+            "Nobody searches for this. Exact-match search for tournament meal preorder is near zero, and the one direct clone (Gameday Meals) proves the parent side does not pull. The first 100 customers are tournament directors you find by name, one weekend at a time, in the cities where travel ball lives."
+          ]
+        },
+        "more": {
+          "label": "See the detailed plan",
+          "title": null,
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Launch a mobile-friendly SaaS platform for tournament organizers to offer branded, prepaid meal ordering from venue-approved vendors\u2014with schedule-aware pickup, capacity limits, and consolidated orders, without owning a kitchen. Start with payment processing and trackable event links, then prove conversion and reliable fulfillment in a paid pilot. Next, turn repeat events into subscriptions and expand across venue clusters\u2014ready to scale?"
+            },
+            {
+              "type": "h",
+              "text": "THE FIRST MOVES"
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, contact 10 tournament directors and venue decision-makers; document food-rights requirements and request one written pilot approval."
+            },
+            {
+              "type": "p",
+              "text": "Interview at least 5 approved vendors and 10 parents or team managers about menus, timing, price sensitivity, and alternatives; record evidence separately from assumptions."
+            },
+            {
+              "type": "p",
+              "text": "Create a clickable mobile checkout prototype and a one-page paid-pilot offer with clear SaaS pricing hypotheses, event responsibilities, and measurement criteria."
+            },
+            {
+              "type": "h",
+              "text": "THE MVP"
+            },
+            {
+              "type": "p",
+              "text": "Build a mobile-friendly, self-serve SaaS product with event-branded ordering links, approved-vendor menus, payment and refunds, pickup windows, capacity limits, order exports, and basic reporting. Start with one venue-approved vendor and manual schedule overrides; defer deep integrations until paid pilots establish demand."
+            },
+            {
+              "type": "h",
+              "text": "WHERE THE FIRST USERS COME FROM"
+            },
+            {
+              "type": "p",
+              "text": "Founder-led outreach to tournament directors \u00b7 The tournament operator controls event access and can promote ordering to registered families."
+            },
+            {
+              "type": "p",
+              "text": "Organizer registration pages, event emails, and schedule links \u00b7 Registration and schedule pages reach parents and managers with event-specific intent."
+            },
+            {
+              "type": "p",
+              "text": "Vendor and venue referral partnerships \u00b7 Approved vendors and venues have trusted relationships with organizers and can refer qualified events."
+            },
+            {
+              "type": "h",
+              "text": "TIMELINE"
+            },
+            {
+              "type": "p",
+              "text": "1-2 weeks"
+            },
+            {
+              "type": "h",
+              "text": "BUDGET"
+            },
+            {
+              "type": "p",
+              "text": "$0-10K"
+            },
+            {
+              "type": "h",
+              "text": "THE MILESTONE"
+            },
+            {
+              "type": "p",
+              "text": "By month 18, reach 25 paying organizer accounts with repeat-event usage, positive software gross margin, and documented venue approval and renewal evidence."
+            }
+          ]
+        }
+      },
+      {
+        "id": "napkin",
+        "kicker": "Napkin math",
+        "data": {
+          "title": "Year one, on a napkin.",
+          "intro": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.",
+          "rows": [
+            {
+              "label": "Directors cold-emailed in 90 days",
+              "value": "300"
+            },
+            {
+              "label": "Reply rate (assumption)",
+              "value": "15%"
+            },
+            {
+              "label": "Free weekend audits booked",
+              "value": "45"
+            },
+            {
+              "label": "Paid pilot conversion (assumption)",
+              "value": "20%"
+            },
+            {
+              "label": "Paid single-weekend pilots",
+              "value": "9"
+            },
+            {
+              "label": "Per-event activation fee",
+              "value": "$199"
+            },
+            {
+              "label": "Teams per pilot weekend (avg, assumption)",
+              "value": "40"
+            },
+            {
+              "label": "Players per team",
+              "value": "10"
+            },
+            {
+              "label": "Attach rate on orders (assumption)",
+              "value": "15%"
+            },
+            {
+              "label": "Meals per attached player per weekend",
+              "value": "2.5"
+            },
+            {
+              "label": "Orders per pilot weekend",
+              "value": "150"
+            },
+            {
+              "label": "Avg order value (brief)",
+              "value": "$16"
+            },
+            {
+              "label": "Food GMV per pilot weekend",
+              "value": "$2,400"
+            },
+            {
+              "label": "Net take after 4% organizer share",
+              "value": "8%"
+            },
+            {
+              "label": "Take-rate revenue per pilot",
+              "value": "$192"
+            },
+            {
+              "label": "Total pilot revenue (9 x $391)",
+              "value": "$3,519"
+            },
+            {
+              "label": "Season upgrades (assumption, 3 of 9)",
+              "value": "3 x $2,400"
+            },
+            {
+              "label": "90-day total booked revenue",
+              "value": "$10,719"
+            }
+          ],
+          "summary": [
+            "Five of nine premises are assumptions. The honest read: a solo founder with an AI-agent list-builder can clear $10K in 90 days IF 1 in 5 pilots converts to a season contract. The attach rate is the single biggest risk: if parents behave like Gameday Meals users, 15% attach drops to 3% and GMV per weekend falls to $480."
+          ],
+          "ceiling": "$3M-$5M ARR"
+        }
+      }
+    ],
+    "popups": [
+      {
+        "label": "THE CEILING IF IT COMPOUNDS $3M-$5M ARR",
+        "title": "Where the ceiling comes from.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "WHAT $3M ARR TAKES"
+          },
+          {
+            "type": "p",
+            "text": "Independent US youth tournament directors (est.)"
+          },
+          {
+            "type": "p",
+            "text": "8,000"
+          },
+          {
+            "type": "p",
+            "text": "Reachable share in 5 years (assumption)"
+          },
+          {
+            "type": "p",
+            "text": "10%"
+          },
+          {
+            "type": "p",
+            "text": "Paying directors at steady state"
+          },
+          {
+            "type": "p",
+            "text": "800"
+          },
+          {
+            "type": "p",
+            "text": "Avg weekends per director per season"
+          },
+          {
+            "type": "p",
+            "text": "12"
+          },
+          {
+            "type": "p",
+            "text": "Paid weekends per year"
+          },
+          {
+            "type": "p",
+            "text": "9,600"
+          },
+          {
+            "type": "p",
+            "text": "Food GMV per weekend (blended)"
+          },
+          {
+            "type": "p",
+            "text": "$4,000"
+          },
+          {
+            "type": "p",
+            "text": "Annual food GMV through platform"
+          },
+          {
+            "type": "p",
+            "text": "$38.4M"
+          },
+          {
+            "type": "p",
+            "text": "Net take rate (10% + processing drag)"
+          },
+          {
+            "type": "p",
+            "text": "Take-rate ARR"
+          },
+          {
+            "type": "p",
+            "text": "$3.07M"
+          },
+          {
+            "type": "p",
+            "text": "Season license revenue (800 x $2,400)"
+          },
+          {
+            "type": "p",
+            "text": "$1.92M"
+          },
+          {
+            "type": "p",
+            "text": "Venue partner rev-share (5 venues, assumption)"
+          },
+          {
+            "type": "p",
+            "text": "$500K"
+          },
+          {
+            "type": "p",
+            "text": "Total annual revenue ceiling"
+          },
+          {
+            "type": "p",
+            "text": "$5.49M"
+          },
+          {
+            "type": "p",
+            "text": "Three stacked streams (per-event SaaS, season licenses, venue partnerships) get this to the top of the brief's $100K-$1M range and slightly above. The ceiling is capped by the number of independent directors not already owned by a PE-rolled platform; if SportsEngine Tourney or TeamSnap ships this as a feature, the ceiling halves."
+          },
+          {
+            "type": "h",
+            "text": "THE CEILING"
+          }
+        ]
+      }
+    ],
+    "inlineLinks": [
+      {
+        "text": "FanFood",
+        "href": "https://www.fanfoodapp.com/"
+      },
+      {
+        "text": "Youth Sports Business Report",
+        "href": "https://youthsportsbusinessreport.com/youth-sports-participation-hits-12-year-high-as-tennis-and-golf-lead-2025-gains/"
+      },
+      {
+        "text": "S&P Global Market Intelligence",
+        "href": "https://sportsplanningguide.com/follow-the-money-private-equitys-bet-on-youth-sports/"
+      },
+      {
+        "text": "Stout",
+        "href": "https://www.stout.com/en/insights/article/youth-sports-operators-capital-here-next-move-yours"
+      },
+      {
+        "text": "TicketFairy",
+        "href": "https://www.ticketfairy.com/blog/sports-stadium-tech-in-2026-elevating-fan-engagement-the-live-game-experience"
+      },
+      {
+        "text": "WHITE & CASE / PROJECT PLAY 2025",
+        "href": "https://www.whitecase.com/insight-alert/private-equitys-expanding-role-youth-sports"
+      },
+      {
+        "text": "WIKIPEDIA (SPORTS TOURISM)",
+        "href": "https://en.wikipedia.org/wiki/Sports_tourism"
+      },
+      {
+        "text": "SPORTSENGINE TOURNEY LISTINGS",
+        "href": "https://tourneymachine.com/Public/Results/Division.aspx?IDTournament=h20210405003436644c21fba8c455849&IDDivision=h202104050154492379cd5bba0d0924d"
+      },
+      {
+        "text": "THE FUTURES APP",
+        "href": "https://www.thefuturesapp.com/news/the-best-youth-sports-management-software-in-2026"
+      },
+      {
+        "text": "The Startup Ideas Podcast",
+        "href": "https://www.youtube.com/@GregIsenberg"
+      },
+      {
+        "text": "Visit",
+        "href": "https://www.reddit.com/r/ultimate/comments/1qilic2/what_food_options_do_you_want_to_see_at_ultimate/"
+      }
+    ],
+    "linkCount": 38,
+    "sourceUrl": "https://www.ideabrowser.com/hub/ideas/today"
+  },
+  "rawText": "Home\nBrowse\nAgents\nMy Stuff\nAbout me\nAccelerator\nProjects\nExample project\nConnect your AI\nTool deals\nAbout Ideabrowser\nHelp & training\n\u00a9 2026 Ideabrowser\n\u00b7\nLegal\nToggle Sidebar\nIdea of the Day\n1\nGo Pro\nS\n\nIDEA OF THE DAY\u00b7DEC 2, 2026\n\nPrevious\nBrowse all\nSaaS platform that enables meal preorders for youth sports tournaments\n\nIB Index 6.0\n\u00b7\nB2C \u00b7 Marketplace\n\u00b7\n$3M-$5M ARR\n\nCONCEPT MOCKUP\n\nDIRECT COMPETITOR\n\n8 downloads/mo\n\nGameday Meals app, Google Play\n\nWHAT IT DEMANDS\n\nDirect sales\nDomain depth\nContent\nTechnical build\nCapital\n\nTHE REALITY\n\nFIRST REVENUE\n60-90 days\nCAPITAL IN\n$5K-$15K\nDIFFICULTY\nModerate\n\nUP AGAINST\n\nFanFood\n\nA mobile-ordering and POS platform explicitly built for youth sports facilities, K-12 schools, and sports con\u2026\n\n+ 9 more mapped\n\nTHE PITCH\n\nIt is Saturday at 11:14am at a Phoenix volleyball complex. A mom has 48 minutes between pool-play games to feed a 10-year-old. The concession line is 20 deep for a $9 hotdog that one r/Homeplate parent called 'overpriced crappy food.' She packed a cooler the night before. Multiply that by 117,000 athletes at the AAU Junior Nationals alone, and youth sports is now a $40B market growing 8-10% a year, with families spending $1,016 per kid.\n\nWHO IT'S FOR\n\nIndependent US youth sports tournament directors (basketball, volleyball, baseball) who control venue food rights; the first dollar comes from a parent or team manager preordering a timed meal between games.\n\nTHE GAP\n\nThe food side is crowded. The tournament side is quote-only. The bridge is empty\n\nWHY NOW\n\nPE put $2.11B into youth sports in 5 months; platforms need new revenue per family\n\nAT A GLANCE\n\nDirect competitor\n8 downloads/mo\nPricing\nFree\nYear one\n$80K-$180K\nCeiling\n$3M-$5M ARR\n\nWHAT YOU SELL\n\nSeason Director License$2,400 per season + 10%\u2026\n\nBIGGEST RISK\n\nIncumbent ships it as a feature. SportsEngine Tourney, TeamSnap, and Playbook365 all own the registration page. Any one of them can add a preorder tab and rout\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nPE put $2.11B into youth sports in 5 months; platforms need new revenue per family\n\nFour things moved at once in 2025 and 2026, and they point at the same seam. Youth sports participation hit a 12-year high in 2025, with 41% of US kids ages 6-17 playing team sports regularly. Private equity put $2.11 billion into amateur sports in the first five months of 2026, more than four times the total for all of 2025. The capital went into the infrastructure, not the teams: tournament operators (Unrivaled Sports raised $120M led by Dick's), facility roll-ups (GTCR bought LiveBarn for about $400M), and the registration software layer (Genstar merged PlayMetrics with Stack Sports, LeagueApps bought RecTimes and Mod11). Those new owners need more revenue per family on the same registration, and the obvious unsold line item is food.\n\nAt the same time, mobile ordering stopped being a novelty. By 2026 most large sports venues had moved to card and mobile payments only, and pre-ordering for future events is a standard capability sold by stadium F&B platforms. Youth-facility concession tools (FanFood, BlazeBite, Snack Shack App) already run the same pattern at a smaller scale. The behavior parents need to learn, scan a QR, order on a phone, pick up at a window, is the default they already use at the pro game and the high school football game. The tournament weekend is the one place the preorder has not been stitched into the schedule.\n\nSOURCES\nYouth Sports Business Report\nS&P Global Market Intelligence\nStout\nTicketFairy\nSee the full timing case\n\nMARKET SNAPSHOT\n\nThe receipts.\n\nPAIN\n\n6/10 SEVERITY\n\n\u201cTeam lunch: Good luck getting players and parents (30+ people) to order and eat in under 1 hour. Fast food: Maybe as a last resort, but we want our players and families to be fueled for success. The solution...group ordering!\u201d\n\nMy Coop Kit blog \u00b7 mycoopkit.com\n\n\u201cTeams may need assigned pickup windows, tickets, or preorders so meals do not conflict with warmups and games.\u201d\n\nGrilly Cheese blog \u00b7 Grilly Cheese food truck\n\n\u201cTravel soccer has cost us $4,180 this season. Last night, the coach asked for $120 more for jackets. My son is 10. The fee in August was $2,950, and then came tournament entries, two hotel weekends, and an $85 \"team bonding dinner.\"\u201d\n\nX \u00b7 essa_muse\n\nAll 9 receipts, and where these people gather\n\nWHITESPACE\n\nMARKET GAP\n\nThe food side is crowded. The tournament side is quote-only. The bridge is empty\n\nUnderstand the opening\n\nTHE WEDGE\n\nWhite-label, event-integrated preorder and pickup using the organizer's existing approved vendors and registration page, instead of a standalone marketplace like ezCater or a direct competitor like Sprezza Sports.\n\nThe incumbent to beat: FanFood\n\nPROOF & SIGNALS\n\nUS youth sports is a $40 billion annual market growing 8-10% per year, with about 27 million American children in organized sports and average family spending of $1,016 per child per year (up 46% since 2019, per Project Play 2025).\n\nWHITE & CASE / PROJECT PLAY 2025\n\nThe 2024 AAU Junior National Volleyball Championships in Orlando drew 117,000 athletes and coaches over 24 days, used 95,000 hotel room nights, and generated $760.8 million in economic impact. This is the scale of the single biggest youth tournament in the country.\n\nWIKIPEDIA (SPORTS TOURISM)\n\nMany youth tournament venues explicitly ban outside food and drink and sell day/weekend passes ($6-$10/adult, $25 weekend) plus concessions; other venues explicitly allow team coolers. The food-rights ground truth is split venue by venue, which means any white-label meal-preorder deal must be negotiated at the facility level, not the organizer level.\n\nSPORTSENGINE TOURNEY LISTINGS\n\nPayment processing fees across youth sports management platforms vary from about 2.7% to 5.5%; on $200,000 in annual payments that gap is $5,600. This is a meaningful margin lever for any add-on that wants to piggyback on the registration flow.\n\nTHE FUTURES APP\nExplore the evidence\n\nWHO YOU'RE UP AGAINST\n\n10 PLAYERS\n\nApp Store\n\nGameday Meals, a direct competitor doing exactly this thesis (youth team meal preorder app with coach/parent/restaurant roles for soccer, baseball, basketball, football, volleyball, hockey), launched ~August 2025 and shows zero traction: 0 reviews, 0 ratings on Apple, 8 estimated monthly downloads on Google Play, $0 estimated revenue.\n\nPlaybook365\n\n, a tournament-management platform, already ships a built-in storefront for registration add-ons (merch, parking, VIP, tickets with roster-based gating) but NOT meal preorder.\n\nezCater\n\nThe national catering marketplace already serving pro and college athletic teams (San Francisco 49ers, Giants, Texas A&M, TCU, Northeastern, Jacksonville State, Crown Legacy FC), with 100,000+ restaurants and a sports-specific landing page; the use case is team meals on the road, not parent-facing tournament preorder.\n\nSportsEngine Tourney\n\n(formerly Tourney Machine, now part of NBC Sports / PlayMetrics) is the dominant tournament scheduling, registration, and bracket platform; pricing is quote-only (email pricingtourneymachine.com), teams follow along in a free fan app, and real tournament listings show basket-level entry fees of $250-$1,195 per team.\n\nFanFood\n\nINCUMBENT\n\nA mobile-ordering and POS platform explicitly built for youth sports facilities, K-12 schools, and sports concessions with \"catering and pre order system\" listed as a feature; hardware tiers go $0 mobile-only, $149 card reader, $449 handheld POS per unit.\n\nBlazeBite\n\nAn all-in-one concession POS and mobile-ordering platform explicitly pitching tournaments (\"perfect for pop-up events, tournaments, and temporary concessions, setup takes just 15 minutes\") with no-app QR ordering, pre-orders, fundraising, and self-checkout kiosks, serving pro, minor league, and high-school venues.\n\nSnack Shack App\n\nA youth-sports-and-booster-club concession stand mobile ordering app positioning around 501(c)(3) booster clubs; free download, order-from-your-seat, text-when-ready; narrower youth-sports-concession niche but clear direct adjacency.\n\nGameday Meals\n\n(Unicode LLC / Zetaton) is the single direct competitor shipping the exact brief thesis: a team meal planning and ordering app for soccer, baseball, basketball, football, volleyball, hockey youth teams and tournaments with coach, parent, and restaurant roles.\n\nPEOPLE ARE ASKING FOR IT\n\nREDDIT\n\n\u201cWe have a tournament this weekend as I'm sure many others do. What do you feed the kids between multiple games? 8-9 year olds.\u201d\n\nr/Homeplate \u00b7 r/Homeplate parent\n\n\u201cWe got to the semis of Surf Cup this weekend and played an intense semi-final, which we won. The boys never lost their concentration or intensity against...\u201d\n\nr/youthsoccer \u00b7 r/youthsoccer parent\n\n\u201cDon't forget to prime the cooler the night before by putting some sort of freezer pack in it so that it's already cold when you load it in the...\u201d\n\nr/Homeplate \u00b7 r/Homeplate commenter\n\nTHE VERDICT\n\nShould you build this?\n\nREASONS TO BUILD\n\nThe pain is named out loud by the exact buyers: r/Homeplate parents call tournament concessions 'overpriced crappy food' and r/youthsoccer parents post the between-games food question every season, so the wedge has a real audience waiting.\nThe timing is loud: PE put $2.11B into amateur sports in the first 5 months of 2026 (4x all of 2025) and the registration software layer (PlayMetrics, LeagueApps, SportsEngine Tourney) is consolidating under owners who need new revenue per family.\nThe incumbent set is split and none of them ship bracket-aware preorder: ezCater owns catering at 15%+2.99%, FanFood and BlazeBite own venue concessions, and TeamSnap owns the free fan app. The seam between them is unowned.\nAn AI-agent solo founder with 6-8 weeks of build and a scraped list of 300 directors from public Tourney Machine pages can clear $10K in 90 days on per-event pilots, without needing parent search demand to exist.\n\nREASONS TO NOT BUILD\n\nSomeone already shipped the exact product. Gameday Meals has been live 4 months on both app stores and gets ~8 Google Play downloads a month with 0 Apple reviews. Parents did not come, which is the single loudest signal in the whole run.\nThe incumbents can kill this with a feature flag. SportsEngine Tourney, TeamSnap, and Playbook365 already own the registration page; any one of them can bolt a preorder tab onto FanFood or BlazeBite in a quarter and the white-label pitch evaporates.\nExact-match search demand is near zero: 18 buyer-language keywords returned 0/mo except 'sports team catering' at 10/mo. You will be doing cold phone and email sales to tournament directors for the first 12 months with no inbound safety net.\nPolitical heat on parent fees is real: the Let Kids Play Act was introduced May 13, 2026 and the House 'Field of Fees' hearing was June 30, 2026. A new $16 line item on a $4,180 soccer season is the exact thing regulators are looking at.\nRoast it with your agent\n\nPOTENTIAL PIVOT\n\nFlip the customer and the pitch. Stop selling a consumer app to parents; sell a white-label revenue tool to tournament directors and facility operators. Charge $199 per event + 10-12% take rate, with a $2,400 season license for repeat directors. Lead with a free \"Tournament Food Revenue Audit\" as the lead magnet. Beachhead on volleyball and travel baseball in Phoenix, Dallas, Orlando, Charlotte, and Indianapolis where facilities run near-weekly tournaments. Target independent directors who control food rights, not PE-owned mega-venues with exclusive concession contracts.\n\nRun this angle with your agent\n\nFOUNDER FIT\n\nNot every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo founder with tournament or youth-sports operations experience and strong...\nTechnical-business duo: one builds ordering tools, the other sells to organiz...\nFirst-time software founders without access to tournament directors or food-r...\nFounders seeking a pure software business with little hands-on vendor and eve...\n\nThe founder who wins here has spent weekends at a concrete tournament. Ideal profile: a former tournament director, a youth sports facility operations manager, or a regional restaurant catering lead who already knows 30 directors by first name. The code is not the hard part (coding agents ship this in 6-8 weeks). The hard part is a cold-email that a tournament director opens, and knowing which vendors a venue will actually approve. A technical founder without that network builds Gameday Meals v2 and gets 8 downloads a month.\n\nWHAT IT DEMANDS\n\nDirect sales\n9\nDomain depth\n9\nContent\n4\nTechnical build\n3\nCapital\n3\n\nTHE REALITY\n\nFIRST REVENUE\n\n60-90 days\n\nCAPITAL IN\n\n$5K-$15K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card\n\nWHAT YOU'D SELL\n\nThe value ladder.\n\nAverage order size: $16 (brief). Per-event setup fee: $199 anchors R2 Sports' $30 activation + per-player model and gives a floor when attach is weak. Season contract: $2,400 per director per season (10-15 weekends) + take-rate upside; priced under a typical TeamSnap Business tier.\n\n1\n\nLEAD MAGNET\n\nTournament Food Revenue Audit(Free)\n\nDirector uploads next weekend's schedule and team count. The tool shows projected food GMV, lost revenue vs. open-cooler policy, and a draft vendor lineup.\n\n2\n\nFRONTEND\n\nSingle Weekend Activation($199 per event + 12% of food GMV)\n\nOne-tournament license: branded preorder page tied to the bracket, 2-3 approved vendors, timed pickup windows, 4% rev-share paid to organizer.\n\n3\n\nCORE\n\nSeason Director License($2,400 per season + 10% of food GMV)\n\nUnlimited weekends across one director's calendar, API link into SportsEngine Tourney / TeamSnap / Playbook365 registration pages, vendor onboarding support.\n\n4\n\nCONTINUITY\n\nVenue Food-Rights Partner(Rev-share only, 15% of food GMV)\n\nView the full value ladder\n\nTHE PLAN\n\nIf you started today.\nFirst up.\n\nNobody searches for this. Exact-match search for tournament meal preorder is near zero, and the one direct clone (Gameday Meals) proves the parent side does not pull. The first 100 customers are tournament directors you find by name, one weekend at a time, in the cities where travel ball lives.\n\nSee the detailed plan\nYear one, on a napkin.\nNAPKIN MATH\n\nWhat the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nDirectors cold-emailed in 90 days\n300\nReply rate (assumption)\n15%\nFree weekend audits booked\n45\nPaid pilot conversion (assumption)\n20%\nPaid single-weekend pilots\n9\nPer-event activation fee\n$199\nTeams per pilot weekend (avg, assumption)\n40\nPlayers per team\n10\nAttach rate on orders (assumption)\n15%\nMeals per attached player per weekend\n2.5\nOrders per pilot weekend\n150\nAvg order value (brief)\n$16\nFood GMV per pilot weekend\n$2,400\nNet take after 4% organizer share\n8%\nTake-rate revenue per pilot\n$192\nTotal pilot revenue (9 x $391)\n$3,519\nSeason upgrades (assumption, 3 of 9)\n3 x $2,400\n90-day total booked revenue\n$10,719\n\nFive of nine premises are assumptions. The honest read: a solo founder with an AI-agent list-builder can clear $10K in 90 days IF 1 in 5 pilots converts to a season contract. The attach rate is the single biggest risk: if parents behave like Gameday Meals users, 15% attach drops to 3% and GMV per weekend falls to $480.\n\nTHE CEILING IF IT COMPOUNDS\n$3M-$5M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\nJam on it with your agent.\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cTiming scored 7/10 for \"SaaS platform that enables meal preorders for\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nWhat'd you think of this idea?\nChef's kiss\nPretty interesting\nYou didn't bring the heat\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nFeature request\nProblem\nI'd like a reply\nSend feedback\nHide this widget on this device\nFeedback",
+  "status": "not_started",
+  "notes": "",
+  "_source_url": "https://www.ideabrowser.com/hub/ideas/today",
+  "_scraped_at": "2026-12-02T03:44:18.672014+00:00",
+  "_crawl_had_errors": true
+}
