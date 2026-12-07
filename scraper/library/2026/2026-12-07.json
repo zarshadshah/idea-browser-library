@@ -1,0 +1,1119 @@
+{
+  "id": "2026-12-07",
+  "date": "2026-12-07",
+  "title": "Software That Checks Building Rules Before Furniture Deliveries",
+  "tagline": "A furniture store in Chicago sends a sectional to a 40-story building. The driver gets to the door and the concierge asks for a certificate of insurance the ret...",
+  "badges": [],
+  "description": "A furniture store in Chicago sends a sectional to a 40-story building. The driver gets to the door and the concierge asks for a certificate of insurance the retailer never sent, with the building listed as certificate holder. The freight elevator is booked. The truck leaves full. That one failed delivery costs the store $80 to $160 in crew time, truck slot, restock, and reschedule calls, and 58% of big-and-bulky deliveries end up rescheduled at least once. In NYC, 90% of buildings now require a COI before a mover can enter the lobby.",
+  "scores": {
+    "opportunity": {
+      "score": null,
+      "label": ""
+    },
+    "problem": {
+      "score": null,
+      "label": ""
+    },
+    "feasibility": {
+      "score": null,
+      "label": ""
+    },
+    "whyNow": {
+      "score": null,
+      "label": ""
+    }
+  },
+  "keywords": [],
+  "marketGap": "",
+  "executionPlan": "",
+  "executionDifficulty": {
+    "score": null,
+    "note": ""
+  },
+  "categorization": {
+    "type": null,
+    "market": null,
+    "target": null,
+    "competitor": null
+  },
+  "communitySignals": {},
+  "communitySignalsDetail": "",
+  "communitySignalsRich": {},
+  "otherCommunitiesExtra": {},
+  "businessFitDeep": {},
+  "scoreCardsDeep": {},
+  "valueEquation": "",
+  "marketMatrix": "",
+  "acpFramework": "",
+  "valueLadderDetail": "",
+  "proofSignals": "",
+  "whyNowDetail": "",
+  "keywordAnalysisDetail": "",
+  "newLayoutSections": {
+    "At a Glance": "Failure rate\n15-20%\nPricing\n$0 to $499-$999/mo\nYear one\n$80K-$150K\nCeiling\n$8M-$15M ARR\n\nWHAT YOU SELL\n\nPer-Clearance Managed Service$19 per clearance\n\nBIGGEST RISK\n\nThe white-glove 3PLs (Metropolitan Warehouse, Diakon, Elite Anywhere) add a 2026 voice agent that calls the building inside their existing retailer contract an\u2026\n\nInterested?\nAdd to project\nBuild this idea",
+    "Why Now": "Voice AI dropped 73% in 24 months\n\nAT A GLANCE\n\nFailure rate\n15-20%\nPricing\n$0 to $499-$999/mo\nYear one\n$80K-$150K\nCeiling\n$8M-$15M ARR\n\nWHAT YOU SELL\n\nPer-Clearance Managed Service$19 per clearance\n\nBIGGEST RISK\n\nThe white-glove 3PLs (Metropolitan Warehouse, Diakon, Elite Anywhere) add a 2026 voice agent that calls the building inside their existing retailer contract an\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nVoice AI dropped 73% in 24 months\n\nThe reason nobody built this before is simple: calling 7,000 doorman buildings to log elevator hours, COI templates, and dock windows was a call-center job. In 2024 an AI phone agent cost $1.20 a minute. In 2026 the same call runs $0.18 to $0.45 a minute, and hosted platforms (Vapi, Retell, Bland, Cartesia) now publish prices from $0.03 to $0.14 a minute with Twilio adding one or two cents. A five-minute call to a building super now costs under 30 cents of compute. The managed-clearance workflow (call the building, log the rules, email back the sample COI, book the elevator slot) fits inside the unit economics of a $15-25 per-clearance fee for the first time.\n\nBuilding rules moved the other way at the same time. A 2025 NYC moving guide reports roughly 90% of NYC buildings now require a COI before a move. Co-ops always require one, and condos and luxury rentals ask for $1M to $2M in liability. A 2026 COI explainer from SICA Insurance confirms the standard has tightened: most commercial requesters now demand $1M per occurrence and $2M aggregate, plus umbrella coverage, plus additional insured status (not just certificate holder), plus waiver of subrogation shown on the certificate itself. More buildings, stricter language, less tolerance for a wrong field. The last-mile furniture carriers feel it already: Locus's 2026 analysis says communication gaps on big-and-bulky generate failed deliveries directly, because a customer with no ETA steps out.",
+    "Proof & Signals": "A failed bulky furniture delivery costs $80-$160 once crew hours, truck slot, restock, and reschedule call are counted; a mid-size store doing 300-400 deliveries/mo sits at a 6-9% failed-first-attempt rate before data cleanup.\n\nHOSYLY\n\nIn the US, 8% of first-time deliveries fail at an average cost of $17.20; 68% of businesses say failed or late delivery is a \"significant cost\" to their operation.\n\nLOQATE\n\nHERO: $176B US furniture and home goods e-commerce sales in 2026 with industry estimates of 15-20% failed furniture delivery rates without proper scheduling systems, and each parcel-grade failure running $17-18 (bulky deliveries $80-160).\n\nZEO ROUTE PLANNER (CITING NATIONAL RETAIL FEDERATION)\n\nBungii cites that 58% of big and bulky items end in a rescheduled delivery, establishing the category pain their carrier network claims to solve down to a sub-2% reschedule rate.\n\nBUNGII\nExplore the evidence",
+    "Market Snapshot": "The receipts.\n\nPAIN\n\n8/10 SEVERITY\n\n\u201cIf your building requires a Certificate of Insurance (COI) for delivery, we can help once you've placed your order. Once you've received your delivery notification and your order has been scheduled, email us at finalmile@article.com.\u201d\n\nArticle\n\n\u201cCOIs are typically sent to the building manager 24-72 hours before delivery. If your building requires the COI earlier than that, this must be noted at the time of submission. For example: If a COI is submitted on Monday, the earliest available delivery date\u2026\u201d\n\nAshley Furniture NE\n\n\u201cSome buildings require advance booking for elevator access -- coordinate this with your building manager before your delivery window. Complications caused by building restrictions not flagged ahead of time may result in a delivery fee. Some buildings also\u2026\u201d\n\nTOV Furniture\n\nAll 11 receipts, and where these people gather",
+    "Whitespace": "MARKET GAP\n\nEveryone sits on one side of the handoff. Nobody owns the clearance\n\nUnderstand the opening\n\nTHE WEDGE\n\nManaged clearance, not a generic mapping database. A human (plus agents) actually calls the building, books the elevator, and confirms insurance requirements, then stores the verified record.\n\nThe incumbent to beat: Metropolitan Warehouse and Delivery\n\nPROOF & SIGNALS\n\nA failed bulky furniture delivery costs $80-$160 once crew hours, truck slot, restock, and reschedule call are counted; a mid-size store doing 300-400 deliveries/mo sits at a 6-9% failed-first-attempt rate before data cleanup.\n\nHOSYLY\n\nIn the US, 8% of first-time deliveries fail at an average cost of $17.20; 68% of businesses say failed or late delivery is a \"significant cost\" to their operation.\n\nLOQATE\n\nHERO: $176B US furniture and home goods e-commerce sales in 2026 with industry estimates of 15-20% failed furniture delivery rates without proper scheduling systems, and each parcel-grade failure running $17-18 (bulky deliveries $80-160).\n\nZEO ROUTE PLANNER (CITING NATIONAL RETAIL FEDERATION)\n\nBungii cites that 58% of big and bulky items end in a rescheduled delivery, establishing the category pain their carrier network claims to solve down to a sub-2% reschedule rate.\n\nBUNGII\nExplore the evidence",
+    "Who You're Up Against": "10 PLAYERS\n\nJones\n\n(getjones.com) is the dominant AI-powered COI compliance platform for commercial real estate and construction, pricing per tenant or vendor record per property per year with no published rates, serving portfolios of 500-5,000 certificates.\n\nTrustLayer\n\nOffers COI tracking with a free tier up to 50 vendors and paid plans by quote, focused on programs that involve insurance brokers.\n\nbcs\n\nPublishes COI tracking pricing at $0.95 per vendor per month self-service and $17.80 per vendor per year full-service with a $10,000 minimum, with a free tier up to 25 vendors.\n\nBuildingLink\n\nRuns 7,000+ residential communities with a vendor directory that tracks COI compliance and expiration per building, plus delivery notifications and amenity reservations through the resident portal.\n\nMetropolitan Warehouse and Delivery\n\nINCUMBENT\n\nMetropolitan Warehouse & Delivery (gomwd.com) runs an asset-based nationwide white glove furniture 3PL since 1989 with 47 hubs, 98% on-time rate, under 2% damage claims, and 4.2M+ completed deliveries, bundling warehousing with final-mile.\n\nBungii\n\nRuns a nationwide big-and-bulky last-mile network in 125 US cities with a published 95% on-time rate, under 0.2% damage claims, and under 2% reschedule rate on same-day/scheduled deliveries.\n\nDiakon Logistics\n\nA last-mile 3PL built specifically for furniture retailers, arranging white-glove delivery through vetted independent carriers with pre-delivery notifications, address and product verification, and live tracking.\n\nVeyor\n\nA cloud delivery and logistics platform for the built environment with dock scheduling that also handles freight elevator booking and access control, letting a vendor book a dock slot and elevator window together.",
+    "People Are Asking For It": "REDDIT\n\n\u201cMy building requires a certificate of insurance for furniture delivery, but the whole process is a little confusing for me.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident\n\n\u201cmy building requires that for any service like that, they have to send proof of insurance with my building listed as the certificate holder.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident\n\n\u201cWhite Glove delivery service can turn into a UPS Nightmare. After UPS changed the delivery date up to 4 times and refused to give an ETA (I had to babysit Costco and UPS all day), I was told by Costco, it would be \"dumped on the street.\"\u201d\n\nTrustpilot Costco reviews \u00b7 Costco member review",
+    "The Verdict": "Should you build this?\n\nREASONS TO BUILD\n\nThe failed delivery math is the whole pitch: a bulky furniture failure costs $80-$160 and 58% of big-and-bulky deliveries get rescheduled, so a $19 clearance that catches the COI and elevator problem before dispatch pays for itself on one save a month.\nNobody owns the handoff: Jones and bcs store the certificate, BuildingLink sits inside the building, Metropolitan Warehouse and Bungii own the truck, but no one sells the retailer the pre-dispatch clearance by itself.\nVoice AI just made the workflow buildable solo: a 5-minute call to a building super costs under 30 cents on Vapi or Retell, so the call-every-building task that killed this in 2022 now fits inside a $19 price point.\nThe database compounds: every call logs reusable rules (COI template, elevator hours, dock window) that cut the cost of the next delivery to the same address to near zero, and after 1,000 buildings in Chicago the marginal clearance is almost pure margin.\n\nREASONS TO NOT BUILD\n\nSearch demand does not exist: solution-side seeds like freight elevator reservation and delivery pre-check software all returned zero monthly searches, so this is 24 months of founder-led sales in person, not a paid acquisition play.\nElite Anywhere already markets that it provides the COI when a building requires one, and Metropolitan Warehouse plus Diakon can bolt a voice agent onto their existing retailer contracts and swallow this feature before year two.\nThe customer is the hardest SMB in retail to sell to: independent furniture store owners are offline, price-sensitive, and already push the COI task to the shopper for free (Article, Ashley, TOV all do this), so the retailer has to feel the pain of a specific lost delivery to sign up.\nBuildings have no obligation to pick up an AI voice call or share policy data, and if 40% of calls need a human to close the loop, the per-clearance labor cost eats the $19 price and breaks the unit economics.\nRoast it with your agent",
+    "Founder Fit": "Not every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo founders with retail dispatch or white-glove delivery experience and str...\nTeams pairing a B2B SaaS builder with a logistics operator or property-access...\nTechnical founders without experience validating operational data or selling ...\nFounders seeking a self-serve product without ongoing customer outreach or da...\n\nAn operator in Chicago, Brooklyn, San Francisco, or any dense high-rise metro who already knows independent furniture retail or residential last-mile delivery. The founder who wins has run a delivery route, worked at a 3PL dispatch desk, managed a furniture store ops team, or sat on a building management staff. They know the vocabulary (COI, dock window, freight elevator reservation, release) and can walk into a store on a Tuesday and talk to the owner like a peer. They are comfortable on the phone, comfortable in a pickup truck, and comfortable writing a short case-study email. Not a technical founder; the engineering is a weekend of agent work. The person who struggles here is the SaaS founder who wants to launch on Product Hunt, run paid ads, and close through demo calls. This idea closes through handshakes and saved failed deliveries.\n\nWHAT IT DEMANDS\n\nField sales\n10\nOps empathy\n8\nWriting\n6\nEngineering\n4\nCapital\n5\n\nTHE REALITY\n\nFIRST REVENUE\n\n30-60 days\n\nCAPITAL IN\n\n$10K-$30K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card",
+    "What You'd Sell": "The value ladder.\n\nPricing anchors from the market: Jones at $3,500+/yr per property, bcs at $0.95/vendor/mo, NYC movers at $25 per COI release, failed delivery at $80-$160 per event. Free building report is the hook: one voice call produces a reusable record, builds the database, and gets the retailer to adopt the tool before any invoice. Flagship unit: $19 per verified clearance (call, COI, elevator slot, readiness PDF).\n\n1\n\nLEAD MAGNET\n\nFree Building Report($0)\n\nAddress lookup returns COI rules, elevator hours, dock access, lead time. Unknown buildings get queued and called. Every report builds the shared database.\n\n2\n\nFRONTEND\n\nFirst Clearance Free($0 first, then $19)\n\nA new retailer gets their first full managed clearance free. They see the readiness PDF, the sample COI, the booked elevator slot, before any card is charged.\n\n3\n\nCORE\n\nPer-Clearance Managed Service($19 per clearance)\n\nCall the building, confirm the window, send the COI, book the elevator, deliver a one-page readiness PDF to the retailer and driver. Priced inside the $25 mover line item.\n\n4\n\nCONTINUITY\n\nStore Plan($499-$999/mo)\n\nView the full value ladder",
+    "The Plan": "If you started today.\nFirst up.\n\nSearch is dead for this category. The solution-side seeds (freight elevator reservation, delivery pre-check software, building delivery requirements, failed furniture delivery, building management delivery rules) all returned zero monthly searches on Google Ads. The closest buyer term, certificate of insurance delivery, gets 210 searches a month. There is no inbound funnel to build. The first 100 customers are won on the phone and in the ops manager's inbox, in one city, by a founder who shows up with a working demo and a free first clearance.\n\nSee the detailed plan\nYear one, on a napkin.",
+    "Napkin Math": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nChicago indep. furniture + appliance retailers (list)\n80\nIn-person visits over 60 days\n80\nAccept free first clearance (assumption 40%)\n32 stores\nConvert to paid after first save (assumption 60%)\n19 stores\nAdd 11 more via carrier referral by day 90 (assumption)\n30 paying stores\nAvg doorman deliveries / store / month (assumption)\n20\nPrice per managed clearance\n$19\nMonthly revenue at month 6\n$11,400\nYear-1 revenue if growth holds to 60 stores\n$137K\n\nIf 30 Chicago independents each send 20 clearances a month at $19, that is $11,400 MRR by month 6. The two assumption rows (close rate, orders per store) are the ones to pressure-test in the first 90 days.\n\nTHE CEILING IF IT COMPOUNDS\n$8M-$15M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 8/10 for \"Software That Checks Building Rules Before Fu\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nProblem\nI'd like a reply"
+  },
+  "newLayoutExpandedSections": {
+    "The Full Timing Case": {
+      "text": "8\n/10\nTIMING\n\nVoice AI per-minute cost dropped 73% in 24 months and COI limits climbed to $1M-$2M in 2026, so the workflow is cheap to run the same year buildings ask for more paperwork.\n\nThe reason nobody built this before is simple: calling 7,000 doorman buildings to log elevator hours, COI templates, and dock windows was a call-center job. In 2024 an AI phone agent cost $1.20 a minute. In 2026 the same call runs $0.18 to $0.45 a minute, and hosted platforms (Vapi, Retell, Bland, Cartesia) now publish prices from $0.03 to $0.14 a minute with Twilio adding one or two cents. A five-minute call to a building super now costs under 30 cents of compute. The managed-clearance workflow (call the building, log the rules, email back the sample COI, book the elevator slot) fits inside the unit economics of a $15-25 per-clearance fee for the first time.\n\nBuilding rules moved the other way at the same time. A 2025 NYC moving guide reports roughly 90% of NYC buildings now require a COI before a move. Co-ops always require one, and condos and luxury rentals ask for $1M to $2M in liability. A 2026 COI explainer from SICA Insurance confirms the standard has tightened: most commercial requesters now demand $1M per occurrence and $2M aggregate, plus umbrella coverage, plus additional insured status (not just certificate holder), plus waiver of subrogation shown on the certificate itself. More buildings, stricter language, less tolerance for a wrong field. The last-mile furniture carriers feel it already: Locus's 2026 analysis says communication gaps on big-and-bulky generate failed deliveries directly, because a customer with no ETA steps out.\n\nTHE SIGNALS\n\nThe honest counter: online furniture household sales grew just 0.5% in 2026 to $77.6B (IBISWorld), and apartment completions at 231K units through September are down 27% from 2025 (RealPage). The pool of new high-rise addresses is growing slower than it did at the 2024 peak. If retailer ops budgets tighten with the housing cycle, the $15-25 clearance fee has to prove itself on avoided failed deliveries, not on growth-mode spend.\nThe second counter: voice AI got cheap for everyone, including the incumbents. Jones, BuildingLink, and the white-glove 3PLs (Metropolitan Warehouse, Diakon, Bungii) can pick up the same calling agents. The timing window is the gap between the tech getting cheap and the incumbents pointing it at this specific workflow.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Metropolitan Warehouse and Delivery": "https://www.gomwd.com/services/white-glove-delivery",
+        "EveryBooking": "https://everybooking.com/blog/how-much-does-an-ai-phone-agent-cost",
+        "Cartesia": "https://www.cartesia.ai/learn/voice-ai-agent-cost",
+        "Zeromax Moving": "https://zeromaxmoving.com/blog/coi-for-nyc-moves/",
+        "SICA Insurance Services": "https://www.sicaifs.com/contractor/certificate-of-insurance-why-clients-are-asking-for-more-than-ever/",
+        "\u201cIf your building requires a Certificate of Insurance (COI) for delivery, we can help once you've placed your order. Once you've received your delivery notification and your order has been scheduled,": "https://www.article.com/help-center/delivery",
+        "\u201cCOIs are typically sent to the building manager 24-72 hours before delivery. If your building requires the COI earlier than that, this must be noted at the time of submission. For example: If a COI i": "https://shop.ashleyne.com/faq/delivery-process",
+        "\u201cSome buildings require advance booking for elevator access -- coordinate this with your building manager before your delivery window. Complications caused by building restrictions not flagged ahead o": "https://tovfurniture.com/blogs/inspired/tov-shipping-and-delivery-explained-timelines-types-and-what-to-expect",
+        "HOSYLY": "https://hosyly.com/blog/fix-false-availability-and-failed-deliveries-a-minimal-sku-data-spec",
+        "LOQATE": "https://www.loqate.com/media/bjgbpizl/fixing-failed-deliveries-final.pdf",
+        "ZEO ROUTE PLANNER (CITING NATIONAL RETAIL FEDERATION)": "https://zeorouteplanner.com/furniture-delivery-scheduling-challenges-complete-solutions-guide/",
+        "BUNGII": "https://bungii.com/resources/last-mile-delivery-challenges/",
+        "Jones\n\n(getjones.com) is the dominant AI-powered COI compliance platform for commercial real estate and construction, pricing per tenant or vendor record per property per year with no published rates,": "https://getjones.com/",
+        "TrustLayer\n\nOffers COI tracking with a free tier up to 50 vendors and paid plans by quote, focused on programs that involve insurance brokers.": "https://www.docsumo.com/blogs/workflow-automation/coi-tracking-software",
+        "bcs\n\nPublishes COI tracking pricing at $0.95 per vendor per month self-service and $17.80 per vendor per year full-service with a $10,000 minimum, with a free tier up to 25 vendors.": "https://www.getbcs.com/coi-tracking",
+        "BuildingLink\n\nRuns 7,000+ residential communities with a vendor directory that tracks COI compliance and expiration per building, plus delivery notifications and amenity reservations through the resid": "https://www.buildinglink.io/why-buildinglink",
+        "Metropolitan Warehouse and Delivery\n\nINCUMBENT\n\nMetropolitan Warehouse & Delivery (gomwd.com) runs an asset-based nationwide white glove furniture 3PL since 1989 with 47 hubs, 98% on-time rate, under": "https://www.gomwd.com/services/white-glove-delivery",
+        "Bungii\n\nRuns a nationwide big-and-bulky last-mile network in 125 US cities with a published 95% on-time rate, under 0.2% damage claims, and under 2% reschedule rate on same-day/scheduled deliveries.": "https://bungii.com/last-mile-delivery/",
+        "Diakon Logistics\n\nA last-mile 3PL built specifically for furniture retailers, arranging white-glove delivery through vetted independent carriers with pre-delivery notifications, address and product ve": "https://diakonlogistics.com/home-furnishings",
+        "Veyor\n\nA cloud delivery and logistics platform for the built environment with dock scheduling that also handles freight elevator booking and access control, letting a vendor book a dock slot and eleva": "https://www.veyordigital.com/insights/loading-dock-management-software-for-office-buildings",
+        "\u201cMy building requires a certificate of insurance for furniture delivery, but the whole process is a little confusing for me.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident": "https://www.reddit.com/r/AskNYC/comments/tgclpe/certificate_of_insurance_help/",
+        "\u201cmy building requires that for any service like that, they have to send proof of insurance with my building listed as the certificate holder.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident": "https://www.reddit.com/r/AskNYC/comments/p854vg/just_moved_here_trying_to_get_a_tv_mounted_in_a/",
+        "\u201cWhite Glove delivery service can turn into a UPS Nightmare. After UPS changed the delivery date up to 4 times and refused to give an ETA (I had to babysit Costco and UPS all day), I was told by Costc": "https://jp.trustpilot.com/review/customerservice.costco.com"
+      }
+    },
+    "Proof & Signals (Full)": {
+      "text": "THE HARD NUMBERS\n\nA failed bulky furniture delivery costs $80-$160 once crew hours, truck slot, restock, and reschedule call are counted; a mid-size store doing 300-400 deliveries/mo sits at a 6-9% failed-first-attempt rate before data cleanup.\n\nHOSYLY\n\nIn the US, 8% of first-time deliveries fail at an average cost of $17.20; 68% of businesses say failed or late delivery is a \"significant cost\" to their operation.\n\nLOQATE\n\nHERO: $176B US furniture and home goods e-commerce sales in 2026 with industry estimates of 15-20% failed furniture delivery rates without proper scheduling systems, and each parcel-grade failure running $17-18 (bulky deliveries $80-160).\n\nZEO ROUTE PLANNER (CITING NATIONAL RETAIL FEDERATION)\n\nBungii cites that 58% of big and bulky items end in a rescheduled delivery, establishing the category pain their carrier network claims to solve down to a sub-2% reschedule rate.\n\nBUNGII\n\nPEOPLE ARE ASKING FOR IT\n\n\u201cMy building requires a certificate of insurance for furniture delivery, but the whole process is a little confusing for me.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident\n\n\u201cmy building requires that for any service like that, they have to send proof of insurance with my building listed as the certificate holder.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident\n\n\u201cWhite Glove delivery service can turn into a UPS Nightmare. After UPS changed the delivery date up to 4 times and refused to give an ETA (I had to babysit Costco and UPS all day), I was told by Costco, it would be \"dumped on the street.\"\u201d\n\nTrustpilot Costco reviews \u00b7 Costco member review\n\nWHAT THE RESEARCH SAYS\n\nThe address is not the clearance: building rules can still block an oversized delivery.\nThe strongest proof is operational relevance\u2014not yet proof of retailer willingness to pay.\nValidate with a paid, service-assisted pilot that measures failures, staff time, and repeat use.\n\nThe supplied material supports a real, specific workflow problem: oversized deliveries can depend on building-specific elevator, loading, insurance, scheduling, and vehicle requirements. Published building guidance and adjacent software products make the need concrete. But the evidence is indirect for this particular business: there is no documented paid adoption, product-specific search demand, or measured rate of preventable access-related failures. Treat this as a promising pilot hypothesis, not validated SaaS demand.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Metropolitan Warehouse and Delivery": "https://www.gomwd.com/services/white-glove-delivery",
+        "EveryBooking": "https://everybooking.com/blog/how-much-does-an-ai-phone-agent-cost",
+        "Cartesia": "https://www.cartesia.ai/learn/voice-ai-agent-cost",
+        "Zeromax Moving": "https://zeromaxmoving.com/blog/coi-for-nyc-moves/",
+        "SICA Insurance Services": "https://www.sicaifs.com/contractor/certificate-of-insurance-why-clients-are-asking-for-more-than-ever/",
+        "\u201cIf your building requires a Certificate of Insurance (COI) for delivery, we can help once you've placed your order. Once you've received your delivery notification and your order has been scheduled,": "https://www.article.com/help-center/delivery",
+        "\u201cCOIs are typically sent to the building manager 24-72 hours before delivery. If your building requires the COI earlier than that, this must be noted at the time of submission. For example: If a COI i": "https://shop.ashleyne.com/faq/delivery-process",
+        "\u201cSome buildings require advance booking for elevator access -- coordinate this with your building manager before your delivery window. Complications caused by building restrictions not flagged ahead o": "https://tovfurniture.com/blogs/inspired/tov-shipping-and-delivery-explained-timelines-types-and-what-to-expect",
+        "HOSYLY": "https://hosyly.com/blog/fix-false-availability-and-failed-deliveries-a-minimal-sku-data-spec",
+        "LOQATE": "https://www.loqate.com/media/bjgbpizl/fixing-failed-deliveries-final.pdf",
+        "ZEO ROUTE PLANNER (CITING NATIONAL RETAIL FEDERATION)": "https://zeorouteplanner.com/furniture-delivery-scheduling-challenges-complete-solutions-guide/",
+        "BUNGII": "https://bungii.com/resources/last-mile-delivery-challenges/",
+        "Jones\n\n(getjones.com) is the dominant AI-powered COI compliance platform for commercial real estate and construction, pricing per tenant or vendor record per property per year with no published rates,": "https://getjones.com/",
+        "TrustLayer\n\nOffers COI tracking with a free tier up to 50 vendors and paid plans by quote, focused on programs that involve insurance brokers.": "https://www.docsumo.com/blogs/workflow-automation/coi-tracking-software",
+        "bcs\n\nPublishes COI tracking pricing at $0.95 per vendor per month self-service and $17.80 per vendor per year full-service with a $10,000 minimum, with a free tier up to 25 vendors.": "https://www.getbcs.com/coi-tracking",
+        "BuildingLink\n\nRuns 7,000+ residential communities with a vendor directory that tracks COI compliance and expiration per building, plus delivery notifications and amenity reservations through the resid": "https://www.buildinglink.io/why-buildinglink",
+        "Metropolitan Warehouse and Delivery\n\nINCUMBENT\n\nMetropolitan Warehouse & Delivery (gomwd.com) runs an asset-based nationwide white glove furniture 3PL since 1989 with 47 hubs, 98% on-time rate, under": "https://www.gomwd.com/services/white-glove-delivery",
+        "Bungii\n\nRuns a nationwide big-and-bulky last-mile network in 125 US cities with a published 95% on-time rate, under 0.2% damage claims, and under 2% reschedule rate on same-day/scheduled deliveries.": "https://bungii.com/last-mile-delivery/",
+        "Diakon Logistics\n\nA last-mile 3PL built specifically for furniture retailers, arranging white-glove delivery through vetted independent carriers with pre-delivery notifications, address and product ve": "https://diakonlogistics.com/home-furnishings",
+        "Veyor\n\nA cloud delivery and logistics platform for the built environment with dock scheduling that also handles freight elevator booking and access control, letting a vendor book a dock slot and eleva": "https://www.veyordigital.com/insights/loading-dock-management-software-for-office-buildings",
+        "\u201cMy building requires a certificate of insurance for furniture delivery, but the whole process is a little confusing for me.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident": "https://www.reddit.com/r/AskNYC/comments/tgclpe/certificate_of_insurance_help/",
+        "\u201cmy building requires that for any service like that, they have to send proof of insurance with my building listed as the certificate holder.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident": "https://www.reddit.com/r/AskNYC/comments/p854vg/just_moved_here_trying_to_get_a_tv_mounted_in_a/",
+        "\u201cWhite Glove delivery service can turn into a UPS Nightmare. After UPS changed the delivery date up to 4 times and refused to give an ETA (I had to babysit Costco and UPS all day), I was told by Costc": "https://jp.trustpilot.com/review/customerservice.costco.com"
+      }
+    },
+    "The Opening (Full Market Analysis)": {
+      "text": "The market splits into four camps, and the furniture retailer sits in the hole between them. On the insurance side, Jones runs the COI category for commercial real estate. It is AI-powered, backed, and priced per record per property per year with custom quotes north of $3,500/yr. TrustLayer offers a free tier up to 50 vendors. bcs publishes $0.95 per vendor per month and $17.80 per vendor per year full-service with a $10K minimum. All of them store the certificate. None of them call the building.\n\nOn the building side, BuildingLink runs 7,000+ residential communities with a vendor directory that tracks COI expirations and a resident portal for amenity reservations and delivery notes. Veyor sells dock and freight elevator booking to office towers and construction sites. These tools exist on the property's balance sheet, not the retailer's. The retailer does not have a login. The building has no obligation to share its data outward.\n\nOn the carrier side, Metropolitan Warehouse (47 hubs, 4.2M+ deliveries, 98% on-time), Bungii (125 cities, under 2% reschedule rate), Diakon, and Fidelitone sell per-delivery white-glove service. Building clearance happens inside their ops team as an unpriced cost of doing business. Elite Anywhere is the tell: its marketing promises it will provide a COI when a building requires one, which proves clearance is real work but hides it inside a full 3PL contract. An independent retailer that uses its own crew gets no help from any of them.\n\nOn the workflow side, DispatchTrack ships route management to furniture retailers and pitches a pre-delivery survey as the fix for failed deliveries. The survey is a form sent to the customer. The customer still has to call the building, extract the COI sample, book the elevator, and email it all back. The SaaS does not pick up the phone.\n\nThe gap is the one task every player assumes somebody else is doing: before dispatch, a human with authority to speak for the retailer calls the specific building, reads the specific rules, books the specific elevator window, generates the specific COI, and hands the driver a go/no-go green light. Nobody sells this as a product. Jones could not close it in a quarter (wrong buyer, wrong workflow). The 3PLs will not unbundle it (it is their moat). BuildingLink will not expose it outward (it is the building's control). The opening is a managed service with a reusable building-rule database, sold per clearance or on a limited-use monthly plan to retailers who do not own their fleet.\n\nYour way in: Managed clearance, not a generic mapping database. A human (plus agents) actually calls the building, books the elevator, and confirms insurance requirements, then stores the verified record.\n\nThe incumbent to beat: Metropolitan Warehouse and Delivery\n\nWHO\u2019S ALREADY IN THE MARKET\n\nJones\n\n(getjones.com) is the dominant AI-powered COI compliance platform for commercial real estate and construction, pricing per tenant or vendor record per property per year with no published rates, serving portfolios of 500-5,000 certificates.\n\nTrustLayer\n\nOffers COI tracking with a free tier up to 50 vendors and paid plans by quote, focused on programs that involve insurance brokers.\n\nbcs\n\nPublishes COI tracking pricing at $0.95 per vendor per month self-service and $17.80 per vendor per year full-service with a $10,000 minimum, with a free tier up to 25 vendors.\n\nBuildingLink\n\nRuns 7,000+ residential communities with a vendor directory that tracks COI compliance and expiration per building, plus delivery notifications and amenity reservations through the resident portal.\n\nMetropolitan Warehouse and Delivery\n\nINCUMBENT\n\nMetropolitan Warehouse & Delivery (gomwd.com) runs an asset-based nationwide white glove furniture 3PL since 1989 with 47 hubs, 98% on-time rate, under 2% damage claims, and 4.2M+ completed deliveries, bundling warehousing with final-mile.\n\nBungii\n\nRuns a nationwide big-and-bulky last-mile network in 125 US cities with a published 95% on-time rate, under 0.2% damage claims, and under 2% reschedule rate on same-day/scheduled deliveries.\n\nDiakon Logistics\n\nA last-mile 3PL built specifically for furniture retailers, arranging white-glove delivery through vetted independent carriers with pre-delivery notifications, address and product verification, and live tracking.\n\nVeyor\n\nA cloud delivery and logistics platform for the built environment with dock scheduling that also handles freight elevator booking and access control, letting a vendor book a dock slot and elevator window together.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Metropolitan Warehouse and Delivery": "https://www.gomwd.com/services/white-glove-delivery",
+        "EveryBooking": "https://everybooking.com/blog/how-much-does-an-ai-phone-agent-cost",
+        "Cartesia": "https://www.cartesia.ai/learn/voice-ai-agent-cost",
+        "Zeromax Moving": "https://zeromaxmoving.com/blog/coi-for-nyc-moves/",
+        "SICA Insurance Services": "https://www.sicaifs.com/contractor/certificate-of-insurance-why-clients-are-asking-for-more-than-ever/",
+        "\u201cIf your building requires a Certificate of Insurance (COI) for delivery, we can help once you've placed your order. Once you've received your delivery notification and your order has been scheduled,": "https://www.article.com/help-center/delivery",
+        "\u201cCOIs are typically sent to the building manager 24-72 hours before delivery. If your building requires the COI earlier than that, this must be noted at the time of submission. For example: If a COI i": "https://shop.ashleyne.com/faq/delivery-process",
+        "\u201cSome buildings require advance booking for elevator access -- coordinate this with your building manager before your delivery window. Complications caused by building restrictions not flagged ahead o": "https://tovfurniture.com/blogs/inspired/tov-shipping-and-delivery-explained-timelines-types-and-what-to-expect",
+        "HOSYLY": "https://hosyly.com/blog/fix-false-availability-and-failed-deliveries-a-minimal-sku-data-spec",
+        "LOQATE": "https://www.loqate.com/media/bjgbpizl/fixing-failed-deliveries-final.pdf",
+        "ZEO ROUTE PLANNER (CITING NATIONAL RETAIL FEDERATION)": "https://zeorouteplanner.com/furniture-delivery-scheduling-challenges-complete-solutions-guide/",
+        "BUNGII": "https://bungii.com/resources/last-mile-delivery-challenges/",
+        "Jones\n\n(getjones.com) is the dominant AI-powered COI compliance platform for commercial real estate and construction, pricing per tenant or vendor record per property per year with no published rates,": "https://getjones.com/",
+        "TrustLayer\n\nOffers COI tracking with a free tier up to 50 vendors and paid plans by quote, focused on programs that involve insurance brokers.": "https://www.docsumo.com/blogs/workflow-automation/coi-tracking-software",
+        "bcs\n\nPublishes COI tracking pricing at $0.95 per vendor per month self-service and $17.80 per vendor per year full-service with a $10,000 minimum, with a free tier up to 25 vendors.": "https://www.getbcs.com/coi-tracking",
+        "BuildingLink\n\nRuns 7,000+ residential communities with a vendor directory that tracks COI compliance and expiration per building, plus delivery notifications and amenity reservations through the resid": "https://www.buildinglink.io/why-buildinglink",
+        "Metropolitan Warehouse and Delivery\n\nINCUMBENT\n\nMetropolitan Warehouse & Delivery (gomwd.com) runs an asset-based nationwide white glove furniture 3PL since 1989 with 47 hubs, 98% on-time rate, under": "https://www.gomwd.com/services/white-glove-delivery",
+        "Bungii\n\nRuns a nationwide big-and-bulky last-mile network in 125 US cities with a published 95% on-time rate, under 0.2% damage claims, and under 2% reschedule rate on same-day/scheduled deliveries.": "https://bungii.com/last-mile-delivery/",
+        "Diakon Logistics\n\nA last-mile 3PL built specifically for furniture retailers, arranging white-glove delivery through vetted independent carriers with pre-delivery notifications, address and product ve": "https://diakonlogistics.com/home-furnishings",
+        "Veyor\n\nA cloud delivery and logistics platform for the built environment with dock scheduling that also handles freight elevator booking and access control, letting a vendor book a dock slot and eleva": "https://www.veyordigital.com/insights/loading-dock-management-software-for-office-buildings",
+        "\u201cMy building requires a certificate of insurance for furniture delivery, but the whole process is a little confusing for me.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident": "https://www.reddit.com/r/AskNYC/comments/tgclpe/certificate_of_insurance_help/",
+        "\u201cmy building requires that for any service like that, they have to send proof of insurance with my building listed as the certificate holder.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident": "https://www.reddit.com/r/AskNYC/comments/p854vg/just_moved_here_trying_to_get_a_tv_mounted_in_a/",
+        "\u201cWhite Glove delivery service can turn into a UPS Nightmare. After UPS changed the delivery date up to 4 times and refused to give an ETA (I had to babysit Costco and UPS all day), I was told by Costc": "https://jp.trustpilot.com/review/customerservice.costco.com"
+      }
+    },
+    "The Detailed Plan": {
+      "text": "Launch a self-serve SaaS that helps furniture and appliance dispatch teams verify building requirements before committing crews\u2014using sourced, timestamped records that make stale, unknown, and conflicting details visible. Start with a Chicago pilot, combining address-based intake, task tracking, and dispatch-ready clearance reports; then prove repeat usage and fewer access-related reschedules. Next, expand city by city with integrations and tiered plans. Ready to make clearance part of every dispatch?\n\nTHE FIRST MOVES\n\n1\nWithin 7 days, schedule 10 discovery interviews with Chicago retailer dispatch or operations leads and request anonymized examples of failed or rescheduled deliveries.\n2\nWithin 7 days, verify two building-policy examples from the supplied sources and authorized contacts; publish a dated comparison that clearly marks unknowns and delivery-versus-move scope.\n3\nWithin 7 days, create a clickable SaaS workflow prototype and offer three retailers a defined paid pilot with success measures for clearance time, reuse, and access-related reschedules.\n\nTHE MVP\n\nBuild a responsive self-serve SaaS with address and delivery intake, structured property records, source links and verification timestamps, task/status tracking, document attachments, and a dispatch hold/review/release report. Pilot with a limited Chicago property set; use human verification only for validation and defined exceptions, and make stale, unknown, and contradictory information visible.\n\nWHERE THE FIRST USERS COME FROM\n\nFounder-led outreach to Chicago furniture and appliance retailers \u00b7 Direct access to buyers enables discovery of actual failure causes, workflow fit, and willingness to pay\n\nChicago white-glove carrier referrals and partnerships \u00b7 Regional carriers encounter access problems across multiple retailers and may help validate reusable property records\n\nLinkedIn and targeted B2B content \u00b7 Evidence-led operational content can attract relevant buyers while clarifying the distinction between routing and building clearance\n\nTIMELINE\n\n1-2 weeks\n\nBUDGET\n\n$0-10K\n\nTHE MILESTONE\n\nBy month 18, reach 20 recurring retailer or carrier accounts in two cities, with at least 70% monthly account retention, repeat clearance usage, and documented improvement in access-related reschedules or staff time.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Metropolitan Warehouse and Delivery": "https://www.gomwd.com/services/white-glove-delivery",
+        "EveryBooking": "https://everybooking.com/blog/how-much-does-an-ai-phone-agent-cost",
+        "Cartesia": "https://www.cartesia.ai/learn/voice-ai-agent-cost",
+        "Zeromax Moving": "https://zeromaxmoving.com/blog/coi-for-nyc-moves/",
+        "SICA Insurance Services": "https://www.sicaifs.com/contractor/certificate-of-insurance-why-clients-are-asking-for-more-than-ever/",
+        "\u201cIf your building requires a Certificate of Insurance (COI) for delivery, we can help once you've placed your order. Once you've received your delivery notification and your order has been scheduled,": "https://www.article.com/help-center/delivery",
+        "\u201cCOIs are typically sent to the building manager 24-72 hours before delivery. If your building requires the COI earlier than that, this must be noted at the time of submission. For example: If a COI i": "https://shop.ashleyne.com/faq/delivery-process",
+        "\u201cSome buildings require advance booking for elevator access -- coordinate this with your building manager before your delivery window. Complications caused by building restrictions not flagged ahead o": "https://tovfurniture.com/blogs/inspired/tov-shipping-and-delivery-explained-timelines-types-and-what-to-expect",
+        "HOSYLY": "https://hosyly.com/blog/fix-false-availability-and-failed-deliveries-a-minimal-sku-data-spec",
+        "LOQATE": "https://www.loqate.com/media/bjgbpizl/fixing-failed-deliveries-final.pdf",
+        "ZEO ROUTE PLANNER (CITING NATIONAL RETAIL FEDERATION)": "https://zeorouteplanner.com/furniture-delivery-scheduling-challenges-complete-solutions-guide/",
+        "BUNGII": "https://bungii.com/resources/last-mile-delivery-challenges/",
+        "Jones\n\n(getjones.com) is the dominant AI-powered COI compliance platform for commercial real estate and construction, pricing per tenant or vendor record per property per year with no published rates,": "https://getjones.com/",
+        "TrustLayer\n\nOffers COI tracking with a free tier up to 50 vendors and paid plans by quote, focused on programs that involve insurance brokers.": "https://www.docsumo.com/blogs/workflow-automation/coi-tracking-software",
+        "bcs\n\nPublishes COI tracking pricing at $0.95 per vendor per month self-service and $17.80 per vendor per year full-service with a $10,000 minimum, with a free tier up to 25 vendors.": "https://www.getbcs.com/coi-tracking",
+        "BuildingLink\n\nRuns 7,000+ residential communities with a vendor directory that tracks COI compliance and expiration per building, plus delivery notifications and amenity reservations through the resid": "https://www.buildinglink.io/why-buildinglink",
+        "Metropolitan Warehouse and Delivery\n\nINCUMBENT\n\nMetropolitan Warehouse & Delivery (gomwd.com) runs an asset-based nationwide white glove furniture 3PL since 1989 with 47 hubs, 98% on-time rate, under": "https://www.gomwd.com/services/white-glove-delivery",
+        "Bungii\n\nRuns a nationwide big-and-bulky last-mile network in 125 US cities with a published 95% on-time rate, under 0.2% damage claims, and under 2% reschedule rate on same-day/scheduled deliveries.": "https://bungii.com/last-mile-delivery/",
+        "Diakon Logistics\n\nA last-mile 3PL built specifically for furniture retailers, arranging white-glove delivery through vetted independent carriers with pre-delivery notifications, address and product ve": "https://diakonlogistics.com/home-furnishings",
+        "Veyor\n\nA cloud delivery and logistics platform for the built environment with dock scheduling that also handles freight elevator booking and access control, letting a vendor book a dock slot and eleva": "https://www.veyordigital.com/insights/loading-dock-management-software-for-office-buildings",
+        "\u201cMy building requires a certificate of insurance for furniture delivery, but the whole process is a little confusing for me.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident": "https://www.reddit.com/r/AskNYC/comments/tgclpe/certificate_of_insurance_help/",
+        "\u201cmy building requires that for any service like that, they have to send proof of insurance with my building listed as the certificate holder.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident": "https://www.reddit.com/r/AskNYC/comments/p854vg/just_moved_here_trying_to_get_a_tv_mounted_in_a/",
+        "\u201cWhite Glove delivery service can turn into a UPS Nightmare. After UPS changed the delivery date up to 4 times and refused to give an ETA (I had to babysit Costco and UPS all day), I was told by Costc": "https://jp.trustpilot.com/review/customerservice.costco.com"
+      }
+    },
+    "The Full Value Ladder": {
+      "text": "1\n\nLEAD MAGNET\n\nFree Building Report($0)\n\nAddress lookup returns COI rules, elevator hours, dock access, lead time. Unknown buildings get queued and called. Every report builds the shared database.\n\n2\n\nFRONTEND\n\nFirst Clearance Free($0 first, then $19)\n\nA new retailer gets their first full managed clearance free. They see the readiness PDF, the sample COI, the booked elevator slot, before any card is charged.\n\n3\n\nCORE\n\nPer-Clearance Managed Service($19 per clearance)\n\nCall the building, confirm the window, send the COI, book the elevator, deliver a one-page readiness PDF to the retailer and driver. Priced inside the $25 mover line item.\n\n4\n\nCONTINUITY\n\nStore Plan($499-$999/mo)\n\n$499 covers 40 clearances and unlimited building lookups. $999 covers 100 clearances and an API into the retailer's order system. Overage at $15 per clearance.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Metropolitan Warehouse and Delivery": "https://www.gomwd.com/services/white-glove-delivery",
+        "EveryBooking": "https://everybooking.com/blog/how-much-does-an-ai-phone-agent-cost",
+        "Cartesia": "https://www.cartesia.ai/learn/voice-ai-agent-cost",
+        "Zeromax Moving": "https://zeromaxmoving.com/blog/coi-for-nyc-moves/",
+        "SICA Insurance Services": "https://www.sicaifs.com/contractor/certificate-of-insurance-why-clients-are-asking-for-more-than-ever/",
+        "\u201cIf your building requires a Certificate of Insurance (COI) for delivery, we can help once you've placed your order. Once you've received your delivery notification and your order has been scheduled,": "https://www.article.com/help-center/delivery",
+        "\u201cCOIs are typically sent to the building manager 24-72 hours before delivery. If your building requires the COI earlier than that, this must be noted at the time of submission. For example: If a COI i": "https://shop.ashleyne.com/faq/delivery-process",
+        "\u201cSome buildings require advance booking for elevator access -- coordinate this with your building manager before your delivery window. Complications caused by building restrictions not flagged ahead o": "https://tovfurniture.com/blogs/inspired/tov-shipping-and-delivery-explained-timelines-types-and-what-to-expect",
+        "HOSYLY": "https://hosyly.com/blog/fix-false-availability-and-failed-deliveries-a-minimal-sku-data-spec",
+        "LOQATE": "https://www.loqate.com/media/bjgbpizl/fixing-failed-deliveries-final.pdf",
+        "ZEO ROUTE PLANNER (CITING NATIONAL RETAIL FEDERATION)": "https://zeorouteplanner.com/furniture-delivery-scheduling-challenges-complete-solutions-guide/",
+        "BUNGII": "https://bungii.com/resources/last-mile-delivery-challenges/",
+        "Jones\n\n(getjones.com) is the dominant AI-powered COI compliance platform for commercial real estate and construction, pricing per tenant or vendor record per property per year with no published rates,": "https://getjones.com/",
+        "TrustLayer\n\nOffers COI tracking with a free tier up to 50 vendors and paid plans by quote, focused on programs that involve insurance brokers.": "https://www.docsumo.com/blogs/workflow-automation/coi-tracking-software",
+        "bcs\n\nPublishes COI tracking pricing at $0.95 per vendor per month self-service and $17.80 per vendor per year full-service with a $10,000 minimum, with a free tier up to 25 vendors.": "https://www.getbcs.com/coi-tracking",
+        "BuildingLink\n\nRuns 7,000+ residential communities with a vendor directory that tracks COI compliance and expiration per building, plus delivery notifications and amenity reservations through the resid": "https://www.buildinglink.io/why-buildinglink",
+        "Metropolitan Warehouse and Delivery\n\nINCUMBENT\n\nMetropolitan Warehouse & Delivery (gomwd.com) runs an asset-based nationwide white glove furniture 3PL since 1989 with 47 hubs, 98% on-time rate, under": "https://www.gomwd.com/services/white-glove-delivery",
+        "Bungii\n\nRuns a nationwide big-and-bulky last-mile network in 125 US cities with a published 95% on-time rate, under 0.2% damage claims, and under 2% reschedule rate on same-day/scheduled deliveries.": "https://bungii.com/last-mile-delivery/",
+        "Diakon Logistics\n\nA last-mile 3PL built specifically for furniture retailers, arranging white-glove delivery through vetted independent carriers with pre-delivery notifications, address and product ve": "https://diakonlogistics.com/home-furnishings",
+        "Veyor\n\nA cloud delivery and logistics platform for the built environment with dock scheduling that also handles freight elevator booking and access control, letting a vendor book a dock slot and eleva": "https://www.veyordigital.com/insights/loading-dock-management-software-for-office-buildings",
+        "\u201cMy building requires a certificate of insurance for furniture delivery, but the whole process is a little confusing for me.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident": "https://www.reddit.com/r/AskNYC/comments/tgclpe/certificate_of_insurance_help/",
+        "\u201cmy building requires that for any service like that, they have to send proof of insurance with my building listed as the certificate holder.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident": "https://www.reddit.com/r/AskNYC/comments/p854vg/just_moved_here_trying_to_get_a_tv_mounted_in_a/",
+        "\u201cWhite Glove delivery service can turn into a UPS Nightmare. After UPS changed the delivery date up to 4 times and refused to give an ETA (I had to babysit Costco and UPS all day), I was told by Costc": "https://jp.trustpilot.com/review/customerservice.costco.com"
+      }
+    }
+  },
+  "glancePopups": {
+    "THE CEILING IF IT COMPOUNDS $8M-$15M ARR": {
+      "text": "Where the ceiling comes from.\nWHAT $8M ARR TAKES\nUS indep. furniture retailers (approx, trade est.)\n~20,000\nServiceable share in high-rise metros (assumption 20%)\n~4,000 stores\nRealistic 5-yr penetration (assumption 10%)\n~400 stores\nAvg clearances/store/mo (assumption)\n25\nDirect retailer ARR at $19/clearance\n$2.28M\n3PL wholesale channel ARR (assumption 50K clrs/mo at $12)\n$7.2M\nDTC checkout plugin ARR (assumption 30K clrs/mo at $19 split)\n$3.4M\nPolicy-data API to BuildingLink / Veyor (assumption)\n$500K-$1.5M\nThe honest cap on this business is $8-15M ARR. The clearance fee is small, the SMB retailer count is limited, and the 3PL wholesale and checkout channels are both margin-thin and gate-kept by someone bigger. A $50M+ outcome requires selling to the 3PL or the building portal, not the retailer.\nTHE CEILING\nTHE NEXT STEP\nIf you're serious about building a cash-flowing business.",
+      "links": {
+        "Metropolitan Warehouse and Delivery": "https://www.gomwd.com/services/white-glove-delivery",
+        "EveryBooking": "https://everybooking.com/blog/how-much-does-an-ai-phone-agent-cost",
+        "Cartesia": "https://www.cartesia.ai/learn/voice-ai-agent-cost",
+        "Zeromax Moving": "https://zeromaxmoving.com/blog/coi-for-nyc-moves/",
+        "SICA Insurance Services": "https://www.sicaifs.com/contractor/certificate-of-insurance-why-clients-are-asking-for-more-than-ever/",
+        "\u201cIf your building requires a Certificate of Insurance (COI) for delivery, we can help once you've placed your order. Once you've received your delivery notification and your order has been scheduled,": "https://www.article.com/help-center/delivery",
+        "\u201cCOIs are typically sent to the building manager 24-72 hours before delivery. If your building requires the COI earlier than that, this must be noted at the time of submission. For example: If a COI i": "https://shop.ashleyne.com/faq/delivery-process",
+        "\u201cSome buildings require advance booking for elevator access -- coordinate this with your building manager before your delivery window. Complications caused by building restrictions not flagged ahead o": "https://tovfurniture.com/blogs/inspired/tov-shipping-and-delivery-explained-timelines-types-and-what-to-expect",
+        "HOSYLY": "https://hosyly.com/blog/fix-false-availability-and-failed-deliveries-a-minimal-sku-data-spec",
+        "LOQATE": "https://www.loqate.com/media/bjgbpizl/fixing-failed-deliveries-final.pdf",
+        "ZEO ROUTE PLANNER (CITING NATIONAL RETAIL FEDERATION)": "https://zeorouteplanner.com/furniture-delivery-scheduling-challenges-complete-solutions-guide/",
+        "BUNGII": "https://bungii.com/resources/last-mile-delivery-challenges/",
+        "Jones\n\n(getjones.com) is the dominant AI-powered COI compliance platform for commercial real estate and construction, pricing per tenant or vendor record per property per year with no published rates,": "https://getjones.com/",
+        "TrustLayer\n\nOffers COI tracking with a free tier up to 50 vendors and paid plans by quote, focused on programs that involve insurance brokers.": "https://www.docsumo.com/blogs/workflow-automation/coi-tracking-software",
+        "bcs\n\nPublishes COI tracking pricing at $0.95 per vendor per month self-service and $17.80 per vendor per year full-service with a $10,000 minimum, with a free tier up to 25 vendors.": "https://www.getbcs.com/coi-tracking",
+        "BuildingLink\n\nRuns 7,000+ residential communities with a vendor directory that tracks COI compliance and expiration per building, plus delivery notifications and amenity reservations through the resid": "https://www.buildinglink.io/why-buildinglink",
+        "Metropolitan Warehouse and Delivery\n\nINCUMBENT\n\nMetropolitan Warehouse & Delivery (gomwd.com) runs an asset-based nationwide white glove furniture 3PL since 1989 with 47 hubs, 98% on-time rate, under": "https://www.gomwd.com/services/white-glove-delivery",
+        "Bungii\n\nRuns a nationwide big-and-bulky last-mile network in 125 US cities with a published 95% on-time rate, under 0.2% damage claims, and under 2% reschedule rate on same-day/scheduled deliveries.": "https://bungii.com/last-mile-delivery/",
+        "Diakon Logistics\n\nA last-mile 3PL built specifically for furniture retailers, arranging white-glove delivery through vetted independent carriers with pre-delivery notifications, address and product ve": "https://diakonlogistics.com/home-furnishings",
+        "Veyor\n\nA cloud delivery and logistics platform for the built environment with dock scheduling that also handles freight elevator booking and access control, letting a vendor book a dock slot and eleva": "https://www.veyordigital.com/insights/loading-dock-management-software-for-office-buildings",
+        "\u201cMy building requires a certificate of insurance for furniture delivery, but the whole process is a little confusing for me.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident": "https://www.reddit.com/r/AskNYC/comments/tgclpe/certificate_of_insurance_help/",
+        "\u201cmy building requires that for any service like that, they have to send proof of insurance with my building listed as the certificate holder.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident": "https://www.reddit.com/r/AskNYC/comments/p854vg/just_moved_here_trying_to_get_a_tv_mounted_in_a/",
+        "\u201cWhite Glove delivery service can turn into a UPS Nightmare. After UPS changed the delivery date up to 4 times and refused to give an ETA (I had to babysit Costco and UPS all day), I was told by Costc": "https://jp.trustpilot.com/review/customerservice.costco.com"
+      }
+    }
+  },
+  "overallScore": null,
+  "painScore": null,
+  "timingScore": null,
+  "layoutDetected": "new",
+  "siteView": {
+    "version": "v3",
+    "dateLabel": "DEC 7, 2026",
+    "title": "Software That Checks Building Rules Before Furniture Deliveries",
+    "ibIndex": "7.3",
+    "tags": [
+      "SaaS",
+      "$8M-$15M ARR"
+    ],
+    "painSeverity": "8",
+    "hero": [
+      {
+        "label": "FAILURE RATE",
+        "lines": [
+          "15-20%",
+          "furniture deliveries without proper scheduling, industry data"
+        ],
+        "prose": false
+      },
+      {
+        "label": "WHAT IT DEMANDS",
+        "lines": [
+          "Field sales",
+          "Ops empathy",
+          "Writing",
+          "Engineering",
+          "Capital"
+        ],
+        "prose": false
+      },
+      {
+        "label": "THE REALITY",
+        "lines": [
+          "FIRST REVENUE",
+          "30-60 days",
+          "CAPITAL IN",
+          "$10K-$30K",
+          "DIFFICULTY",
+          "Moderate"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "FIRST REVENUE",
+            "value": "30-60 days"
+          },
+          {
+            "label": "CAPITAL IN",
+            "value": "$10K-$30K"
+          },
+          {
+            "label": "DIFFICULTY",
+            "value": "Moderate"
+          }
+        ]
+      },
+      {
+        "label": "UP AGAINST",
+        "lines": [
+          "Metropolitan Warehouse and Delivery",
+          "Metropolitan Warehouse & Delivery (gomwd.com) runs an asset-based nationwide white glove furniture 3PL since\u2026",
+          "+ 9 more mapped"
+        ],
+        "prose": false,
+        "href": "https://www.gomwd.com/services/white-glove-delivery"
+      },
+      {
+        "label": "THE PITCH",
+        "lines": [
+          "A furniture store in Chicago sends a sectional to a 40-story building. The driver gets to the door and the concierge asks for a certificate of insurance the retailer never sent, with the building listed as certificate holder. The freight elevator is booked. The truck leaves full. That one failed delivery costs the store $80 to $160 in crew time, truck slot, restock, and reschedule calls, and 58% of big-and-bulky deliveries end up rescheduled at least once. In NYC, 90% of buildings now require a COI before a mover can enter the lobby."
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHO IT'S FOR",
+        "lines": [
+          "US independent furniture and appliance retailers delivering oversized items into high-rise residential buildings; first beachhead Chicago independents like Silver Furniture."
+        ],
+        "prose": true
+      },
+      {
+        "label": "THE GAP",
+        "lines": [
+          "Everyone sits on one side of the handoff. Nobody owns the clearance"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHY NOW",
+        "lines": [
+          "Voice AI dropped 73% in 24 months"
+        ],
+        "prose": true
+      },
+      {
+        "label": "AT A GLANCE",
+        "lines": [
+          "Failure rate",
+          "15-20%",
+          "Pricing",
+          "$0 to $499-$999/mo",
+          "Year one",
+          "$80K-$150K",
+          "Ceiling",
+          "$8M-$15M ARR"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "Failure rate",
+            "value": "15-20%"
+          },
+          {
+            "label": "Pricing",
+            "value": "$0 to $499-$999/mo"
+          },
+          {
+            "label": "Year one",
+            "value": "$80K-$150K"
+          },
+          {
+            "label": "Ceiling",
+            "value": "$8M-$15M ARR"
+          }
+        ]
+      },
+      {
+        "label": "WHAT YOU SELL",
+        "lines": [
+          "Per-Clearance Managed Service$19 per clearance"
+        ],
+        "prose": false,
+        "name": "Per-Clearance Managed Service",
+        "price": "$19 per clearance"
+      },
+      {
+        "label": "BIGGEST RISK",
+        "lines": [
+          "The white-glove 3PLs (Metropolitan Warehouse, Diakon, Elite Anywhere) add a 2026 voice agent that calls the building inside their existing retailer contract an\u2026"
+        ],
+        "prose": true
+      }
+    ],
+    "heroMore": null,
+    "sections": [
+      {
+        "id": "whyNow",
+        "kicker": "Why now",
+        "data": {
+          "headline": "Voice AI dropped 73% in 24 months",
+          "paragraphs": [
+            "The reason nobody built this before is simple: calling 7,000 doorman buildings to log elevator hours, COI templates, and dock windows was a call-center job. In 2024 an AI phone agent cost $1.20 a minute. In 2026 the same call runs $0.18 to $0.45 a minute, and hosted platforms (Vapi, Retell, Bland, Cartesia) now publish prices from $0.03 to $0.14 a minute with Twilio adding one or two cents. A five-minute call to a building super now costs under 30 cents of compute. The managed-clearance workflow (call the building, log the rules, email back the sample COI, book the elevator slot) fits inside the unit economics of a $15-25 per-clearance fee for the first time.",
+            "Building rules moved the other way at the same time. A 2025 NYC moving guide reports roughly 90% of NYC buildings now require a COI before a move. Co-ops always require one, and condos and luxury rentals ask for $1M to $2M in liability. A 2026 COI explainer from SICA Insurance confirms the standard has tightened: most commercial requesters now demand $1M per occurrence and $2M aggregate, plus umbrella coverage, plus additional insured status (not just certificate holder), plus waiver of subrogation shown on the certificate itself. More buildings, stricter language, less tolerance for a wrong field. The last-mile furniture carriers feel it already: Locus's 2026 analysis says communication gaps on big-and-bulky generate failed deliveries directly, because a customer with no ETA steps out."
+          ],
+          "sources": [
+            {
+              "label": "EveryBooking",
+              "href": "https://everybooking.com/blog/how-much-does-an-ai-phone-agent-cost"
+            },
+            {
+              "label": "Cartesia",
+              "href": "https://www.cartesia.ai/learn/voice-ai-agent-cost"
+            },
+            {
+              "label": "Zeromax Moving",
+              "href": "https://zeromaxmoving.com/blog/coi-for-nyc-moves/"
+            },
+            {
+              "label": "SICA Insurance Services",
+              "href": "https://www.sicaifs.com/contractor/certificate-of-insurance-why-clients-are-asking-for-more-than-ever/"
+            }
+          ]
+        },
+        "more": {
+          "label": "See the full timing case",
+          "title": "The full timing case.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "/10"
+            },
+            {
+              "type": "h",
+              "text": "TIMING"
+            },
+            {
+              "type": "p",
+              "text": "Voice AI per-minute cost dropped 73% in 24 months and COI limits climbed to $1M-$2M in 2026, so the workflow is cheap to run the same year buildings ask for more paperwork."
+            },
+            {
+              "type": "h",
+              "text": "THE SIGNALS"
+            },
+            {
+              "type": "p",
+              "text": "The honest counter: online furniture household sales grew just 0.5% in 2026 to $77.6B (IBISWorld), and apartment completions at 231K units through September are down 27% from 2025 (RealPage). The pool of new high-rise addresses is growing slower than it did at the 2024 peak. If retailer ops budgets tighten with the housing cycle, the $15-25 clearance fee has to prove itself on avoided failed deliveries, not on growth-mode spend."
+            },
+            {
+              "type": "p",
+              "text": "The second counter: voice AI got cheap for everyone, including the incumbents. Jones, BuildingLink, and the white-glove 3PLs (Metropolitan Warehouse, Diakon, Bungii) can pick up the same calling agents. The timing window is the gap between the tech getting cheap and the incumbents pointing it at this specific workflow."
+            }
+          ]
+        }
+      },
+      {
+        "id": "marketSnapshot",
+        "kicker": "Market snapshot",
+        "data": {
+          "title": "The receipts.",
+          "painSeverity": "8",
+          "quotes": [
+            {
+              "quote": "\u201cIf your building requires a Certificate of Insurance (COI) for delivery, we can help once you've placed your order. Once you've received your delivery notification and your order has been scheduled, email us at finalmile@article.com.\u201d",
+              "source": "Article",
+              "href": "https://www.article.com/help-center/delivery",
+              "platform": null
+            },
+            {
+              "quote": "\u201cCOIs are typically sent to the building manager 24-72 hours before delivery. If your building requires the COI earlier than that, this must be noted at the time of submission. For example: If a COI is submitted on Monday, the earliest available delivery date\u2026\u201d",
+              "source": "Ashley Furniture NE",
+              "href": "https://shop.ashleyne.com/faq/delivery-process",
+              "platform": null
+            },
+            {
+              "quote": "\u201cSome buildings require advance booking for elevator access -- coordinate this with your building manager before your delivery window. Complications caused by building restrictions not flagged ahead of time may result in a delivery fee. Some buildings also\u2026\u201d",
+              "source": "TOV Furniture",
+              "href": "https://tovfurniture.com/blogs/inspired/tov-shipping-and-delivery-explained-timelines-types-and-what-to-expect",
+              "platform": null
+            }
+          ],
+          "receiptsLabel": "All 11 receipts, and where these people gather"
+        },
+        "more": {
+          "label": "All receipts",
+          "title": "Where the pain lives.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "\u201cWe ordered a product 4 months ago, got delivery scheduled and then waited but no one showed up. Then I noticed the delivery address on file was wrong. Delivery day comes and the driver shows up at the wrong address anyway.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "Trustpilot CB2 reviews \u00b7 CB2 customer review"
+            },
+            {
+              "type": "p",
+              "text": "\u201cIt states that you have to reserve and pay for the elevator for move in/move out 7 days in advance.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/AskChicago \u00b7 r/AskChicago poster"
+            },
+            {
+              "type": "p",
+              "text": "\u201cAll of the afternoon elevator slots are taken. They do not allow weekend moves. We already booked movers a week ago for the afternoon slot and ...\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/NYCapartments \u00b7 r/NYCapartments poster"
+            },
+            {
+              "type": "p",
+              "text": "\u201cCOI - $25 per release / building if require from property management.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/AskNYC \u00b7 r/AskNYC mover reply"
+            },
+            {
+              "type": "p",
+              "text": "\u201cI requested a certificate of insurance (COI). the building caused by the delivery. The process took 4 days after 4 emails \u2026\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/Costco \u00b7 r/Costco member"
+            },
+            {
+              "type": "h",
+              "text": "WHERE THEY GATHER"
+            },
+            {
+              "type": "p",
+              "text": "Reddit threads about COI and building rules for furniture delivery recur across r/AskNYC, r/askTO, r/AskSF, r/NYCbitcheswithtaste, r/moving from 2015 through 2025: the same confusion comes back year after year, but the asker is always the resident, not the retailer.Visit"
+            },
+            {
+              "type": "p",
+              "text": "Communities where the pain is active: r/AskNYC, r/NYCapartments, r/NYCbitcheswithtaste, r/AskChicago, r/Costco, r/MacysStores, r/moving. Threads about COI confusion, elevator reservations, and failed building deliveries repeat from 2015 through 2026.Visit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "whitespace",
+        "kicker": "Whitespace",
+        "data": {
+          "gap": "Everyone sits on one side of the handoff. Nobody owns the clearance",
+          "wedge": [
+            "Managed clearance, not a generic mapping database. A human (plus agents) actually calls the building, books the elevator, and confirms insurance requirements, then stores the verified record."
+          ],
+          "incumbent": {
+            "name": "Metropolitan Warehouse and Delivery",
+            "href": "https://www.gomwd.com/services/white-glove-delivery"
+          },
+          "other": []
+        },
+        "more": {
+          "label": "Understand the opening",
+          "title": "The opening.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The market splits into four camps, and the furniture retailer sits in the hole between them. On the insurance side, Jones runs the COI category for commercial real estate. It is AI-powered, backed, and priced per record per property per year with custom quotes north of $3,500/yr. TrustLayer offers a free tier up to 50 vendors. bcs publishes $0.95 per vendor per month and $17.80 per vendor per year full-service with a $10K minimum. All of them store the certificate. None of them call the building."
+            },
+            {
+              "type": "p",
+              "text": "On the building side, BuildingLink runs 7,000+ residential communities with a vendor directory that tracks COI expirations and a resident portal for amenity reservations and delivery notes. Veyor sells dock and freight elevator booking to office towers and construction sites. These tools exist on the property's balance sheet, not the retailer's. The retailer does not have a login. The building has no obligation to share its data outward."
+            },
+            {
+              "type": "p",
+              "text": "On the carrier side, Metropolitan Warehouse (47 hubs, 4.2M+ deliveries, 98% on-time), Bungii (125 cities, under 2% reschedule rate), Diakon, and Fidelitone sell per-delivery white-glove service. Building clearance happens inside their ops team as an unpriced cost of doing business. Elite Anywhere is the tell: its marketing promises it will provide a COI when a building requires one, which proves clearance is real work but hides it inside a full 3PL contract. An independent retailer that uses its own crew gets no help from any of them."
+            },
+            {
+              "type": "p",
+              "text": "On the workflow side, DispatchTrack ships route management to furniture retailers and pitches a pre-delivery survey as the fix for failed deliveries. The survey is a form sent to the customer. The customer still has to call the building, extract the COI sample, book the elevator, and email it all back. The SaaS does not pick up the phone."
+            },
+            {
+              "type": "p",
+              "text": "The gap is the one task every player assumes somebody else is doing: before dispatch, a human with authority to speak for the retailer calls the specific building, reads the specific rules, books the specific elevator window, generates the specific COI, and hands the driver a go/no-go green light. Nobody sells this as a product. Jones could not close it in a quarter (wrong buyer, wrong workflow). The 3PLs will not unbundle it (it is their moat). BuildingLink will not expose it outward (it is the building's control). The opening is a managed service with a reusable building-rule database, sold per clearance or on a limited-use monthly plan to retailers who do not own their fleet."
+            },
+            {
+              "type": "p",
+              "text": "Your way in: Managed clearance, not a generic mapping database. A human (plus agents) actually calls the building, books the elevator, and confirms insurance requirements, then stores the verified record."
+            },
+            {
+              "type": "h",
+              "text": "WHO\u2019S ALREADY IN THE MARKET"
+            }
+          ]
+        }
+      },
+      {
+        "id": "proof",
+        "kicker": "Proof & signals",
+        "data": {
+          "items": [
+            {
+              "text": "A failed bulky furniture delivery costs $80-$160 once crew hours, truck slot, restock, and reschedule call are counted; a mid-size store doing 300-400 deliveries/mo sits at a 6-9% failed-first-attempt rate before data cleanup.",
+              "source": "HOSYLY",
+              "href": "https://hosyly.com/blog/fix-false-availability-and-failed-deliveries-a-minimal-sku-data-spec"
+            },
+            {
+              "text": "In the US, 8% of first-time deliveries fail at an average cost of $17.20; 68% of businesses say failed or late delivery is a \"significant cost\" to their operation.",
+              "source": "LOQATE",
+              "href": "https://www.loqate.com/media/bjgbpizl/fixing-failed-deliveries-final.pdf"
+            },
+            {
+              "text": "HERO: $176B US furniture and home goods e-commerce sales in 2026 with industry estimates of 15-20% failed furniture delivery rates without proper scheduling systems, and each parcel-grade failure running $17-18 (bulky deliveries $80-160).",
+              "source": "ZEO ROUTE PLANNER (CITING NATIONAL RETAIL FEDERATION)",
+              "href": "https://zeorouteplanner.com/furniture-delivery-scheduling-challenges-complete-solutions-guide/"
+            },
+            {
+              "text": "Bungii cites that 58% of big and bulky items end in a rescheduled delivery, establishing the category pain their carrier network claims to solve down to a sub-2% reschedule rate.",
+              "source": "BUNGII",
+              "href": "https://bungii.com/resources/last-mile-delivery-challenges/"
+            }
+          ]
+        },
+        "more": {
+          "label": "Explore the evidence",
+          "title": "Proof & signals.",
+          "blocks": [
+            {
+              "type": "h",
+              "text": "THE HARD NUMBERS"
+            },
+            {
+              "type": "h",
+              "text": "WHAT THE RESEARCH SAYS"
+            },
+            {
+              "type": "p",
+              "text": "The address is not the clearance: building rules can still block an oversized delivery."
+            },
+            {
+              "type": "p",
+              "text": "The strongest proof is operational relevance\u2014not yet proof of retailer willingness to pay."
+            },
+            {
+              "type": "p",
+              "text": "Validate with a paid, service-assisted pilot that measures failures, staff time, and repeat use."
+            },
+            {
+              "type": "p",
+              "text": "The supplied material supports a real, specific workflow problem: oversized deliveries can depend on building-specific elevator, loading, insurance, scheduling, and vehicle requirements. Published building guidance and adjacent software products make the need concrete. But the evidence is indirect for this particular business: there is no documented paid adoption, product-specific search demand, or measured rate of preventable access-related failures. Treat this as a promising pilot hypothesis, not validated SaaS demand."
+            }
+          ]
+        }
+      },
+      {
+        "id": "competitors",
+        "kicker": "Who you're up against",
+        "data": {
+          "count": 10,
+          "players": [
+            {
+              "name": "Jones",
+              "incumbent": false,
+              "description": "(getjones.com) is the dominant AI-powered COI compliance platform for commercial real estate and construction, pricing per tenant or vendor record per property per year with no published rates, serving portfolios of 500-5,000 certificates.",
+              "href": "https://getjones.com/"
+            },
+            {
+              "name": "TrustLayer",
+              "incumbent": false,
+              "description": "Offers COI tracking with a free tier up to 50 vendors and paid plans by quote, focused on programs that involve insurance brokers.",
+              "href": "https://www.docsumo.com/blogs/workflow-automation/coi-tracking-software"
+            },
+            {
+              "name": "bcs",
+              "incumbent": false,
+              "description": "Publishes COI tracking pricing at $0.95 per vendor per month self-service and $17.80 per vendor per year full-service with a $10,000 minimum, with a free tier up to 25 vendors.",
+              "href": "https://www.getbcs.com/coi-tracking"
+            },
+            {
+              "name": "BuildingLink",
+              "incumbent": false,
+              "description": "Runs 7,000+ residential communities with a vendor directory that tracks COI compliance and expiration per building, plus delivery notifications and amenity reservations through the resident portal.",
+              "href": "https://www.buildinglink.io/why-buildinglink"
+            },
+            {
+              "name": "Metropolitan Warehouse and Delivery",
+              "incumbent": true,
+              "description": "Metropolitan Warehouse & Delivery (gomwd.com) runs an asset-based nationwide white glove furniture 3PL since 1989 with 47 hubs, 98% on-time rate, under 2% damage claims, and 4.2M+ completed deliveries, bundling warehousing with final-mile.",
+              "href": "https://www.gomwd.com/services/white-glove-delivery"
+            },
+            {
+              "name": "Bungii",
+              "incumbent": false,
+              "description": "Runs a nationwide big-and-bulky last-mile network in 125 US cities with a published 95% on-time rate, under 0.2% damage claims, and under 2% reschedule rate on same-day/scheduled deliveries.",
+              "href": "https://bungii.com/resources/last-mile-delivery-challenges/"
+            },
+            {
+              "name": "Diakon Logistics",
+              "incumbent": false,
+              "description": "A last-mile 3PL built specifically for furniture retailers, arranging white-glove delivery through vetted independent carriers with pre-delivery notifications, address and product verification, and live tracking.",
+              "href": "https://diakonlogistics.com/home-furnishings"
+            },
+            {
+              "name": "Veyor",
+              "incumbent": false,
+              "description": "A cloud delivery and logistics platform for the built environment with dock scheduling that also handles freight elevator booking and access control, letting a vendor book a dock slot and elevator window together.",
+              "href": "https://www.veyordigital.com/insights/loading-dock-management-software-for-office-buildings"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asking",
+        "kicker": "People are asking for it",
+        "data": {
+          "quotes": [
+            {
+              "quote": "\u201cMy building requires a certificate of insurance for furniture delivery, but the whole process is a little confusing for me.\u201d",
+              "source": "r/AskNYC \u00b7 r/AskNYC resident",
+              "href": "https://www.reddit.com/r/AskNYC/comments/tgclpe/certificate_of_insurance_help/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cmy building requires that for any service like that, they have to send proof of insurance with my building listed as the certificate holder.\u201d",
+              "source": "r/AskNYC \u00b7 r/AskNYC resident",
+              "href": "https://www.reddit.com/r/AskNYC/comments/p854vg/just_moved_here_trying_to_get_a_tv_mounted_in_a/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cWhite Glove delivery service can turn into a UPS Nightmare. After UPS changed the delivery date up to 4 times and refused to give an ETA (I had to babysit Costco and UPS all day), I was told by Costco, it would be \"dumped on the street.\"\u201d",
+              "source": "Trustpilot Costco reviews \u00b7 Costco member review",
+              "href": "https://jp.trustpilot.com/review/customerservice.costco.com",
+              "platform": "REDDIT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "verdict",
+        "kicker": "The verdict",
+        "data": {
+          "title": "Should you build this?",
+          "build": [
+            "The failed delivery math is the whole pitch: a bulky furniture failure costs $80-$160 and 58% of big-and-bulky deliveries get rescheduled, so a $19 clearance that catches the COI and elevator problem before dispatch pays for itself on one save a month.",
+            "Nobody owns the handoff: Jones and bcs store the certificate, BuildingLink sits inside the building, Metropolitan Warehouse and Bungii own the truck, but no one sells the retailer the pre-dispatch clearance by itself.",
+            "Voice AI just made the workflow buildable solo: a 5-minute call to a building super costs under 30 cents on Vapi or Retell, so the call-every-building task that killed this in 2022 now fits inside a $19 price point.",
+            "The database compounds: every call logs reusable rules (COI template, elevator hours, dock window) that cut the cost of the next delivery to the same address to near zero, and after 1,000 buildings in Chicago the marginal clearance is almost pure margin."
+          ],
+          "notBuild": [
+            "Search demand does not exist: solution-side seeds like freight elevator reservation and delivery pre-check software all returned zero monthly searches, so this is 24 months of founder-led sales in person, not a paid acquisition play.",
+            "Elite Anywhere already markets that it provides the COI when a building requires one, and Metropolitan Warehouse plus Diakon can bolt a voice agent onto their existing retailer contracts and swallow this feature before year two.",
+            "The customer is the hardest SMB in retail to sell to: independent furniture store owners are offline, price-sensitive, and already push the COI task to the shopper for free (Article, Ashley, TOV all do this), so the retailer has to feel the pain of a specific lost delivery to sign up.",
+            "Buildings have no obligation to pick up an AI voice call or share policy data, and if 40% of calls need a human to close the loop, the per-clearance labor cost eats the $19 price and breaks the unit economics."
+          ]
+        }
+      },
+      {
+        "id": "founderFit",
+        "kicker": "Founder fit",
+        "data": {
+          "title": "Not every good idea is good for you.",
+          "bestFor": [
+            "Solo founders with retail dispatch or white-glove delivery experience and str...",
+            "Teams pairing a B2B SaaS builder with a logistics operator or property-access...",
+            "Technical founders without experience validating operational data or selling ...",
+            "Founders seeking a self-serve product without ongoing customer outreach or da..."
+          ],
+          "persona": [
+            "An operator in Chicago, Brooklyn, San Francisco, or any dense high-rise metro who already knows independent furniture retail or residential last-mile delivery. The founder who wins has run a delivery route, worked at a 3PL dispatch desk, managed a furniture store ops team, or sat on a building management staff. They know the vocabulary (COI, dock window, freight elevator reservation, release) and can walk into a store on a Tuesday and talk to the owner like a peer. They are comfortable on the phone, comfortable in a pickup truck, and comfortable writing a short case-study email. Not a technical founder; the engineering is a weekend of agent work. The person who struggles here is the SaaS founder who wants to launch on Product Hunt, run paid ads, and close through demo calls. This idea closes through handshakes and saved failed deliveries."
+          ],
+          "demands": [
+            {
+              "label": "Field sales",
+              "score": 10.0
+            },
+            {
+              "label": "Ops empathy",
+              "score": 8.0
+            },
+            {
+              "label": "Writing",
+              "score": 6.0
+            },
+            {
+              "label": "Engineering",
+              "score": 4.0
+            },
+            {
+              "label": "Capital",
+              "score": 5.0
+            }
+          ],
+          "reality": [
+            {
+              "label": "FIRST REVENUE",
+              "value": "30-60 days"
+            },
+            {
+              "label": "CAPITAL IN",
+              "value": "$10K-$30K"
+            },
+            {
+              "label": "DIFFICULTY",
+              "value": "Moderate"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valueLadder",
+        "kicker": "What you'd sell",
+        "data": {
+          "title": "The value ladder.",
+          "intro": [
+            "Pricing anchors from the market: Jones at $3,500+/yr per property, bcs at $0.95/vendor/mo, NYC movers at $25 per COI release, failed delivery at $80-$160 per event. Free building report is the hook: one voice call produces a reusable record, builds the database, and gets the retailer to adopt the tool before any invoice. Flagship unit: $19 per verified clearance (call, COI, elevator slot, readiness PDF)."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "tier": "LEAD MAGNET",
+              "name": "Free Building Report",
+              "price": "$0",
+              "description": "Address lookup returns COI rules, elevator hours, dock access, lead time. Unknown buildings get queued and called. Every report builds the shared database."
+            },
+            {
+              "step": 2,
+              "tier": "FRONTEND",
+              "name": "First Clearance Free",
+              "price": "$0 first, then $19",
+              "description": "A new retailer gets their first full managed clearance free. They see the readiness PDF, the sample COI, the booked elevator slot, before any card is charged."
+            },
+            {
+              "step": 3,
+              "tier": "CORE",
+              "name": "Per-Clearance Managed Service",
+              "price": "$19 per clearance",
+              "description": "Call the building, confirm the window, send the COI, book the elevator, deliver a one-page readiness PDF to the retailer and driver. Priced inside the $25 mover line item."
+            },
+            {
+              "step": 4,
+              "tier": "CONTINUITY",
+              "name": "Store Plan",
+              "price": "$499-$999/mo",
+              "description": ""
+            }
+          ]
+        },
+        "more": {
+          "label": "View the full value ladder",
+          "title": "The full value ladder.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "$499 covers 40 clearances and unlimited building lookups. $999 covers 100 clearances and an API into the retailer's order system. Overage at $15 per clearance."
+            }
+          ]
+        }
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "data": {
+          "title": "If you started today.",
+          "subtitle": "First up.",
+          "paragraphs": [
+            "Search is dead for this category. The solution-side seeds (freight elevator reservation, delivery pre-check software, building delivery requirements, failed furniture delivery, building management delivery rules) all returned zero monthly searches on Google Ads. The closest buyer term, certificate of insurance delivery, gets 210 searches a month. There is no inbound funnel to build. The first 100 customers are won on the phone and in the ops manager's inbox, in one city, by a founder who shows up with a working demo and a free first clearance."
+          ]
+        },
+        "more": {
+          "label": "See the detailed plan",
+          "title": null,
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Launch a self-serve SaaS that helps furniture and appliance dispatch teams verify building requirements before committing crews\u2014using sourced, timestamped records that make stale, unknown, and conflicting details visible. Start with a Chicago pilot, combining address-based intake, task tracking, and dispatch-ready clearance reports; then prove repeat usage and fewer access-related reschedules. Next, expand city by city with integrations and tiered plans. Ready to make clearance part of every dispatch?"
+            },
+            {
+              "type": "h",
+              "text": "THE FIRST MOVES"
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, schedule 10 discovery interviews with Chicago retailer dispatch or operations leads and request anonymized examples of failed or rescheduled deliveries."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, verify two building-policy examples from the supplied sources and authorized contacts; publish a dated comparison that clearly marks unknowns and delivery-versus-move scope."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, create a clickable SaaS workflow prototype and offer three retailers a defined paid pilot with success measures for clearance time, reuse, and access-related reschedules."
+            },
+            {
+              "type": "h",
+              "text": "THE MVP"
+            },
+            {
+              "type": "p",
+              "text": "Build a responsive self-serve SaaS with address and delivery intake, structured property records, source links and verification timestamps, task/status tracking, document attachments, and a dispatch hold/review/release report. Pilot with a limited Chicago property set; use human verification only for validation and defined exceptions, and make stale, unknown, and contradictory information visible."
+            },
+            {
+              "type": "h",
+              "text": "WHERE THE FIRST USERS COME FROM"
+            },
+            {
+              "type": "p",
+              "text": "Founder-led outreach to Chicago furniture and appliance retailers \u00b7 Direct access to buyers enables discovery of actual failure causes, workflow fit, and willingness to pay"
+            },
+            {
+              "type": "p",
+              "text": "Chicago white-glove carrier referrals and partnerships \u00b7 Regional carriers encounter access problems across multiple retailers and may help validate reusable property records"
+            },
+            {
+              "type": "p",
+              "text": "LinkedIn and targeted B2B content \u00b7 Evidence-led operational content can attract relevant buyers while clarifying the distinction between routing and building clearance"
+            },
+            {
+              "type": "h",
+              "text": "TIMELINE"
+            },
+            {
+              "type": "p",
+              "text": "1-2 weeks"
+            },
+            {
+              "type": "h",
+              "text": "BUDGET"
+            },
+            {
+              "type": "p",
+              "text": "$0-10K"
+            },
+            {
+              "type": "h",
+              "text": "THE MILESTONE"
+            },
+            {
+              "type": "p",
+              "text": "By month 18, reach 20 recurring retailer or carrier accounts in two cities, with at least 70% monthly account retention, repeat clearance usage, and documented improvement in access-related reschedules or staff time."
+            }
+          ]
+        }
+      },
+      {
+        "id": "napkin",
+        "kicker": "Napkin math",
+        "data": {
+          "title": "Year one, on a napkin.",
+          "intro": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.",
+          "rows": [
+            {
+              "label": "Chicago indep. furniture + appliance retailers (list)",
+              "value": "80"
+            },
+            {
+              "label": "In-person visits over 60 days",
+              "value": "80"
+            },
+            {
+              "label": "Accept free first clearance (assumption 40%)",
+              "value": "32 stores"
+            },
+            {
+              "label": "Convert to paid after first save (assumption 60%)",
+              "value": "19 stores"
+            },
+            {
+              "label": "Add 11 more via carrier referral by day 90 (assumption)",
+              "value": "30 paying stores"
+            },
+            {
+              "label": "Avg doorman deliveries / store / month (assumption)",
+              "value": "20"
+            },
+            {
+              "label": "Price per managed clearance",
+              "value": "$19"
+            },
+            {
+              "label": "Monthly revenue at month 6",
+              "value": "$11,400"
+            },
+            {
+              "label": "Year-1 revenue if growth holds to 60 stores",
+              "value": "$137K"
+            }
+          ],
+          "summary": [
+            "If 30 Chicago independents each send 20 clearances a month at $19, that is $11,400 MRR by month 6. The two assumption rows (close rate, orders per store) are the ones to pressure-test in the first 90 days."
+          ],
+          "ceiling": "$8M-$15M ARR"
+        }
+      }
+    ],
+    "popups": [
+      {
+        "label": "THE CEILING IF IT COMPOUNDS $8M-$15M ARR",
+        "title": "Where the ceiling comes from.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "WHAT $8M ARR TAKES"
+          },
+          {
+            "type": "p",
+            "text": "US indep. furniture retailers (approx, trade est.)"
+          },
+          {
+            "type": "p",
+            "text": "~20,000"
+          },
+          {
+            "type": "p",
+            "text": "Serviceable share in high-rise metros (assumption 20%)"
+          },
+          {
+            "type": "p",
+            "text": "~4,000 stores"
+          },
+          {
+            "type": "p",
+            "text": "Realistic 5-yr penetration (assumption 10%)"
+          },
+          {
+            "type": "p",
+            "text": "~400 stores"
+          },
+          {
+            "type": "p",
+            "text": "Avg clearances/store/mo (assumption)"
+          },
+          {
+            "type": "p",
+            "text": "25"
+          },
+          {
+            "type": "p",
+            "text": "Direct retailer ARR at $19/clearance"
+          },
+          {
+            "type": "p",
+            "text": "$2.28M"
+          },
+          {
+            "type": "p",
+            "text": "3PL wholesale channel ARR (assumption 50K clrs/mo at $12)"
+          },
+          {
+            "type": "p",
+            "text": "$7.2M"
+          },
+          {
+            "type": "p",
+            "text": "DTC checkout plugin ARR (assumption 30K clrs/mo at $19 split)"
+          },
+          {
+            "type": "p",
+            "text": "$3.4M"
+          },
+          {
+            "type": "p",
+            "text": "Policy-data API to BuildingLink / Veyor (assumption)"
+          },
+          {
+            "type": "h",
+            "text": "$500K-$1.5M"
+          },
+          {
+            "type": "p",
+            "text": "The honest cap on this business is $8-15M ARR. The clearance fee is small, the SMB retailer count is limited, and the 3PL wholesale and checkout channels are both margin-thin and gate-kept by someone bigger. A $50M+ outcome requires selling to the 3PL or the building portal, not the retailer."
+          },
+          {
+            "type": "h",
+            "text": "THE CEILING"
+          }
+        ]
+      }
+    ],
+    "inlineLinks": [
+      {
+        "text": "Metropolitan Warehouse and Delivery",
+        "href": "https://www.gomwd.com/services/white-glove-delivery"
+      },
+      {
+        "text": "EveryBooking",
+        "href": "https://everybooking.com/blog/how-much-does-an-ai-phone-agent-cost"
+      },
+      {
+        "text": "Cartesia",
+        "href": "https://www.cartesia.ai/learn/voice-ai-agent-cost"
+      },
+      {
+        "text": "Zeromax Moving",
+        "href": "https://zeromaxmoving.com/blog/coi-for-nyc-moves/"
+      },
+      {
+        "text": "SICA Insurance Services",
+        "href": "https://www.sicaifs.com/contractor/certificate-of-insurance-why-clients-are-asking-for-more-than-ever/"
+      },
+      {
+        "text": "HOSYLY",
+        "href": "https://hosyly.com/blog/fix-false-availability-and-failed-deliveries-a-minimal-sku-data-spec"
+      },
+      {
+        "text": "LOQATE",
+        "href": "https://www.loqate.com/media/bjgbpizl/fixing-failed-deliveries-final.pdf"
+      },
+      {
+        "text": "ZEO ROUTE PLANNER (CITING NATIONAL RETAIL FEDERATION)",
+        "href": "https://zeorouteplanner.com/furniture-delivery-scheduling-challenges-complete-solutions-guide/"
+      },
+      {
+        "text": "BUNGII",
+        "href": "https://bungii.com/resources/last-mile-delivery-challenges/"
+      },
+      {
+        "text": "The Startup Ideas Podcast",
+        "href": "https://www.youtube.com/@GregIsenberg"
+      },
+      {
+        "text": "Visit",
+        "href": "https://www.reddit.com/r/AskNYC/comments/r7ysb6/certificate_of_insurance_for_furniture_delivery/"
+      }
+    ],
+    "linkCount": 38,
+    "sourceUrl": "https://www.ideabrowser.com/hub/ideas/today"
+  },
+  "rawText": "Home\nBrowse\nAgents\nMy Stuff\nAbout me\nAccelerator\nProjects\nExample project\nConnect your AI\nTool deals\nAbout Ideabrowser\nHelp & training\n\u00a9 2026 Ideabrowser\n\u00b7\nLegal\nToggle Sidebar\nIdea of the Day\n1\nGo Pro\nS\n\nIDEA OF THE DAY\u00b7DEC 7, 2026\n\nPrevious\nBrowse all\nSoftware That Checks Building Rules Before Furniture Deliveries\n\nIB Index 7.3\n\u00b7\nSaaS\n\u00b7\n$8M-$15M ARR\n\nCONCEPT MOCKUP\n\nFAILURE RATE\n\n15-20%\n\nfurniture deliveries without proper scheduling, industry data\n\nWHAT IT DEMANDS\n\nField sales\nOps empathy\nWriting\nEngineering\nCapital\n\nTHE REALITY\n\nFIRST REVENUE\n30-60 days\nCAPITAL IN\n$10K-$30K\nDIFFICULTY\nModerate\n\nUP AGAINST\n\nMetropolitan Warehouse and Delivery\n\nMetropolitan Warehouse & Delivery (gomwd.com) runs an asset-based nationwide white glove furniture 3PL since\u2026\n\n+ 9 more mapped\n\nTHE PITCH\n\nA furniture store in Chicago sends a sectional to a 40-story building. The driver gets to the door and the concierge asks for a certificate of insurance the retailer never sent, with the building listed as certificate holder. The freight elevator is booked. The truck leaves full. That one failed delivery costs the store $80 to $160 in crew time, truck slot, restock, and reschedule calls, and 58% of big-and-bulky deliveries end up rescheduled at least once. In NYC, 90% of buildings now require a COI before a mover can enter the lobby.\n\nWHO IT'S FOR\n\nUS independent furniture and appliance retailers delivering oversized items into high-rise residential buildings; first beachhead Chicago independents like Silver Furniture.\n\nTHE GAP\n\nEveryone sits on one side of the handoff. Nobody owns the clearance\n\nWHY NOW\n\nVoice AI dropped 73% in 24 months\n\nAT A GLANCE\n\nFailure rate\n15-20%\nPricing\n$0 to $499-$999/mo\nYear one\n$80K-$150K\nCeiling\n$8M-$15M ARR\n\nWHAT YOU SELL\n\nPer-Clearance Managed Service$19 per clearance\n\nBIGGEST RISK\n\nThe white-glove 3PLs (Metropolitan Warehouse, Diakon, Elite Anywhere) add a 2026 voice agent that calls the building inside their existing retailer contract an\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nVoice AI dropped 73% in 24 months\n\nThe reason nobody built this before is simple: calling 7,000 doorman buildings to log elevator hours, COI templates, and dock windows was a call-center job. In 2024 an AI phone agent cost $1.20 a minute. In 2026 the same call runs $0.18 to $0.45 a minute, and hosted platforms (Vapi, Retell, Bland, Cartesia) now publish prices from $0.03 to $0.14 a minute with Twilio adding one or two cents. A five-minute call to a building super now costs under 30 cents of compute. The managed-clearance workflow (call the building, log the rules, email back the sample COI, book the elevator slot) fits inside the unit economics of a $15-25 per-clearance fee for the first time.\n\nBuilding rules moved the other way at the same time. A 2025 NYC moving guide reports roughly 90% of NYC buildings now require a COI before a move. Co-ops always require one, and condos and luxury rentals ask for $1M to $2M in liability. A 2026 COI explainer from SICA Insurance confirms the standard has tightened: most commercial requesters now demand $1M per occurrence and $2M aggregate, plus umbrella coverage, plus additional insured status (not just certificate holder), plus waiver of subrogation shown on the certificate itself. More buildings, stricter language, less tolerance for a wrong field. The last-mile furniture carriers feel it already: Locus's 2026 analysis says communication gaps on big-and-bulky generate failed deliveries directly, because a customer with no ETA steps out.\n\nSOURCES\nEveryBooking\nCartesia\nZeromax Moving\nSICA Insurance Services\nSee the full timing case\n\nMARKET SNAPSHOT\n\nThe receipts.\n\nPAIN\n\n8/10 SEVERITY\n\n\u201cIf your building requires a Certificate of Insurance (COI) for delivery, we can help once you've placed your order. Once you've received your delivery notification and your order has been scheduled, email us at finalmile@article.com.\u201d\n\nArticle\n\n\u201cCOIs are typically sent to the building manager 24-72 hours before delivery. If your building requires the COI earlier than that, this must be noted at the time of submission. For example: If a COI is submitted on Monday, the earliest available delivery date\u2026\u201d\n\nAshley Furniture NE\n\n\u201cSome buildings require advance booking for elevator access -- coordinate this with your building manager before your delivery window. Complications caused by building restrictions not flagged ahead of time may result in a delivery fee. Some buildings also\u2026\u201d\n\nTOV Furniture\n\nAll 11 receipts, and where these people gather\n\nWHITESPACE\n\nMARKET GAP\n\nEveryone sits on one side of the handoff. Nobody owns the clearance\n\nUnderstand the opening\n\nTHE WEDGE\n\nManaged clearance, not a generic mapping database. A human (plus agents) actually calls the building, books the elevator, and confirms insurance requirements, then stores the verified record.\n\nThe incumbent to beat: Metropolitan Warehouse and Delivery\n\nPROOF & SIGNALS\n\nA failed bulky furniture delivery costs $80-$160 once crew hours, truck slot, restock, and reschedule call are counted; a mid-size store doing 300-400 deliveries/mo sits at a 6-9% failed-first-attempt rate before data cleanup.\n\nHOSYLY\n\nIn the US, 8% of first-time deliveries fail at an average cost of $17.20; 68% of businesses say failed or late delivery is a \"significant cost\" to their operation.\n\nLOQATE\n\nHERO: $176B US furniture and home goods e-commerce sales in 2026 with industry estimates of 15-20% failed furniture delivery rates without proper scheduling systems, and each parcel-grade failure running $17-18 (bulky deliveries $80-160).\n\nZEO ROUTE PLANNER (CITING NATIONAL RETAIL FEDERATION)\n\nBungii cites that 58% of big and bulky items end in a rescheduled delivery, establishing the category pain their carrier network claims to solve down to a sub-2% reschedule rate.\n\nBUNGII\nExplore the evidence\n\nWHO YOU'RE UP AGAINST\n\n10 PLAYERS\n\nJones\n\n(getjones.com) is the dominant AI-powered COI compliance platform for commercial real estate and construction, pricing per tenant or vendor record per property per year with no published rates, serving portfolios of 500-5,000 certificates.\n\nTrustLayer\n\nOffers COI tracking with a free tier up to 50 vendors and paid plans by quote, focused on programs that involve insurance brokers.\n\nbcs\n\nPublishes COI tracking pricing at $0.95 per vendor per month self-service and $17.80 per vendor per year full-service with a $10,000 minimum, with a free tier up to 25 vendors.\n\nBuildingLink\n\nRuns 7,000+ residential communities with a vendor directory that tracks COI compliance and expiration per building, plus delivery notifications and amenity reservations through the resident portal.\n\nMetropolitan Warehouse and Delivery\n\nINCUMBENT\n\nMetropolitan Warehouse & Delivery (gomwd.com) runs an asset-based nationwide white glove furniture 3PL since 1989 with 47 hubs, 98% on-time rate, under 2% damage claims, and 4.2M+ completed deliveries, bundling warehousing with final-mile.\n\nBungii\n\nRuns a nationwide big-and-bulky last-mile network in 125 US cities with a published 95% on-time rate, under 0.2% damage claims, and under 2% reschedule rate on same-day/scheduled deliveries.\n\nDiakon Logistics\n\nA last-mile 3PL built specifically for furniture retailers, arranging white-glove delivery through vetted independent carriers with pre-delivery notifications, address and product verification, and live tracking.\n\nVeyor\n\nA cloud delivery and logistics platform for the built environment with dock scheduling that also handles freight elevator booking and access control, letting a vendor book a dock slot and elevator window together.\n\nPEOPLE ARE ASKING FOR IT\n\nREDDIT\n\n\u201cMy building requires a certificate of insurance for furniture delivery, but the whole process is a little confusing for me.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident\n\n\u201cmy building requires that for any service like that, they have to send proof of insurance with my building listed as the certificate holder.\u201d\n\nr/AskNYC \u00b7 r/AskNYC resident\n\n\u201cWhite Glove delivery service can turn into a UPS Nightmare. After UPS changed the delivery date up to 4 times and refused to give an ETA (I had to babysit Costco and UPS all day), I was told by Costco, it would be \"dumped on the street.\"\u201d\n\nTrustpilot Costco reviews \u00b7 Costco member review\n\nTHE VERDICT\n\nShould you build this?\n\nREASONS TO BUILD\n\nThe failed delivery math is the whole pitch: a bulky furniture failure costs $80-$160 and 58% of big-and-bulky deliveries get rescheduled, so a $19 clearance that catches the COI and elevator problem before dispatch pays for itself on one save a month.\nNobody owns the handoff: Jones and bcs store the certificate, BuildingLink sits inside the building, Metropolitan Warehouse and Bungii own the truck, but no one sells the retailer the pre-dispatch clearance by itself.\nVoice AI just made the workflow buildable solo: a 5-minute call to a building super costs under 30 cents on Vapi or Retell, so the call-every-building task that killed this in 2022 now fits inside a $19 price point.\nThe database compounds: every call logs reusable rules (COI template, elevator hours, dock window) that cut the cost of the next delivery to the same address to near zero, and after 1,000 buildings in Chicago the marginal clearance is almost pure margin.\n\nREASONS TO NOT BUILD\n\nSearch demand does not exist: solution-side seeds like freight elevator reservation and delivery pre-check software all returned zero monthly searches, so this is 24 months of founder-led sales in person, not a paid acquisition play.\nElite Anywhere already markets that it provides the COI when a building requires one, and Metropolitan Warehouse plus Diakon can bolt a voice agent onto their existing retailer contracts and swallow this feature before year two.\nThe customer is the hardest SMB in retail to sell to: independent furniture store owners are offline, price-sensitive, and already push the COI task to the shopper for free (Article, Ashley, TOV all do this), so the retailer has to feel the pain of a specific lost delivery to sign up.\nBuildings have no obligation to pick up an AI voice call or share policy data, and if 40% of calls need a human to close the loop, the per-clearance labor cost eats the $19 price and breaks the unit economics.\nRoast it with your agent\n\nFOUNDER FIT\n\nNot every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo founders with retail dispatch or white-glove delivery experience and str...\nTeams pairing a B2B SaaS builder with a logistics operator or property-access...\nTechnical founders without experience validating operational data or selling ...\nFounders seeking a self-serve product without ongoing customer outreach or da...\n\nAn operator in Chicago, Brooklyn, San Francisco, or any dense high-rise metro who already knows independent furniture retail or residential last-mile delivery. The founder who wins has run a delivery route, worked at a 3PL dispatch desk, managed a furniture store ops team, or sat on a building management staff. They know the vocabulary (COI, dock window, freight elevator reservation, release) and can walk into a store on a Tuesday and talk to the owner like a peer. They are comfortable on the phone, comfortable in a pickup truck, and comfortable writing a short case-study email. Not a technical founder; the engineering is a weekend of agent work. The person who struggles here is the SaaS founder who wants to launch on Product Hunt, run paid ads, and close through demo calls. This idea closes through handshakes and saved failed deliveries.\n\nWHAT IT DEMANDS\n\nField sales\n10\nOps empathy\n8\nWriting\n6\nEngineering\n4\nCapital\n5\n\nTHE REALITY\n\nFIRST REVENUE\n\n30-60 days\n\nCAPITAL IN\n\n$10K-$30K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card\n\nWHAT YOU'D SELL\n\nThe value ladder.\n\nPricing anchors from the market: Jones at $3,500+/yr per property, bcs at $0.95/vendor/mo, NYC movers at $25 per COI release, failed delivery at $80-$160 per event. Free building report is the hook: one voice call produces a reusable record, builds the database, and gets the retailer to adopt the tool before any invoice. Flagship unit: $19 per verified clearance (call, COI, elevator slot, readiness PDF).\n\n1\n\nLEAD MAGNET\n\nFree Building Report($0)\n\nAddress lookup returns COI rules, elevator hours, dock access, lead time. Unknown buildings get queued and called. Every report builds the shared database.\n\n2\n\nFRONTEND\n\nFirst Clearance Free($0 first, then $19)\n\nA new retailer gets their first full managed clearance free. They see the readiness PDF, the sample COI, the booked elevator slot, before any card is charged.\n\n3\n\nCORE\n\nPer-Clearance Managed Service($19 per clearance)\n\nCall the building, confirm the window, send the COI, book the elevator, deliver a one-page readiness PDF to the retailer and driver. Priced inside the $25 mover line item.\n\n4\n\nCONTINUITY\n\nStore Plan($499-$999/mo)\n\nView the full value ladder\n\nTHE PLAN\n\nIf you started today.\nFirst up.\n\nSearch is dead for this category. The solution-side seeds (freight elevator reservation, delivery pre-check software, building delivery requirements, failed furniture delivery, building management delivery rules) all returned zero monthly searches on Google Ads. The closest buyer term, certificate of insurance delivery, gets 210 searches a month. There is no inbound funnel to build. The first 100 customers are won on the phone and in the ops manager's inbox, in one city, by a founder who shows up with a working demo and a free first clearance.\n\nSee the detailed plan\nYear one, on a napkin.\nNAPKIN MATH\n\nWhat the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nChicago indep. furniture + appliance retailers (list)\n80\nIn-person visits over 60 days\n80\nAccept free first clearance (assumption 40%)\n32 stores\nConvert to paid after first save (assumption 60%)\n19 stores\nAdd 11 more via carrier referral by day 90 (assumption)\n30 paying stores\nAvg doorman deliveries / store / month (assumption)\n20\nPrice per managed clearance\n$19\nMonthly revenue at month 6\n$11,400\nYear-1 revenue if growth holds to 60 stores\n$137K\n\nIf 30 Chicago independents each send 20 clearances a month at $19, that is $11,400 MRR by month 6. The two assumption rows (close rate, orders per store) are the ones to pressure-test in the first 90 days.\n\nTHE CEILING IF IT COMPOUNDS\n$8M-$15M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\nJam on it with your agent.\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 8/10 for \"Software That Checks Building Rules Before Fu\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nWhat'd you think of this idea?\nChef's kiss\nPretty interesting\nYou didn't bring the heat\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nFeature request\nProblem\nI'd like a reply\nSend feedback\nHide this widget on this device\nFeedback",
+  "status": "not_started",
+  "notes": "",
+  "_source_url": "https://www.ideabrowser.com/hub/ideas/today",
+  "_scraped_at": "2026-12-07T20:19:41.367262+00:00",
+  "_crawl_had_errors": true
+}
