@@ -1,0 +1,1207 @@
+{
+  "id": "2026-12-09",
+  "date": "2026-12-09",
+  "title": "A platform that digitizes a CNC shop's paper maintenance records",
+  "tagline": "A US machine shop with 15 CNC machines has a binder next to each one. Three generations of operators wrote in them in pencil and pen. Spindle rebuilds, alarm co...",
+  "badges": [],
+  "description": "A US machine shop with 15 CNC machines has a binder next to each one. Three generations of operators wrote in them in pencil and pen. Spindle rebuilds, alarm codes, the quirky fix that only one retired tech knew. The 2023 Census counts 17,156 US machine-shop establishments. Industry surveys show 46% to 73% of small manufacturers still track maintenance on paper or spreadsheets. When the owner sells, the buyer asks for 10 years of records. The owner hands over boxes. The sale price drops.",
+  "scores": {
+    "opportunity": {
+      "score": null,
+      "label": ""
+    },
+    "problem": {
+      "score": null,
+      "label": ""
+    },
+    "feasibility": {
+      "score": null,
+      "label": ""
+    },
+    "whyNow": {
+      "score": null,
+      "label": ""
+    }
+  },
+  "keywords": [],
+  "marketGap": "",
+  "executionPlan": "",
+  "executionDifficulty": {
+    "score": null,
+    "note": ""
+  },
+  "categorization": {
+    "type": null,
+    "market": null,
+    "target": null,
+    "competitor": null
+  },
+  "communitySignals": {},
+  "communitySignalsDetail": "",
+  "communitySignalsRich": {},
+  "otherCommunitiesExtra": {},
+  "businessFitDeep": {},
+  "scoreCardsDeep": {},
+  "valueEquation": "",
+  "marketMatrix": "",
+  "acpFramework": "",
+  "valueLadderDetail": "",
+  "proofSignals": "",
+  "whyNowDetail": "",
+  "keywordAnalysisDetail": "",
+  "newLayoutSections": {
+    "At a Glance": "US machine shops\n17,156\nPricing\n$0 to $400/mo per shop\nYear one\n$150K-$250K\nCeiling\n$4M-$8M ARR\n\nWHAT YOU SELL\n\nSearchable machine history seat$400/mo per shop\n\nBIGGEST RISK\n\nIncumbent counter: UpKeep already publishes a $1,500 Quickstart tier and MicroMain and M1 offer paper and handwritten-list migration bundled with their CMMS. I\u2026\n\nInterested?\nAdd to project\nBuild this idea",
+    "Why Now": "AI reads the binder, boomers sell the shop, 42% of machinist jobs are backfills for retirees\n\nAT A GLANCE\n\nUS machine shops\n17,156\nPricing\n$0 to $400/mo per shop\nYear one\n$150K-$250K\nCeiling\n$4M-$8M ARR\n\nWHAT YOU SELL\n\nSearchable machine history seat$400/mo per shop\n\nBIGGEST RISK\n\nIncumbent counter: UpKeep already publishes a $1,500 Quickstart tier and MicroMain and M1 offer paper and handwritten-list migration bundled with their CMMS. I\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nAI reads the binder, boomers sell the shop, 42% of machinist jobs are backfills for retirees\n\nThe first force is technical. Handwriting OCR was unusable for messy shop paper 24 months ago. Traditional OCR still runs 40 to 60 percent accuracy on cursive. Vision-language models (GPT-5, Gemini 3, Claude) now hit 85 to 95 percent on legible handwriting, and over 98.5 percent on complex character sets. The jump is not marketing: it is the difference between a stack of PDFs and a searchable asset history keyed to a machine serial number. The $1,500 to $5,000 price point only works because the extraction step is now mostly a prompt, not a team of typists.\n\nThe second force is who owns the shop. The US has 17,156 machine-shop establishments, most of them under 20 employees. Retirement is now the top reason owners sell, cited by 72 percent of sellers in $1M to $2M deals in the Q2 2026 IBBA Market Pulse. Project Equity counts 2.3 to 3 million boomer-owned small businesses in transition this decade. Four 2026 private-equity deals on the public record include AS9100 and ITAR-certified shops, one founded in 1957, one with 40+ CNC machines. The buyer always asks for the maintenance history. The seller with searchable binders gets paid more. The one without takes the discount.",
+    "Proof & Signals": "73% of small manufacturers still rely on spreadsheets or paper for maintenance tracking, per a 2026 industry guide.\n\nOXMAINT (INDUSTRY GUIDE)\n\nIn Plant Engineering's 2020 study, 50% of facilities used a CMMS while 46% still used clipboards or paper records and 47% used in-house spreadsheets (respondents could select multiple), confirming paper is still a live method even at facilities that also run CMMS.\n\nPLANT ENGINEERING 2020 (VIA EWORKORDERS)\n\nPer Software Advice via Facility Executive (2024), 48% of prospective CMMS buyers are still running maintenance on manual methods: paper, spreadsheets, or both.\n\nSOFTWARE ADVICE (VIA FACILITY EXECUTIVE, 2024)\n\nThe US has 17,156 machine-shop establishments under NAICS 332710 (Census County Business Patterns 2023), and an industry guide reports 73% of small manufacturers still rely on spreadsheets or paper for maintenance tracking, defining the TAM for this done-for-you digitization offer.\n\nUS CENSUS COUNTY BUSINESS PATTERNS 2023 (NAICS 332710)\nExplore the evidence",
+    "Market Snapshot": "The receipts.\n\nPAIN\n\n7/10 SEVERITY\n\n\u201cThe technician complains that data entry takes too much time. The planner says work orders are incomplete. The maintenance manager does not fully trust the system reports. The operations team still faces repeated equipment failures, and the reliability\u2026\u201d\n\nReliaMag \u00b7 Farshad Bakhshi, ReliaMag (Nov 2026)\n\n\u201cThe result? A digital wasteland. Half the work orders are assigned to a generic \"Misc. Equipment\" asset, failure codes are left blank, and resolution notes simply read \"Fixed it.\" The leadership team is blind.\u201d\n\nOxmaint \u00b7 Oxmaint editorial\n\n\u201cWhen logs pile up in binders and nobody can search them, move them into a CMMS, where the same entries form the machine history.\u201d\n\nRemanently \u00b7 Remanently (Nov 2026)\n\nAll 11 receipts, and where these people gather",
+    "Whitespace": "MARKET GAP\n\nThree crowded categories surround the shop. None picks up the binder\n\nUnderstand the opening\n\nTHE WEDGE\n\nHorizontal CMMS vendors sell software and leave data entry to the shop. This offer is done-for-you: pick up the binders, scan, verify handwriting extraction, and hand back a searchable history keyed to each machine's serial number.\n\nThe incumbent to beat: MaintainX\n\nPROOF & SIGNALS\n\n73% of small manufacturers still rely on spreadsheets or paper for maintenance tracking, per a 2026 industry guide.\n\nOXMAINT (INDUSTRY GUIDE)\n\nIn Plant Engineering's 2020 study, 50% of facilities used a CMMS while 46% still used clipboards or paper records and 47% used in-house spreadsheets (respondents could select multiple), confirming paper is still a live method even at facilities that also run CMMS.\n\nPLANT ENGINEERING 2020 (VIA EWORKORDERS)\n\nPer Software Advice via Facility Executive (2024), 48% of prospective CMMS buyers are still running maintenance on manual methods: paper, spreadsheets, or both.\n\nSOFTWARE ADVICE (VIA FACILITY EXECUTIVE, 2024)\n\nThe US has 17,156 machine-shop establishments under NAICS 332710 (Census County Business Patterns 2023), and an industry guide reports 73% of small manufacturers still rely on spreadsheets or paper for maintenance tracking, defining the TAM for this done-for-you digitization offer.\n\nUS CENSUS COUNTY BUSINESS PATTERNS 2023 (NAICS 332710)\nExplore the evidence",
+    "Who You're Up Against": "11 PLAYERS\n\nMaintainX\n\nINCUMBENT\n\n: the mobile-first CMMS leader, Essential $20/user/mo, Premium $65/user/mo billed annually (free Basic tier).\n\nUpKeep\n\nCMMS: Lite/Essential $20-24/user/mo, Starter/Business Plus $45-75/user/mo.\n\nFiix\n\nBy Rockwell Automation: free Basic plan, $45/user/mo Basic, $75/user/mo Professional, Enterprise custom.\n\nLimble CMMS\n\n: free Basic tier, Standard around $28-40/user/mo, Premium+ around $69/user/mo (quote-based through pricing calculator).\n\nMicroMain\n\nOffers \"Data Services\" as a paid add-on: existing records from CMMS, facility management systems, or spreadsheets are transferred into MicroMain; they also provide templates for self-collection.\n\nM1 Software\n\nOffers data migration including from handwritten lists as a bundled service tied to its CMMS: \"Whether importing from spreadsheets, legacy systems, or handwritten lists, our team supports full data transfers including assets, maintenance records, and compliance documentation.\" Direct competitor on the handwritten-source claim.\n\nHandwritingOCR.com\n\nHandwriting OCR SaaS tools are commodity-priced and available today: HandwritingOCR.com sells 250 pages for $19/month, reads cursive/print/mixed styles.\n\nScanNmore\n\nDocument scanning service providers (SmoothPhotoScanning, ScanNmore, RecordsForce, VDocs, ScanPro) are the DIY-adjacent commodity: $0.07-$0.12/page for standard B&W scanning, roughly $140-$300 per full banker's box.",
+    "People Are Asking For It": "REDDIT\n\n\u201cDo not migrate garbage data into a new system. Export the old, messy data into a read-only archive (like Excel or a BI tool) for historical reference, and start fresh in the new CMMS with a strictly governed asset hierarchy and clean PM schedules. Migrating\u2026\u201d\n\nOxmaint \u00b7 Oxmaint editorial\n\n\u201cCheck and see if there's a record of maintenance on the machines. The previous owners mindset was run it until it dies and then buy a new one.\u201d\n\nr/Machinists \u00b7 r/Machinists commenter on \"Buying a old cnc shop\"\n\n\u201cService records tell you how the previous owner maintained the machine. Ask for maintenance logs, repair invoices, alarm history, and any records tied to drive faults or spindle work. Good records help you see past problems before they become your problems.\u201d\n\nCNC Service Co \u00b7 CNC Service Co editorial",
+    "The Verdict": "Should you build this?\n\nREASONS TO BUILD\n\nThe pain is documented in the shop's own words: MaintainX, Oxmaint, The Fabricator trade press, and r/Machinists all describe the grease-stained cabinet and the missing page in the same scene, and 46% to 73% of small manufacturers still run maintenance on paper.\nThe price point is already proven: UpKeep publishes a $1,500 Quickstart migration tier, Facilio pegs SMB CMMS migrations at $1,000 to $5,000, so you are not inventing a price the market has to learn.\nThree timing forces hit the same owner at once: 72% of $1M to $2M business sales happen because the owner is retiring, 42% of machinist jobs backfill retirees, and AS9100 requires 20 to 40 years of legible records. A retiring aerospace-certified owner cannot ignore all three.\nOCR crossed the usable line in the last 24 months, from 40% to 60% on cursive to 85% to 95% on legible handwriting with vision models, so an agent-led team can ship the extraction pipeline in weeks and spend its energy on sales, not on R&D.\n\nREASONS TO NOT BUILD\n\nZero people search for the offer: every solution term tested returns 0 US monthly searches, so there is no inbound and the founder makes 180 cold calls to close 30 to 40 projects in year one.\nThe industry's own editorial argues against the pitch: Oxmaint, ReliaMag, and MicroMain all tell shops NOT to migrate old messy data into a new CMMS, so every sales call starts by reframing the offer away from \"feed your CMMS.\"\nIncumbents can crush this with a feature: UpKeep already runs a $1,500 Quickstart, M1 Software explicitly lists \"handwritten lists\" in its migration copy, and Autodesk now owns MaintainX and sells Fusion to the same shop. A bundled free-migration promo kills the standalone offer.\nThe honest ceiling is $4M to $8M ARR with heavy services drag (pickup, scan, QA, serial-number keying), which means a durable small business for one operator, not a venture-scale outcome, and the founder needs to want that life.\nRoast it with your agent",
+    "Founder Fit": "Not every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo founder with CNC-shop or maintenance experience who can build a simple S...\nTeam pairing a technical builder with a manufacturing or CMMS migration speci...\nFounders without access to machine shops or experience with industrial workflows\nTechnical founders seeking a fully automated product without hands-on documen...\n\nAn ex-machine-shop owner, operations manager, or CMMS implementation consultant in their 30s or 40s who has already sat across the desk from a 65-year-old shop owner and can talk about spindle rebuilds without a cheat sheet. Bonus if they already have relationships with a few M&A brokers or used-CNC dealers. The coding work is agent-leveraged (any modern team ships the extraction pipeline in weeks). What is scarce: domain trust, the willingness to drive four hours to pick up five banker's boxes, and the stomach for a two-month sales cycle with no inbound. A pure SaaS founder with no shop exposure will quit at month four.\n\nWHAT IT DEMANDS\n\nDomain depth\n9\nSales\n9\nDistribution\n8\nOperations grit\n7\nEngineering\n4\n\nTHE REALITY\n\nFIRST REVENUE\n\n60-120 days\n\nCAPITAL IN\n\n$15K-$40K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card",
+    "What You'd Sell": "The value ladder.\n\nFree binder audit: on-site or mail-in count, three sample extractions, flat quote returned in 48 hours. Flat project fee: $1,500 (under 10 machines), $3,500 (10-25), $5,000 (25-50 or heavy volume). Monthly seat: $400 per shop flat, not per user.\n\n1\n\nLEAD MAGNET\n\nFree binder audit and sample extract($0)\n\nOn-site or mail-in count of binders and boxes, three pages per machine extracted into a sample asset history, flat quote returned in 48 hours.\n\n2\n\nFRONTEND\n\nFlat-fee binder project($1,500-$5,000)\n\nPickup, scan, serial-number keying, handwriting extraction, QA pass, delivered as a searchable web app plus CSV export to the shop's CMMS.\n\n3\n\nCORE\n\nSearchable machine history seat($400/mo per shop)\n\nFlat monthly fee for the hosted history, phone-photo capture of new entries, and a quarterly re-scan of any new paper. Not per user.\n\n4\n\nCONTINUITY\n\nResale and audit packet($2,500 per sale / $750 per machine)\n\nView the full value ladder",
+    "The Plan": "If you started today.\nFirst up.\n\nNobody searches for \"digitize maintenance binders.\" Zero US monthly searches on every solution term tested. The one adjacent term, \"CNC machine maintenance log,\" draws 10 searches a month. SEO and paid search are not the channel. The founder creates the demand one shop at a time, so the first 100 customers come from people whose job already includes telling shop owners what their records are worth: machine-shop M&A brokers, used-CNC dealers, PE roll-up firms, and CMMS implementation partners.\n\nSee the detailed plan\nYear one, on a napkin.",
+    "Napkin Math": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nUS machine shops (NAICS 332710, 2023 Census)\n17,156\nShops with 5-50 machines (target slice, assumption)\n~4,500\nBrokers and dealers contacted in year one (assumption)\n60\nWarm shop intros per channel partner (assumption)\n3\nTotal warm leads (60 x 3)\n180\nAudit-to-project close rate (assumption)\n20%\nProjects closed in year one\n36\nBlended project price (mix of $1.5K/$3.5K/$5K)\n$3,200\nYear-one project revenue (36 x $3,200)\n$115,200\nProjects that convert to $400/mo seat (assumption)\n50%\nSeats live by month 12 (ramping, assumption)\n~18 avg\nRecurring revenue year one (18 x $400 x 12)\n$86,400\nResale packets sold (assumption, 10% of installed base)\n3\nResale revenue (3 x $2,500)\n$7,500\nYear-one total revenue\n~$209,000\n\nYear one: ~$209K from 36 projects, ~18 active seats, and a handful of resale packets. Most inputs here are assumptions (close rate, partner yield, seat conversion); the only verified anchors are the 17,156-shop base, the $1,500-$5,000 project price, and the $400 seat ceiling set by competing CMMS seat math. The business is real but gated on sales motion, not on software.\n\nTHE CEILING IF IT COMPOUNDS\n$4M-$8M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cTiming scored 8/10 for \"A platform that digitizes a CNC shop's paper\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nProblem\nI'd like a reply"
+  },
+  "newLayoutExpandedSections": {
+    "The Full Timing Case": {
+      "text": "8\n/10\nTIMING\n\nOCR, boomer owner retirements (72% of $1M-$2M sales), 42% of machinist openings backfilling retirees, and 20-40 year AS9100 record retention land at the same shop in the same year.\n\nThe first force is technical. Handwriting OCR was unusable for messy shop paper 24 months ago. Traditional OCR still runs 40 to 60 percent accuracy on cursive. Vision-language models (GPT-5, Gemini 3, Claude) now hit 85 to 95 percent on legible handwriting, and over 98.5 percent on complex character sets. The jump is not marketing: it is the difference between a stack of PDFs and a searchable asset history keyed to a machine serial number. The $1,500 to $5,000 price point only works because the extraction step is now mostly a prompt, not a team of typists.\n\nThe second force is who owns the shop. The US has 17,156 machine-shop establishments, most of them under 20 employees. Retirement is now the top reason owners sell, cited by 72 percent of sellers in $1M to $2M deals in the Q2 2026 IBBA Market Pulse. Project Equity counts 2.3 to 3 million boomer-owned small businesses in transition this decade. Four 2026 private-equity deals on the public record include AS9100 and ITAR-certified shops, one founded in 1957, one with 40+ CNC machines. The buyer always asks for the maintenance history. The seller with searchable binders gets paid more. The one without takes the discount.\n\nThe third force is the machinist. 42 percent of US machinist job openings now come from retirements rather than growth, and five skilled trades workers retire for every two who enter. The person who knows which spindle sounds wrong, and wrote it in a binder in 1998, is gone or going. The binder is suddenly the only place that knowledge still lives, which raises its value and the cost of losing it.\n\nAS9100 adds the compliance floor. Aerospace suppliers must keep maintenance and traceability records legible and audit-ready for 20 to 40 years, depending on the part's service life. A grease-stained binder in a filing cabinet does not meet legible-and-retrievable in any real audit. Shops chasing aerospace, medical, or defense work have a hard reason to digitize, not a soft one.\n\nTHE SIGNALS\n\nOCR crossed the usable line: 85-95% accuracy on legible handwriting with vision models, up from 40-60% on cursive with traditional OCR.\nSuccession is the sales trigger: 72% of sellers in $1M-$2M business deals sell because of retirement (IBBA Q2 2026). A buyer who asks for 10 years of maintenance history gets a binder or a database.\nWorkforce exit is accelerating: 42% of machinist openings backfill retirees; 5 retire for every 2 who enter. The tacit knowledge in the binder has no second copy.\nCompliance floor is real: AS9100 requires 20-40 year legible, audit-ready records. Paper fails that test every audit cycle.\nHonest counter: nobody is searching for \"digitize maintenance binders\" (zero US monthly searches on every solution term tested). The founder has to create the demand, not capture it, and the big CMMS vendors could add a migration service in a quarter if they decide the segment matters.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "MaintainX": "https://www.getmaintainx.com/pricing",
+        "Imagetotable.ai": "https://imagetotable.ai/blog/complete-guide-handwriting-ocr",
+        "Extend.ai": "https://www.extend.ai/resources/ocr-and-ai-vision-language-models-replacing-text-recognition",
+        "IBBA Market Pulse Q2 2026": "https://www.merakidealmakers.com/articles/silver-tsunami-baby-boomer-business-sales",
+        "Project Equity": "https://www.acquisitionace.io/data/statistics",
+        "\u201cThe technician complains that data entry takes too much time. The planner says work orders are incomplete. The maintenance manager does not fully trust the system reports. The operations team still f": "https://reliamag.com/topics/articles/maintenance-data-reliability-decisions",
+        "\u201cThe result? A digital wasteland. Half the work orders are assigned to a generic \"Misc. Equipment\" asset, failure codes are left blank, and resolution notes simply read \"Fixed it.\" The leadership team": "https://oxmaint.com/article/maintenance-data-quality-cmms",
+        "\u201cWhen logs pile up in binders and nobody can search them, move them into a CMMS, where the same entries form the machine history.\u201d\n\nRemanently \u00b7 Remanently (Nov 2026)": "https://remanently.com/blog/equipment-maintenance-log",
+        "OXMAINT (INDUSTRY GUIDE)": "https://oxmaint.com/industries/manufacturing-plant/best-cmms-software-small-manufacturing-plants-2026",
+        "PLANT ENGINEERING 2020 (VIA EWORKORDERS)": "https://eworkorders.com/cmms-industry-articles-eworkorders/asset-tracking-efficiency/",
+        "SOFTWARE ADVICE (VIA FACILITY EXECUTIVE, 2024)": "https://maintenanceplanning.com/blog/best-cmms-small-manufacturing",
+        "US CENSUS COUNTY BUSINESS PATTERNS 2023 (NAICS 332710)": "https://domesticsuppliers.com/blog/how-many-machine-shops-in-the-us",
+        "MaintainX\n\nINCUMBENT\n\n: the mobile-first CMMS leader, Essential $20/user/mo, Premium $65/user/mo billed annually (free Basic tier).": "https://www.getmaintainx.com/pricing",
+        "UpKeep\n\nCMMS: Lite/Essential $20-24/user/mo, Starter/Business Plus $45-75/user/mo.": "https://www.onupkeep.com/pricing",
+        "Fiix\n\nBy Rockwell Automation: free Basic plan, $45/user/mo Basic, $75/user/mo Professional, Enterprise custom.": "https://www.fiixsoftware.com/pricing/",
+        "Limble CMMS\n\n: free Basic tier, Standard around $28-40/user/mo, Premium+ around $69/user/mo (quote-based through pricing calculator).": "https://limblecmms.com/pricing/",
+        "MicroMain\n\nOffers \"Data Services\" as a paid add-on: existing records from CMMS, facility management systems, or spreadsheets are transferred into MicroMain; they also provide templates for self-collec": "https://micromain.com/data-services/",
+        "M1 Software\n\nOffers data migration including from handwritten lists as a bundled service tied to its CMMS: \"Whether importing from spreadsheets, legacy systems, or handwritten lists, our team supports": "https://m1software.io/data-migration",
+        "HandwritingOCR.com\n\nHandwriting OCR SaaS tools are commodity-priced and available today: HandwritingOCR.com sells 250 pages for $19/month, reads cursive/print/mixed styles.": "https://www.handwritingocr.com/",
+        "ScanNmore\n\nDocument scanning service providers (SmoothPhotoScanning, ScanNmore, RecordsForce, VDocs, ScanPro) are the DIY-adjacent commodity: $0.07-$0.12/page for standard B&W scanning, roughly $140-$": "https://boxchive.com/document-scanning-cost/",
+        "\u201cDo not migrate garbage data into a new system. Export the old, messy data into a read-only archive (like Excel or a BI tool) for historical reference, and start fresh in the new CMMS with a strictly": "https://oxmaint.com/article/maintenance-data-quality-cmms",
+        "\u201cCheck and see if there's a record of maintenance on the machines. The previous owners mindset was run it until it dies and then buy a new one.\u201d\n\nr/Machinists \u00b7 r/Machinists commenter on \"Buying a old": "https://www.reddit.com/r/Machinists/comments/1pe2wyp/buying_a_old_cnc_shop/",
+        "\u201cService records tell you how the previous owner maintained the machine. Ask for maintenance logs, repair invoices, alarm history, and any records tied to drive faults or spindle work. Good records he": "https://www.cncserviceco.com/post/9-things-to-know-before-buying-a-used-cnc-machine"
+      }
+    },
+    "Proof & Signals (Full)": {
+      "text": "THE HARD NUMBERS\n\n73% of small manufacturers still rely on spreadsheets or paper for maintenance tracking, per a 2026 industry guide.\n\nOXMAINT (INDUSTRY GUIDE)\n\nIn Plant Engineering's 2020 study, 50% of facilities used a CMMS while 46% still used clipboards or paper records and 47% used in-house spreadsheets (respondents could select multiple), confirming paper is still a live method even at facilities that also run CMMS.\n\nPLANT ENGINEERING 2020 (VIA EWORKORDERS)\n\nPer Software Advice via Facility Executive (2024), 48% of prospective CMMS buyers are still running maintenance on manual methods: paper, spreadsheets, or both.\n\nSOFTWARE ADVICE (VIA FACILITY EXECUTIVE, 2024)\n\nThe US has 17,156 machine-shop establishments under NAICS 332710 (Census County Business Patterns 2023), and an industry guide reports 73% of small manufacturers still rely on spreadsheets or paper for maintenance tracking, defining the TAM for this done-for-you digitization offer.\n\nUS CENSUS COUNTY BUSINESS PATTERNS 2023 (NAICS 332710)\n\nPEOPLE ARE ASKING FOR IT\n\n\u201cDo not migrate garbage data into a new system. Export the old, messy data into a read-only archive (like Excel or a BI tool) for historical reference, and start fresh in the new CMMS with a strictly governed asset hierarchy and clean PM schedules. Migrating\u2026\u201d\n\nOxmaint \u00b7 Oxmaint editorial\n\n\u201cCheck and see if there's a record of maintenance on the machines. The previous owners mindset was run it until it dies and then buy a new one.\u201d\n\nr/Machinists \u00b7 r/Machinists commenter on \"Buying a old cnc shop\"\n\n\u201cService records tell you how the previous owner maintained the machine. Ask for maintenance logs, repair invoices, alarm history, and any records tied to drive faults or spindle work. Good records help you see past problems before they become your problems.\u201d\n\nCNC Service Co \u00b7 CNC Service Co editorial\n\nWHAT THE RESEARCH SAYS\n\nMaintenance history can be hard to retrieve when it is trapped in paper binders.\nCMMS migrations and technician transitions create moments when old records become newly valuable.\nExisting maintenance software manages current workflows, but messy historical conversion remains a distinct challenge.\nThere is engagement around maintenance software and migration\u2014but little direct evidence of buyers paying for this specific service.\n\nThe evidence validates a real adjacent problem: maintenance teams use CMMS tools, seek implementation and migration expertise, and discuss maintenance tracking and historical repairs. It also identifies a plausible gap between paper archives, generic document processing, and structured CMMS records. However, the supplied material does not establish paid demand for handwritten-record conversion among independent CNC shops: it includes no named customer, paid pilot, pre-order, deposit, or verified accuracy benchmark. Treat this as a promising service-assisted migration hypothesis to test with paid archive assessments, not as validated recurring SaaS demand.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "MaintainX": "https://www.getmaintainx.com/pricing",
+        "Imagetotable.ai": "https://imagetotable.ai/blog/complete-guide-handwriting-ocr",
+        "Extend.ai": "https://www.extend.ai/resources/ocr-and-ai-vision-language-models-replacing-text-recognition",
+        "IBBA Market Pulse Q2 2026": "https://www.merakidealmakers.com/articles/silver-tsunami-baby-boomer-business-sales",
+        "Project Equity": "https://www.acquisitionace.io/data/statistics",
+        "\u201cThe technician complains that data entry takes too much time. The planner says work orders are incomplete. The maintenance manager does not fully trust the system reports. The operations team still f": "https://reliamag.com/topics/articles/maintenance-data-reliability-decisions",
+        "\u201cThe result? A digital wasteland. Half the work orders are assigned to a generic \"Misc. Equipment\" asset, failure codes are left blank, and resolution notes simply read \"Fixed it.\" The leadership team": "https://oxmaint.com/article/maintenance-data-quality-cmms",
+        "\u201cWhen logs pile up in binders and nobody can search them, move them into a CMMS, where the same entries form the machine history.\u201d\n\nRemanently \u00b7 Remanently (Nov 2026)": "https://remanently.com/blog/equipment-maintenance-log",
+        "OXMAINT (INDUSTRY GUIDE)": "https://oxmaint.com/industries/manufacturing-plant/best-cmms-software-small-manufacturing-plants-2026",
+        "PLANT ENGINEERING 2020 (VIA EWORKORDERS)": "https://eworkorders.com/cmms-industry-articles-eworkorders/asset-tracking-efficiency/",
+        "SOFTWARE ADVICE (VIA FACILITY EXECUTIVE, 2024)": "https://maintenanceplanning.com/blog/best-cmms-small-manufacturing",
+        "US CENSUS COUNTY BUSINESS PATTERNS 2023 (NAICS 332710)": "https://domesticsuppliers.com/blog/how-many-machine-shops-in-the-us",
+        "MaintainX\n\nINCUMBENT\n\n: the mobile-first CMMS leader, Essential $20/user/mo, Premium $65/user/mo billed annually (free Basic tier).": "https://www.getmaintainx.com/pricing",
+        "UpKeep\n\nCMMS: Lite/Essential $20-24/user/mo, Starter/Business Plus $45-75/user/mo.": "https://www.onupkeep.com/pricing",
+        "Fiix\n\nBy Rockwell Automation: free Basic plan, $45/user/mo Basic, $75/user/mo Professional, Enterprise custom.": "https://www.fiixsoftware.com/pricing/",
+        "Limble CMMS\n\n: free Basic tier, Standard around $28-40/user/mo, Premium+ around $69/user/mo (quote-based through pricing calculator).": "https://limblecmms.com/pricing/",
+        "MicroMain\n\nOffers \"Data Services\" as a paid add-on: existing records from CMMS, facility management systems, or spreadsheets are transferred into MicroMain; they also provide templates for self-collec": "https://micromain.com/data-services/",
+        "M1 Software\n\nOffers data migration including from handwritten lists as a bundled service tied to its CMMS: \"Whether importing from spreadsheets, legacy systems, or handwritten lists, our team supports": "https://m1software.io/data-migration",
+        "HandwritingOCR.com\n\nHandwriting OCR SaaS tools are commodity-priced and available today: HandwritingOCR.com sells 250 pages for $19/month, reads cursive/print/mixed styles.": "https://www.handwritingocr.com/",
+        "ScanNmore\n\nDocument scanning service providers (SmoothPhotoScanning, ScanNmore, RecordsForce, VDocs, ScanPro) are the DIY-adjacent commodity: $0.07-$0.12/page for standard B&W scanning, roughly $140-$": "https://boxchive.com/document-scanning-cost/",
+        "\u201cDo not migrate garbage data into a new system. Export the old, messy data into a read-only archive (like Excel or a BI tool) for historical reference, and start fresh in the new CMMS with a strictly": "https://oxmaint.com/article/maintenance-data-quality-cmms",
+        "\u201cCheck and see if there's a record of maintenance on the machines. The previous owners mindset was run it until it dies and then buy a new one.\u201d\n\nr/Machinists \u00b7 r/Machinists commenter on \"Buying a old": "https://www.reddit.com/r/Machinists/comments/1pe2wyp/buying_a_old_cnc_shop/",
+        "\u201cService records tell you how the previous owner maintained the machine. Ask for maintenance logs, repair invoices, alarm history, and any records tied to drive faults or spindle work. Good records he": "https://www.cncserviceco.com/post/9-things-to-know-before-buying-a-used-cnc-machine"
+      }
+    },
+    "The Opening (Full Market Analysis)": {
+      "text": "MaintainX: $20 to $65 per user per month (Essential $20, Premium $65 billed annually); $3.6B Autodesk acquisition closed Aug 3, 2026; now inside a new Autodesk Operations Solutions unit with Fusion and Tandem.\n\nFiix (Rockwell): free plus $45 to $75 per user per month; owns Rockwell-standardized plants.\n\nLimble: free plus $28 to $69 per user per month; fast-deployment story, by-quote at the top.\n\nMachineMetrics: CNC-native edge devices on Mazak, Haas, Okuma, DMG MORI, FANUC; owns the live-data layer, not the history layer.\n\nTulip: no-code MES at $100 per interface per month; already sells an Equipment Logbook product that names the paper-binder pain in its marketing.\n\nTractian: sensor-plus-CMMS for predictive maintenance, custom pricing, 4.7 G2.\n\nMicroMain and M1 Software: both offer data migration as a paid service, M1 specifically mentions \"handwritten lists,\" but migration is bundled with their own CMMS.\n\nDocument scanning vendors: $0.07 to $0.12 per page, $140 to $300 per banker's box; produce PDFs, not asset-level history.\n\nHandwriting OCR SaaS (HandwritingOCR.com $19/month for 250 pages, Lido, Reducto): the raw tools a DIY shop or a new entrant can stitch together today.\n\nYour way in: Horizontal CMMS vendors sell software and leave data entry to the shop. This offer is done-for-you: pick up the binders, scan, verify handwriting extraction, and hand back a searchable history keyed to each machine's serial number.\n\nThe incumbent to beat: MaintainX\n\nWHO\u2019S ALREADY IN THE MARKET\n\nMaintainX\n\nINCUMBENT\n\n: the mobile-first CMMS leader, Essential $20/user/mo, Premium $65/user/mo billed annually (free Basic tier).\n\nUpKeep\n\nCMMS: Lite/Essential $20-24/user/mo, Starter/Business Plus $45-75/user/mo.\n\nFiix\n\nBy Rockwell Automation: free Basic plan, $45/user/mo Basic, $75/user/mo Professional, Enterprise custom.\n\nLimble CMMS\n\n: free Basic tier, Standard around $28-40/user/mo, Premium+ around $69/user/mo (quote-based through pricing calculator).\n\nMicroMain\n\nOffers \"Data Services\" as a paid add-on: existing records from CMMS, facility management systems, or spreadsheets are transferred into MicroMain; they also provide templates for self-collection.\n\nM1 Software\n\nOffers data migration including from handwritten lists as a bundled service tied to its CMMS: \"Whether importing from spreadsheets, legacy systems, or handwritten lists, our team supports full data transfers including assets, maintenance records, and compliance documentation.\" Direct competitor on the handwritten-source claim.\n\nHandwritingOCR.com\n\nHandwriting OCR SaaS tools are commodity-priced and available today: HandwritingOCR.com sells 250 pages for $19/month, reads cursive/print/mixed styles.\n\nScanNmore\n\nDocument scanning service providers (SmoothPhotoScanning, ScanNmore, RecordsForce, VDocs, ScanPro) are the DIY-adjacent commodity: $0.07-$0.12/page for standard B&W scanning, roughly $140-$300 per full banker's box.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "MaintainX": "https://www.getmaintainx.com/pricing",
+        "Imagetotable.ai": "https://imagetotable.ai/blog/complete-guide-handwriting-ocr",
+        "Extend.ai": "https://www.extend.ai/resources/ocr-and-ai-vision-language-models-replacing-text-recognition",
+        "IBBA Market Pulse Q2 2026": "https://www.merakidealmakers.com/articles/silver-tsunami-baby-boomer-business-sales",
+        "Project Equity": "https://www.acquisitionace.io/data/statistics",
+        "\u201cThe technician complains that data entry takes too much time. The planner says work orders are incomplete. The maintenance manager does not fully trust the system reports. The operations team still f": "https://reliamag.com/topics/articles/maintenance-data-reliability-decisions",
+        "\u201cThe result? A digital wasteland. Half the work orders are assigned to a generic \"Misc. Equipment\" asset, failure codes are left blank, and resolution notes simply read \"Fixed it.\" The leadership team": "https://oxmaint.com/article/maintenance-data-quality-cmms",
+        "\u201cWhen logs pile up in binders and nobody can search them, move them into a CMMS, where the same entries form the machine history.\u201d\n\nRemanently \u00b7 Remanently (Nov 2026)": "https://remanently.com/blog/equipment-maintenance-log",
+        "OXMAINT (INDUSTRY GUIDE)": "https://oxmaint.com/industries/manufacturing-plant/best-cmms-software-small-manufacturing-plants-2026",
+        "PLANT ENGINEERING 2020 (VIA EWORKORDERS)": "https://eworkorders.com/cmms-industry-articles-eworkorders/asset-tracking-efficiency/",
+        "SOFTWARE ADVICE (VIA FACILITY EXECUTIVE, 2024)": "https://maintenanceplanning.com/blog/best-cmms-small-manufacturing",
+        "US CENSUS COUNTY BUSINESS PATTERNS 2023 (NAICS 332710)": "https://domesticsuppliers.com/blog/how-many-machine-shops-in-the-us",
+        "MaintainX\n\nINCUMBENT\n\n: the mobile-first CMMS leader, Essential $20/user/mo, Premium $65/user/mo billed annually (free Basic tier).": "https://www.getmaintainx.com/pricing",
+        "UpKeep\n\nCMMS: Lite/Essential $20-24/user/mo, Starter/Business Plus $45-75/user/mo.": "https://www.onupkeep.com/pricing",
+        "Fiix\n\nBy Rockwell Automation: free Basic plan, $45/user/mo Basic, $75/user/mo Professional, Enterprise custom.": "https://www.fiixsoftware.com/pricing/",
+        "Limble CMMS\n\n: free Basic tier, Standard around $28-40/user/mo, Premium+ around $69/user/mo (quote-based through pricing calculator).": "https://limblecmms.com/pricing/",
+        "MicroMain\n\nOffers \"Data Services\" as a paid add-on: existing records from CMMS, facility management systems, or spreadsheets are transferred into MicroMain; they also provide templates for self-collec": "https://micromain.com/data-services/",
+        "M1 Software\n\nOffers data migration including from handwritten lists as a bundled service tied to its CMMS: \"Whether importing from spreadsheets, legacy systems, or handwritten lists, our team supports": "https://m1software.io/data-migration",
+        "HandwritingOCR.com\n\nHandwriting OCR SaaS tools are commodity-priced and available today: HandwritingOCR.com sells 250 pages for $19/month, reads cursive/print/mixed styles.": "https://www.handwritingocr.com/",
+        "ScanNmore\n\nDocument scanning service providers (SmoothPhotoScanning, ScanNmore, RecordsForce, VDocs, ScanPro) are the DIY-adjacent commodity: $0.07-$0.12/page for standard B&W scanning, roughly $140-$": "https://boxchive.com/document-scanning-cost/",
+        "\u201cDo not migrate garbage data into a new system. Export the old, messy data into a read-only archive (like Excel or a BI tool) for historical reference, and start fresh in the new CMMS with a strictly": "https://oxmaint.com/article/maintenance-data-quality-cmms",
+        "\u201cCheck and see if there's a record of maintenance on the machines. The previous owners mindset was run it until it dies and then buy a new one.\u201d\n\nr/Machinists \u00b7 r/Machinists commenter on \"Buying a old": "https://www.reddit.com/r/Machinists/comments/1pe2wyp/buying_a_old_cnc_shop/",
+        "\u201cService records tell you how the previous owner maintained the machine. Ask for maintenance logs, repair invoices, alarm history, and any records tied to drive faults or spindle work. Good records he": "https://www.cncserviceco.com/post/9-things-to-know-before-buying-a-used-cnc-machine"
+      }
+    },
+    "The Detailed Plan": {
+      "text": "Launch a self-serve SaaS that turns factory maintenance archives into confidence-checked, searchable machine histories\u2014without replacing a shop\u2019s CMMS. Start with secure uploads, source-linked extraction, and CSV/JSON exports, then prove accuracy, review time, margins, and repeat use through 3\u20135 paid pilots. Next, scale via CMMS partners and ongoing capture. Ready to make old records useful again?\n\nTHE FIRST MOVES\n\n1\nWithin 7 days, schedule 10 discovery calls with CNC shop owners or maintenance leads and ask for archive volume, trigger events, and retrieval examples.\n2\nWithin 7 days, build a landing page and archive-readiness assessment that clearly describes the SaaS workflow and invites a paid, bounded pilot.\n3\nWithin 7 days, obtain permissioned redacted sample pages from at least three shops and benchmark extraction accuracy, machine matching, review minutes, and processing cost.\n\nTHE MVP\n\nBuild a secure web SaaS MVP for upload, document classification, extraction of core maintenance fields, machine matching, confidence-based review, source-page links, search, and CSV/JSON export. Start with sample uploads and bounded software onboarding; measure accuracy, review effort, and ongoing use before adding direct CMMS integrations or broad document types.\n\nWHERE THE FIRST USERS COME FROM\n\nCMMS consultants and implementation partners \u00b7 Trusted implementers encounter migration friction at the moment customers need historical records prepared.\n\nFounder-led targeted outreach to CNC shops \u00b7 Owners and maintenance leads can be reached directly when a CMMS rollout, technician transition, acquisition, audit, or recurring failure creates urgency.\n\nSearch-led content and landing pages \u00b7 Searchers looking for maintenance records and CMMS migration may have relevant intent, while practical education can establish credibility.\n\nTIMELINE\n\n2-4 weeks\n\nBUDGET\n\n$0-10K\n\nTHE MILESTONE\n\nBy month 12, reach 25 paying shops, at least 10 renewing or actively using ongoing capture, and demonstrate positive processing gross margin with measured accuracy and review-time benchmarks.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "MaintainX": "https://www.getmaintainx.com/pricing",
+        "Imagetotable.ai": "https://imagetotable.ai/blog/complete-guide-handwriting-ocr",
+        "Extend.ai": "https://www.extend.ai/resources/ocr-and-ai-vision-language-models-replacing-text-recognition",
+        "IBBA Market Pulse Q2 2026": "https://www.merakidealmakers.com/articles/silver-tsunami-baby-boomer-business-sales",
+        "Project Equity": "https://www.acquisitionace.io/data/statistics",
+        "\u201cThe technician complains that data entry takes too much time. The planner says work orders are incomplete. The maintenance manager does not fully trust the system reports. The operations team still f": "https://reliamag.com/topics/articles/maintenance-data-reliability-decisions",
+        "\u201cThe result? A digital wasteland. Half the work orders are assigned to a generic \"Misc. Equipment\" asset, failure codes are left blank, and resolution notes simply read \"Fixed it.\" The leadership team": "https://oxmaint.com/article/maintenance-data-quality-cmms",
+        "\u201cWhen logs pile up in binders and nobody can search them, move them into a CMMS, where the same entries form the machine history.\u201d\n\nRemanently \u00b7 Remanently (Nov 2026)": "https://remanently.com/blog/equipment-maintenance-log",
+        "OXMAINT (INDUSTRY GUIDE)": "https://oxmaint.com/industries/manufacturing-plant/best-cmms-software-small-manufacturing-plants-2026",
+        "PLANT ENGINEERING 2020 (VIA EWORKORDERS)": "https://eworkorders.com/cmms-industry-articles-eworkorders/asset-tracking-efficiency/",
+        "SOFTWARE ADVICE (VIA FACILITY EXECUTIVE, 2024)": "https://maintenanceplanning.com/blog/best-cmms-small-manufacturing",
+        "US CENSUS COUNTY BUSINESS PATTERNS 2023 (NAICS 332710)": "https://domesticsuppliers.com/blog/how-many-machine-shops-in-the-us",
+        "MaintainX\n\nINCUMBENT\n\n: the mobile-first CMMS leader, Essential $20/user/mo, Premium $65/user/mo billed annually (free Basic tier).": "https://www.getmaintainx.com/pricing",
+        "UpKeep\n\nCMMS: Lite/Essential $20-24/user/mo, Starter/Business Plus $45-75/user/mo.": "https://www.onupkeep.com/pricing",
+        "Fiix\n\nBy Rockwell Automation: free Basic plan, $45/user/mo Basic, $75/user/mo Professional, Enterprise custom.": "https://www.fiixsoftware.com/pricing/",
+        "Limble CMMS\n\n: free Basic tier, Standard around $28-40/user/mo, Premium+ around $69/user/mo (quote-based through pricing calculator).": "https://limblecmms.com/pricing/",
+        "MicroMain\n\nOffers \"Data Services\" as a paid add-on: existing records from CMMS, facility management systems, or spreadsheets are transferred into MicroMain; they also provide templates for self-collec": "https://micromain.com/data-services/",
+        "M1 Software\n\nOffers data migration including from handwritten lists as a bundled service tied to its CMMS: \"Whether importing from spreadsheets, legacy systems, or handwritten lists, our team supports": "https://m1software.io/data-migration",
+        "HandwritingOCR.com\n\nHandwriting OCR SaaS tools are commodity-priced and available today: HandwritingOCR.com sells 250 pages for $19/month, reads cursive/print/mixed styles.": "https://www.handwritingocr.com/",
+        "ScanNmore\n\nDocument scanning service providers (SmoothPhotoScanning, ScanNmore, RecordsForce, VDocs, ScanPro) are the DIY-adjacent commodity: $0.07-$0.12/page for standard B&W scanning, roughly $140-$": "https://boxchive.com/document-scanning-cost/",
+        "\u201cDo not migrate garbage data into a new system. Export the old, messy data into a read-only archive (like Excel or a BI tool) for historical reference, and start fresh in the new CMMS with a strictly": "https://oxmaint.com/article/maintenance-data-quality-cmms",
+        "\u201cCheck and see if there's a record of maintenance on the machines. The previous owners mindset was run it until it dies and then buy a new one.\u201d\n\nr/Machinists \u00b7 r/Machinists commenter on \"Buying a old": "https://www.reddit.com/r/Machinists/comments/1pe2wyp/buying_a_old_cnc_shop/",
+        "\u201cService records tell you how the previous owner maintained the machine. Ask for maintenance logs, repair invoices, alarm history, and any records tied to drive faults or spindle work. Good records he": "https://www.cncserviceco.com/post/9-things-to-know-before-buying-a-used-cnc-machine"
+      }
+    },
+    "The Full Value Ladder": {
+      "text": "1\n\nLEAD MAGNET\n\nFree binder audit and sample extract($0)\n\nOn-site or mail-in count of binders and boxes, three pages per machine extracted into a sample asset history, flat quote returned in 48 hours.\n\n2\n\nFRONTEND\n\nFlat-fee binder project($1,500-$5,000)\n\nPickup, scan, serial-number keying, handwriting extraction, QA pass, delivered as a searchable web app plus CSV export to the shop's CMMS.\n\n3\n\nCORE\n\nSearchable machine history seat($400/mo per shop)\n\nFlat monthly fee for the hosted history, phone-photo capture of new entries, and a quarterly re-scan of any new paper. Not per user.\n\n4\n\nCONTINUITY\n\nResale and audit packet($2,500 per sale / $750 per machine)\n\nBuyer-ready history packet for shop sales, PE roll-ups, or equipment auctions. Priced at the moment missing records cost the owner real money.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "MaintainX": "https://www.getmaintainx.com/pricing",
+        "Imagetotable.ai": "https://imagetotable.ai/blog/complete-guide-handwriting-ocr",
+        "Extend.ai": "https://www.extend.ai/resources/ocr-and-ai-vision-language-models-replacing-text-recognition",
+        "IBBA Market Pulse Q2 2026": "https://www.merakidealmakers.com/articles/silver-tsunami-baby-boomer-business-sales",
+        "Project Equity": "https://www.acquisitionace.io/data/statistics",
+        "\u201cThe technician complains that data entry takes too much time. The planner says work orders are incomplete. The maintenance manager does not fully trust the system reports. The operations team still f": "https://reliamag.com/topics/articles/maintenance-data-reliability-decisions",
+        "\u201cThe result? A digital wasteland. Half the work orders are assigned to a generic \"Misc. Equipment\" asset, failure codes are left blank, and resolution notes simply read \"Fixed it.\" The leadership team": "https://oxmaint.com/article/maintenance-data-quality-cmms",
+        "\u201cWhen logs pile up in binders and nobody can search them, move them into a CMMS, where the same entries form the machine history.\u201d\n\nRemanently \u00b7 Remanently (Nov 2026)": "https://remanently.com/blog/equipment-maintenance-log",
+        "OXMAINT (INDUSTRY GUIDE)": "https://oxmaint.com/industries/manufacturing-plant/best-cmms-software-small-manufacturing-plants-2026",
+        "PLANT ENGINEERING 2020 (VIA EWORKORDERS)": "https://eworkorders.com/cmms-industry-articles-eworkorders/asset-tracking-efficiency/",
+        "SOFTWARE ADVICE (VIA FACILITY EXECUTIVE, 2024)": "https://maintenanceplanning.com/blog/best-cmms-small-manufacturing",
+        "US CENSUS COUNTY BUSINESS PATTERNS 2023 (NAICS 332710)": "https://domesticsuppliers.com/blog/how-many-machine-shops-in-the-us",
+        "MaintainX\n\nINCUMBENT\n\n: the mobile-first CMMS leader, Essential $20/user/mo, Premium $65/user/mo billed annually (free Basic tier).": "https://www.getmaintainx.com/pricing",
+        "UpKeep\n\nCMMS: Lite/Essential $20-24/user/mo, Starter/Business Plus $45-75/user/mo.": "https://www.onupkeep.com/pricing",
+        "Fiix\n\nBy Rockwell Automation: free Basic plan, $45/user/mo Basic, $75/user/mo Professional, Enterprise custom.": "https://www.fiixsoftware.com/pricing/",
+        "Limble CMMS\n\n: free Basic tier, Standard around $28-40/user/mo, Premium+ around $69/user/mo (quote-based through pricing calculator).": "https://limblecmms.com/pricing/",
+        "MicroMain\n\nOffers \"Data Services\" as a paid add-on: existing records from CMMS, facility management systems, or spreadsheets are transferred into MicroMain; they also provide templates for self-collec": "https://micromain.com/data-services/",
+        "M1 Software\n\nOffers data migration including from handwritten lists as a bundled service tied to its CMMS: \"Whether importing from spreadsheets, legacy systems, or handwritten lists, our team supports": "https://m1software.io/data-migration",
+        "HandwritingOCR.com\n\nHandwriting OCR SaaS tools are commodity-priced and available today: HandwritingOCR.com sells 250 pages for $19/month, reads cursive/print/mixed styles.": "https://www.handwritingocr.com/",
+        "ScanNmore\n\nDocument scanning service providers (SmoothPhotoScanning, ScanNmore, RecordsForce, VDocs, ScanPro) are the DIY-adjacent commodity: $0.07-$0.12/page for standard B&W scanning, roughly $140-$": "https://boxchive.com/document-scanning-cost/",
+        "\u201cDo not migrate garbage data into a new system. Export the old, messy data into a read-only archive (like Excel or a BI tool) for historical reference, and start fresh in the new CMMS with a strictly": "https://oxmaint.com/article/maintenance-data-quality-cmms",
+        "\u201cCheck and see if there's a record of maintenance on the machines. The previous owners mindset was run it until it dies and then buy a new one.\u201d\n\nr/Machinists \u00b7 r/Machinists commenter on \"Buying a old": "https://www.reddit.com/r/Machinists/comments/1pe2wyp/buying_a_old_cnc_shop/",
+        "\u201cService records tell you how the previous owner maintained the machine. Ask for maintenance logs, repair invoices, alarm history, and any records tied to drive faults or spindle work. Good records he": "https://www.cncserviceco.com/post/9-things-to-know-before-buying-a-used-cnc-machine"
+      }
+    }
+  },
+  "glancePopups": {
+    "THE CEILING IF IT COMPOUNDS $4M-$8M ARR": {
+      "text": "Where the ceiling comes from.\nWHAT $4M ARR TAKES\nTarget shops in the US (5-50 machine range, assumption)\nReachable share over 5 years (assumption)\n10%\nInstalled base at ceiling\n450 shops\nAvg monthly seat revenue ($400 flat)\n$180,000/mo\nAnnual recurring at ceiling\n$2.16M\nAnnual new projects at ceiling (90/yr, assumption)\n$290K\nResale packets at ceiling (60/yr x $2,500, assumption)\n$150K\nCMMS reseller rev share (assumption, $50/seat x 450)\n$270K\nAudit and compliance consulting (AS9100 shops)\n$300K-$500K\nTotal annual ceiling\n$3.2M-$3.4M\nStretch: adjacent verticals (fab, mold, medical device)\n+$1M-$4M\nThe honest ceiling for CNC-only is $3M to $4M ARR at 450 shops in year 5. Adjacent verticals (metal fab, injection mold, medical device machining) could push it to $4M to $8M. The business is cash-generative and specialist; it is not a venture-scale outcome. That shape matches what the market pays for: a done-for-you service with a recurring tail, not a seat-expansion SaaS.\nTHE CEILING\nTHE NEXT STEP\nIf you're serious about building a cash-flowing business.",
+      "links": {
+        "MaintainX": "https://www.getmaintainx.com/pricing",
+        "Imagetotable.ai": "https://imagetotable.ai/blog/complete-guide-handwriting-ocr",
+        "Extend.ai": "https://www.extend.ai/resources/ocr-and-ai-vision-language-models-replacing-text-recognition",
+        "IBBA Market Pulse Q2 2026": "https://www.merakidealmakers.com/articles/silver-tsunami-baby-boomer-business-sales",
+        "Project Equity": "https://www.acquisitionace.io/data/statistics",
+        "\u201cThe technician complains that data entry takes too much time. The planner says work orders are incomplete. The maintenance manager does not fully trust the system reports. The operations team still f": "https://reliamag.com/topics/articles/maintenance-data-reliability-decisions",
+        "\u201cThe result? A digital wasteland. Half the work orders are assigned to a generic \"Misc. Equipment\" asset, failure codes are left blank, and resolution notes simply read \"Fixed it.\" The leadership team": "https://oxmaint.com/article/maintenance-data-quality-cmms",
+        "\u201cWhen logs pile up in binders and nobody can search them, move them into a CMMS, where the same entries form the machine history.\u201d\n\nRemanently \u00b7 Remanently (Nov 2026)": "https://remanently.com/blog/equipment-maintenance-log",
+        "OXMAINT (INDUSTRY GUIDE)": "https://oxmaint.com/industries/manufacturing-plant/best-cmms-software-small-manufacturing-plants-2026",
+        "PLANT ENGINEERING 2020 (VIA EWORKORDERS)": "https://eworkorders.com/cmms-industry-articles-eworkorders/asset-tracking-efficiency/",
+        "SOFTWARE ADVICE (VIA FACILITY EXECUTIVE, 2024)": "https://maintenanceplanning.com/blog/best-cmms-small-manufacturing",
+        "US CENSUS COUNTY BUSINESS PATTERNS 2023 (NAICS 332710)": "https://domesticsuppliers.com/blog/how-many-machine-shops-in-the-us",
+        "MaintainX\n\nINCUMBENT\n\n: the mobile-first CMMS leader, Essential $20/user/mo, Premium $65/user/mo billed annually (free Basic tier).": "https://www.getmaintainx.com/pricing",
+        "UpKeep\n\nCMMS: Lite/Essential $20-24/user/mo, Starter/Business Plus $45-75/user/mo.": "https://www.onupkeep.com/pricing",
+        "Fiix\n\nBy Rockwell Automation: free Basic plan, $45/user/mo Basic, $75/user/mo Professional, Enterprise custom.": "https://www.fiixsoftware.com/pricing/",
+        "Limble CMMS\n\n: free Basic tier, Standard around $28-40/user/mo, Premium+ around $69/user/mo (quote-based through pricing calculator).": "https://limblecmms.com/pricing/",
+        "MicroMain\n\nOffers \"Data Services\" as a paid add-on: existing records from CMMS, facility management systems, or spreadsheets are transferred into MicroMain; they also provide templates for self-collec": "https://micromain.com/data-services/",
+        "M1 Software\n\nOffers data migration including from handwritten lists as a bundled service tied to its CMMS: \"Whether importing from spreadsheets, legacy systems, or handwritten lists, our team supports": "https://m1software.io/data-migration",
+        "HandwritingOCR.com\n\nHandwriting OCR SaaS tools are commodity-priced and available today: HandwritingOCR.com sells 250 pages for $19/month, reads cursive/print/mixed styles.": "https://www.handwritingocr.com/",
+        "ScanNmore\n\nDocument scanning service providers (SmoothPhotoScanning, ScanNmore, RecordsForce, VDocs, ScanPro) are the DIY-adjacent commodity: $0.07-$0.12/page for standard B&W scanning, roughly $140-$": "https://boxchive.com/document-scanning-cost/",
+        "\u201cDo not migrate garbage data into a new system. Export the old, messy data into a read-only archive (like Excel or a BI tool) for historical reference, and start fresh in the new CMMS with a strictly": "https://oxmaint.com/article/maintenance-data-quality-cmms",
+        "\u201cCheck and see if there's a record of maintenance on the machines. The previous owners mindset was run it until it dies and then buy a new one.\u201d\n\nr/Machinists \u00b7 r/Machinists commenter on \"Buying a old": "https://www.reddit.com/r/Machinists/comments/1pe2wyp/buying_a_old_cnc_shop/",
+        "\u201cService records tell you how the previous owner maintained the machine. Ask for maintenance logs, repair invoices, alarm history, and any records tied to drive faults or spindle work. Good records he": "https://www.cncserviceco.com/post/9-things-to-know-before-buying-a-used-cnc-machine"
+      }
+    }
+  },
+  "overallScore": null,
+  "painScore": null,
+  "timingScore": null,
+  "layoutDetected": "new",
+  "siteView": {
+    "version": "v3",
+    "dateLabel": "DEC 9, 2026",
+    "title": "A platform that digitizes a CNC shop's paper maintenance records",
+    "ibIndex": "6.8",
+    "tags": [
+      "SaaS",
+      "$4M-$8M ARR"
+    ],
+    "painSeverity": "7",
+    "hero": [
+      {
+        "label": "US MACHINE SHOPS",
+        "lines": [
+          "17,156",
+          "73% still on paper or spreadsheets"
+        ],
+        "prose": false
+      },
+      {
+        "label": "WHAT IT DEMANDS",
+        "lines": [
+          "Domain depth",
+          "Sales",
+          "Distribution",
+          "Operations grit",
+          "Engineering"
+        ],
+        "prose": false
+      },
+      {
+        "label": "THE REALITY",
+        "lines": [
+          "FIRST REVENUE",
+          "60-120 days",
+          "CAPITAL IN",
+          "$15K-$40K",
+          "DIFFICULTY",
+          "Moderate"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "FIRST REVENUE",
+            "value": "60-120 days"
+          },
+          {
+            "label": "CAPITAL IN",
+            "value": "$15K-$40K"
+          },
+          {
+            "label": "DIFFICULTY",
+            "value": "Moderate"
+          }
+        ]
+      },
+      {
+        "label": "UP AGAINST",
+        "lines": [
+          "MaintainX",
+          ": the mobile-first CMMS leader, Essential $20/user/mo, Premium $65/user/mo billed annually (free Basic tier).",
+          "+ 10 more mapped"
+        ],
+        "prose": false,
+        "href": "https://www.getmaintainx.com/pricing"
+      },
+      {
+        "label": "THE PITCH",
+        "lines": [
+          "A US machine shop with 15 CNC machines has a binder next to each one. Three generations of operators wrote in them in pencil and pen. Spindle rebuilds, alarm codes, the quirky fix that only one retired tech knew. The 2023 Census counts 17,156 US machine-shop establishments. Industry surveys show 46% to 73% of small manufacturers still track maintenance on paper or spreadsheets. When the owner sells, the buyer asks for 10 years of records. The owner hands over boxes. The sale price drops."
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHO IT'S FOR",
+        "lines": [
+          "US independent CNC machine shops with 5 to 50 machines that have decades of paper maintenance logs sitting in binders next to each machine."
+        ],
+        "prose": true
+      },
+      {
+        "label": "THE GAP",
+        "lines": [
+          "Three crowded categories surround the shop. None picks up the binder"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHY NOW",
+        "lines": [
+          "AI reads the binder, boomers sell the shop, 42% of machinist jobs are backfills for retirees"
+        ],
+        "prose": true
+      },
+      {
+        "label": "AT A GLANCE",
+        "lines": [
+          "US machine shops",
+          "17,156",
+          "Pricing",
+          "$0 to $400/mo per shop",
+          "Year one",
+          "$150K-$250K",
+          "Ceiling",
+          "$4M-$8M ARR"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "US machine shops",
+            "value": "17,156"
+          },
+          {
+            "label": "Pricing",
+            "value": "$0 to $400/mo per shop"
+          },
+          {
+            "label": "Year one",
+            "value": "$150K-$250K"
+          },
+          {
+            "label": "Ceiling",
+            "value": "$4M-$8M ARR"
+          }
+        ]
+      },
+      {
+        "label": "WHAT YOU SELL",
+        "lines": [
+          "Searchable machine history seat$400/mo per shop"
+        ],
+        "prose": false,
+        "name": "Searchable machine history seat",
+        "price": "$400/mo per shop"
+      },
+      {
+        "label": "BIGGEST RISK",
+        "lines": [
+          "Incumbent counter: UpKeep already publishes a $1,500 Quickstart tier and MicroMain and M1 offer paper and handwritten-list migration bundled with their CMMS. I\u2026"
+        ],
+        "prose": true
+      }
+    ],
+    "heroMore": null,
+    "sections": [
+      {
+        "id": "whyNow",
+        "kicker": "Why now",
+        "data": {
+          "headline": "AI reads the binder, boomers sell the shop, 42% of machinist jobs are backfills for retirees",
+          "paragraphs": [
+            "The first force is technical. Handwriting OCR was unusable for messy shop paper 24 months ago. Traditional OCR still runs 40 to 60 percent accuracy on cursive. Vision-language models (GPT-5, Gemini 3, Claude) now hit 85 to 95 percent on legible handwriting, and over 98.5 percent on complex character sets. The jump is not marketing: it is the difference between a stack of PDFs and a searchable asset history keyed to a machine serial number. The $1,500 to $5,000 price point only works because the extraction step is now mostly a prompt, not a team of typists.",
+            "The second force is who owns the shop. The US has 17,156 machine-shop establishments, most of them under 20 employees. Retirement is now the top reason owners sell, cited by 72 percent of sellers in $1M to $2M deals in the Q2 2026 IBBA Market Pulse. Project Equity counts 2.3 to 3 million boomer-owned small businesses in transition this decade. Four 2026 private-equity deals on the public record include AS9100 and ITAR-certified shops, one founded in 1957, one with 40+ CNC machines. The buyer always asks for the maintenance history. The seller with searchable binders gets paid more. The one without takes the discount."
+          ],
+          "sources": [
+            {
+              "label": "Imagetotable.ai",
+              "href": "https://imagetotable.ai/blog/complete-guide-handwriting-ocr"
+            },
+            {
+              "label": "Extend.ai",
+              "href": "https://www.extend.ai/resources/ocr-and-ai-vision-language-models-replacing-text-recognition"
+            },
+            {
+              "label": "IBBA Market Pulse Q2 2026",
+              "href": "https://www.merakidealmakers.com/articles/silver-tsunami-baby-boomer-business-sales"
+            },
+            {
+              "label": "Project Equity",
+              "href": "https://www.acquisitionace.io/data/statistics"
+            }
+          ]
+        },
+        "more": {
+          "label": "See the full timing case",
+          "title": "The full timing case.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "/10"
+            },
+            {
+              "type": "h",
+              "text": "TIMING"
+            },
+            {
+              "type": "p",
+              "text": "OCR, boomer owner retirements (72% of $1M-$2M sales), 42% of machinist openings backfilling retirees, and 20-40 year AS9100 record retention land at the same shop in the same year."
+            },
+            {
+              "type": "p",
+              "text": "The third force is the machinist. 42 percent of US machinist job openings now come from retirements rather than growth, and five skilled trades workers retire for every two who enter. The person who knows which spindle sounds wrong, and wrote it in a binder in 1998, is gone or going. The binder is suddenly the only place that knowledge still lives, which raises its value and the cost of losing it."
+            },
+            {
+              "type": "p",
+              "text": "AS9100 adds the compliance floor. Aerospace suppliers must keep maintenance and traceability records legible and audit-ready for 20 to 40 years, depending on the part's service life. A grease-stained binder in a filing cabinet does not meet legible-and-retrievable in any real audit. Shops chasing aerospace, medical, or defense work have a hard reason to digitize, not a soft one."
+            },
+            {
+              "type": "h",
+              "text": "THE SIGNALS"
+            },
+            {
+              "type": "p",
+              "text": "OCR crossed the usable line: 85-95% accuracy on legible handwriting with vision models, up from 40-60% on cursive with traditional OCR."
+            },
+            {
+              "type": "p",
+              "text": "Succession is the sales trigger: 72% of sellers in $1M-$2M business deals sell because of retirement (IBBA Q2 2026). A buyer who asks for 10 years of maintenance history gets a binder or a database."
+            },
+            {
+              "type": "p",
+              "text": "Workforce exit is accelerating: 42% of machinist openings backfill retirees; 5 retire for every 2 who enter. The tacit knowledge in the binder has no second copy."
+            },
+            {
+              "type": "p",
+              "text": "Compliance floor is real: AS9100 requires 20-40 year legible, audit-ready records. Paper fails that test every audit cycle."
+            },
+            {
+              "type": "p",
+              "text": "Honest counter: nobody is searching for \"digitize maintenance binders\" (zero US monthly searches on every solution term tested). The founder has to create the demand, not capture it, and the big CMMS vendors could add a migration service in a quarter if they decide the segment matters."
+            }
+          ]
+        }
+      },
+      {
+        "id": "marketSnapshot",
+        "kicker": "Market snapshot",
+        "data": {
+          "title": "The receipts.",
+          "painSeverity": "7",
+          "quotes": [
+            {
+              "quote": "\u201cThe technician complains that data entry takes too much time. The planner says work orders are incomplete. The maintenance manager does not fully trust the system reports. The operations team still faces repeated equipment failures, and the reliability\u2026\u201d",
+              "source": "ReliaMag \u00b7 Farshad Bakhshi, ReliaMag (Nov 2026)",
+              "href": "https://reliamag.com/topics/articles/maintenance-data-reliability-decisions",
+              "platform": null
+            },
+            {
+              "quote": "\u201cThe result? A digital wasteland. Half the work orders are assigned to a generic \"Misc. Equipment\" asset, failure codes are left blank, and resolution notes simply read \"Fixed it.\" The leadership team is blind.\u201d",
+              "source": "Oxmaint \u00b7 Oxmaint editorial",
+              "href": "https://oxmaint.com/article/maintenance-data-quality-cmms",
+              "platform": null
+            },
+            {
+              "quote": "\u201cWhen logs pile up in binders and nobody can search them, move them into a CMMS, where the same entries form the machine history.\u201d",
+              "source": "Remanently \u00b7 Remanently (Nov 2026)",
+              "href": "https://remanently.com/blog/equipment-maintenance-log",
+              "platform": null
+            }
+          ],
+          "receiptsLabel": "All 11 receipts, and where these people gather"
+        },
+        "more": {
+          "label": "All receipts",
+          "title": "Where the pain lives.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "\u201cEvery printed work order means a trip to the computer, a stack of papers to manage, and data entry that happens hours after the actual work, if at all. When documentation happens hours after the work, details slip away.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "MaintainX \u00b7 MaintainX editorial"
+            },
+            {
+              "type": "p",
+              "text": "\u201cA manager stands over a grease-stained filing cabinet, pulling out a drawer overflowing with triplicate work orders. Some are barely legible, some are missing, and the one for that critical rooftop air handler that went down this morning is probably being\u2026\u201d"
+            },
+            {
+              "type": "p",
+              "text": "MaintainNow \u00b7 MaintainNow editorial"
+            },
+            {
+              "type": "p",
+              "text": "\u201cAnd when we reprinted them, the originals were out there somewhere, so once a week we'd end up doing cleanups, and we'd do deep cleanings once a month. We'd sometimes find big piles of job packets, and we would have to wonder, is this job active? We just\u2026\u201d"
+            },
+            {
+              "type": "p",
+              "text": "The Fabricator \u00b7 The Fabricator, Tim Heston"
+            },
+            {
+              "type": "p",
+              "text": "\u201cAugust 19, 2026 | Talon Precision | Baron Machine Company, founded 1957 | Laconia, New Hampshire | AS9100D, ITAR, NIST 800-171. September 15, 2026 | High Tech Solutions (BTX Precision) | JCM Engineering, more than 40 CNC machines | Ontario, California |\u2026\u201d"
+            },
+            {
+              "type": "p",
+              "text": "CT Acquisitions (Nov 2026)"
+            },
+            {
+              "type": "p",
+              "text": "\u201cBaby boomer owners who delayed succession planning during COVID are now in their mid-70s, and many don't have family members interested in running a machine shop... Three years ago, a profitable $10 million machining shop sold for 4-5x EBITDA. Today, that\u2026\u201d"
+            },
+            {
+              "type": "p",
+              "text": "Private Markets Minute (Apr 2026)"
+            },
+            {
+              "type": "h",
+              "text": "WHERE THEY GATHER"
+            },
+            {
+              "type": "p",
+              "text": "r/Machinists has 287.5K+ followers and r/IndustrialMaintenance hosts active CMMS discussion threads (one \"Which CMMS software do you use?\" post has 190+ comments), showing an addressable CNC/maintenance operator community that talks shop openly.Visit"
+            },
+            {
+              "type": "p",
+              "text": "A Nov 2025 r/CNC post \"How would you approach maintenance on older CNC machines?\" drew 30+ comments in a month from a startup researcher asking about maintenance pain, showing live interest in the topic from both operators and would-be builders.Visit"
+            },
+            {
+              "type": "p",
+              "text": "Multiple active CMMS and maintenance-data threads live in r/IndustrialMaintenance and r/maintenance within the last year: 190+ comments on CMMS choice, 30+ on trusting CMMS data, and 20+ on how much CMMS data is actually accurate. The pain is real and ongoing; buyers argue about it weekly.Visit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "whitespace",
+        "kicker": "Whitespace",
+        "data": {
+          "gap": "Three crowded categories surround the shop. None picks up the binder",
+          "wedge": [
+            "Horizontal CMMS vendors sell software and leave data entry to the shop. This offer is done-for-you: pick up the binders, scan, verify handwriting extraction, and hand back a searchable history keyed to each machine's serial number."
+          ],
+          "incumbent": {
+            "name": "MaintainX",
+            "href": "https://www.getmaintainx.com/pricing"
+          },
+          "other": []
+        },
+        "more": {
+          "label": "Understand the opening",
+          "title": "The opening.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "MaintainX: $20 to $65 per user per month (Essential $20, Premium $65 billed annually); $3.6B Autodesk acquisition closed Aug 3, 2026; now inside a new Autodesk Operations Solutions unit with Fusion and Tandem."
+            },
+            {
+              "type": "p",
+              "text": "Fiix (Rockwell): free plus $45 to $75 per user per month; owns Rockwell-standardized plants."
+            },
+            {
+              "type": "p",
+              "text": "Limble: free plus $28 to $69 per user per month; fast-deployment story, by-quote at the top."
+            },
+            {
+              "type": "p",
+              "text": "MachineMetrics: CNC-native edge devices on Mazak, Haas, Okuma, DMG MORI, FANUC; owns the live-data layer, not the history layer."
+            },
+            {
+              "type": "p",
+              "text": "Tulip: no-code MES at $100 per interface per month; already sells an Equipment Logbook product that names the paper-binder pain in its marketing."
+            },
+            {
+              "type": "p",
+              "text": "Tractian: sensor-plus-CMMS for predictive maintenance, custom pricing, 4.7 G2."
+            },
+            {
+              "type": "p",
+              "text": "MicroMain and M1 Software: both offer data migration as a paid service, M1 specifically mentions \"handwritten lists,\" but migration is bundled with their own CMMS."
+            },
+            {
+              "type": "p",
+              "text": "Document scanning vendors: $0.07 to $0.12 per page, $140 to $300 per banker's box; produce PDFs, not asset-level history."
+            },
+            {
+              "type": "p",
+              "text": "Handwriting OCR SaaS (HandwritingOCR.com $19/month for 250 pages, Lido, Reducto): the raw tools a DIY shop or a new entrant can stitch together today."
+            },
+            {
+              "type": "p",
+              "text": "Your way in: Horizontal CMMS vendors sell software and leave data entry to the shop. This offer is done-for-you: pick up the binders, scan, verify handwriting extraction, and hand back a searchable history keyed to each machine's serial number."
+            },
+            {
+              "type": "h",
+              "text": "WHO\u2019S ALREADY IN THE MARKET"
+            }
+          ]
+        }
+      },
+      {
+        "id": "proof",
+        "kicker": "Proof & signals",
+        "data": {
+          "items": [
+            {
+              "text": "73% of small manufacturers still rely on spreadsheets or paper for maintenance tracking, per a 2026 industry guide.",
+              "source": "OXMAINT (INDUSTRY GUIDE)",
+              "href": "https://oxmaint.com/industries/manufacturing-plant/best-cmms-software-small-manufacturing-plants-2026"
+            },
+            {
+              "text": "In Plant Engineering's 2020 study, 50% of facilities used a CMMS while 46% still used clipboards or paper records and 47% used in-house spreadsheets (respondents could select multiple), confirming paper is still a live method even at facilities that also run CMMS.",
+              "source": "PLANT ENGINEERING 2020 (VIA EWORKORDERS)",
+              "href": "https://eworkorders.com/cmms-industry-articles-eworkorders/asset-tracking-efficiency/"
+            },
+            {
+              "text": "Per Software Advice via Facility Executive (2024), 48% of prospective CMMS buyers are still running maintenance on manual methods: paper, spreadsheets, or both.",
+              "source": "SOFTWARE ADVICE (VIA FACILITY EXECUTIVE, 2024)",
+              "href": "https://maintenanceplanning.com/blog/best-cmms-small-manufacturing"
+            },
+            {
+              "text": "The US has 17,156 machine-shop establishments under NAICS 332710 (Census County Business Patterns 2023), and an industry guide reports 73% of small manufacturers still rely on spreadsheets or paper for maintenance tracking, defining the TAM for this done-for-you digitization offer.",
+              "source": "US CENSUS COUNTY BUSINESS PATTERNS 2023 (NAICS 332710)",
+              "href": "https://domesticsuppliers.com/blog/how-many-machine-shops-in-the-us"
+            }
+          ]
+        },
+        "more": {
+          "label": "Explore the evidence",
+          "title": "Proof & signals.",
+          "blocks": [
+            {
+              "type": "h",
+              "text": "THE HARD NUMBERS"
+            },
+            {
+              "type": "h",
+              "text": "WHAT THE RESEARCH SAYS"
+            },
+            {
+              "type": "p",
+              "text": "Maintenance history can be hard to retrieve when it is trapped in paper binders."
+            },
+            {
+              "type": "p",
+              "text": "CMMS migrations and technician transitions create moments when old records become newly valuable."
+            },
+            {
+              "type": "p",
+              "text": "Existing maintenance software manages current workflows, but messy historical conversion remains a distinct challenge."
+            },
+            {
+              "type": "p",
+              "text": "There is engagement around maintenance software and migration\u2014but little direct evidence of buyers paying for this specific service."
+            },
+            {
+              "type": "p",
+              "text": "The evidence validates a real adjacent problem: maintenance teams use CMMS tools, seek implementation and migration expertise, and discuss maintenance tracking and historical repairs. It also identifies a plausible gap between paper archives, generic document processing, and structured CMMS records. However, the supplied material does not establish paid demand for handwritten-record conversion among independent CNC shops: it includes no named customer, paid pilot, pre-order, deposit, or verified accuracy benchmark. Treat this as a promising service-assisted migration hypothesis to test with paid archive assessments, not as validated recurring SaaS demand."
+            }
+          ]
+        }
+      },
+      {
+        "id": "competitors",
+        "kicker": "Who you're up against",
+        "data": {
+          "count": 11,
+          "players": [
+            {
+              "name": "MaintainX",
+              "incumbent": true,
+              "description": ": the mobile-first CMMS leader, Essential $20/user/mo, Premium $65/user/mo billed annually (free Basic tier).",
+              "href": "https://www.getmaintainx.com/pricing"
+            },
+            {
+              "name": "UpKeep",
+              "incumbent": false,
+              "description": "CMMS: Lite/Essential $20-24/user/mo, Starter/Business Plus $45-75/user/mo.",
+              "href": "https://www.onupkeep.com/pricing"
+            },
+            {
+              "name": "Fiix",
+              "incumbent": false,
+              "description": "By Rockwell Automation: free Basic plan, $45/user/mo Basic, $75/user/mo Professional, Enterprise custom.",
+              "href": "https://www.fiixsoftware.com/pricing/"
+            },
+            {
+              "name": "Limble CMMS",
+              "incumbent": false,
+              "description": ": free Basic tier, Standard around $28-40/user/mo, Premium+ around $69/user/mo (quote-based through pricing calculator).",
+              "href": "https://limblecmms.com/pricing/"
+            },
+            {
+              "name": "MicroMain",
+              "incumbent": false,
+              "description": "Offers \"Data Services\" as a paid add-on: existing records from CMMS, facility management systems, or spreadsheets are transferred into MicroMain; they also provide templates for self-collection.",
+              "href": "https://micromain.com/data-services/"
+            },
+            {
+              "name": "M1 Software",
+              "incumbent": false,
+              "description": "Offers data migration including from handwritten lists as a bundled service tied to its CMMS: \"Whether importing from spreadsheets, legacy systems, or handwritten lists, our team supports full data transfers including assets, maintenance records, and compliance documentation.\" Direct competitor on the handwritten-source claim.",
+              "href": "https://m1software.io/data-migration"
+            },
+            {
+              "name": "HandwritingOCR.com",
+              "incumbent": false,
+              "description": "Handwriting OCR SaaS tools are commodity-priced and available today: HandwritingOCR.com sells 250 pages for $19/month, reads cursive/print/mixed styles.",
+              "href": "https://www.handwritingocr.com/"
+            },
+            {
+              "name": "ScanNmore",
+              "incumbent": false,
+              "description": "Document scanning service providers (SmoothPhotoScanning, ScanNmore, RecordsForce, VDocs, ScanPro) are the DIY-adjacent commodity: $0.07-$0.12/page for standard B&W scanning, roughly $140-$300 per full banker's box.",
+              "href": "https://boxchive.com/document-scanning-cost/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asking",
+        "kicker": "People are asking for it",
+        "data": {
+          "quotes": [
+            {
+              "quote": "\u201cDo not migrate garbage data into a new system. Export the old, messy data into a read-only archive (like Excel or a BI tool) for historical reference, and start fresh in the new CMMS with a strictly governed asset hierarchy and clean PM schedules. Migrating\u2026\u201d",
+              "source": "Oxmaint \u00b7 Oxmaint editorial",
+              "href": "https://oxmaint.com/article/maintenance-data-quality-cmms",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cCheck and see if there's a record of maintenance on the machines. The previous owners mindset was run it until it dies and then buy a new one.\u201d",
+              "source": "r/Machinists \u00b7 r/Machinists commenter on \"Buying a old cnc shop\"",
+              "href": "https://www.reddit.com/r/Machinists/comments/1pe2wyp/buying_a_old_cnc_shop/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cService records tell you how the previous owner maintained the machine. Ask for maintenance logs, repair invoices, alarm history, and any records tied to drive faults or spindle work. Good records help you see past problems before they become your problems.\u201d",
+              "source": "CNC Service Co \u00b7 CNC Service Co editorial",
+              "href": "https://www.cncserviceco.com/post/9-things-to-know-before-buying-a-used-cnc-machine",
+              "platform": "REDDIT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "verdict",
+        "kicker": "The verdict",
+        "data": {
+          "title": "Should you build this?",
+          "build": [
+            "The pain is documented in the shop's own words: MaintainX, Oxmaint, The Fabricator trade press, and r/Machinists all describe the grease-stained cabinet and the missing page in the same scene, and 46% to 73% of small manufacturers still run maintenance on paper.",
+            "The price point is already proven: UpKeep publishes a $1,500 Quickstart migration tier, Facilio pegs SMB CMMS migrations at $1,000 to $5,000, so you are not inventing a price the market has to learn.",
+            "Three timing forces hit the same owner at once: 72% of $1M to $2M business sales happen because the owner is retiring, 42% of machinist jobs backfill retirees, and AS9100 requires 20 to 40 years of legible records. A retiring aerospace-certified owner cannot ignore all three.",
+            "OCR crossed the usable line in the last 24 months, from 40% to 60% on cursive to 85% to 95% on legible handwriting with vision models, so an agent-led team can ship the extraction pipeline in weeks and spend its energy on sales, not on R&D."
+          ],
+          "notBuild": [
+            "Zero people search for the offer: every solution term tested returns 0 US monthly searches, so there is no inbound and the founder makes 180 cold calls to close 30 to 40 projects in year one.",
+            "The industry's own editorial argues against the pitch: Oxmaint, ReliaMag, and MicroMain all tell shops NOT to migrate old messy data into a new CMMS, so every sales call starts by reframing the offer away from \"feed your CMMS.\"",
+            "Incumbents can crush this with a feature: UpKeep already runs a $1,500 Quickstart, M1 Software explicitly lists \"handwritten lists\" in its migration copy, and Autodesk now owns MaintainX and sells Fusion to the same shop. A bundled free-migration promo kills the standalone offer.",
+            "The honest ceiling is $4M to $8M ARR with heavy services drag (pickup, scan, QA, serial-number keying), which means a durable small business for one operator, not a venture-scale outcome, and the founder needs to want that life."
+          ]
+        }
+      },
+      {
+        "id": "founderFit",
+        "kicker": "Founder fit",
+        "data": {
+          "title": "Not every good idea is good for you.",
+          "bestFor": [
+            "Solo founder with CNC-shop or maintenance experience who can build a simple S...",
+            "Team pairing a technical builder with a manufacturing or CMMS migration speci...",
+            "Founders without access to machine shops or experience with industrial workflows",
+            "Technical founders seeking a fully automated product without hands-on documen..."
+          ],
+          "persona": [
+            "An ex-machine-shop owner, operations manager, or CMMS implementation consultant in their 30s or 40s who has already sat across the desk from a 65-year-old shop owner and can talk about spindle rebuilds without a cheat sheet. Bonus if they already have relationships with a few M&A brokers or used-CNC dealers. The coding work is agent-leveraged (any modern team ships the extraction pipeline in weeks). What is scarce: domain trust, the willingness to drive four hours to pick up five banker's boxes, and the stomach for a two-month sales cycle with no inbound. A pure SaaS founder with no shop exposure will quit at month four."
+          ],
+          "demands": [
+            {
+              "label": "Domain depth",
+              "score": 9.0
+            },
+            {
+              "label": "Sales",
+              "score": 9.0
+            },
+            {
+              "label": "Distribution",
+              "score": 8.0
+            },
+            {
+              "label": "Operations grit",
+              "score": 7.0
+            },
+            {
+              "label": "Engineering",
+              "score": 4.0
+            }
+          ],
+          "reality": [
+            {
+              "label": "FIRST REVENUE",
+              "value": "60-120 days"
+            },
+            {
+              "label": "CAPITAL IN",
+              "value": "$15K-$40K"
+            },
+            {
+              "label": "DIFFICULTY",
+              "value": "Moderate"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valueLadder",
+        "kicker": "What you'd sell",
+        "data": {
+          "title": "The value ladder.",
+          "intro": [
+            "Free binder audit: on-site or mail-in count, three sample extractions, flat quote returned in 48 hours. Flat project fee: $1,500 (under 10 machines), $3,500 (10-25), $5,000 (25-50 or heavy volume). Monthly seat: $400 per shop flat, not per user."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "tier": "LEAD MAGNET",
+              "name": "Free binder audit and sample extract",
+              "price": "$0",
+              "description": "On-site or mail-in count of binders and boxes, three pages per machine extracted into a sample asset history, flat quote returned in 48 hours."
+            },
+            {
+              "step": 2,
+              "tier": "FRONTEND",
+              "name": "Flat-fee binder project",
+              "price": "$1,500-$5,000",
+              "description": "Pickup, scan, serial-number keying, handwriting extraction, QA pass, delivered as a searchable web app plus CSV export to the shop's CMMS."
+            },
+            {
+              "step": 3,
+              "tier": "CORE",
+              "name": "Searchable machine history seat",
+              "price": "$400/mo per shop",
+              "description": "Flat monthly fee for the hosted history, phone-photo capture of new entries, and a quarterly re-scan of any new paper. Not per user."
+            },
+            {
+              "step": 4,
+              "tier": "CONTINUITY",
+              "name": "Resale and audit packet",
+              "price": "$2,500 per sale / $750 per machine",
+              "description": ""
+            }
+          ]
+        },
+        "more": {
+          "label": "View the full value ladder",
+          "title": "The full value ladder.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Buyer-ready history packet for shop sales, PE roll-ups, or equipment auctions. Priced at the moment missing records cost the owner real money."
+            }
+          ]
+        }
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "data": {
+          "title": "If you started today.",
+          "subtitle": "First up.",
+          "paragraphs": [
+            "Nobody searches for \"digitize maintenance binders.\" Zero US monthly searches on every solution term tested. The one adjacent term, \"CNC machine maintenance log,\" draws 10 searches a month. SEO and paid search are not the channel. The founder creates the demand one shop at a time, so the first 100 customers come from people whose job already includes telling shop owners what their records are worth: machine-shop M&A brokers, used-CNC dealers, PE roll-up firms, and CMMS implementation partners."
+          ]
+        },
+        "more": {
+          "label": "See the detailed plan",
+          "title": null,
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Launch a self-serve SaaS that turns factory maintenance archives into confidence-checked, searchable machine histories\u2014without replacing a shop\u2019s CMMS. Start with secure uploads, source-linked extraction, and CSV/JSON exports, then prove accuracy, review time, margins, and repeat use through 3\u20135 paid pilots. Next, scale via CMMS partners and ongoing capture. Ready to make old records useful again?"
+            },
+            {
+              "type": "h",
+              "text": "THE FIRST MOVES"
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, schedule 10 discovery calls with CNC shop owners or maintenance leads and ask for archive volume, trigger events, and retrieval examples."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, build a landing page and archive-readiness assessment that clearly describes the SaaS workflow and invites a paid, bounded pilot."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, obtain permissioned redacted sample pages from at least three shops and benchmark extraction accuracy, machine matching, review minutes, and processing cost."
+            },
+            {
+              "type": "h",
+              "text": "THE MVP"
+            },
+            {
+              "type": "p",
+              "text": "Build a secure web SaaS MVP for upload, document classification, extraction of core maintenance fields, machine matching, confidence-based review, source-page links, search, and CSV/JSON export. Start with sample uploads and bounded software onboarding; measure accuracy, review effort, and ongoing use before adding direct CMMS integrations or broad document types."
+            },
+            {
+              "type": "h",
+              "text": "WHERE THE FIRST USERS COME FROM"
+            },
+            {
+              "type": "p",
+              "text": "CMMS consultants and implementation partners \u00b7 Trusted implementers encounter migration friction at the moment customers need historical records prepared."
+            },
+            {
+              "type": "p",
+              "text": "Founder-led targeted outreach to CNC shops \u00b7 Owners and maintenance leads can be reached directly when a CMMS rollout, technician transition, acquisition, audit, or recurring failure creates urgency."
+            },
+            {
+              "type": "p",
+              "text": "Search-led content and landing pages \u00b7 Searchers looking for maintenance records and CMMS migration may have relevant intent, while practical education can establish credibility."
+            },
+            {
+              "type": "h",
+              "text": "TIMELINE"
+            },
+            {
+              "type": "p",
+              "text": "2-4 weeks"
+            },
+            {
+              "type": "h",
+              "text": "BUDGET"
+            },
+            {
+              "type": "p",
+              "text": "$0-10K"
+            },
+            {
+              "type": "h",
+              "text": "THE MILESTONE"
+            },
+            {
+              "type": "p",
+              "text": "By month 12, reach 25 paying shops, at least 10 renewing or actively using ongoing capture, and demonstrate positive processing gross margin with measured accuracy and review-time benchmarks."
+            }
+          ]
+        }
+      },
+      {
+        "id": "napkin",
+        "kicker": "Napkin math",
+        "data": {
+          "title": "Year one, on a napkin.",
+          "intro": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.",
+          "rows": [
+            {
+              "label": "US machine shops (NAICS 332710, 2023 Census)",
+              "value": "17,156"
+            },
+            {
+              "label": "Shops with 5-50 machines (target slice, assumption)",
+              "value": "~4,500"
+            },
+            {
+              "label": "Brokers and dealers contacted in year one (assumption)",
+              "value": "60"
+            },
+            {
+              "label": "Warm shop intros per channel partner (assumption)",
+              "value": "3"
+            },
+            {
+              "label": "Total warm leads (60 x 3)",
+              "value": "180"
+            },
+            {
+              "label": "Audit-to-project close rate (assumption)",
+              "value": "20%"
+            },
+            {
+              "label": "Projects closed in year one",
+              "value": "36"
+            },
+            {
+              "label": "Blended project price (mix of $1.5K/$3.5K/$5K)",
+              "value": "$3,200"
+            },
+            {
+              "label": "Year-one project revenue (36 x $3,200)",
+              "value": "$115,200"
+            },
+            {
+              "label": "Projects that convert to $400/mo seat (assumption)",
+              "value": "50%"
+            },
+            {
+              "label": "Seats live by month 12 (ramping, assumption)",
+              "value": "~18 avg"
+            },
+            {
+              "label": "Recurring revenue year one (18 x $400 x 12)",
+              "value": "$86,400"
+            },
+            {
+              "label": "Resale packets sold (assumption, 10% of installed base)",
+              "value": "3"
+            },
+            {
+              "label": "Resale revenue (3 x $2,500)",
+              "value": "$7,500"
+            },
+            {
+              "label": "Year-one total revenue",
+              "value": "~$209,000"
+            }
+          ],
+          "summary": [
+            "Year one: ~$209K from 36 projects, ~18 active seats, and a handful of resale packets. Most inputs here are assumptions (close rate, partner yield, seat conversion); the only verified anchors are the 17,156-shop base, the $1,500-$5,000 project price, and the $400 seat ceiling set by competing CMMS seat math. The business is real but gated on sales motion, not on software."
+          ],
+          "ceiling": "$4M-$8M ARR"
+        }
+      }
+    ],
+    "popups": [
+      {
+        "label": "THE CEILING IF IT COMPOUNDS $4M-$8M ARR",
+        "title": "Where the ceiling comes from.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "WHAT $4M ARR TAKES"
+          },
+          {
+            "type": "p",
+            "text": "Target shops in the US (5-50 machine range, assumption)"
+          },
+          {
+            "type": "p",
+            "text": "Reachable share over 5 years (assumption)"
+          },
+          {
+            "type": "p",
+            "text": "10%"
+          },
+          {
+            "type": "p",
+            "text": "Installed base at ceiling"
+          },
+          {
+            "type": "p",
+            "text": "450 shops"
+          },
+          {
+            "type": "p",
+            "text": "Avg monthly seat revenue ($400 flat)"
+          },
+          {
+            "type": "p",
+            "text": "$180,000/mo"
+          },
+          {
+            "type": "p",
+            "text": "Annual recurring at ceiling"
+          },
+          {
+            "type": "p",
+            "text": "$2.16M"
+          },
+          {
+            "type": "p",
+            "text": "Annual new projects at ceiling (90/yr, assumption)"
+          },
+          {
+            "type": "p",
+            "text": "$290K"
+          },
+          {
+            "type": "p",
+            "text": "Resale packets at ceiling (60/yr x $2,500, assumption)"
+          },
+          {
+            "type": "p",
+            "text": "$150K"
+          },
+          {
+            "type": "p",
+            "text": "CMMS reseller rev share (assumption, $50/seat x 450)"
+          },
+          {
+            "type": "p",
+            "text": "$270K"
+          },
+          {
+            "type": "p",
+            "text": "Audit and compliance consulting (AS9100 shops)"
+          },
+          {
+            "type": "h",
+            "text": "$300K-$500K"
+          },
+          {
+            "type": "p",
+            "text": "Total annual ceiling"
+          },
+          {
+            "type": "h",
+            "text": "$3.2M-$3.4M"
+          },
+          {
+            "type": "p",
+            "text": "Stretch: adjacent verticals (fab, mold, medical device)"
+          },
+          {
+            "type": "h",
+            "text": "+$1M-$4M"
+          },
+          {
+            "type": "p",
+            "text": "The honest ceiling for CNC-only is $3M to $4M ARR at 450 shops in year 5. Adjacent verticals (metal fab, injection mold, medical device machining) could push it to $4M to $8M. The business is cash-generative and specialist; it is not a venture-scale outcome. That shape matches what the market pays for: a done-for-you service with a recurring tail, not a seat-expansion SaaS."
+          },
+          {
+            "type": "h",
+            "text": "THE CEILING"
+          }
+        ]
+      }
+    ],
+    "inlineLinks": [
+      {
+        "text": "MaintainX",
+        "href": "https://www.getmaintainx.com/pricing"
+      },
+      {
+        "text": "Imagetotable.ai",
+        "href": "https://imagetotable.ai/blog/complete-guide-handwriting-ocr"
+      },
+      {
+        "text": "Extend.ai",
+        "href": "https://www.extend.ai/resources/ocr-and-ai-vision-language-models-replacing-text-recognition"
+      },
+      {
+        "text": "IBBA Market Pulse Q2 2026",
+        "href": "https://www.merakidealmakers.com/articles/silver-tsunami-baby-boomer-business-sales"
+      },
+      {
+        "text": "Project Equity",
+        "href": "https://www.acquisitionace.io/data/statistics"
+      },
+      {
+        "text": "OXMAINT (INDUSTRY GUIDE)",
+        "href": "https://oxmaint.com/industries/manufacturing-plant/best-cmms-software-small-manufacturing-plants-2026"
+      },
+      {
+        "text": "PLANT ENGINEERING 2020 (VIA EWORKORDERS)",
+        "href": "https://eworkorders.com/cmms-industry-articles-eworkorders/asset-tracking-efficiency/"
+      },
+      {
+        "text": "SOFTWARE ADVICE (VIA FACILITY EXECUTIVE, 2024)",
+        "href": "https://maintenanceplanning.com/blog/best-cmms-small-manufacturing"
+      },
+      {
+        "text": "US CENSUS COUNTY BUSINESS PATTERNS 2023 (NAICS 332710)",
+        "href": "https://domesticsuppliers.com/blog/how-many-machine-shops-in-the-us"
+      },
+      {
+        "text": "The Startup Ideas Podcast",
+        "href": "https://www.youtube.com/@GregIsenberg"
+      },
+      {
+        "text": "Visit",
+        "href": "https://www.reddit.com/r/IndustrialMaintenance/comments/1alwopv/which_cmms_software_do_you_use/"
+      }
+    ],
+    "linkCount": 39,
+    "sourceUrl": "https://www.ideabrowser.com/hub/ideas/today"
+  },
+  "rawText": "Home\nBrowse\nAgents\nMy Stuff\nAbout me\nAccelerator\nProjects\nExample project\nConnect your AI\nTool deals\nAbout Ideabrowser\nHelp & training\n\u00a9 2026 Ideabrowser\n\u00b7\nLegal\nToggle Sidebar\nIdea of the Day\n1\nGo Pro\nS\n\nIDEA OF THE DAY\u00b7DEC 9, 2026\n\nPrevious\nBrowse all\nA platform that digitizes a CNC shop's paper maintenance records\n\nIB Index 6.8\n\u00b7\nSaaS\n\u00b7\n$4M-$8M ARR\n\nCONCEPT MOCKUP\n\nUS MACHINE SHOPS\n\n17,156\n\n73% still on paper or spreadsheets\n\nWHAT IT DEMANDS\n\nDomain depth\nSales\nDistribution\nOperations grit\nEngineering\n\nTHE REALITY\n\nFIRST REVENUE\n60-120 days\nCAPITAL IN\n$15K-$40K\nDIFFICULTY\nModerate\n\nUP AGAINST\n\nMaintainX\n\n: the mobile-first CMMS leader, Essential $20/user/mo, Premium $65/user/mo billed annually (free Basic tier).\n\n+ 10 more mapped\n\nTHE PITCH\n\nA US machine shop with 15 CNC machines has a binder next to each one. Three generations of operators wrote in them in pencil and pen. Spindle rebuilds, alarm codes, the quirky fix that only one retired tech knew. The 2023 Census counts 17,156 US machine-shop establishments. Industry surveys show 46% to 73% of small manufacturers still track maintenance on paper or spreadsheets. When the owner sells, the buyer asks for 10 years of records. The owner hands over boxes. The sale price drops.\n\nWHO IT'S FOR\n\nUS independent CNC machine shops with 5 to 50 machines that have decades of paper maintenance logs sitting in binders next to each machine.\n\nTHE GAP\n\nThree crowded categories surround the shop. None picks up the binder\n\nWHY NOW\n\nAI reads the binder, boomers sell the shop, 42% of machinist jobs are backfills for retirees\n\nAT A GLANCE\n\nUS machine shops\n17,156\nPricing\n$0 to $400/mo per shop\nYear one\n$150K-$250K\nCeiling\n$4M-$8M ARR\n\nWHAT YOU SELL\n\nSearchable machine history seat$400/mo per shop\n\nBIGGEST RISK\n\nIncumbent counter: UpKeep already publishes a $1,500 Quickstart tier and MicroMain and M1 offer paper and handwritten-list migration bundled with their CMMS. I\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nAI reads the binder, boomers sell the shop, 42% of machinist jobs are backfills for retirees\n\nThe first force is technical. Handwriting OCR was unusable for messy shop paper 24 months ago. Traditional OCR still runs 40 to 60 percent accuracy on cursive. Vision-language models (GPT-5, Gemini 3, Claude) now hit 85 to 95 percent on legible handwriting, and over 98.5 percent on complex character sets. The jump is not marketing: it is the difference between a stack of PDFs and a searchable asset history keyed to a machine serial number. The $1,500 to $5,000 price point only works because the extraction step is now mostly a prompt, not a team of typists.\n\nThe second force is who owns the shop. The US has 17,156 machine-shop establishments, most of them under 20 employees. Retirement is now the top reason owners sell, cited by 72 percent of sellers in $1M to $2M deals in the Q2 2026 IBBA Market Pulse. Project Equity counts 2.3 to 3 million boomer-owned small businesses in transition this decade. Four 2026 private-equity deals on the public record include AS9100 and ITAR-certified shops, one founded in 1957, one with 40+ CNC machines. The buyer always asks for the maintenance history. The seller with searchable binders gets paid more. The one without takes the discount.\n\nSOURCES\nImagetotable.ai\nExtend.ai\nIBBA Market Pulse Q2 2026\nProject Equity\nSee the full timing case\n\nMARKET SNAPSHOT\n\nThe receipts.\n\nPAIN\n\n7/10 SEVERITY\n\n\u201cThe technician complains that data entry takes too much time. The planner says work orders are incomplete. The maintenance manager does not fully trust the system reports. The operations team still faces repeated equipment failures, and the reliability\u2026\u201d\n\nReliaMag \u00b7 Farshad Bakhshi, ReliaMag (Nov 2026)\n\n\u201cThe result? A digital wasteland. Half the work orders are assigned to a generic \"Misc. Equipment\" asset, failure codes are left blank, and resolution notes simply read \"Fixed it.\" The leadership team is blind.\u201d\n\nOxmaint \u00b7 Oxmaint editorial\n\n\u201cWhen logs pile up in binders and nobody can search them, move them into a CMMS, where the same entries form the machine history.\u201d\n\nRemanently \u00b7 Remanently (Nov 2026)\n\nAll 11 receipts, and where these people gather\n\nWHITESPACE\n\nMARKET GAP\n\nThree crowded categories surround the shop. None picks up the binder\n\nUnderstand the opening\n\nTHE WEDGE\n\nHorizontal CMMS vendors sell software and leave data entry to the shop. This offer is done-for-you: pick up the binders, scan, verify handwriting extraction, and hand back a searchable history keyed to each machine's serial number.\n\nThe incumbent to beat: MaintainX\n\nPROOF & SIGNALS\n\n73% of small manufacturers still rely on spreadsheets or paper for maintenance tracking, per a 2026 industry guide.\n\nOXMAINT (INDUSTRY GUIDE)\n\nIn Plant Engineering's 2020 study, 50% of facilities used a CMMS while 46% still used clipboards or paper records and 47% used in-house spreadsheets (respondents could select multiple), confirming paper is still a live method even at facilities that also run CMMS.\n\nPLANT ENGINEERING 2020 (VIA EWORKORDERS)\n\nPer Software Advice via Facility Executive (2024), 48% of prospective CMMS buyers are still running maintenance on manual methods: paper, spreadsheets, or both.\n\nSOFTWARE ADVICE (VIA FACILITY EXECUTIVE, 2024)\n\nThe US has 17,156 machine-shop establishments under NAICS 332710 (Census County Business Patterns 2023), and an industry guide reports 73% of small manufacturers still rely on spreadsheets or paper for maintenance tracking, defining the TAM for this done-for-you digitization offer.\n\nUS CENSUS COUNTY BUSINESS PATTERNS 2023 (NAICS 332710)\nExplore the evidence\n\nWHO YOU'RE UP AGAINST\n\n11 PLAYERS\n\nMaintainX\n\nINCUMBENT\n\n: the mobile-first CMMS leader, Essential $20/user/mo, Premium $65/user/mo billed annually (free Basic tier).\n\nUpKeep\n\nCMMS: Lite/Essential $20-24/user/mo, Starter/Business Plus $45-75/user/mo.\n\nFiix\n\nBy Rockwell Automation: free Basic plan, $45/user/mo Basic, $75/user/mo Professional, Enterprise custom.\n\nLimble CMMS\n\n: free Basic tier, Standard around $28-40/user/mo, Premium+ around $69/user/mo (quote-based through pricing calculator).\n\nMicroMain\n\nOffers \"Data Services\" as a paid add-on: existing records from CMMS, facility management systems, or spreadsheets are transferred into MicroMain; they also provide templates for self-collection.\n\nM1 Software\n\nOffers data migration including from handwritten lists as a bundled service tied to its CMMS: \"Whether importing from spreadsheets, legacy systems, or handwritten lists, our team supports full data transfers including assets, maintenance records, and compliance documentation.\" Direct competitor on the handwritten-source claim.\n\nHandwritingOCR.com\n\nHandwriting OCR SaaS tools are commodity-priced and available today: HandwritingOCR.com sells 250 pages for $19/month, reads cursive/print/mixed styles.\n\nScanNmore\n\nDocument scanning service providers (SmoothPhotoScanning, ScanNmore, RecordsForce, VDocs, ScanPro) are the DIY-adjacent commodity: $0.07-$0.12/page for standard B&W scanning, roughly $140-$300 per full banker's box.\n\nPEOPLE ARE ASKING FOR IT\n\nREDDIT\n\n\u201cDo not migrate garbage data into a new system. Export the old, messy data into a read-only archive (like Excel or a BI tool) for historical reference, and start fresh in the new CMMS with a strictly governed asset hierarchy and clean PM schedules. Migrating\u2026\u201d\n\nOxmaint \u00b7 Oxmaint editorial\n\n\u201cCheck and see if there's a record of maintenance on the machines. The previous owners mindset was run it until it dies and then buy a new one.\u201d\n\nr/Machinists \u00b7 r/Machinists commenter on \"Buying a old cnc shop\"\n\n\u201cService records tell you how the previous owner maintained the machine. Ask for maintenance logs, repair invoices, alarm history, and any records tied to drive faults or spindle work. Good records help you see past problems before they become your problems.\u201d\n\nCNC Service Co \u00b7 CNC Service Co editorial\n\nTHE VERDICT\n\nShould you build this?\n\nREASONS TO BUILD\n\nThe pain is documented in the shop's own words: MaintainX, Oxmaint, The Fabricator trade press, and r/Machinists all describe the grease-stained cabinet and the missing page in the same scene, and 46% to 73% of small manufacturers still run maintenance on paper.\nThe price point is already proven: UpKeep publishes a $1,500 Quickstart migration tier, Facilio pegs SMB CMMS migrations at $1,000 to $5,000, so you are not inventing a price the market has to learn.\nThree timing forces hit the same owner at once: 72% of $1M to $2M business sales happen because the owner is retiring, 42% of machinist jobs backfill retirees, and AS9100 requires 20 to 40 years of legible records. A retiring aerospace-certified owner cannot ignore all three.\nOCR crossed the usable line in the last 24 months, from 40% to 60% on cursive to 85% to 95% on legible handwriting with vision models, so an agent-led team can ship the extraction pipeline in weeks and spend its energy on sales, not on R&D.\n\nREASONS TO NOT BUILD\n\nZero people search for the offer: every solution term tested returns 0 US monthly searches, so there is no inbound and the founder makes 180 cold calls to close 30 to 40 projects in year one.\nThe industry's own editorial argues against the pitch: Oxmaint, ReliaMag, and MicroMain all tell shops NOT to migrate old messy data into a new CMMS, so every sales call starts by reframing the offer away from \"feed your CMMS.\"\nIncumbents can crush this with a feature: UpKeep already runs a $1,500 Quickstart, M1 Software explicitly lists \"handwritten lists\" in its migration copy, and Autodesk now owns MaintainX and sells Fusion to the same shop. A bundled free-migration promo kills the standalone offer.\nThe honest ceiling is $4M to $8M ARR with heavy services drag (pickup, scan, QA, serial-number keying), which means a durable small business for one operator, not a venture-scale outcome, and the founder needs to want that life.\nRoast it with your agent\n\nFOUNDER FIT\n\nNot every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo founder with CNC-shop or maintenance experience who can build a simple S...\nTeam pairing a technical builder with a manufacturing or CMMS migration speci...\nFounders without access to machine shops or experience with industrial workflows\nTechnical founders seeking a fully automated product without hands-on documen...\n\nAn ex-machine-shop owner, operations manager, or CMMS implementation consultant in their 30s or 40s who has already sat across the desk from a 65-year-old shop owner and can talk about spindle rebuilds without a cheat sheet. Bonus if they already have relationships with a few M&A brokers or used-CNC dealers. The coding work is agent-leveraged (any modern team ships the extraction pipeline in weeks). What is scarce: domain trust, the willingness to drive four hours to pick up five banker's boxes, and the stomach for a two-month sales cycle with no inbound. A pure SaaS founder with no shop exposure will quit at month four.\n\nWHAT IT DEMANDS\n\nDomain depth\n9\nSales\n9\nDistribution\n8\nOperations grit\n7\nEngineering\n4\n\nTHE REALITY\n\nFIRST REVENUE\n\n60-120 days\n\nCAPITAL IN\n\n$15K-$40K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card\n\nWHAT YOU'D SELL\n\nThe value ladder.\n\nFree binder audit: on-site or mail-in count, three sample extractions, flat quote returned in 48 hours. Flat project fee: $1,500 (under 10 machines), $3,500 (10-25), $5,000 (25-50 or heavy volume). Monthly seat: $400 per shop flat, not per user.\n\n1\n\nLEAD MAGNET\n\nFree binder audit and sample extract($0)\n\nOn-site or mail-in count of binders and boxes, three pages per machine extracted into a sample asset history, flat quote returned in 48 hours.\n\n2\n\nFRONTEND\n\nFlat-fee binder project($1,500-$5,000)\n\nPickup, scan, serial-number keying, handwriting extraction, QA pass, delivered as a searchable web app plus CSV export to the shop's CMMS.\n\n3\n\nCORE\n\nSearchable machine history seat($400/mo per shop)\n\nFlat monthly fee for the hosted history, phone-photo capture of new entries, and a quarterly re-scan of any new paper. Not per user.\n\n4\n\nCONTINUITY\n\nResale and audit packet($2,500 per sale / $750 per machine)\n\nView the full value ladder\n\nTHE PLAN\n\nIf you started today.\nFirst up.\n\nNobody searches for \"digitize maintenance binders.\" Zero US monthly searches on every solution term tested. The one adjacent term, \"CNC machine maintenance log,\" draws 10 searches a month. SEO and paid search are not the channel. The founder creates the demand one shop at a time, so the first 100 customers come from people whose job already includes telling shop owners what their records are worth: machine-shop M&A brokers, used-CNC dealers, PE roll-up firms, and CMMS implementation partners.\n\nSee the detailed plan\nYear one, on a napkin.\nNAPKIN MATH\n\nWhat the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nUS machine shops (NAICS 332710, 2023 Census)\n17,156\nShops with 5-50 machines (target slice, assumption)\n~4,500\nBrokers and dealers contacted in year one (assumption)\n60\nWarm shop intros per channel partner (assumption)\n3\nTotal warm leads (60 x 3)\n180\nAudit-to-project close rate (assumption)\n20%\nProjects closed in year one\n36\nBlended project price (mix of $1.5K/$3.5K/$5K)\n$3,200\nYear-one project revenue (36 x $3,200)\n$115,200\nProjects that convert to $400/mo seat (assumption)\n50%\nSeats live by month 12 (ramping, assumption)\n~18 avg\nRecurring revenue year one (18 x $400 x 12)\n$86,400\nResale packets sold (assumption, 10% of installed base)\n3\nResale revenue (3 x $2,500)\n$7,500\nYear-one total revenue\n~$209,000\n\nYear one: ~$209K from 36 projects, ~18 active seats, and a handful of resale packets. Most inputs here are assumptions (close rate, partner yield, seat conversion); the only verified anchors are the 17,156-shop base, the $1,500-$5,000 project price, and the $400 seat ceiling set by competing CMMS seat math. The business is real but gated on sales motion, not on software.\n\nTHE CEILING IF IT COMPOUNDS\n$4M-$8M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\nJam on it with your agent.\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cTiming scored 8/10 for \"A platform that digitizes a CNC shop's paper\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nWhat'd you think of this idea?\nChef's kiss\nPretty interesting\nYou didn't bring the heat\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nFeature request\nProblem\nI'd like a reply\nSend feedback\nHide this widget on this device\nFeedback",
+  "status": "not_started",
+  "notes": "",
+  "_source_url": "https://www.ideabrowser.com/hub/ideas/today",
+  "_scraped_at": "2026-12-09T21:53:06.683595+00:00",
+  "_crawl_had_errors": true
+}
