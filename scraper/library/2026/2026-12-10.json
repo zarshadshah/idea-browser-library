@@ -1,0 +1,1152 @@
+{
+  "id": "2026-12-10",
+  "date": "2026-12-10",
+  "title": "Workload Audit Software That Tells HVAC Companies Whether to Hire or Automate",
+  "tagline": "It is 10pm and the owner of a 12-tech HVAC shop is still at the office, answering the follow-up calls his one dispatcher could not get to. A Massachusetts shop ...",
+  "badges": [],
+  "description": "It is 10pm and the owner of a 12-tech HVAC shop is still at the office, answering the follow-up calls his one dispatcher could not get to. A Massachusetts shop near him went from 60 calls a day to 297 on a single Monday during the heatwave and had to turn most callers away. He posted on Reddit last month asking if anyone had used AI to automate scheduling. He has an Indeed draft open for a second dispatcher at $56,000 a year. He does not know if he should hit post, or if his ServiceTitan account already has a button that answers the phone.",
+  "scores": {
+    "opportunity": {
+      "score": null,
+      "label": ""
+    },
+    "problem": {
+      "score": null,
+      "label": ""
+    },
+    "feasibility": {
+      "score": null,
+      "label": ""
+    },
+    "whyNow": {
+      "score": null,
+      "label": ""
+    }
+  },
+  "keywords": [],
+  "marketGap": "",
+  "executionPlan": "",
+  "executionDifficulty": {
+    "score": null,
+    "note": ""
+  },
+  "categorization": {
+    "type": null,
+    "market": null,
+    "target": null,
+    "competitor": null
+  },
+  "communitySignals": {},
+  "communitySignalsDetail": "",
+  "communitySignalsRich": {},
+  "otherCommunitiesExtra": {},
+  "businessFitDeep": {},
+  "scoreCardsDeep": {},
+  "valueEquation": "",
+  "marketMatrix": "",
+  "acpFramework": "",
+  "valueLadderDetail": "",
+  "proofSignals": "",
+  "whyNowDetail": "",
+  "keywordAnalysisDetail": "",
+  "newLayoutSections": {
+    "At a Glance": "Monthly searches\n74K/mo\nPricing\nFree (20 min) to $297/mo\nYear one\n$80K-$180K\nCeiling\n$1.5M-$3M ARR\n\nWHAT YOU SELL\n\nImplementation or Hiring Playbook$3,000-$8,000 or $1,500\n\nBIGGEST RISK\n\nServiceTitan or Housecall Pro ships an in-app \"should you hire?\" workload report inside the admin console in 2026-2027; it is a 90-day feature for them and kil\u2026\n\nInterested?\nAdd to project\nBuild this idea",
+    "Why Now": "AI phone agents hit $0.08/min in 2026, the year ServiceTitan shipped them to every customer\n\nAT A GLANCE\n\nMonthly searches\n74K/mo\nPricing\nFree (20 min) to $297/mo\nYear one\n$80K-$180K\nCeiling\n$1.5M-$3M ARR\n\nWHAT YOU SELL\n\nImplementation or Hiring Playbook$3,000-$8,000 or $1,500\n\nBIGGEST RISK\n\nServiceTitan or Housecall Pro ships an in-app \"should you hire?\" workload report inside the admin console in 2026-2027; it is a 90-day feature for them and kil\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nAI phone agents hit $0.08/min in 2026, the year ServiceTitan shipped them to every customer\n\nTwo things shifted in the last 18 months, and they point at the same door. First, the automate option became real. ServiceTitan shipped AI Voice Agents in its Summer 2025 release (July 2025), then opened them to every customer regardless of phone system in the Fall 2025 release, then rebranded them as AI Virtual Agents in April 2026 with capacity-aware rescheduling. Early 2026 case studies on home-service shops report 70-90% booking rates and 23% more jobs booked. The owner's existing software now has a button that answers the phone. Six months ago it did not.\n\nSecond, the cost of answering a call collapsed. Public AI voice pricing in late 2026 runs $0.08 to $0.14 per minute on standard setups across Retell, Bland, Vapi, and HighLevel, versus $0.65 to $1.20 per minute for human answering services like Ruby ($250 for 50 minutes) or Nexa. A 1,500-minute overflow month on AI costs under $300. The same month on Ruby's 500-minute plan plus overage lands past $4,000. The automate option is no longer a 2027 promise. It is a line item an owner can turn on this week.",
+    "Proof & Signals": "The 2026 average US HVAC dispatcher salary is $53,812 (Salary.com) to $62,693 (Glassdoor/ZipRecruiter blended), with a fully loaded in-house dispatcher or CSR running $52,000 to $76,000 in base alone; this is the $45K to $75K payroll pain the audit must beat.\n\nSALARY.COM\n\nZipRecruiter lists hundreds of active \"HVAC Service Dispatcher\" openings nationwide as of Nov 2026, with full-time roles paying $17-$28/hr and 94% on-site, confirming active owner-driven demand to fill this exact seat (the moment the audit could intercept).\n\nZIPRECRUITER\n\nThe US HVAC contractor market is $158.4B with 110,000 unfilled positions in 2025 and a projected 225,000 shortage by 2030, meaning labor scarcity is structural and owners cannot assume they can just hire their way out.\n\nIBISWORLD / ACCA / SERVICETITAN VIA STEALTH AGENTS\n\nThe HVAC business-coach segment anchors on a FREE \"Business Health Check\" as the lead magnet (AMB Performance, Natalie Luneva, Coach Ellie Marshall all run the same play), then converts to ongoing coaching retainers, meaning no incumbent charges for a one-shot verdict.\n\nCOACH ELLIE MARSHALL\nExplore the evidence",
+    "Market Snapshot": "The receipts.\n\nDEMAND\n\nSEARCH\n\n\u201cservicetitan\u201d\n\n60.5K/mo\n-18% YoY\n2026\n\nSEARCH VOLUME\n\nUS \u00b7 PER MO\n\n\u201chvac dispatcher jobs\u201d\n\n\u25b2 84%\n880/mo\n\n\u201chvac answering service\u201d\n\n\u25b2 122%\n480/mo\n\nPAIN\n\n8/10 SEVERITY\n\n\u201cRunning a 12-person HVAC company and drowning in follow-up calls. Anyone used AI to automate scheduling?\u201d\n\nr/AIForBusinessOwner \u00b7 anon HVAC owner\n\n\u201cEveryone is inundated with phone calls right now. We are doing our best to keep up.\u201d\n\nCBS News Boston (Akian Plumbing, Heating and Air Conditioning) \u00b7 Steven Akian, owner\n\n\u201cAll eight phone lines in our office are lit up at the same time, all day long.\u201d\n\nGetNextPhone blog (anon HVAC contractor) \u00b7 anon HVAC contractor\n\nAll 7 receipts, and where these people gather",
+    "Whitespace": "MARKET GAP\n\nEveryone sells a tool or a retainer; nobody sells a $750 hire-or-automate verdict\n\nUnderstand the opening\n\nTHE WEDGE\n\nOwners buy a cheap, fast, narrow audit before committing to a $45K/year payroll hire. No incumbent sits between the job post and the hire decision; generalist consultants are too expensive and too slow, and FSM vendors sell seats, not honest hire-versus-automate verdicts.\n\nThe incumbent to beat: ServiceTitan\n\nPROOF & SIGNALS\n\nThe 2026 average US HVAC dispatcher salary is $53,812 (Salary.com) to $62,693 (Glassdoor/ZipRecruiter blended), with a fully loaded in-house dispatcher or CSR running $52,000 to $76,000 in base alone; this is the $45K to $75K payroll pain the audit must beat.\n\nSALARY.COM\n\nZipRecruiter lists hundreds of active \"HVAC Service Dispatcher\" openings nationwide as of Nov 2026, with full-time roles paying $17-$28/hr and 94% on-site, confirming active owner-driven demand to fill this exact seat (the moment the audit could intercept).\n\nZIPRECRUITER\n\nThe US HVAC contractor market is $158.4B with 110,000 unfilled positions in 2025 and a projected 225,000 shortage by 2030, meaning labor scarcity is structural and owners cannot assume they can just hire their way out.\n\nIBISWORLD / ACCA / SERVICETITAN VIA STEALTH AGENTS\n\nThe HVAC business-coach segment anchors on a FREE \"Business Health Check\" as the lead magnet (AMB Performance, Natalie Luneva, Coach Ellie Marshall all run the same play), then converts to ongoing coaching retainers, meaning no incumbent charges for a one-shot verdict.\n\nCOACH ELLIE MARSHALL\nExplore the evidence",
+    "Who You're Up Against": "9 PLAYERS\n\nServiceTitan\n\nINCUMBENT\n\nNow ships Dispatch Pro (AI auto-assignment of jobs to techs) and an AI Voice Agent that answers calls and books jobs with capacity-aware scheduling, both built into the core platform and tagged \"ServiceTitan Max, AI-Powered\".\n\nPowerhouse Consulting Group\n\nA ServiceTitan Titanium Partner and Certified Software Coach: consultants complete up to 150 hours of certification and sell implementation, pricebook cleanup, membership builds, and monthly support retainers to HVAC/plumbing/electrical shops.\n\nEighty-Seven Degrees Coaching\n\nBundles ServiceTitan implementation, pricebook, KPI/reporting, and business coaching as one retainer for home-service contractors; they explicitly combine \"software coaching\" with \"business coaching\" in one offer.\n\nAMB Performance Group\n\nRuns HVAC business coaching that explicitly covers scheduling/dispatch rules, pricing and job profitability, and technician accountability, and uses a free \"Business Health Check\" as the top-of-funnel offer.\n\nNatalie Luneva\n\nSells HVAC business coaching with a free \"Business Health Check\" that reviews dispatching, scheduling, invoicing, payment systems, and team structure to find bottlenecks, converting into ongoing 1:1 coaching.\n\nRuby\n\nReceptionists is a live human answering service used by HVAC shops, priced at $250/mo for 50 minutes up to $1,725/mo for 500 minutes, with per-minute billing that spikes during HVAC summer surges.\n\nNexa\n\n(formerly Answer 1) is the \"trade-trained\" live answering service that integrates with ServiceTitan, Housecall Pro, FieldEdge and Workiz; pricing is not published but third-party reviews put it at $239-$1,399/mo for 100-750 minutes plus a setup fee.\n\nLocal Call AI\n\nRosie, Goodcall, CallBird AI and Local Call AI are flat-rate AI receptionists aimed at home-service shops, priced $29-$297/month with unlimited or high-cap calls, positioned as the \"automate instead of hire\" alternative to in-house CSRs.",
+    "People Are Asking For It": "REDDIT\n\n\u201cI do not want to hire on right now, I don't want to work much more than 8-10 hours a day monday thru saturday. Still, I've got too much work. How do you handle getting totally slammed with work?\u201d\n\nMike Holt Forums (HVAC/electrical contractor) \u00b7 anon contractor\n\n\u201cI am not Lazy but am tired of being in my office at 10 oclock at night. I pass up a fair amount of calls and am thinking if I hire a 3rd person they will do a lot of service work.\u201d\n\nMike Holt Forums (HVAC/electrical contractor) \u00b7 anon contractor\n\n\u201cI have been running a HVAC company (5 people team) for an year now. We are feeling the need to hire a call centre to take care of customer calls after...\u201d\n\nr/hvacadvice \u00b7 anon HVAC owner",
+    "The Verdict": "Should you build this?\n\nREASONS TO BUILD\n\nThe pain is loud and public: HVAC owners post on Reddit and Mike Holt asking whether to hire or automate, one owner went from 60 to 297 calls on a single Monday, and the husband-and-wife shops do not even know the right office-to-tech ratio.\nNo incumbent sells a paid pre-hire verdict: ServiceTitan consultants charge implementation retainers, coaches run free Business Health Checks as a lead magnet, and answering services sell minutes; a $750 fixed-price audit sits in the gap.\nThe automate half of the pitch is finally defensible: ServiceTitan AI Voice Agent reached every customer in Fall 2025 with 70-90% booking rates in early 2026 case studies, and AI phone minutes dropped to $0.08-$0.14 versus $0.65-$1.20 for humans.\nUnit math works for a solo operator with one channel: 50 scraped job posts a week, 3 Snapshot calls, 1 paid audit, 33% implementation attach at $5K average gets to $150K-$180K year one without ads or SEO.\n\nREASONS TO NOT BUILD\n\nZero search volume on every pitch phrase (HVAC workflow audit, HVAC office automation, hire or automate) means no inbound; the whole year one is cold email to job posts and showing up in forums, and that grind kills generalists.\nThe audit is not the business; the implementation retainer is. If attach runs below 40% the model turns into a $37K/yr side hustle with no second rung, and attach is an assumption, not verified.\nServiceTitan or Housecall Pro can ship an in-app \"should you hire?\" workload report in 2026-2027 as a 90-day feature and end the standalone audit overnight; the moat is relationship and taste, not technology.\nOwners may say yes to the free call and refuse the $750 line item because the verdict might just tell them to hire the person they were already going to hire; the deliverable needs harder ROI proof in the first 10 sales or it reads as paid advice.\nRoast it with your agent",
+    "Founder Fit": "Not every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo HVAC operators or consultants with dispatch and office-workflow experience\nTeams pairing B2B SaaS skills with HVAC industry access and operational analysis\nPure software builders without HVAC customer access or workflow expertise\nFounders expecting self-serve growth before proving paid demand and measurabl...\n\nAn ex-HVAC operations manager, former ServiceTitan implementation consultant, or dispatcher who left a 15-tech shop and knows where the admin hours actually go. They already speak the language, can read a ServiceTitan dashboard in 10 minutes, and have 20-50 owner contacts to warm-start the job-post outreach. A generalist SaaS founder loses to a niched operator here. Budget $2K-$10K: a domain, a Calendly, a landing page, Apollo or Instantly for cold email, and three months of runway while the first 10 audits land.\n\nWHAT IT DEMANDS\n\nDistribution\n10\nDomain depth\n9\nSales\n8\nBuild\n3\nCapital\n2\n\nTHE REALITY\n\nFIRST REVENUE\n\n30-60 days\n\nCAPITAL IN\n\n$2K-$10K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card",
+    "What You'd Sell": "The value ladder.\n\nFrontend price $750, fixed, five business days, one PDF verdict: hire, do not hire, or hire part-time. Implementation retainer $3,000-$8,000 one-time (automate path) or $1,500 Hiring Playbook (hire path). Continuity $297/mo Workload Watch for owners who want ongoing eyes on the numbers.\n\n1\n\nLEAD MAGNET\n\nWorkload Snapshot Call(Free (20 min))\n\nA 20-minute call that reviews the owner's current office hours and call volume, ends with a two-page checklist or a booked audit.\n\n2\n\nFRONTEND\n\nHire-or-Automate Audit($750 (5 days))\n\nFive-day workload audit with read-only software access; delivers a hire/do-not-hire verdict, ranked automation plan with tool prices, and 90-day roadmap.\n\n3\n\nCORE\n\nImplementation or Hiring Playbook($3,000-$8,000 or $1,500)\n\nAutomate path: turn on ServiceTitan Dispatch Pro and AI Voice Agent, write call scripts, clean data. Hire path: job description, interview scorecard, 90-day SOP.\n\n4\n\nCONTINUITY\n\nWorkload Watch($297/mo)\n\nView the full value ladder",
+    "The Plan": "If you started today.\nFirst up.\n\nSearch is dead for this pitch. \"HVAC workflow audit\", \"HVAC office automation\", \"HVAC admin software\", and \"hire or automate\" all return zero US search volume. No owner Googles this phrase. SEO and paid search will not work for year one. The first 100 customers come from being in front of the owner at the exact moment he is deciding between a job post and a new tool, and that moment happens in three places.\n\nSee the detailed plan\nYear one, on a napkin.",
+    "Napkin Math": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nHVAC dispatcher/admin postings scraped weekly\n50\nReply rate on cold email (assumption)\n6%\nSnapshot calls booked per week\n3\nAudit close rate on calls (assumption)\n33%\nPaid audits per week\n1\nAudits per year at $750\n50 x $750 = $37,500\nImplementation attach rate (assumption)\n33%\nImplementation revenue: 17 x $5,000 avg\n$85,000\nHiring Playbook attach (assumption 20%)\n10 x $1,500 = $15,000\nWorkload Watch: 10 shops at $297/mo\n$35,640\nYear-one total (solo, one channel)\n~$173,000\n\nIf 2% of 50 weekly job-post emails book a call and one in three audit buyers converts to a $5K implementation, a solo operator clears $150K year one. Close rate and conversion are assumptions; price, wage, and job-post volume are verified.\n\nTHE CEILING IF IT COMPOUNDS\n$1.5M-$3M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 8/10 for \"Workload Audit Software That Tells HVAC Compa\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nProblem\nI'd like a reply\n2026"
+  },
+  "newLayoutExpandedSections": {
+    "The Full Timing Case": {
+      "text": "8\n/10\nTIMING\n\nServiceTitan shipped AI Voice Agent to every customer in Fall 2025 and AI call cost hit $0.08/min in 2026, right as BLS projects 40,100 HVAC openings/year through 2034.\n\nTwo things shifted in the last 18 months, and they point at the same door. First, the automate option became real. ServiceTitan shipped AI Voice Agents in its Summer 2025 release (July 2025), then opened them to every customer regardless of phone system in the Fall 2025 release, then rebranded them as AI Virtual Agents in April 2026 with capacity-aware rescheduling. Early 2026 case studies on home-service shops report 70-90% booking rates and 23% more jobs booked. The owner's existing software now has a button that answers the phone. Six months ago it did not.\n\nSecond, the cost of answering a call collapsed. Public AI voice pricing in late 2026 runs $0.08 to $0.14 per minute on standard setups across Retell, Bland, Vapi, and HighLevel, versus $0.65 to $1.20 per minute for human answering services like Ruby ($250 for 50 minutes) or Nexa. A 1,500-minute overflow month on AI costs under $300. The same month on Ruby's 500-minute plan plus overage lands past $4,000. The automate option is no longer a 2027 promise. It is a line item an owner can turn on this week.\n\nAt the same time, the hire option got worse. BLS projects 40,100 HVAC technician openings a year through 2034. 83% of contractors say craft roles are as hard or harder to fill than a year ago. Independent-shop turnover runs 25% to 35%. A $53,000 dispatcher is also harder to find and keep than she was in 2022.\n\nThe hire-or-automate question used to be a gut call. In 2026 it is a math problem with new variables, and the owner doing the math on the back of a job-post email does not have the tools to solve it. ServiceTitan ($961M FY2026 revenue, 24% YoY, past $1B run rate) will sell them the automate side. Nobody is selling the answer.\n\nTHE SIGNALS\n\nServiceTitan AI Voice Agents launched July 2025, opened to all customers Fall 2025, rebranded AI Virtual Agents April 2026 with capacity-aware booking.\nJanuary 2026 case studies on home-service shops: 70-90% AI booking rates, 23% more jobs captured.\nAI voice pricing late 2026: $0.08-$0.14/min all-in on standard setups, versus $0.65-$1.20/min for human answering services; a 1,500-minute overflow month costs under $300.\nBLS projects 40,100 HVAC openings a year through 2034; 83% of contractors say craft roles are as hard or harder to fill; independent-shop turnover 25-35%.\nServiceTitan posted $961M FY2026 revenue (24% YoY), surpassed $1B annualized run rate in 2026, and sells AI Voice Agent as a usage add-on with 12-month lock-in.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "ServiceTitan": "https://help.servicetitan.com/docs/dispatch-pro-overview",
+        "autoesta pricing survey": "https://autoesta.com/research/ai-voice-agent-pricing/",
+        "BLS Occupational Outlook Handbook": "https://www.thehardwirenews.com/hvac-technician-shortage-workforce-2026-solutions/",
+        "Toarn Q2 2026 competitive analysis": "https://toarn.com/insights/servicetitan-ai",
+        "\u201cRunning a 12-person HVAC company and drowning in follow-up calls. Anyone used AI to automate scheduling?\u201d\n\nr/AIForBusinessOwner \u00b7 anon HVAC owner": "https://www.reddit.com/r/AIForBusinessOwner/comments/1tcn7zv/running_a_12person_hvac_company_and_drowning_in/",
+        "\u201cEveryone is inundated with phone calls right now. We are doing our best to keep up.\u201d\n\nCBS News Boston (Akian Plumbing, Heating and Air Conditioning) \u00b7 Steven Akian, owner": "https://www.cbsnews.com/amp/boston/news/hvac-massachusetts-air-conditioning-service",
+        "\u201cAll eight phone lines in our office are lit up at the same time, all day long.\u201d\n\nGetNextPhone blog (anon HVAC contractor) \u00b7 anon HVAC contractor": "https://www.getnextphone.com/blog/ac-company-answering-service",
+        "SALARY.COM": "https://www.salary.com/research/salary/posting/hvac-dispatcher-salary",
+        "ZIPRECRUITER": "https://www.ziprecruiter.com/Jobs/Hvac-Service-Dispatcher",
+        "IBISWORLD / ACCA / SERVICETITAN VIA STEALTH AGENTS": "https://stealthagents.com/research/hvac-industry-staffing-costs-2026",
+        "COACH ELLIE MARSHALL": "https://coachelliemarshall.com/",
+        "ServiceTitan\n\nINCUMBENT\n\nNow ships Dispatch Pro (AI auto-assignment of jobs to techs) and an AI Voice Agent that answers calls and books jobs with capacity-aware scheduling, both built into the core p": "https://help.servicetitan.com/docs/dispatch-pro-overview",
+        "Powerhouse Consulting Group\n\nA ServiceTitan Titanium Partner and Certified Software Coach: consultants complete up to 150 hours of certification and sell implementation, pricebook cleanup, membership": "https://mypowerhouse.group/servicetitan-certified-consultant-guide/",
+        "Eighty-Seven Degrees Coaching\n\nBundles ServiceTitan implementation, pricebook, KPI/reporting, and business coaching as one retainer for home-service contractors; they explicitly combine \"software coac": "https://87helps.com/servicetitan-certified-consultant-why-certified-expertise-matters-for-your-home-service-business/",
+        "AMB Performance Group\n\nRuns HVAC business coaching that explicitly covers scheduling/dispatch rules, pricing and job profitability, and technician accountability, and uses a free \"Business Health Chec": "https://ambpgbusinesscoaching.com/hvac-business-coach/",
+        "Natalie Luneva\n\nSells HVAC business coaching with a free \"Business Health Check\" that reviews dispatching, scheduling, invoicing, payment systems, and team structure to find bottlenecks, converting in": "https://www.natalieluneva.com/hvac-business-coach/",
+        "Ruby\n\nReceptionists is a live human answering service used by HVAC shops, priced at $250/mo for 50 minutes up to $1,725/mo for 500 minutes, with per-minute billing that spikes during HVAC summer surge": "https://www.ruby.com/",
+        "Nexa\n\n(formerly Answer 1) is the \"trade-trained\" live answering service that integrates with ServiceTitan, Housecall Pro, FieldEdge and Workiz; pricing is not published but third-party reviews put it": "https://www.nexa.com/",
+        "Local Call AI\n\nRosie, Goodcall, CallBird AI and Local Call AI are flat-rate AI receptionists aimed at home-service shops, priced $29-$297/month with unlimited or high-cap calls, positioned as the \"aut": "https://getlocalcall.com/hvac",
+        "\u201cI do not want to hire on right now, I don't want to work much more than 8-10 hours a day monday thru saturday. Still, I've got too much work. How do you handle getting totally slammed with work?\u201d\n\nMi": "https://forums.mikeholt.com/goto/post?id=1150439",
+        "\u201cI am not Lazy but am tired of being in my office at 10 oclock at night. I pass up a fair amount of calls and am thinking if I hire a 3rd person they will do a lot of service work.\u201d\n\nMike Holt Forums": "https://forums.mikeholt.com/goto/post?id=1789508",
+        "\u201cI have been running a HVAC company (5 people team) for an year now. We are feeling the need to hire a call centre to take care of customer calls after...\u201d\n\nr/hvacadvice \u00b7 anon HVAC owner": "https://www.reddit.com/r/hvacadvice/comments/1ij3o0c/how_much_do_you_pay_call_centre_for_handling/"
+      }
+    },
+    "Proof & Signals (Full)": {
+      "text": "THE HARD NUMBERS\n\nThe 2026 average US HVAC dispatcher salary is $53,812 (Salary.com) to $62,693 (Glassdoor/ZipRecruiter blended), with a fully loaded in-house dispatcher or CSR running $52,000 to $76,000 in base alone; this is the $45K to $75K payroll pain the audit must beat.\n\nSALARY.COM\n\nZipRecruiter lists hundreds of active \"HVAC Service Dispatcher\" openings nationwide as of Nov 2026, with full-time roles paying $17-$28/hr and 94% on-site, confirming active owner-driven demand to fill this exact seat (the moment the audit could intercept).\n\nZIPRECRUITER\n\nThe US HVAC contractor market is $158.4B with 110,000 unfilled positions in 2025 and a projected 225,000 shortage by 2030, meaning labor scarcity is structural and owners cannot assume they can just hire their way out.\n\nIBISWORLD / ACCA / SERVICETITAN VIA STEALTH AGENTS\n\nThe HVAC business-coach segment anchors on a FREE \"Business Health Check\" as the lead magnet (AMB Performance, Natalie Luneva, Coach Ellie Marshall all run the same play), then converts to ongoing coaching retainers, meaning no incumbent charges for a one-shot verdict.\n\nCOACH ELLIE MARSHALL\n\nPEOPLE ARE ASKING FOR IT\n\n\u201cI do not want to hire on right now, I don't want to work much more than 8-10 hours a day monday thru saturday. Still, I've got too much work. How do you handle getting totally slammed with work?\u201d\n\nMike Holt Forums (HVAC/electrical contractor) \u00b7 anon contractor\n\n\u201cI am not Lazy but am tired of being in my office at 10 oclock at night. I pass up a fair amount of calls and am thinking if I hire a 3rd person they will do a lot of service work.\u201d\n\nMike Holt Forums (HVAC/electrical contractor) \u00b7 anon contractor\n\n\u201cI have been running a HVAC company (5 people team) for an year now. We are feeling the need to hire a call centre to take care of customer calls after...\u201d\n\nr/hvacadvice \u00b7 anon HVAC owner\n\nWHAT THE RESEARCH SAYS\n\nHVAC owners may be underestimating how much admin work they carry\nHiring decisions have real payroll stakes\u2014and job postings may reveal the moment to reach buyers\nExisting software and hiring alternatives solve pieces of the problem, but not necessarily the decision\nThere are signs of adjacent interest, but no supplied evidence yet proves buyers will pay for this audit\n\nThe strongest proof is for a costly, plausible staffing problem\u2014not yet for this specific $750 audit or a SaaS product. The analyses identify an anecdotal example of an owner tracking administrative workload, dispatcher pay estimates around $47,480\u2013$53,799 annually from separate sources, and visible HVAC dispatcher job listings. They also describe a fragmented set of software, labor, and consulting alternatives that do not necessarily provide an independent hire-versus-automate assessment. Community and software-interest signals are adjacent evidence; the input reports no paid customers, deposits, or verified audit outcomes. Treat this as a reason to run paid pilots, not as established product-market fit.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "ServiceTitan": "https://help.servicetitan.com/docs/dispatch-pro-overview",
+        "autoesta pricing survey": "https://autoesta.com/research/ai-voice-agent-pricing/",
+        "BLS Occupational Outlook Handbook": "https://www.thehardwirenews.com/hvac-technician-shortage-workforce-2026-solutions/",
+        "Toarn Q2 2026 competitive analysis": "https://toarn.com/insights/servicetitan-ai",
+        "\u201cRunning a 12-person HVAC company and drowning in follow-up calls. Anyone used AI to automate scheduling?\u201d\n\nr/AIForBusinessOwner \u00b7 anon HVAC owner": "https://www.reddit.com/r/AIForBusinessOwner/comments/1tcn7zv/running_a_12person_hvac_company_and_drowning_in/",
+        "\u201cEveryone is inundated with phone calls right now. We are doing our best to keep up.\u201d\n\nCBS News Boston (Akian Plumbing, Heating and Air Conditioning) \u00b7 Steven Akian, owner": "https://www.cbsnews.com/amp/boston/news/hvac-massachusetts-air-conditioning-service",
+        "\u201cAll eight phone lines in our office are lit up at the same time, all day long.\u201d\n\nGetNextPhone blog (anon HVAC contractor) \u00b7 anon HVAC contractor": "https://www.getnextphone.com/blog/ac-company-answering-service",
+        "SALARY.COM": "https://www.salary.com/research/salary/posting/hvac-dispatcher-salary",
+        "ZIPRECRUITER": "https://www.ziprecruiter.com/Jobs/Hvac-Service-Dispatcher",
+        "IBISWORLD / ACCA / SERVICETITAN VIA STEALTH AGENTS": "https://stealthagents.com/research/hvac-industry-staffing-costs-2026",
+        "COACH ELLIE MARSHALL": "https://coachelliemarshall.com/",
+        "ServiceTitan\n\nINCUMBENT\n\nNow ships Dispatch Pro (AI auto-assignment of jobs to techs) and an AI Voice Agent that answers calls and books jobs with capacity-aware scheduling, both built into the core p": "https://help.servicetitan.com/docs/dispatch-pro-overview",
+        "Powerhouse Consulting Group\n\nA ServiceTitan Titanium Partner and Certified Software Coach: consultants complete up to 150 hours of certification and sell implementation, pricebook cleanup, membership": "https://mypowerhouse.group/servicetitan-certified-consultant-guide/",
+        "Eighty-Seven Degrees Coaching\n\nBundles ServiceTitan implementation, pricebook, KPI/reporting, and business coaching as one retainer for home-service contractors; they explicitly combine \"software coac": "https://87helps.com/servicetitan-certified-consultant-why-certified-expertise-matters-for-your-home-service-business/",
+        "AMB Performance Group\n\nRuns HVAC business coaching that explicitly covers scheduling/dispatch rules, pricing and job profitability, and technician accountability, and uses a free \"Business Health Chec": "https://ambpgbusinesscoaching.com/hvac-business-coach/",
+        "Natalie Luneva\n\nSells HVAC business coaching with a free \"Business Health Check\" that reviews dispatching, scheduling, invoicing, payment systems, and team structure to find bottlenecks, converting in": "https://www.natalieluneva.com/hvac-business-coach/",
+        "Ruby\n\nReceptionists is a live human answering service used by HVAC shops, priced at $250/mo for 50 minutes up to $1,725/mo for 500 minutes, with per-minute billing that spikes during HVAC summer surge": "https://www.ruby.com/",
+        "Nexa\n\n(formerly Answer 1) is the \"trade-trained\" live answering service that integrates with ServiceTitan, Housecall Pro, FieldEdge and Workiz; pricing is not published but third-party reviews put it": "https://www.nexa.com/",
+        "Local Call AI\n\nRosie, Goodcall, CallBird AI and Local Call AI are flat-rate AI receptionists aimed at home-service shops, priced $29-$297/month with unlimited or high-cap calls, positioned as the \"aut": "https://getlocalcall.com/hvac",
+        "\u201cI do not want to hire on right now, I don't want to work much more than 8-10 hours a day monday thru saturday. Still, I've got too much work. How do you handle getting totally slammed with work?\u201d\n\nMi": "https://forums.mikeholt.com/goto/post?id=1150439",
+        "\u201cI am not Lazy but am tired of being in my office at 10 oclock at night. I pass up a fair amount of calls and am thinking if I hire a 3rd person they will do a lot of service work.\u201d\n\nMike Holt Forums": "https://forums.mikeholt.com/goto/post?id=1789508",
+        "\u201cI have been running a HVAC company (5 people team) for an year now. We are feeling the need to hire a call centre to take care of customer calls after...\u201d\n\nr/hvacadvice \u00b7 anon HVAC owner": "https://www.reddit.com/r/hvacadvice/comments/1ij3o0c/how_much_do_you_pay_call_centre_for_handling/"
+      }
+    },
+    "The Opening (Full Market Analysis)": {
+      "text": "The HVAC office market splits into four camps, and none of them sell what an owner actually wants at 10pm: a cheap, fast, honest answer to hire or automate.\n\nCamp one is the field service software itself. ServiceTitan runs $245 to $500 per tech per month plus a $5,000 to $50,000 implementation on a 12-month contract, and a 5-tech shop pays $19,700 to $80,000 in year one. ServiceTitan now ships Dispatch Pro (AI auto-assignment of jobs to techs) and a Contact Center AI Voice Agent that answers calls and books jobs with capacity rules. In other words, the incumbent is already selling the automate answer, as an add-on to the seat you already pay for. Housecall Pro and Jobber sit below at $49 to $249 per month with the same build-your-own-setup model.\n\nCamp two is the ServiceTitan consultant market. Powerhouse Consulting Group is a Titanium Partner whose consultants finish 150 hours of certification; Eighty-Seven Degrees, TradeWeave and NIFT Business Solutions bundle implementation, pricebook cleanup, KPI reporting and ongoing support. None publish price. They sell multi-month retainers, not a one-shot pre-hire verdict, and they are ServiceTitan-only, so their honest answer is always some version of \"use more ServiceTitan\".\n\nCamp three is the HVAC business coach. AMB Performance Group, Natalie Luneva, Coach Ellie Marshall and Blue Collar Success Group all run the same play: free \"Business Health Check\" as the lead magnet, then a monthly coaching retainer. The health check touches dispatch, scheduling and team structure, so it looks like the audit, but it is free (so the owner expects a sales pitch, not a decision) and the coach is paid to keep coaching, not to recommend a $99/mo AI tool and leave.\n\nCamp four is the \"automate\" vendor set itself. AI receptionists (Rosie, Goodcall, CallBird, Local Call AI) go flat-rate at $29 to $297 per month. Live human answering (Ruby at $250 to $1,725, Nexa at $239 to $1,399) bills per minute and bites hard in July. Rilla sells HVAC sales-call coaching at $300 to $500 per user per month. Every one of them sells their own product as the answer; no vendor runs a neutral audit.\n\nThe gap is a paid, five-day, pre-hire verdict priced like a background check (hundreds, not thousands) that an owner can buy the week the job posting goes up. It must do what no incumbent will: read the owner's ServiceTitan or Housecall Pro data, score where the 40 admin hours a week actually go, and either greenlight the hire with a written job scope or kill it with a specific tool stack and a 60-day implementation plan. The closest working parallel is in photography (Elena Blair's \"audit before you hire\"), not HVAC.\n\nThe real risk: ServiceTitan can close most of this gap in a quarter. Dispatch Pro and the Voice Agent already exist; a \"should you hire\" worksheet attached to the onboarding flow is a product-marketing decision, not an engineering project. The defensible version of this business is not software; it is the human verdict, the trust of an operator who will say \"hire the person\" when the data says hire, and a referral loop with the independent ServiceTitan consultants who want a cheap top-of-funnel offer they can hand to prospects.\n\nServiceTitan: $245-$500/tech/mo plus $5K-$50K implementation; now ships AI Dispatch Pro and AI Voice Agent inside the platform.\n\nHousecall Pro, Jobber: $49-$249/mo, self-serve, no implementation fee, no audit layer.\n\nPowerhouse Consulting, Eighty-Seven Degrees, TradeWeave, NIFT: ServiceTitan-certified implementation retainers; no published price, no pre-hire audit SKU.\n\nAMB, Natalie Luneva, Coach Ellie, Blue Collar Success: FREE Business Health Check as lead magnet, then monthly coaching; nobody charges $750 for a verdict.\n\nRuby $250-$1,725/mo and Nexa $239-$1,399/mo for live human answering; Rosie, Goodcall, CallBird, Local Call AI $29-$297/mo flat for AI.\n\nRilla: $300-$500 per user per month plus $1,500-$5,000 setup for in-home sales coaching, HVAC-native.\n\nClosest paid pre-hire audit model in any industry: Elena Blair in photography. No HVAC-specific equivalent found.\n\nYour way in: Owners buy a cheap, fast, narrow audit before committing to a $45K/year payroll hire. No incumbent sits between the job post and the hire decision; generalist consultants are too expensive and too slow, and FSM vendors sell seats, not honest hire-versus-automate verdicts.\n\nThe incumbent to beat: ServiceTitan\n\nWHO\u2019S ALREADY IN THE MARKET\n\nServiceTitan\n\nINCUMBENT\n\nNow ships Dispatch Pro (AI auto-assignment of jobs to techs) and an AI Voice Agent that answers calls and books jobs with capacity-aware scheduling, both built into the core platform and tagged \"ServiceTitan Max, AI-Powered\".\n\nPowerhouse Consulting Group\n\nA ServiceTitan Titanium Partner and Certified Software Coach: consultants complete up to 150 hours of certification and sell implementation, pricebook cleanup, membership builds, and monthly support retainers to HVAC/plumbing/electrical shops.\n\nEighty-Seven Degrees Coaching\n\nBundles ServiceTitan implementation, pricebook, KPI/reporting, and business coaching as one retainer for home-service contractors; they explicitly combine \"software coaching\" with \"business coaching\" in one offer.\n\nAMB Performance Group\n\nRuns HVAC business coaching that explicitly covers scheduling/dispatch rules, pricing and job profitability, and technician accountability, and uses a free \"Business Health Check\" as the top-of-funnel offer.\n\nNatalie Luneva\n\nSells HVAC business coaching with a free \"Business Health Check\" that reviews dispatching, scheduling, invoicing, payment systems, and team structure to find bottlenecks, converting into ongoing 1:1 coaching.\n\nRuby\n\nReceptionists is a live human answering service used by HVAC shops, priced at $250/mo for 50 minutes up to $1,725/mo for 500 minutes, with per-minute billing that spikes during HVAC summer surges.\n\nNexa\n\n(formerly Answer 1) is the \"trade-trained\" live answering service that integrates with ServiceTitan, Housecall Pro, FieldEdge and Workiz; pricing is not published but third-party reviews put it at $239-$1,399/mo for 100-750 minutes plus a setup fee.\n\nLocal Call AI\n\nRosie, Goodcall, CallBird AI and Local Call AI are flat-rate AI receptionists aimed at home-service shops, priced $29-$297/month with unlimited or high-cap calls, positioned as the \"automate instead of hire\" alternative to in-house CSRs.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "ServiceTitan": "https://help.servicetitan.com/docs/dispatch-pro-overview",
+        "autoesta pricing survey": "https://autoesta.com/research/ai-voice-agent-pricing/",
+        "BLS Occupational Outlook Handbook": "https://www.thehardwirenews.com/hvac-technician-shortage-workforce-2026-solutions/",
+        "Toarn Q2 2026 competitive analysis": "https://toarn.com/insights/servicetitan-ai",
+        "\u201cRunning a 12-person HVAC company and drowning in follow-up calls. Anyone used AI to automate scheduling?\u201d\n\nr/AIForBusinessOwner \u00b7 anon HVAC owner": "https://www.reddit.com/r/AIForBusinessOwner/comments/1tcn7zv/running_a_12person_hvac_company_and_drowning_in/",
+        "\u201cEveryone is inundated with phone calls right now. We are doing our best to keep up.\u201d\n\nCBS News Boston (Akian Plumbing, Heating and Air Conditioning) \u00b7 Steven Akian, owner": "https://www.cbsnews.com/amp/boston/news/hvac-massachusetts-air-conditioning-service",
+        "\u201cAll eight phone lines in our office are lit up at the same time, all day long.\u201d\n\nGetNextPhone blog (anon HVAC contractor) \u00b7 anon HVAC contractor": "https://www.getnextphone.com/blog/ac-company-answering-service",
+        "SALARY.COM": "https://www.salary.com/research/salary/posting/hvac-dispatcher-salary",
+        "ZIPRECRUITER": "https://www.ziprecruiter.com/Jobs/Hvac-Service-Dispatcher",
+        "IBISWORLD / ACCA / SERVICETITAN VIA STEALTH AGENTS": "https://stealthagents.com/research/hvac-industry-staffing-costs-2026",
+        "COACH ELLIE MARSHALL": "https://coachelliemarshall.com/",
+        "ServiceTitan\n\nINCUMBENT\n\nNow ships Dispatch Pro (AI auto-assignment of jobs to techs) and an AI Voice Agent that answers calls and books jobs with capacity-aware scheduling, both built into the core p": "https://help.servicetitan.com/docs/dispatch-pro-overview",
+        "Powerhouse Consulting Group\n\nA ServiceTitan Titanium Partner and Certified Software Coach: consultants complete up to 150 hours of certification and sell implementation, pricebook cleanup, membership": "https://mypowerhouse.group/servicetitan-certified-consultant-guide/",
+        "Eighty-Seven Degrees Coaching\n\nBundles ServiceTitan implementation, pricebook, KPI/reporting, and business coaching as one retainer for home-service contractors; they explicitly combine \"software coac": "https://87helps.com/servicetitan-certified-consultant-why-certified-expertise-matters-for-your-home-service-business/",
+        "AMB Performance Group\n\nRuns HVAC business coaching that explicitly covers scheduling/dispatch rules, pricing and job profitability, and technician accountability, and uses a free \"Business Health Chec": "https://ambpgbusinesscoaching.com/hvac-business-coach/",
+        "Natalie Luneva\n\nSells HVAC business coaching with a free \"Business Health Check\" that reviews dispatching, scheduling, invoicing, payment systems, and team structure to find bottlenecks, converting in": "https://www.natalieluneva.com/hvac-business-coach/",
+        "Ruby\n\nReceptionists is a live human answering service used by HVAC shops, priced at $250/mo for 50 minutes up to $1,725/mo for 500 minutes, with per-minute billing that spikes during HVAC summer surge": "https://www.ruby.com/",
+        "Nexa\n\n(formerly Answer 1) is the \"trade-trained\" live answering service that integrates with ServiceTitan, Housecall Pro, FieldEdge and Workiz; pricing is not published but third-party reviews put it": "https://www.nexa.com/",
+        "Local Call AI\n\nRosie, Goodcall, CallBird AI and Local Call AI are flat-rate AI receptionists aimed at home-service shops, priced $29-$297/month with unlimited or high-cap calls, positioned as the \"aut": "https://getlocalcall.com/hvac",
+        "\u201cI do not want to hire on right now, I don't want to work much more than 8-10 hours a day monday thru saturday. Still, I've got too much work. How do you handle getting totally slammed with work?\u201d\n\nMi": "https://forums.mikeholt.com/goto/post?id=1150439",
+        "\u201cI am not Lazy but am tired of being in my office at 10 oclock at night. I pass up a fair amount of calls and am thinking if I hire a 3rd person they will do a lot of service work.\u201d\n\nMike Holt Forums": "https://forums.mikeholt.com/goto/post?id=1789508",
+        "\u201cI have been running a HVAC company (5 people team) for an year now. We are feeling the need to hire a call centre to take care of customer calls after...\u201d\n\nr/hvacadvice \u00b7 anon HVAC owner": "https://www.reddit.com/r/hvacadvice/comments/1ij3o0c/how_much_do_you_pay_call_centre_for_handling/"
+      }
+    },
+    "The Detailed Plan": {
+      "text": "Launch a self-serve HVAC workload assessment that helps contractors decide whether to hire, automate, outsource, or redesign office work\u2014using their own task data and transparent assumptions. Start with daily workload prompts, a hiring-cost calculator, and CSV uploads; then test paid pilots, including the proposed $750 assessment, before building recurring monitoring. Can 30 paying companies prove the case for a scalable vertical SaaS?\n\nTHE FIRST MOVES\n\n1\nWithin 7 days, interview five HVAC owners and three office staff about their last dispatcher or administrator hiring decision, data available, and alternatives considered.\n2\nWithin 7 days, publish a landing page for the self-serve assessment with a free calculator and two clearly separated price tests, including a paid-deposit option.\n3\nWithin 7 days, identify 50 relevant HVAC job postings and run a small, tracked outreach test against a comparison group of contractors without current postings.\n\nTHE MVP\n\nLaunch a responsive SaaS assessment with structured intake, HVAC task templates, brief daily workload prompts, software-stack inventory, CSV upload, transparent hiring-cost calculations, and downloadable recommendations. Keep the first version self-serve; validate the proposed $750 assessment as a one-time software purchase before adding recurring monitoring or integrations.\n\nWHERE THE FIRST USERS COME FROM\n\nTargeted outreach to HVAC job posters \u00b7 An active dispatcher or administrator posting may signal a current staffing decision, though some postings are replacement hires or decisions already made.\n\nACCA/PHCC chapters, HVAC consultants, distributors, and bookkeepers \u00b7 HVAC owner associations and trusted advisers can provide credibility and access to buyers beyond job postings.\n\nHVAC-specific content and selective search marketing \u00b7 Contractors search for HVAC software and operational improvements, but broad software keywords are adjacent demand rather than direct proof of this product\u2019s demand.\n\nTIMELINE\n\n1-2 weeks\n\nBUDGET\n\n$0-10K\n\nTHE MILESTONE\n\nWithin 12 months, secure 30 paying HVAC companies, demonstrate repeatable assessment completion and at least 10 documented 30\u201390-day outcomes, and validate whether a meaningful share will retain a subscription.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "ServiceTitan": "https://help.servicetitan.com/docs/dispatch-pro-overview",
+        "autoesta pricing survey": "https://autoesta.com/research/ai-voice-agent-pricing/",
+        "BLS Occupational Outlook Handbook": "https://www.thehardwirenews.com/hvac-technician-shortage-workforce-2026-solutions/",
+        "Toarn Q2 2026 competitive analysis": "https://toarn.com/insights/servicetitan-ai",
+        "\u201cRunning a 12-person HVAC company and drowning in follow-up calls. Anyone used AI to automate scheduling?\u201d\n\nr/AIForBusinessOwner \u00b7 anon HVAC owner": "https://www.reddit.com/r/AIForBusinessOwner/comments/1tcn7zv/running_a_12person_hvac_company_and_drowning_in/",
+        "\u201cEveryone is inundated with phone calls right now. We are doing our best to keep up.\u201d\n\nCBS News Boston (Akian Plumbing, Heating and Air Conditioning) \u00b7 Steven Akian, owner": "https://www.cbsnews.com/amp/boston/news/hvac-massachusetts-air-conditioning-service",
+        "\u201cAll eight phone lines in our office are lit up at the same time, all day long.\u201d\n\nGetNextPhone blog (anon HVAC contractor) \u00b7 anon HVAC contractor": "https://www.getnextphone.com/blog/ac-company-answering-service",
+        "SALARY.COM": "https://www.salary.com/research/salary/posting/hvac-dispatcher-salary",
+        "ZIPRECRUITER": "https://www.ziprecruiter.com/Jobs/Hvac-Service-Dispatcher",
+        "IBISWORLD / ACCA / SERVICETITAN VIA STEALTH AGENTS": "https://stealthagents.com/research/hvac-industry-staffing-costs-2026",
+        "COACH ELLIE MARSHALL": "https://coachelliemarshall.com/",
+        "ServiceTitan\n\nINCUMBENT\n\nNow ships Dispatch Pro (AI auto-assignment of jobs to techs) and an AI Voice Agent that answers calls and books jobs with capacity-aware scheduling, both built into the core p": "https://help.servicetitan.com/docs/dispatch-pro-overview",
+        "Powerhouse Consulting Group\n\nA ServiceTitan Titanium Partner and Certified Software Coach: consultants complete up to 150 hours of certification and sell implementation, pricebook cleanup, membership": "https://mypowerhouse.group/servicetitan-certified-consultant-guide/",
+        "Eighty-Seven Degrees Coaching\n\nBundles ServiceTitan implementation, pricebook, KPI/reporting, and business coaching as one retainer for home-service contractors; they explicitly combine \"software coac": "https://87helps.com/servicetitan-certified-consultant-why-certified-expertise-matters-for-your-home-service-business/",
+        "AMB Performance Group\n\nRuns HVAC business coaching that explicitly covers scheduling/dispatch rules, pricing and job profitability, and technician accountability, and uses a free \"Business Health Chec": "https://ambpgbusinesscoaching.com/hvac-business-coach/",
+        "Natalie Luneva\n\nSells HVAC business coaching with a free \"Business Health Check\" that reviews dispatching, scheduling, invoicing, payment systems, and team structure to find bottlenecks, converting in": "https://www.natalieluneva.com/hvac-business-coach/",
+        "Ruby\n\nReceptionists is a live human answering service used by HVAC shops, priced at $250/mo for 50 minutes up to $1,725/mo for 500 minutes, with per-minute billing that spikes during HVAC summer surge": "https://www.ruby.com/",
+        "Nexa\n\n(formerly Answer 1) is the \"trade-trained\" live answering service that integrates with ServiceTitan, Housecall Pro, FieldEdge and Workiz; pricing is not published but third-party reviews put it": "https://www.nexa.com/",
+        "Local Call AI\n\nRosie, Goodcall, CallBird AI and Local Call AI are flat-rate AI receptionists aimed at home-service shops, priced $29-$297/month with unlimited or high-cap calls, positioned as the \"aut": "https://getlocalcall.com/hvac",
+        "\u201cI do not want to hire on right now, I don't want to work much more than 8-10 hours a day monday thru saturday. Still, I've got too much work. How do you handle getting totally slammed with work?\u201d\n\nMi": "https://forums.mikeholt.com/goto/post?id=1150439",
+        "\u201cI am not Lazy but am tired of being in my office at 10 oclock at night. I pass up a fair amount of calls and am thinking if I hire a 3rd person they will do a lot of service work.\u201d\n\nMike Holt Forums": "https://forums.mikeholt.com/goto/post?id=1789508",
+        "\u201cI have been running a HVAC company (5 people team) for an year now. We are feeling the need to hire a call centre to take care of customer calls after...\u201d\n\nr/hvacadvice \u00b7 anon HVAC owner": "https://www.reddit.com/r/hvacadvice/comments/1ij3o0c/how_much_do_you_pay_call_centre_for_handling/"
+      }
+    },
+    "The Full Value Ladder": {
+      "text": "1\n\nLEAD MAGNET\n\nWorkload Snapshot Call(Free (20 min))\n\nA 20-minute call that reviews the owner's current office hours and call volume, ends with a two-page checklist or a booked audit.\n\n2\n\nFRONTEND\n\nHire-or-Automate Audit($750 (5 days))\n\nFive-day workload audit with read-only software access; delivers a hire/do-not-hire verdict, ranked automation plan with tool prices, and 90-day roadmap.\n\n3\n\nCORE\n\nImplementation or Hiring Playbook($3,000-$8,000 or $1,500)\n\nAutomate path: turn on ServiceTitan Dispatch Pro and AI Voice Agent, write call scripts, clean data. Hire path: job description, interview scorecard, 90-day SOP.\n\n4\n\nCONTINUITY\n\nWorkload Watch($297/mo)\n\nMonthly review of office hours, booking rates, and tech utilization against the audit baseline. One report per month, no standing call.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "ServiceTitan": "https://help.servicetitan.com/docs/dispatch-pro-overview",
+        "autoesta pricing survey": "https://autoesta.com/research/ai-voice-agent-pricing/",
+        "BLS Occupational Outlook Handbook": "https://www.thehardwirenews.com/hvac-technician-shortage-workforce-2026-solutions/",
+        "Toarn Q2 2026 competitive analysis": "https://toarn.com/insights/servicetitan-ai",
+        "\u201cRunning a 12-person HVAC company and drowning in follow-up calls. Anyone used AI to automate scheduling?\u201d\n\nr/AIForBusinessOwner \u00b7 anon HVAC owner": "https://www.reddit.com/r/AIForBusinessOwner/comments/1tcn7zv/running_a_12person_hvac_company_and_drowning_in/",
+        "\u201cEveryone is inundated with phone calls right now. We are doing our best to keep up.\u201d\n\nCBS News Boston (Akian Plumbing, Heating and Air Conditioning) \u00b7 Steven Akian, owner": "https://www.cbsnews.com/amp/boston/news/hvac-massachusetts-air-conditioning-service",
+        "\u201cAll eight phone lines in our office are lit up at the same time, all day long.\u201d\n\nGetNextPhone blog (anon HVAC contractor) \u00b7 anon HVAC contractor": "https://www.getnextphone.com/blog/ac-company-answering-service",
+        "SALARY.COM": "https://www.salary.com/research/salary/posting/hvac-dispatcher-salary",
+        "ZIPRECRUITER": "https://www.ziprecruiter.com/Jobs/Hvac-Service-Dispatcher",
+        "IBISWORLD / ACCA / SERVICETITAN VIA STEALTH AGENTS": "https://stealthagents.com/research/hvac-industry-staffing-costs-2026",
+        "COACH ELLIE MARSHALL": "https://coachelliemarshall.com/",
+        "ServiceTitan\n\nINCUMBENT\n\nNow ships Dispatch Pro (AI auto-assignment of jobs to techs) and an AI Voice Agent that answers calls and books jobs with capacity-aware scheduling, both built into the core p": "https://help.servicetitan.com/docs/dispatch-pro-overview",
+        "Powerhouse Consulting Group\n\nA ServiceTitan Titanium Partner and Certified Software Coach: consultants complete up to 150 hours of certification and sell implementation, pricebook cleanup, membership": "https://mypowerhouse.group/servicetitan-certified-consultant-guide/",
+        "Eighty-Seven Degrees Coaching\n\nBundles ServiceTitan implementation, pricebook, KPI/reporting, and business coaching as one retainer for home-service contractors; they explicitly combine \"software coac": "https://87helps.com/servicetitan-certified-consultant-why-certified-expertise-matters-for-your-home-service-business/",
+        "AMB Performance Group\n\nRuns HVAC business coaching that explicitly covers scheduling/dispatch rules, pricing and job profitability, and technician accountability, and uses a free \"Business Health Chec": "https://ambpgbusinesscoaching.com/hvac-business-coach/",
+        "Natalie Luneva\n\nSells HVAC business coaching with a free \"Business Health Check\" that reviews dispatching, scheduling, invoicing, payment systems, and team structure to find bottlenecks, converting in": "https://www.natalieluneva.com/hvac-business-coach/",
+        "Ruby\n\nReceptionists is a live human answering service used by HVAC shops, priced at $250/mo for 50 minutes up to $1,725/mo for 500 minutes, with per-minute billing that spikes during HVAC summer surge": "https://www.ruby.com/",
+        "Nexa\n\n(formerly Answer 1) is the \"trade-trained\" live answering service that integrates with ServiceTitan, Housecall Pro, FieldEdge and Workiz; pricing is not published but third-party reviews put it": "https://www.nexa.com/",
+        "Local Call AI\n\nRosie, Goodcall, CallBird AI and Local Call AI are flat-rate AI receptionists aimed at home-service shops, priced $29-$297/month with unlimited or high-cap calls, positioned as the \"aut": "https://getlocalcall.com/hvac",
+        "\u201cI do not want to hire on right now, I don't want to work much more than 8-10 hours a day monday thru saturday. Still, I've got too much work. How do you handle getting totally slammed with work?\u201d\n\nMi": "https://forums.mikeholt.com/goto/post?id=1150439",
+        "\u201cI am not Lazy but am tired of being in my office at 10 oclock at night. I pass up a fair amount of calls and am thinking if I hire a 3rd person they will do a lot of service work.\u201d\n\nMike Holt Forums": "https://forums.mikeholt.com/goto/post?id=1789508",
+        "\u201cI have been running a HVAC company (5 people team) for an year now. We are feeling the need to hire a call centre to take care of customer calls after...\u201d\n\nr/hvacadvice \u00b7 anon HVAC owner": "https://www.reddit.com/r/hvacadvice/comments/1ij3o0c/how_much_do_you_pay_call_centre_for_handling/"
+      }
+    }
+  },
+  "glancePopups": {
+    "THE CEILING IF IT COMPOUNDS $1.5M-$3M ARR": {
+      "text": "Where the ceiling comes from.\nWHAT $1.5M ARR TAKES\nAudits: 300/yr at $750 (team of 3 auditors)\n$225,000\nImplementation attach: 55% at $5,000 avg\n$825,000\nHiring Playbook attach: 20% at $1,500\n$90,000\nWorkload Watch: 100 shops at $297/mo\n$356,400\nPartner referral fees (ServiceTitan consultants)\n$30,000\nAnnual ceiling (ARR)\n$1.5M-$1.6M\nThe audit alone caps at ~$500K. The real ceiling is the implementation retainer and continuity tail. To clear $2M needs 150+ audits a year (team of 3-4) plus strong attach on implementation and a 100-shop Workload Watch base.\nTHE CEILING\nTHE NEXT STEP\nIf you're serious about building a cash-flowing business.",
+      "links": {
+        "ServiceTitan": "https://help.servicetitan.com/docs/dispatch-pro-overview",
+        "autoesta pricing survey": "https://autoesta.com/research/ai-voice-agent-pricing/",
+        "BLS Occupational Outlook Handbook": "https://www.thehardwirenews.com/hvac-technician-shortage-workforce-2026-solutions/",
+        "Toarn Q2 2026 competitive analysis": "https://toarn.com/insights/servicetitan-ai",
+        "\u201cRunning a 12-person HVAC company and drowning in follow-up calls. Anyone used AI to automate scheduling?\u201d\n\nr/AIForBusinessOwner \u00b7 anon HVAC owner": "https://www.reddit.com/r/AIForBusinessOwner/comments/1tcn7zv/running_a_12person_hvac_company_and_drowning_in/",
+        "\u201cEveryone is inundated with phone calls right now. We are doing our best to keep up.\u201d\n\nCBS News Boston (Akian Plumbing, Heating and Air Conditioning) \u00b7 Steven Akian, owner": "https://www.cbsnews.com/amp/boston/news/hvac-massachusetts-air-conditioning-service",
+        "\u201cAll eight phone lines in our office are lit up at the same time, all day long.\u201d\n\nGetNextPhone blog (anon HVAC contractor) \u00b7 anon HVAC contractor": "https://www.getnextphone.com/blog/ac-company-answering-service",
+        "SALARY.COM": "https://www.salary.com/research/salary/posting/hvac-dispatcher-salary",
+        "ZIPRECRUITER": "https://www.ziprecruiter.com/Jobs/Hvac-Service-Dispatcher",
+        "IBISWORLD / ACCA / SERVICETITAN VIA STEALTH AGENTS": "https://stealthagents.com/research/hvac-industry-staffing-costs-2026",
+        "COACH ELLIE MARSHALL": "https://coachelliemarshall.com/",
+        "ServiceTitan\n\nINCUMBENT\n\nNow ships Dispatch Pro (AI auto-assignment of jobs to techs) and an AI Voice Agent that answers calls and books jobs with capacity-aware scheduling, both built into the core p": "https://help.servicetitan.com/docs/dispatch-pro-overview",
+        "Powerhouse Consulting Group\n\nA ServiceTitan Titanium Partner and Certified Software Coach: consultants complete up to 150 hours of certification and sell implementation, pricebook cleanup, membership": "https://mypowerhouse.group/servicetitan-certified-consultant-guide/",
+        "Eighty-Seven Degrees Coaching\n\nBundles ServiceTitan implementation, pricebook, KPI/reporting, and business coaching as one retainer for home-service contractors; they explicitly combine \"software coac": "https://87helps.com/servicetitan-certified-consultant-why-certified-expertise-matters-for-your-home-service-business/",
+        "AMB Performance Group\n\nRuns HVAC business coaching that explicitly covers scheduling/dispatch rules, pricing and job profitability, and technician accountability, and uses a free \"Business Health Chec": "https://ambpgbusinesscoaching.com/hvac-business-coach/",
+        "Natalie Luneva\n\nSells HVAC business coaching with a free \"Business Health Check\" that reviews dispatching, scheduling, invoicing, payment systems, and team structure to find bottlenecks, converting in": "https://www.natalieluneva.com/hvac-business-coach/",
+        "Ruby\n\nReceptionists is a live human answering service used by HVAC shops, priced at $250/mo for 50 minutes up to $1,725/mo for 500 minutes, with per-minute billing that spikes during HVAC summer surge": "https://www.ruby.com/",
+        "Nexa\n\n(formerly Answer 1) is the \"trade-trained\" live answering service that integrates with ServiceTitan, Housecall Pro, FieldEdge and Workiz; pricing is not published but third-party reviews put it": "https://www.nexa.com/",
+        "Local Call AI\n\nRosie, Goodcall, CallBird AI and Local Call AI are flat-rate AI receptionists aimed at home-service shops, priced $29-$297/month with unlimited or high-cap calls, positioned as the \"aut": "https://getlocalcall.com/hvac",
+        "\u201cI do not want to hire on right now, I don't want to work much more than 8-10 hours a day monday thru saturday. Still, I've got too much work. How do you handle getting totally slammed with work?\u201d\n\nMi": "https://forums.mikeholt.com/goto/post?id=1150439",
+        "\u201cI am not Lazy but am tired of being in my office at 10 oclock at night. I pass up a fair amount of calls and am thinking if I hire a 3rd person they will do a lot of service work.\u201d\n\nMike Holt Forums": "https://forums.mikeholt.com/goto/post?id=1789508",
+        "\u201cI have been running a HVAC company (5 people team) for an year now. We are feeling the need to hire a call centre to take care of customer calls after...\u201d\n\nr/hvacadvice \u00b7 anon HVAC owner": "https://www.reddit.com/r/hvacadvice/comments/1ij3o0c/how_much_do_you_pay_call_centre_for_handling/"
+      }
+    }
+  },
+  "overallScore": null,
+  "painScore": null,
+  "timingScore": null,
+  "layoutDetected": "new",
+  "siteView": {
+    "version": "v3",
+    "dateLabel": "DEC 10, 2026",
+    "title": "Workload Audit Software That Tells HVAC Companies Whether to Hire or Automate",
+    "ibIndex": "7.0",
+    "tags": [
+      "B2B",
+      "SaaS",
+      "$1.5M-$3M ARR"
+    ],
+    "painSeverity": "8",
+    "hero": [
+      {
+        "label": "MONTHLY SEARCHES",
+        "lines": [
+          "74K/mo",
+          "-18% over the year"
+        ],
+        "prose": false
+      },
+      {
+        "label": "WHAT IT DEMANDS",
+        "lines": [
+          "Distribution",
+          "Domain depth",
+          "Sales",
+          "Build",
+          "Capital"
+        ],
+        "prose": false
+      },
+      {
+        "label": "THE REALITY",
+        "lines": [
+          "FIRST REVENUE",
+          "30-60 days",
+          "CAPITAL IN",
+          "$2K-$10K",
+          "DIFFICULTY",
+          "Moderate"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "FIRST REVENUE",
+            "value": "30-60 days"
+          },
+          {
+            "label": "CAPITAL IN",
+            "value": "$2K-$10K"
+          },
+          {
+            "label": "DIFFICULTY",
+            "value": "Moderate"
+          }
+        ]
+      },
+      {
+        "label": "UP AGAINST",
+        "lines": [
+          "ServiceTitan",
+          "Now ships Dispatch Pro (AI auto-assignment of jobs to techs) and an AI Voice Agent that answers calls and boo\u2026",
+          "+ 8 more mapped"
+        ],
+        "prose": false,
+        "href": "https://help.servicetitan.com/docs/dispatch-pro-overview"
+      },
+      {
+        "label": "THE PITCH",
+        "lines": [
+          "It is 10pm and the owner of a 12-tech HVAC shop is still at the office, answering the follow-up calls his one dispatcher could not get to. A Massachusetts shop near him went from 60 calls a day to 297 on a single Monday during the heatwave and had to turn most callers away. He posted on Reddit last month asking if anyone had used AI to automate scheduling. He has an Indeed draft open for a second dispatcher at $56,000 a year. He does not know if he should hit post, or if his ServiceTitan account already has a button that answers the phone."
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHO IT'S FOR",
+        "lines": [
+          "US independent HVAC companies (owner-operators, typically $1M-$10M revenue) that are actively posting dispatcher, office admin, or CSR job listings."
+        ],
+        "prose": true
+      },
+      {
+        "label": "THE GAP",
+        "lines": [
+          "Everyone sells a tool or a retainer; nobody sells a $750 hire-or-automate verdict"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHY NOW",
+        "lines": [
+          "AI phone agents hit $0.08/min in 2026, the year ServiceTitan shipped them to every customer"
+        ],
+        "prose": true
+      },
+      {
+        "label": "AT A GLANCE",
+        "lines": [
+          "Monthly searches",
+          "74K/mo",
+          "Pricing",
+          "Free (20 min) to $297/mo",
+          "Year one",
+          "$80K-$180K",
+          "Ceiling",
+          "$1.5M-$3M ARR"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "Monthly searches",
+            "value": "74K/mo"
+          },
+          {
+            "label": "Pricing",
+            "value": "Free (20 min) to $297/mo"
+          },
+          {
+            "label": "Year one",
+            "value": "$80K-$180K"
+          },
+          {
+            "label": "Ceiling",
+            "value": "$1.5M-$3M ARR"
+          }
+        ]
+      },
+      {
+        "label": "WHAT YOU SELL",
+        "lines": [
+          "Implementation or Hiring Playbook$3,000-$8,000 or $1,500"
+        ],
+        "prose": false,
+        "name": "Implementation or Hiring Playbook",
+        "price": "$3,000-$8,000 or $1,500"
+      },
+      {
+        "label": "BIGGEST RISK",
+        "lines": [
+          "ServiceTitan or Housecall Pro ships an in-app \"should you hire?\" workload report inside the admin console in 2026-2027; it is a 90-day feature for them and kil\u2026"
+        ],
+        "prose": true
+      }
+    ],
+    "heroMore": null,
+    "sections": [
+      {
+        "id": "whyNow",
+        "kicker": "Why now",
+        "data": {
+          "headline": "AI phone agents hit $0.08/min in 2026, the year ServiceTitan shipped them to every customer",
+          "paragraphs": [
+            "Two things shifted in the last 18 months, and they point at the same door. First, the automate option became real. ServiceTitan shipped AI Voice Agents in its Summer 2025 release (July 2025), then opened them to every customer regardless of phone system in the Fall 2025 release, then rebranded them as AI Virtual Agents in April 2026 with capacity-aware rescheduling. Early 2026 case studies on home-service shops report 70-90% booking rates and 23% more jobs booked. The owner's existing software now has a button that answers the phone. Six months ago it did not.",
+            "Second, the cost of answering a call collapsed. Public AI voice pricing in late 2026 runs $0.08 to $0.14 per minute on standard setups across Retell, Bland, Vapi, and HighLevel, versus $0.65 to $1.20 per minute for human answering services like Ruby ($250 for 50 minutes) or Nexa. A 1,500-minute overflow month on AI costs under $300. The same month on Ruby's 500-minute plan plus overage lands past $4,000. The automate option is no longer a 2027 promise. It is a line item an owner can turn on this week."
+          ],
+          "sources": [
+            {
+              "label": "ServiceTitan",
+              "href": "https://help.servicetitan.com/docs/dispatch-pro-overview"
+            },
+            {
+              "label": "autoesta pricing survey",
+              "href": "https://autoesta.com/research/ai-voice-agent-pricing/"
+            },
+            {
+              "label": "BLS Occupational Outlook Handbook",
+              "href": "https://www.thehardwirenews.com/hvac-technician-shortage-workforce-2026-solutions/"
+            },
+            {
+              "label": "Toarn Q2 2026 competitive analysis",
+              "href": "https://toarn.com/insights/servicetitan-ai"
+            }
+          ]
+        },
+        "more": {
+          "label": "See the full timing case",
+          "title": "The full timing case.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "/10"
+            },
+            {
+              "type": "h",
+              "text": "TIMING"
+            },
+            {
+              "type": "p",
+              "text": "ServiceTitan shipped AI Voice Agent to every customer in Fall 2025 and AI call cost hit $0.08/min in 2026, right as BLS projects 40,100 HVAC openings/year through 2034."
+            },
+            {
+              "type": "p",
+              "text": "At the same time, the hire option got worse. BLS projects 40,100 HVAC technician openings a year through 2034. 83% of contractors say craft roles are as hard or harder to fill than a year ago. Independent-shop turnover runs 25% to 35%. A $53,000 dispatcher is also harder to find and keep than she was in 2022."
+            },
+            {
+              "type": "p",
+              "text": "The hire-or-automate question used to be a gut call. In 2026 it is a math problem with new variables, and the owner doing the math on the back of a job-post email does not have the tools to solve it. ServiceTitan ($961M FY2026 revenue, 24% YoY, past $1B run rate) will sell them the automate side. Nobody is selling the answer."
+            },
+            {
+              "type": "h",
+              "text": "THE SIGNALS"
+            },
+            {
+              "type": "p",
+              "text": "ServiceTitan AI Voice Agents launched July 2025, opened to all customers Fall 2025, rebranded AI Virtual Agents April 2026 with capacity-aware booking."
+            },
+            {
+              "type": "p",
+              "text": "January 2026 case studies on home-service shops: 70-90% AI booking rates, 23% more jobs captured."
+            },
+            {
+              "type": "p",
+              "text": "AI voice pricing late 2026: $0.08-$0.14/min all-in on standard setups, versus $0.65-$1.20/min for human answering services; a 1,500-minute overflow month costs under $300."
+            },
+            {
+              "type": "p",
+              "text": "BLS projects 40,100 HVAC openings a year through 2034; 83% of contractors say craft roles are as hard or harder to fill; independent-shop turnover 25-35%."
+            },
+            {
+              "type": "p",
+              "text": "ServiceTitan posted $961M FY2026 revenue (24% YoY), surpassed $1B annualized run rate in 2026, and sells AI Voice Agent as a usage add-on with 12-month lock-in."
+            }
+          ]
+        }
+      },
+      {
+        "id": "marketSnapshot",
+        "kicker": "Market snapshot",
+        "data": {
+          "title": "The receipts.",
+          "painSeverity": "8",
+          "quotes": [
+            {
+              "quote": "\u201cservicetitan\u201d",
+              "source": "60.5K/mo",
+              "href": "https://help.servicetitan.com/docs/dispatch-pro-overview",
+              "platform": null
+            },
+            {
+              "quote": "\u201chvac dispatcher jobs\u201d",
+              "source": "\u25b2 84%",
+              "href": null,
+              "platform": null
+            },
+            {
+              "quote": "\u201chvac answering service\u201d",
+              "source": "\u25b2 122%",
+              "href": null,
+              "platform": null
+            },
+            {
+              "quote": "\u201cRunning a 12-person HVAC company and drowning in follow-up calls. Anyone used AI to automate scheduling?\u201d",
+              "source": "r/AIForBusinessOwner \u00b7 anon HVAC owner",
+              "href": "https://www.reddit.com/r/AIForBusinessOwner/comments/1tcn7zv/running_a_12person_hvac_company_and_drowning_in/",
+              "platform": null
+            },
+            {
+              "quote": "\u201cEveryone is inundated with phone calls right now. We are doing our best to keep up.\u201d",
+              "source": "CBS News Boston (Akian Plumbing, Heating and Air Conditioning) \u00b7 Steven Akian, owner",
+              "href": "https://www.cbsnews.com/amp/boston/news/hvac-massachusetts-air-conditioning-service",
+              "platform": null
+            },
+            {
+              "quote": "\u201cAll eight phone lines in our office are lit up at the same time, all day long.\u201d",
+              "source": "GetNextPhone blog (anon HVAC contractor) \u00b7 anon HVAC contractor",
+              "href": "https://www.getnextphone.com/blog/ac-company-answering-service",
+              "platform": null
+            }
+          ],
+          "receiptsLabel": "All 7 receipts, and where these people gather"
+        },
+        "more": {
+          "label": "All receipts",
+          "title": "Where the pain lives.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "\u201cWe Have 9 service employees, , And 4 Office staff , Basically they do all things phone Related , if it rings they are first contact . Plus the two owners , that run the office , All Schedules , service calls , maintenance appt . Write proposals etc. Is there\u2026\u201d"
+            },
+            {
+              "type": "p",
+              "text": "Heating Help: The Wall \u00b7 small HVAC owner-operator"
+            },
+            {
+              "type": "h",
+              "text": "WHERE THEY GATHER"
+            },
+            {
+              "type": "p",
+              "text": "Active 2025-2026 Reddit threads show HVAC owners openly asking about automating office work: \"Running a 12-person HVAC company and drowning in follow-up calls. Anyone used AI to automate scheduling?\" (r/AIForBusinessOwner) and a 2025 r/hvacadvice thread on AI for taking calls and dispatching with 10+ comments.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/HVAC is the largest HVAC subreddit with 248,200+ followers, and r/hvacpeople hosts owner-operator business talk (12-person shops, hiring decisions) with active posts from the last 3 months.Visit"
+            },
+            {
+              "type": "p",
+              "text": "hvac-talk.com and forum.heatinghelp.com host long-running owner/manager discussions about office-to-tech ratios and hiring decisions, and are easier to reach than Reddit for US small-shop owners.Visit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "whitespace",
+        "kicker": "Whitespace",
+        "data": {
+          "gap": "Everyone sells a tool or a retainer; nobody sells a $750 hire-or-automate verdict",
+          "wedge": [
+            "Owners buy a cheap, fast, narrow audit before committing to a $45K/year payroll hire. No incumbent sits between the job post and the hire decision; generalist consultants are too expensive and too slow, and FSM vendors sell seats, not honest hire-versus-automate verdicts."
+          ],
+          "incumbent": {
+            "name": "ServiceTitan",
+            "href": "https://help.servicetitan.com/docs/dispatch-pro-overview"
+          },
+          "other": []
+        },
+        "more": {
+          "label": "Understand the opening",
+          "title": "The opening.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The HVAC office market splits into four camps, and none of them sell what an owner actually wants at 10pm: a cheap, fast, honest answer to hire or automate."
+            },
+            {
+              "type": "p",
+              "text": "Camp one is the field service software itself. ServiceTitan runs $245 to $500 per tech per month plus a $5,000 to $50,000 implementation on a 12-month contract, and a 5-tech shop pays $19,700 to $80,000 in year one. ServiceTitan now ships Dispatch Pro (AI auto-assignment of jobs to techs) and a Contact Center AI Voice Agent that answers calls and books jobs with capacity rules. In other words, the incumbent is already selling the automate answer, as an add-on to the seat you already pay for. Housecall Pro and Jobber sit below at $49 to $249 per month with the same build-your-own-setup model."
+            },
+            {
+              "type": "p",
+              "text": "Camp two is the ServiceTitan consultant market. Powerhouse Consulting Group is a Titanium Partner whose consultants finish 150 hours of certification; Eighty-Seven Degrees, TradeWeave and NIFT Business Solutions bundle implementation, pricebook cleanup, KPI reporting and ongoing support. None publish price. They sell multi-month retainers, not a one-shot pre-hire verdict, and they are ServiceTitan-only, so their honest answer is always some version of \"use more ServiceTitan\"."
+            },
+            {
+              "type": "p",
+              "text": "Camp three is the HVAC business coach. AMB Performance Group, Natalie Luneva, Coach Ellie Marshall and Blue Collar Success Group all run the same play: free \"Business Health Check\" as the lead magnet, then a monthly coaching retainer. The health check touches dispatch, scheduling and team structure, so it looks like the audit, but it is free (so the owner expects a sales pitch, not a decision) and the coach is paid to keep coaching, not to recommend a $99/mo AI tool and leave."
+            },
+            {
+              "type": "p",
+              "text": "Camp four is the \"automate\" vendor set itself. AI receptionists (Rosie, Goodcall, CallBird, Local Call AI) go flat-rate at $29 to $297 per month. Live human answering (Ruby at $250 to $1,725, Nexa at $239 to $1,399) bills per minute and bites hard in July. Rilla sells HVAC sales-call coaching at $300 to $500 per user per month. Every one of them sells their own product as the answer; no vendor runs a neutral audit."
+            },
+            {
+              "type": "p",
+              "text": "The gap is a paid, five-day, pre-hire verdict priced like a background check (hundreds, not thousands) that an owner can buy the week the job posting goes up. It must do what no incumbent will: read the owner's ServiceTitan or Housecall Pro data, score where the 40 admin hours a week actually go, and either greenlight the hire with a written job scope or kill it with a specific tool stack and a 60-day implementation plan. The closest working parallel is in photography (Elena Blair's \"audit before you hire\"), not HVAC."
+            },
+            {
+              "type": "p",
+              "text": "The real risk: ServiceTitan can close most of this gap in a quarter. Dispatch Pro and the Voice Agent already exist; a \"should you hire\" worksheet attached to the onboarding flow is a product-marketing decision, not an engineering project. The defensible version of this business is not software; it is the human verdict, the trust of an operator who will say \"hire the person\" when the data says hire, and a referral loop with the independent ServiceTitan consultants who want a cheap top-of-funnel offer they can hand to prospects."
+            },
+            {
+              "type": "p",
+              "text": "ServiceTitan: $245-$500/tech/mo plus $5K-$50K implementation; now ships AI Dispatch Pro and AI Voice Agent inside the platform."
+            },
+            {
+              "type": "p",
+              "text": "Housecall Pro, Jobber: $49-$249/mo, self-serve, no implementation fee, no audit layer."
+            },
+            {
+              "type": "p",
+              "text": "Powerhouse Consulting, Eighty-Seven Degrees, TradeWeave, NIFT: ServiceTitan-certified implementation retainers; no published price, no pre-hire audit SKU."
+            },
+            {
+              "type": "p",
+              "text": "AMB, Natalie Luneva, Coach Ellie, Blue Collar Success: FREE Business Health Check as lead magnet, then monthly coaching; nobody charges $750 for a verdict."
+            },
+            {
+              "type": "p",
+              "text": "Ruby $250-$1,725/mo and Nexa $239-$1,399/mo for live human answering; Rosie, Goodcall, CallBird, Local Call AI $29-$297/mo flat for AI."
+            },
+            {
+              "type": "p",
+              "text": "Rilla: $300-$500 per user per month plus $1,500-$5,000 setup for in-home sales coaching, HVAC-native."
+            },
+            {
+              "type": "p",
+              "text": "Closest paid pre-hire audit model in any industry: Elena Blair in photography. No HVAC-specific equivalent found."
+            },
+            {
+              "type": "p",
+              "text": "Your way in: Owners buy a cheap, fast, narrow audit before committing to a $45K/year payroll hire. No incumbent sits between the job post and the hire decision; generalist consultants are too expensive and too slow, and FSM vendors sell seats, not honest hire-versus-automate verdicts."
+            },
+            {
+              "type": "h",
+              "text": "WHO\u2019S ALREADY IN THE MARKET"
+            }
+          ]
+        }
+      },
+      {
+        "id": "proof",
+        "kicker": "Proof & signals",
+        "data": {
+          "items": [
+            {
+              "text": "The 2026 average US HVAC dispatcher salary is $53,812 (Salary.com) to $62,693 (Glassdoor/ZipRecruiter blended), with a fully loaded in-house dispatcher or CSR running $52,000 to $76,000 in base alone; this is the $45K to $75K payroll pain the audit must beat.",
+              "source": "SALARY.COM",
+              "href": "https://www.salary.com/research/salary/posting/hvac-dispatcher-salary"
+            },
+            {
+              "text": "ZipRecruiter lists hundreds of active \"HVAC Service Dispatcher\" openings nationwide as of Nov 2026, with full-time roles paying $17-$28/hr and 94% on-site, confirming active owner-driven demand to fill this exact seat (the moment the audit could intercept).",
+              "source": "ZIPRECRUITER",
+              "href": "https://www.ziprecruiter.com/Jobs/Hvac-Service-Dispatcher"
+            },
+            {
+              "text": "The US HVAC contractor market is $158.4B with 110,000 unfilled positions in 2025 and a projected 225,000 shortage by 2030, meaning labor scarcity is structural and owners cannot assume they can just hire their way out.",
+              "source": "IBISWORLD / ACCA / SERVICETITAN VIA STEALTH AGENTS",
+              "href": "https://stealthagents.com/research/hvac-industry-staffing-costs-2026"
+            },
+            {
+              "text": "The HVAC business-coach segment anchors on a FREE \"Business Health Check\" as the lead magnet (AMB Performance, Natalie Luneva, Coach Ellie Marshall all run the same play), then converts to ongoing coaching retainers, meaning no incumbent charges for a one-shot verdict.",
+              "source": "COACH ELLIE MARSHALL",
+              "href": "https://coachelliemarshall.com/"
+            }
+          ]
+        },
+        "more": {
+          "label": "Explore the evidence",
+          "title": "Proof & signals.",
+          "blocks": [
+            {
+              "type": "h",
+              "text": "THE HARD NUMBERS"
+            },
+            {
+              "type": "h",
+              "text": "WHAT THE RESEARCH SAYS"
+            },
+            {
+              "type": "p",
+              "text": "HVAC owners may be underestimating how much admin work they carry"
+            },
+            {
+              "type": "p",
+              "text": "Hiring decisions have real payroll stakes\u2014and job postings may reveal the moment to reach buyers"
+            },
+            {
+              "type": "p",
+              "text": "Existing software and hiring alternatives solve pieces of the problem, but not necessarily the decision"
+            },
+            {
+              "type": "p",
+              "text": "There are signs of adjacent interest, but no supplied evidence yet proves buyers will pay for this audit"
+            },
+            {
+              "type": "p",
+              "text": "The strongest proof is for a costly, plausible staffing problem\u2014not yet for this specific $750 audit or a SaaS product. The analyses identify an anecdotal example of an owner tracking administrative workload, dispatcher pay estimates around $47,480\u2013$53,799 annually from separate sources, and visible HVAC dispatcher job listings. They also describe a fragmented set of software, labor, and consulting alternatives that do not necessarily provide an independent hire-versus-automate assessment. Community and software-interest signals are adjacent evidence; the input reports no paid customers, deposits, or verified audit outcomes. Treat this as a reason to run paid pilots, not as established product-market fit."
+            }
+          ]
+        }
+      },
+      {
+        "id": "competitors",
+        "kicker": "Who you're up against",
+        "data": {
+          "count": 9,
+          "players": [
+            {
+              "name": "ServiceTitan",
+              "incumbent": true,
+              "description": "Now ships Dispatch Pro (AI auto-assignment of jobs to techs) and an AI Voice Agent that answers calls and books jobs with capacity-aware scheduling, both built into the core platform and tagged \"ServiceTitan Max, AI-Powered\".",
+              "href": "https://help.servicetitan.com/docs/dispatch-pro-overview"
+            },
+            {
+              "name": "Powerhouse Consulting Group",
+              "incumbent": false,
+              "description": "A ServiceTitan Titanium Partner and Certified Software Coach: consultants complete up to 150 hours of certification and sell implementation, pricebook cleanup, membership builds, and monthly support retainers to HVAC/plumbing/electrical shops.",
+              "href": "https://mypowerhouse.group/servicetitan-certified-consultant-guide/"
+            },
+            {
+              "name": "Eighty-Seven Degrees Coaching",
+              "incumbent": false,
+              "description": "Bundles ServiceTitan implementation, pricebook, KPI/reporting, and business coaching as one retainer for home-service contractors; they explicitly combine \"software coaching\" with \"business coaching\" in one offer.",
+              "href": "https://87helps.com/servicetitan-certified-consultant-why-certified-expertise-matters-for-your-home-service-business/"
+            },
+            {
+              "name": "AMB Performance Group",
+              "incumbent": false,
+              "description": "Runs HVAC business coaching that explicitly covers scheduling/dispatch rules, pricing and job profitability, and technician accountability, and uses a free \"Business Health Check\" as the top-of-funnel offer.",
+              "href": "https://ambpgbusinesscoaching.com/hvac-business-coach/"
+            },
+            {
+              "name": "Natalie Luneva",
+              "incumbent": false,
+              "description": "Sells HVAC business coaching with a free \"Business Health Check\" that reviews dispatching, scheduling, invoicing, payment systems, and team structure to find bottlenecks, converting into ongoing 1:1 coaching.",
+              "href": "https://www.natalieluneva.com/hvac-business-coach/"
+            },
+            {
+              "name": "Ruby",
+              "incumbent": false,
+              "description": "Receptionists is a live human answering service used by HVAC shops, priced at $250/mo for 50 minutes up to $1,725/mo for 500 minutes, with per-minute billing that spikes during HVAC summer surges.",
+              "href": "https://www.ruby.com/"
+            },
+            {
+              "name": "Nexa",
+              "incumbent": false,
+              "description": "(formerly Answer 1) is the \"trade-trained\" live answering service that integrates with ServiceTitan, Housecall Pro, FieldEdge and Workiz; pricing is not published but third-party reviews put it at $239-$1,399/mo for 100-750 minutes plus a setup fee.",
+              "href": "https://www.nexa.com/"
+            },
+            {
+              "name": "Local Call AI",
+              "incumbent": false,
+              "description": "Rosie, Goodcall, CallBird AI and Local Call AI are flat-rate AI receptionists aimed at home-service shops, priced $29-$297/month with unlimited or high-cap calls, positioned as the \"automate instead of hire\" alternative to in-house CSRs.",
+              "href": "https://getlocalcall.com/hvac"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asking",
+        "kicker": "People are asking for it",
+        "data": {
+          "quotes": [
+            {
+              "quote": "\u201cI do not want to hire on right now, I don't want to work much more than 8-10 hours a day monday thru saturday. Still, I've got too much work. How do you handle getting totally slammed with work?\u201d",
+              "source": "Mike Holt Forums (HVAC/electrical contractor) \u00b7 anon contractor",
+              "href": "https://forums.mikeholt.com/goto/post?id=1150439",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cI am not Lazy but am tired of being in my office at 10 oclock at night. I pass up a fair amount of calls and am thinking if I hire a 3rd person they will do a lot of service work.\u201d",
+              "source": "Mike Holt Forums (HVAC/electrical contractor) \u00b7 anon contractor",
+              "href": "https://forums.mikeholt.com/goto/post?id=1789508",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cI have been running a HVAC company (5 people team) for an year now. We are feeling the need to hire a call centre to take care of customer calls after...\u201d",
+              "source": "r/hvacadvice \u00b7 anon HVAC owner",
+              "href": "https://www.reddit.com/r/hvacadvice/comments/1ij3o0c/how_much_do_you_pay_call_centre_for_handling/",
+              "platform": "REDDIT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "verdict",
+        "kicker": "The verdict",
+        "data": {
+          "title": "Should you build this?",
+          "build": [
+            "The pain is loud and public: HVAC owners post on Reddit and Mike Holt asking whether to hire or automate, one owner went from 60 to 297 calls on a single Monday, and the husband-and-wife shops do not even know the right office-to-tech ratio.",
+            "No incumbent sells a paid pre-hire verdict: ServiceTitan consultants charge implementation retainers, coaches run free Business Health Checks as a lead magnet, and answering services sell minutes; a $750 fixed-price audit sits in the gap.",
+            "The automate half of the pitch is finally defensible: ServiceTitan AI Voice Agent reached every customer in Fall 2025 with 70-90% booking rates in early 2026 case studies, and AI phone minutes dropped to $0.08-$0.14 versus $0.65-$1.20 for humans.",
+            "Unit math works for a solo operator with one channel: 50 scraped job posts a week, 3 Snapshot calls, 1 paid audit, 33% implementation attach at $5K average gets to $150K-$180K year one without ads or SEO."
+          ],
+          "notBuild": [
+            "Zero search volume on every pitch phrase (HVAC workflow audit, HVAC office automation, hire or automate) means no inbound; the whole year one is cold email to job posts and showing up in forums, and that grind kills generalists.",
+            "The audit is not the business; the implementation retainer is. If attach runs below 40% the model turns into a $37K/yr side hustle with no second rung, and attach is an assumption, not verified.",
+            "ServiceTitan or Housecall Pro can ship an in-app \"should you hire?\" workload report in 2026-2027 as a 90-day feature and end the standalone audit overnight; the moat is relationship and taste, not technology.",
+            "Owners may say yes to the free call and refuse the $750 line item because the verdict might just tell them to hire the person they were already going to hire; the deliverable needs harder ROI proof in the first 10 sales or it reads as paid advice."
+          ]
+        }
+      },
+      {
+        "id": "founderFit",
+        "kicker": "Founder fit",
+        "data": {
+          "title": "Not every good idea is good for you.",
+          "bestFor": [
+            "Solo HVAC operators or consultants with dispatch and office-workflow experience",
+            "Teams pairing B2B SaaS skills with HVAC industry access and operational analysis",
+            "Pure software builders without HVAC customer access or workflow expertise",
+            "Founders expecting self-serve growth before proving paid demand and measurabl..."
+          ],
+          "persona": [
+            "An ex-HVAC operations manager, former ServiceTitan implementation consultant, or dispatcher who left a 15-tech shop and knows where the admin hours actually go. They already speak the language, can read a ServiceTitan dashboard in 10 minutes, and have 20-50 owner contacts to warm-start the job-post outreach. A generalist SaaS founder loses to a niched operator here. Budget $2K-$10K: a domain, a Calendly, a landing page, Apollo or Instantly for cold email, and three months of runway while the first 10 audits land."
+          ],
+          "demands": [
+            {
+              "label": "Distribution",
+              "score": 10.0
+            },
+            {
+              "label": "Domain depth",
+              "score": 9.0
+            },
+            {
+              "label": "Sales",
+              "score": 8.0
+            },
+            {
+              "label": "Build",
+              "score": 3.0
+            },
+            {
+              "label": "Capital",
+              "score": 2.0
+            }
+          ],
+          "reality": [
+            {
+              "label": "FIRST REVENUE",
+              "value": "30-60 days"
+            },
+            {
+              "label": "CAPITAL IN",
+              "value": "$2K-$10K"
+            },
+            {
+              "label": "DIFFICULTY",
+              "value": "Moderate"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valueLadder",
+        "kicker": "What you'd sell",
+        "data": {
+          "title": "The value ladder.",
+          "intro": [
+            "Frontend price $750, fixed, five business days, one PDF verdict: hire, do not hire, or hire part-time. Implementation retainer $3,000-$8,000 one-time (automate path) or $1,500 Hiring Playbook (hire path). Continuity $297/mo Workload Watch for owners who want ongoing eyes on the numbers."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "tier": "LEAD MAGNET",
+              "name": "Workload Snapshot Call(Free (20 min))",
+              "price": null,
+              "description": "A 20-minute call that reviews the owner's current office hours and call volume, ends with a two-page checklist or a booked audit."
+            },
+            {
+              "step": 2,
+              "tier": "FRONTEND",
+              "name": "Hire-or-Automate Audit($750 (5 days))",
+              "price": null,
+              "description": "Five-day workload audit with read-only software access; delivers a hire/do-not-hire verdict, ranked automation plan with tool prices, and 90-day roadmap."
+            },
+            {
+              "step": 3,
+              "tier": "CORE",
+              "name": "Implementation or Hiring Playbook",
+              "price": "$3,000-$8,000 or $1,500",
+              "description": "Automate path: turn on ServiceTitan Dispatch Pro and AI Voice Agent, write call scripts, clean data. Hire path: job description, interview scorecard, 90-day SOP."
+            },
+            {
+              "step": 4,
+              "tier": "CONTINUITY",
+              "name": "Workload Watch",
+              "price": "$297/mo",
+              "description": ""
+            }
+          ]
+        },
+        "more": {
+          "label": "View the full value ladder",
+          "title": "The full value ladder.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Monthly review of office hours, booking rates, and tech utilization against the audit baseline. One report per month, no standing call."
+            }
+          ]
+        }
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "data": {
+          "title": "If you started today.",
+          "subtitle": "First up.",
+          "paragraphs": [
+            "Search is dead for this pitch. \"HVAC workflow audit\", \"HVAC office automation\", \"HVAC admin software\", and \"hire or automate\" all return zero US search volume. No owner Googles this phrase. SEO and paid search will not work for year one. The first 100 customers come from being in front of the owner at the exact moment he is deciding between a job post and a new tool, and that moment happens in three places."
+          ]
+        },
+        "more": {
+          "label": "See the detailed plan",
+          "title": null,
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Launch a self-serve HVAC workload assessment that helps contractors decide whether to hire, automate, outsource, or redesign office work\u2014using their own task data and transparent assumptions. Start with daily workload prompts, a hiring-cost calculator, and CSV uploads; then test paid pilots, including the proposed $750 assessment, before building recurring monitoring. Can 30 paying companies prove the case for a scalable vertical SaaS?"
+            },
+            {
+              "type": "h",
+              "text": "THE FIRST MOVES"
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, interview five HVAC owners and three office staff about their last dispatcher or administrator hiring decision, data available, and alternatives considered."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, publish a landing page for the self-serve assessment with a free calculator and two clearly separated price tests, including a paid-deposit option."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, identify 50 relevant HVAC job postings and run a small, tracked outreach test against a comparison group of contractors without current postings."
+            },
+            {
+              "type": "h",
+              "text": "THE MVP"
+            },
+            {
+              "type": "p",
+              "text": "Launch a responsive SaaS assessment with structured intake, HVAC task templates, brief daily workload prompts, software-stack inventory, CSV upload, transparent hiring-cost calculations, and downloadable recommendations. Keep the first version self-serve; validate the proposed $750 assessment as a one-time software purchase before adding recurring monitoring or integrations."
+            },
+            {
+              "type": "h",
+              "text": "WHERE THE FIRST USERS COME FROM"
+            },
+            {
+              "type": "p",
+              "text": "Targeted outreach to HVAC job posters \u00b7 An active dispatcher or administrator posting may signal a current staffing decision, though some postings are replacement hires or decisions already made."
+            },
+            {
+              "type": "p",
+              "text": "ACCA/PHCC chapters, HVAC consultants, distributors, and bookkeepers \u00b7 HVAC owner associations and trusted advisers can provide credibility and access to buyers beyond job postings."
+            },
+            {
+              "type": "p",
+              "text": "HVAC-specific content and selective search marketing \u00b7 Contractors search for HVAC software and operational improvements, but broad software keywords are adjacent demand rather than direct proof of this product\u2019s demand."
+            },
+            {
+              "type": "h",
+              "text": "TIMELINE"
+            },
+            {
+              "type": "p",
+              "text": "1-2 weeks"
+            },
+            {
+              "type": "h",
+              "text": "BUDGET"
+            },
+            {
+              "type": "p",
+              "text": "$0-10K"
+            },
+            {
+              "type": "h",
+              "text": "THE MILESTONE"
+            },
+            {
+              "type": "p",
+              "text": "Within 12 months, secure 30 paying HVAC companies, demonstrate repeatable assessment completion and at least 10 documented 30\u201390-day outcomes, and validate whether a meaningful share will retain a subscription."
+            }
+          ]
+        }
+      },
+      {
+        "id": "napkin",
+        "kicker": "Napkin math",
+        "data": {
+          "title": "Year one, on a napkin.",
+          "intro": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.",
+          "rows": [
+            {
+              "label": "HVAC dispatcher/admin postings scraped weekly",
+              "value": "50"
+            },
+            {
+              "label": "Reply rate on cold email (assumption)",
+              "value": "6%"
+            },
+            {
+              "label": "Snapshot calls booked per week",
+              "value": "3"
+            },
+            {
+              "label": "Audit close rate on calls (assumption)",
+              "value": "33%"
+            },
+            {
+              "label": "Paid audits per week",
+              "value": "1"
+            },
+            {
+              "label": "Audits per year at $750",
+              "value": "50 x $750 = $37,500"
+            },
+            {
+              "label": "Implementation attach rate (assumption)",
+              "value": "33%"
+            },
+            {
+              "label": "Implementation revenue: 17 x $5,000 avg",
+              "value": "$85,000"
+            },
+            {
+              "label": "Hiring Playbook attach (assumption 20%)",
+              "value": "10 x $1,500 = $15,000"
+            },
+            {
+              "label": "Workload Watch: 10 shops at $297/mo",
+              "value": "$35,640"
+            },
+            {
+              "label": "Year-one total (solo, one channel)",
+              "value": "~$173,000"
+            }
+          ],
+          "summary": [
+            "If 2% of 50 weekly job-post emails book a call and one in three audit buyers converts to a $5K implementation, a solo operator clears $150K year one. Close rate and conversion are assumptions; price, wage, and job-post volume are verified."
+          ],
+          "ceiling": "$1.5M-$3M ARR"
+        }
+      }
+    ],
+    "popups": [
+      {
+        "label": "THE CEILING IF IT COMPOUNDS $1.5M-$3M ARR",
+        "title": "Where the ceiling comes from.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "WHAT $1.5M ARR TAKES"
+          },
+          {
+            "type": "p",
+            "text": "Audits: 300/yr at $750 (team of 3 auditors)"
+          },
+          {
+            "type": "p",
+            "text": "$225,000"
+          },
+          {
+            "type": "p",
+            "text": "Implementation attach: 55% at $5,000 avg"
+          },
+          {
+            "type": "p",
+            "text": "$825,000"
+          },
+          {
+            "type": "p",
+            "text": "Hiring Playbook attach: 20% at $1,500"
+          },
+          {
+            "type": "p",
+            "text": "$90,000"
+          },
+          {
+            "type": "p",
+            "text": "Workload Watch: 100 shops at $297/mo"
+          },
+          {
+            "type": "p",
+            "text": "$356,400"
+          },
+          {
+            "type": "p",
+            "text": "Partner referral fees (ServiceTitan consultants)"
+          },
+          {
+            "type": "p",
+            "text": "$30,000"
+          },
+          {
+            "type": "p",
+            "text": "Annual ceiling (ARR)"
+          },
+          {
+            "type": "h",
+            "text": "$1.5M-$1.6M"
+          },
+          {
+            "type": "p",
+            "text": "The audit alone caps at ~$500K. The real ceiling is the implementation retainer and continuity tail. To clear $2M needs 150+ audits a year (team of 3-4) plus strong attach on implementation and a 100-shop Workload Watch base."
+          },
+          {
+            "type": "h",
+            "text": "THE CEILING"
+          }
+        ]
+      }
+    ],
+    "inlineLinks": [
+      {
+        "text": "ServiceTitan",
+        "href": "https://help.servicetitan.com/docs/dispatch-pro-overview"
+      },
+      {
+        "text": "autoesta pricing survey",
+        "href": "https://autoesta.com/research/ai-voice-agent-pricing/"
+      },
+      {
+        "text": "BLS Occupational Outlook Handbook",
+        "href": "https://www.thehardwirenews.com/hvac-technician-shortage-workforce-2026-solutions/"
+      },
+      {
+        "text": "Toarn Q2 2026 competitive analysis",
+        "href": "https://toarn.com/insights/servicetitan-ai"
+      },
+      {
+        "text": "SALARY.COM",
+        "href": "https://www.salary.com/research/salary/posting/hvac-dispatcher-salary"
+      },
+      {
+        "text": "ZIPRECRUITER",
+        "href": "https://www.ziprecruiter.com/Jobs/Hvac-Service-Dispatcher"
+      },
+      {
+        "text": "IBISWORLD / ACCA / SERVICETITAN VIA STEALTH AGENTS",
+        "href": "https://stealthagents.com/research/hvac-industry-staffing-costs-2026"
+      },
+      {
+        "text": "COACH ELLIE MARSHALL",
+        "href": "https://coachelliemarshall.com/"
+      },
+      {
+        "text": "The Startup Ideas Podcast",
+        "href": "https://www.youtube.com/@GregIsenberg"
+      },
+      {
+        "text": "Visit",
+        "href": "https://www.reddit.com/r/AIForBusinessOwner/comments/1tcn7zv/running_a_12person_hvac_company_and_drowning_in/"
+      }
+    ],
+    "linkCount": 35,
+    "sourceUrl": "https://www.ideabrowser.com/hub/ideas/today"
+  },
+  "rawText": "Home\nBrowse\nAgents\nMy Stuff\nAbout me\nAccelerator\nProjects\nExample project\nConnect your AI\nTool deals\nAbout Ideabrowser\nHelp & training\n\u00a9 2026 Ideabrowser\n\u00b7\nLegal\nToggle Sidebar\nIdea of the Day\n1\nGo Pro\nS\n\nIDEA OF THE DAY\u00b7DEC 10, 2026\n\nPrevious\nBrowse all\nWorkload Audit Software That Tells HVAC Companies Whether to Hire or Automate\n\nIB Index 7.0\n\u00b7\nB2B \u00b7 SaaS\n\u00b7\n$1.5M-$3M ARR\n\nCONCEPT MOCKUP\n\nMONTHLY SEARCHES\n\n74K/mo\n\n-18% over the year\n\nWHAT IT DEMANDS\n\nDistribution\nDomain depth\nSales\nBuild\nCapital\n\nTHE REALITY\n\nFIRST REVENUE\n30-60 days\nCAPITAL IN\n$2K-$10K\nDIFFICULTY\nModerate\n\nUP AGAINST\n\nServiceTitan\n\nNow ships Dispatch Pro (AI auto-assignment of jobs to techs) and an AI Voice Agent that answers calls and boo\u2026\n\n+ 8 more mapped\n\nTHE PITCH\n\nIt is 10pm and the owner of a 12-tech HVAC shop is still at the office, answering the follow-up calls his one dispatcher could not get to. A Massachusetts shop near him went from 60 calls a day to 297 on a single Monday during the heatwave and had to turn most callers away. He posted on Reddit last month asking if anyone had used AI to automate scheduling. He has an Indeed draft open for a second dispatcher at $56,000 a year. He does not know if he should hit post, or if his ServiceTitan account already has a button that answers the phone.\n\nWHO IT'S FOR\n\nUS independent HVAC companies (owner-operators, typically $1M-$10M revenue) that are actively posting dispatcher, office admin, or CSR job listings.\n\nTHE GAP\n\nEveryone sells a tool or a retainer; nobody sells a $750 hire-or-automate verdict\n\nWHY NOW\n\nAI phone agents hit $0.08/min in 2026, the year ServiceTitan shipped them to every customer\n\nAT A GLANCE\n\nMonthly searches\n74K/mo\nPricing\nFree (20 min) to $297/mo\nYear one\n$80K-$180K\nCeiling\n$1.5M-$3M ARR\n\nWHAT YOU SELL\n\nImplementation or Hiring Playbook$3,000-$8,000 or $1,500\n\nBIGGEST RISK\n\nServiceTitan or Housecall Pro ships an in-app \"should you hire?\" workload report inside the admin console in 2026-2027; it is a 90-day feature for them and kil\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nAI phone agents hit $0.08/min in 2026, the year ServiceTitan shipped them to every customer\n\nTwo things shifted in the last 18 months, and they point at the same door. First, the automate option became real. ServiceTitan shipped AI Voice Agents in its Summer 2025 release (July 2025), then opened them to every customer regardless of phone system in the Fall 2025 release, then rebranded them as AI Virtual Agents in April 2026 with capacity-aware rescheduling. Early 2026 case studies on home-service shops report 70-90% booking rates and 23% more jobs booked. The owner's existing software now has a button that answers the phone. Six months ago it did not.\n\nSecond, the cost of answering a call collapsed. Public AI voice pricing in late 2026 runs $0.08 to $0.14 per minute on standard setups across Retell, Bland, Vapi, and HighLevel, versus $0.65 to $1.20 per minute for human answering services like Ruby ($250 for 50 minutes) or Nexa. A 1,500-minute overflow month on AI costs under $300. The same month on Ruby's 500-minute plan plus overage lands past $4,000. The automate option is no longer a 2027 promise. It is a line item an owner can turn on this week.\n\nSOURCES\nServiceTitan\nautoesta pricing survey\nBLS Occupational Outlook Handbook\nToarn Q2 2026 competitive analysis\nSee the full timing case\n\nMARKET SNAPSHOT\n\nThe receipts.\n\nDEMAND\n\nSEARCH\n\n\u201cservicetitan\u201d\n\n60.5K/mo\n-18% YoY\n2026\n\nSEARCH VOLUME\n\nUS \u00b7 PER MO\n\n\u201chvac dispatcher jobs\u201d\n\n\u25b2 84%\n880/mo\n\n\u201chvac answering service\u201d\n\n\u25b2 122%\n480/mo\n\nPAIN\n\n8/10 SEVERITY\n\n\u201cRunning a 12-person HVAC company and drowning in follow-up calls. Anyone used AI to automate scheduling?\u201d\n\nr/AIForBusinessOwner \u00b7 anon HVAC owner\n\n\u201cEveryone is inundated with phone calls right now. We are doing our best to keep up.\u201d\n\nCBS News Boston (Akian Plumbing, Heating and Air Conditioning) \u00b7 Steven Akian, owner\n\n\u201cAll eight phone lines in our office are lit up at the same time, all day long.\u201d\n\nGetNextPhone blog (anon HVAC contractor) \u00b7 anon HVAC contractor\n\nAll 7 receipts, and where these people gather\n\nWHITESPACE\n\nMARKET GAP\n\nEveryone sells a tool or a retainer; nobody sells a $750 hire-or-automate verdict\n\nUnderstand the opening\n\nTHE WEDGE\n\nOwners buy a cheap, fast, narrow audit before committing to a $45K/year payroll hire. No incumbent sits between the job post and the hire decision; generalist consultants are too expensive and too slow, and FSM vendors sell seats, not honest hire-versus-automate verdicts.\n\nThe incumbent to beat: ServiceTitan\n\nPROOF & SIGNALS\n\nThe 2026 average US HVAC dispatcher salary is $53,812 (Salary.com) to $62,693 (Glassdoor/ZipRecruiter blended), with a fully loaded in-house dispatcher or CSR running $52,000 to $76,000 in base alone; this is the $45K to $75K payroll pain the audit must beat.\n\nSALARY.COM\n\nZipRecruiter lists hundreds of active \"HVAC Service Dispatcher\" openings nationwide as of Nov 2026, with full-time roles paying $17-$28/hr and 94% on-site, confirming active owner-driven demand to fill this exact seat (the moment the audit could intercept).\n\nZIPRECRUITER\n\nThe US HVAC contractor market is $158.4B with 110,000 unfilled positions in 2025 and a projected 225,000 shortage by 2030, meaning labor scarcity is structural and owners cannot assume they can just hire their way out.\n\nIBISWORLD / ACCA / SERVICETITAN VIA STEALTH AGENTS\n\nThe HVAC business-coach segment anchors on a FREE \"Business Health Check\" as the lead magnet (AMB Performance, Natalie Luneva, Coach Ellie Marshall all run the same play), then converts to ongoing coaching retainers, meaning no incumbent charges for a one-shot verdict.\n\nCOACH ELLIE MARSHALL\nExplore the evidence\n\nWHO YOU'RE UP AGAINST\n\n9 PLAYERS\n\nServiceTitan\n\nINCUMBENT\n\nNow ships Dispatch Pro (AI auto-assignment of jobs to techs) and an AI Voice Agent that answers calls and books jobs with capacity-aware scheduling, both built into the core platform and tagged \"ServiceTitan Max, AI-Powered\".\n\nPowerhouse Consulting Group\n\nA ServiceTitan Titanium Partner and Certified Software Coach: consultants complete up to 150 hours of certification and sell implementation, pricebook cleanup, membership builds, and monthly support retainers to HVAC/plumbing/electrical shops.\n\nEighty-Seven Degrees Coaching\n\nBundles ServiceTitan implementation, pricebook, KPI/reporting, and business coaching as one retainer for home-service contractors; they explicitly combine \"software coaching\" with \"business coaching\" in one offer.\n\nAMB Performance Group\n\nRuns HVAC business coaching that explicitly covers scheduling/dispatch rules, pricing and job profitability, and technician accountability, and uses a free \"Business Health Check\" as the top-of-funnel offer.\n\nNatalie Luneva\n\nSells HVAC business coaching with a free \"Business Health Check\" that reviews dispatching, scheduling, invoicing, payment systems, and team structure to find bottlenecks, converting into ongoing 1:1 coaching.\n\nRuby\n\nReceptionists is a live human answering service used by HVAC shops, priced at $250/mo for 50 minutes up to $1,725/mo for 500 minutes, with per-minute billing that spikes during HVAC summer surges.\n\nNexa\n\n(formerly Answer 1) is the \"trade-trained\" live answering service that integrates with ServiceTitan, Housecall Pro, FieldEdge and Workiz; pricing is not published but third-party reviews put it at $239-$1,399/mo for 100-750 minutes plus a setup fee.\n\nLocal Call AI\n\nRosie, Goodcall, CallBird AI and Local Call AI are flat-rate AI receptionists aimed at home-service shops, priced $29-$297/month with unlimited or high-cap calls, positioned as the \"automate instead of hire\" alternative to in-house CSRs.\n\nPEOPLE ARE ASKING FOR IT\n\nREDDIT\n\n\u201cI do not want to hire on right now, I don't want to work much more than 8-10 hours a day monday thru saturday. Still, I've got too much work. How do you handle getting totally slammed with work?\u201d\n\nMike Holt Forums (HVAC/electrical contractor) \u00b7 anon contractor\n\n\u201cI am not Lazy but am tired of being in my office at 10 oclock at night. I pass up a fair amount of calls and am thinking if I hire a 3rd person they will do a lot of service work.\u201d\n\nMike Holt Forums (HVAC/electrical contractor) \u00b7 anon contractor\n\n\u201cI have been running a HVAC company (5 people team) for an year now. We are feeling the need to hire a call centre to take care of customer calls after...\u201d\n\nr/hvacadvice \u00b7 anon HVAC owner\n\nTHE VERDICT\n\nShould you build this?\n\nREASONS TO BUILD\n\nThe pain is loud and public: HVAC owners post on Reddit and Mike Holt asking whether to hire or automate, one owner went from 60 to 297 calls on a single Monday, and the husband-and-wife shops do not even know the right office-to-tech ratio.\nNo incumbent sells a paid pre-hire verdict: ServiceTitan consultants charge implementation retainers, coaches run free Business Health Checks as a lead magnet, and answering services sell minutes; a $750 fixed-price audit sits in the gap.\nThe automate half of the pitch is finally defensible: ServiceTitan AI Voice Agent reached every customer in Fall 2025 with 70-90% booking rates in early 2026 case studies, and AI phone minutes dropped to $0.08-$0.14 versus $0.65-$1.20 for humans.\nUnit math works for a solo operator with one channel: 50 scraped job posts a week, 3 Snapshot calls, 1 paid audit, 33% implementation attach at $5K average gets to $150K-$180K year one without ads or SEO.\n\nREASONS TO NOT BUILD\n\nZero search volume on every pitch phrase (HVAC workflow audit, HVAC office automation, hire or automate) means no inbound; the whole year one is cold email to job posts and showing up in forums, and that grind kills generalists.\nThe audit is not the business; the implementation retainer is. If attach runs below 40% the model turns into a $37K/yr side hustle with no second rung, and attach is an assumption, not verified.\nServiceTitan or Housecall Pro can ship an in-app \"should you hire?\" workload report in 2026-2027 as a 90-day feature and end the standalone audit overnight; the moat is relationship and taste, not technology.\nOwners may say yes to the free call and refuse the $750 line item because the verdict might just tell them to hire the person they were already going to hire; the deliverable needs harder ROI proof in the first 10 sales or it reads as paid advice.\nRoast it with your agent\n\nFOUNDER FIT\n\nNot every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo HVAC operators or consultants with dispatch and office-workflow experience\nTeams pairing B2B SaaS skills with HVAC industry access and operational analysis\nPure software builders without HVAC customer access or workflow expertise\nFounders expecting self-serve growth before proving paid demand and measurabl...\n\nAn ex-HVAC operations manager, former ServiceTitan implementation consultant, or dispatcher who left a 15-tech shop and knows where the admin hours actually go. They already speak the language, can read a ServiceTitan dashboard in 10 minutes, and have 20-50 owner contacts to warm-start the job-post outreach. A generalist SaaS founder loses to a niched operator here. Budget $2K-$10K: a domain, a Calendly, a landing page, Apollo or Instantly for cold email, and three months of runway while the first 10 audits land.\n\nWHAT IT DEMANDS\n\nDistribution\n10\nDomain depth\n9\nSales\n8\nBuild\n3\nCapital\n2\n\nTHE REALITY\n\nFIRST REVENUE\n\n30-60 days\n\nCAPITAL IN\n\n$2K-$10K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card\n\nWHAT YOU'D SELL\n\nThe value ladder.\n\nFrontend price $750, fixed, five business days, one PDF verdict: hire, do not hire, or hire part-time. Implementation retainer $3,000-$8,000 one-time (automate path) or $1,500 Hiring Playbook (hire path). Continuity $297/mo Workload Watch for owners who want ongoing eyes on the numbers.\n\n1\n\nLEAD MAGNET\n\nWorkload Snapshot Call(Free (20 min))\n\nA 20-minute call that reviews the owner's current office hours and call volume, ends with a two-page checklist or a booked audit.\n\n2\n\nFRONTEND\n\nHire-or-Automate Audit($750 (5 days))\n\nFive-day workload audit with read-only software access; delivers a hire/do-not-hire verdict, ranked automation plan with tool prices, and 90-day roadmap.\n\n3\n\nCORE\n\nImplementation or Hiring Playbook($3,000-$8,000 or $1,500)\n\nAutomate path: turn on ServiceTitan Dispatch Pro and AI Voice Agent, write call scripts, clean data. Hire path: job description, interview scorecard, 90-day SOP.\n\n4\n\nCONTINUITY\n\nWorkload Watch($297/mo)\n\nView the full value ladder\n\nTHE PLAN\n\nIf you started today.\nFirst up.\n\nSearch is dead for this pitch. \"HVAC workflow audit\", \"HVAC office automation\", \"HVAC admin software\", and \"hire or automate\" all return zero US search volume. No owner Googles this phrase. SEO and paid search will not work for year one. The first 100 customers come from being in front of the owner at the exact moment he is deciding between a job post and a new tool, and that moment happens in three places.\n\nSee the detailed plan\nYear one, on a napkin.\nNAPKIN MATH\n\nWhat the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nHVAC dispatcher/admin postings scraped weekly\n50\nReply rate on cold email (assumption)\n6%\nSnapshot calls booked per week\n3\nAudit close rate on calls (assumption)\n33%\nPaid audits per week\n1\nAudits per year at $750\n50 x $750 = $37,500\nImplementation attach rate (assumption)\n33%\nImplementation revenue: 17 x $5,000 avg\n$85,000\nHiring Playbook attach (assumption 20%)\n10 x $1,500 = $15,000\nWorkload Watch: 10 shops at $297/mo\n$35,640\nYear-one total (solo, one channel)\n~$173,000\n\nIf 2% of 50 weekly job-post emails book a call and one in three audit buyers converts to a $5K implementation, a solo operator clears $150K year one. Close rate and conversion are assumptions; price, wage, and job-post volume are verified.\n\nTHE CEILING IF IT COMPOUNDS\n$1.5M-$3M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\nJam on it with your agent.\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 8/10 for \"Workload Audit Software That Tells HVAC Compa\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nWhat'd you think of this idea?\nChef's kiss\nPretty interesting\nYou didn't bring the heat\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nFeature request\nProblem\nI'd like a reply\nSend feedback\nHide this widget on this device\nFeedback\n2026",
+  "status": "not_started",
+  "notes": "",
+  "_source_url": "https://www.ideabrowser.com/hub/ideas/today",
+  "_scraped_at": "2026-12-10T23:38:39.010781+00:00",
+  "_crawl_had_errors": true
+}
