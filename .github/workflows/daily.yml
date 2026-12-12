@@ -1,7 +1,13 @@
 name: Daily Idea Crawl + Library Update
 on:
   schedule:
-    - cron: "0 7 * * *"   # 07:00 UTC daily
+    # GitHub delays scheduled runs badly: the 07:00 UTC run fired at 19:09,
+    # 21:52, 23:37 and then 23:58 UTC (8-11 Dec). Three daily triggers so
+    # at least one lands well inside the day; later ones see today's file
+    # already saved and stop straight away.
+    - cron: "0 7 * * *"
+    - cron: "0 12 * * *"
+    - cron: "0 17 * * *"
   workflow_dispatch:
     inputs:
       days_back:
@@ -33,6 +39,20 @@ jobs:
     timeout-minutes: 45
     steps:
       - uses: actions/checkout@v4
+      # Fix the run's date ONCE, at the start. On 11 Dec the run started at
+      # 23:59 UTC: the crawler saved 2026-12-11, but the later steps worked
+      # out "today" again after midnight, looked for 2026-12-12, failed, and
+      # skipped the commit - so the 11 Dec idea was crawled and then thrown
+      # away. Every step now uses this one CRAWL_DATE.
+      - name: Pick the crawl date
+        env:
+          IDEA_DAYS_BACK: ${{ github.event.inputs.days_back || '0' }}
+          IDEA_DATE: ${{ github.event.inputs.idea_date || '' }}
+        run: |
+          if [ -n "$IDEA_DATE" ]; then D="$IDEA_DATE";
+          else D=$(date -u -d "-${IDEA_DAYS_BACK:-0} days" +%Y-%m-%d); fi
+          echo "CRAWL_DATE=$D" >> "$GITHUB_ENV"
+          echo "Crawl date for this run: $D"
       - uses: actions/setup-python@v5
         with:
           python-version: "3.11"
@@ -108,9 +128,7 @@ jobs:
           IDEA_DAYS_BACK: ${{ github.event.inputs.days_back || '0' }}
           IDEA_DATE: ${{ github.event.inputs.idea_date || '' }}
         run: |
-          # Backfill runs file their output under the backfilled date.
-          if [ -n "$IDEA_DATE" ]; then TODAY="$IDEA_DATE";
-          else TODAY=$(date -u -d "-${IDEA_DAYS_BACK:-0} days" +%Y-%m-%d); fi
+          TODAY="$CRAWL_DATE"   # fixed at the start of the run
           YEAR=${TODAY:0:4}
           echo "===== Crawl log for $TODAY ====="
           cat "library/$YEAR/$TODAY.crawl-log.json" 2>/dev/null || echo "(no crawl-log file found for today)"
@@ -128,6 +146,17 @@ jobs:
       - name: Normalize output + rebuild manifest
         working-directory: scraper
         run: python scripts/normalize_and_build_manifest.py
+      - name: Commit and push
+        # Runs even if the crawl step failed part-way, so anything it did
+        # save is kept; the verify step after this still fails the job.
+        if: always()
+        run: |
+          git config user.name "idea-archive-bot"
+          git config user.email "actions@github.com"
+          git add scraper/library/
+          git diff --cached --quiet || git commit -m "Idea library update: $CRAWL_DATE"
+          git pull --rebase origin main || true
+          git push
       - name: Verify today's report was actually produced
         # A real failure mode confirmed directly: the job can end without
         # today's .deep.json ever having been written (e.g. the install
@@ -142,9 +171,7 @@ jobs:
           IDEA_DAYS_BACK: ${{ github.event.inputs.days_back || '0' }}
           IDEA_DATE: ${{ github.event.inputs.idea_date || '' }}
         run: |
-          # Backfill runs file their output under the backfilled date.
-          if [ -n "$IDEA_DATE" ]; then TODAY="$IDEA_DATE";
-          else TODAY=$(date -u -d "-${IDEA_DAYS_BACK:-0} days" +%Y-%m-%d); fi
+          TODAY="$CRAWL_DATE"   # fixed at the start of the run
           YEAR=${TODAY:0:4}
           FILE="library/$YEAR/$TODAY.deep.json"
           if [ ! -f "$FILE" ]; then
@@ -152,14 +179,6 @@ jobs:
             exit 1
           fi
           echo "Confirmed: $FILE exists."
-      - name: Commit and push
-        run: |
-          git config user.name "idea-archive-bot"
-          git config user.email "actions@github.com"
-          git add scraper/library/
-          git diff --cached --quiet || git commit -m "Idea library update: $(date -u +%Y-%m-%d)"
-          git pull --rebase origin main || true
-          git push
       - name: Notify on failure
         # GitHub Actions already emails the repo owner by default when a
         # SCHEDULED run fails (this is a built-in account notification
@@ -180,7 +199,7 @@ jobs:
         run: |
           if [ -n "${{ secrets.SLACK_WEBHOOK_URL }}" ]; then
             curl -s -X POST -H 'Content-type: application/json' \
-              --data "{\"text\":\"⚠️ Daily Idea Crawl failed for $(date -u +%Y-%m-%d). Check the run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}\"}" \
+              --data "{\"text\":\"⚠️ Daily Idea Crawl failed for $CRAWL_DATE. Check the run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}\"}" \
               "${{ secrets.SLACK_WEBHOOK_URL }}" || true
           else
             echo "SLACK_WEBHOOK_URL secret not set — skipping Slack notification. GitHub's default email-on-scheduled-failure still applies if enabled in your notification settings."
@@ -203,5 +222,5 @@ jobs:
         # anyone who knows the topic name can also subscribe to it.
         if: failure()
         run: |
-          curl -s -d "⚠️ Daily Idea Crawl failed for $(date -u +%Y-%m-%d). Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
+          curl -s -d "⚠️ Daily Idea Crawl failed for $CRAWL_DATE. Run: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}" \
             ntfy.sh/idea-browser-library-zarshadshah-alerts || true

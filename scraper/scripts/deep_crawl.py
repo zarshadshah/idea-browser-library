@@ -2893,7 +2893,10 @@ def main():
     if explicit_date:
         today = date.fromisoformat(explicit_date)
     else:
-        today = date.today() - timedelta(days=days_back)
+        # CRAWL_DATE is fixed once at the start of the workflow so a run
+        # that crosses midnight UTC files everything under one date.
+        crawl_date = (os.environ.get("CRAWL_DATE") or "").strip()
+        today = date.fromisoformat(crawl_date) if crawl_date else date.today() - timedelta(days=days_back)
     target_url = explicit_url or URL
     date_str = today.isoformat()
     year_dir = LIBRARY_DIR / str(today.year)
