@@ -1,0 +1,1130 @@
+{
+  "id": "2026-12-12",
+  "date": "2026-12-12",
+  "title": "Group-Buying Platform That Unlocks Collective Discounts for Apartment Residents",
+  "tagline": "In December 2025 the FTC won a $23 million settlement against a multifamily operator for mandatory fees residents could not opt out of. Last week the DC Attorne...",
+  "badges": [],
+  "description": "In December 2025 the FTC won a $23 million settlement against a multifamily operator for mandatory fees residents could not opt out of. Last week the DC Attorney General settled three more landlords for $434,000, one case built on auto-enrolling residents in a $45.95-a-month Resident Benefits Package. Residents call these packages 'total garbage' and 'a way to make the property management company more money without raising the rent.' Operators now need a compliant replacement for the fee stack, and they need it this year.",
+  "scores": {
+    "opportunity": {
+      "score": null,
+      "label": ""
+    },
+    "problem": {
+      "score": null,
+      "label": ""
+    },
+    "feasibility": {
+      "score": null,
+      "label": ""
+    },
+    "whyNow": {
+      "score": null,
+      "label": ""
+    }
+  },
+  "keywords": [],
+  "marketGap": "",
+  "executionPlan": "",
+  "executionDifficulty": {
+    "score": null,
+    "note": ""
+  },
+  "categorization": {
+    "type": null,
+    "market": null,
+    "target": null,
+    "competitor": null
+  },
+  "communitySignals": {},
+  "communitySignalsDetail": "",
+  "communitySignalsRich": {},
+  "otherCommunitiesExtra": {},
+  "businessFitDeep": {},
+  "scoreCardsDeep": {},
+  "valueEquation": "",
+  "marketMatrix": "",
+  "acpFramework": "",
+  "valueLadderDetail": "",
+  "proofSignals": "",
+  "whyNowDetail": "",
+  "keywordAnalysisDetail": "",
+  "newLayoutSections": {
+    "At a Glance": "Units on one competitor\n400K+\nPricing\nFree to $6/unit/month all-in\nYear one\n$50K-$90K\nCeiling\n$8M-$15M ARR\n\nWHAT YOU SELL\n\nGroup Buy Module$3/unit/month + 12% ven\u2026\n\nBIGGEST RISK\n\nElevateOS, Amenify, or Homebody turns its existing group-buy feature from a sidecar into a vendor-marketplace priority before you lock in a 100-building refere\u2026\n\nInterested?\nAdd to project\nBuild this idea",
+    "Why Now": "FTC $23M + DC AG $434K + MA AG $500K: junk-fee enforcement is rewriting the resident-fee stack in 2025-2026\n\nAT A GLANCE\n\nUnits on one competitor\n400K+\nPricing\nFree to $6/unit/month all-in\nYear one\n$50K-$90K\nCeiling\n$8M-$15M ARR\n\nWHAT YOU SELL\n\nGroup Buy Module$3/unit/month + 12% ven\u2026\n\nBIGGEST RISK\n\nElevateOS, Amenify, or Homebody turns its existing group-buy feature from a sidecar into a vendor-marketplace priority before you lock in a 100-building refere\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nFTC $23M + DC AG $434K + MA AG $500K: junk-fee enforcement is rewriting the resident-fee stack in 2025-2026\n\nThe money is moving because the fee stack is being rewritten in court. In December 2025 the FTC won a $23 million settlement, plus $1 million to Colorado, against a multi-family operator over mandatory valet trash, package, utility, and smart home charges residents could not opt out of. Massachusetts AG Campbell hit Green Ocean for $500,000 over a mandatory Resident Benefits Package. Last week (December 2026), DC AG Schwalb settled with three more landlords for $434,000, including one case built squarely on auto-enrolling residents in a $45.95 per month 'resident benefit package' without disclosing it was optional. NMHC published fee-transparency guidance in December 2025 asking operators to separate extractive charges from legitimate value-add services. A product that lets a resident OPT IN to a visibly cheaper price (50% off groceries this week, bulk cleaning for the building, group pet supplies) is on the right side of this wave. A product that lets the operator bolt another mandatory line item onto the lease is the thing the FTC and state AGs are now actively killing.\n\nThe buyer is ready to buy, and the money is there to pay for it. Yardi Matrix and RealPage show national rent growth in the low single digits through 2024 and 2025, with some Sun Belt metros flat or negative, while operating expenses rose 8-10% a year. Entrata's S-1 (filed 2026) explicitly names its Homebody resident-facing financial and lifestyle offerings as an ARPU uplift channel; Entrata grew revenue 24% to $509M in 2025 across 2.4M units (about 10% of the US multifamily market). PropTech average deal size rose to $40.3M in 2H 2025, +12% versus 2H 2024, with commercial/multifamily holding 48% of investment share. On the operator side, AI usage jumped from 21% in 2024 to 34% in 2025, and 89-94% of operators have introduced AI in some form by 2026, so the buyer is comfortable adding a new vendor and sees software as a first-line answer. The bulk-internet ruling from FCC Chairman Carr (January 27, 2025) kept mandatory bulk contracts legal and left the proof case intact: the NAA says those contracts cut resident internet costs up to 50% versus retail. That is the number operators will use to sell the idea of group buying in other categories.",
+    "Proof & Signals": "VTS Activate Multifamily (resident experience platform) reported nearly 600,000 users across 400,000+ residential units in 5 countries as of June 2025. This is a direct competitive proxy: the property-manager-branded resident app already has serious scale. This is the hero demand signal because the buyer is the property manager, not the resident, and this is the installed base you compete against.\n\nVTS\n\nAmenify, one of the brief's named adjacent players, reports availability across 15 million homes in the United States and sells itself as an AI-powered resident commerce platform covering retail, dining, grocery, home services, and concierge. The category the brief wants to enter already has a dominant resident-commerce platform with national property-manager distribution.\n\nAMENIFY\n\nThe US multifamily market is large and concentrated: over 21 million apartment units nationwide with 62% in buildings of 20+ units; 95% of apartment properties with 50+ units are managed by a company, not an owner (Harvard Joint Center 2026, Yardi data on 103,761 properties). Property managers are the real gatekeeper to building-level liquidity.\n\nHARVARD JOINT CENTER FOR HOUSING STUDIES\n\nLaunch speed and incumbent breadth set a very high bar for a new entrant. ElevateOS launches most properties in about four weeks, sits on 7 PMS integrations (AppFolio, Entrata, MRI, RealPage, Rent Manager, ResMan, Yardi), and has already generated $100M+ in ancillary income across customers. A new building-level group-buy platform must integrate the same PMS set to even be considered by a property manager.\n\nELEVATEOS\nExplore the evidence",
+    "Market Snapshot": "The receipts.\n\nPAIN\n\n7/10 SEVERITY\n\n\u201cMandatory Resident Benefits Package $50 - But this package feels like total garbage, nothing in it is even useful for me.\u201d\n\nTeamblind \u00b7 anonymous tech worker\n\n\u201cWith our lease renewal offer, due this month, there is an additional $44.95/mo mandatory fee for this benefits package. It's very vague on what's included and how it works... After some digging, I'm finding that it's useless to tenants and a way to make the\u2026\u201d\n\nReddit via Red Umbrella Management \u00b7 anonymous tenant\n\n\u201cFrom a tenant side - I hate it. I've had it at 2 properties and the speeds/bandwidth don't compare to your own modem and router. I had to get my own service thru spectrum, so now I'm double paying for internet, once to the property and second to Spectrum.\u201d\n\nMultifamily Insiders \u00b7 David Darby\n\nAll 9 receipts, and where these people gather",
+    "Whitespace": "MARKET GAP\n\nThe group-buy page already ships inside every resident app. The gap is category depth\n\nUnderstand the opening\n\nTHE WEDGE\n\nBuilding-level liquidity: one physical address concentrates dozens to hundreds of households, so threshold offers actually clear and fulfillment is one stop, unlike neighborhood or city-wide group-buy sites.\n\nThe incumbent to beat: ElevateOS\n\nPROOF & SIGNALS\n\nVTS Activate Multifamily (resident experience platform) reported nearly 600,000 users across 400,000+ residential units in 5 countries as of June 2025. This is a direct competitive proxy: the property-manager-branded resident app already has serious scale. This is the hero demand signal because the buyer is the property manager, not the resident, and this is the installed base you compete against.\n\nVTS\n\nAmenify, one of the brief's named adjacent players, reports availability across 15 million homes in the United States and sells itself as an AI-powered resident commerce platform covering retail, dining, grocery, home services, and concierge. The category the brief wants to enter already has a dominant resident-commerce platform with national property-manager distribution.\n\nAMENIFY\n\nThe US multifamily market is large and concentrated: over 21 million apartment units nationwide with 62% in buildings of 20+ units; 95% of apartment properties with 50+ units are managed by a company, not an owner (Harvard Joint Center 2026, Yardi data on 103,761 properties). Property managers are the real gatekeeper to building-level liquidity.\n\nHARVARD JOINT CENTER FOR HOUSING STUDIES\n\nLaunch speed and incumbent breadth set a very high bar for a new entrant. ElevateOS launches most properties in about four weeks, sits on 7 PMS integrations (AppFolio, Entrata, MRI, RealPage, Rent Manager, ResMan, Yardi), and has already generated $100M+ in ancillary income across customers. A new building-level group-buy platform must integrate the same PMS set to even be considered by a property manager.\n\nELEVATEOS\nExplore the evidence",
+    "Who You're Up Against": "10 PLAYERS\n\nElevateOS\n\nINCUMBENT\n\nPerks are free for residents; the property manager owns the app.\n\nFive-Star Bins\n\nMultiple local vendors (bin cleaning, dryer vent, driveway, balcony, pressure washing) already run building/HOA group-discount programs, typically 20 percent off with 5+ unit minimums.\n\nNeighbrium\n\nA neighborhood (zip-code) group-buying app for home services (lawn care, cleaning, pest control).\n\nAmenify\n\nThe installed incumbent in resident-side commerce.\n\nElevateOS\n\nThe biggest installed incumbent in the resident experience category, at 1,500+ communities.\n\n909 (Gugonggu)\n\n909 (by Gugonggu) is the most literal direct competitor: an apartment group-buying platform, available on Google Play, launched in the past year, that pools apartment-complex residents to buy groceries and local services at bulk discounts with free doorstep delivery.\n\nZego\n\nMobile Doorman (owned by Global Payments) is a major resident experience app for multifamily, student, and corporate housing with payments, utility billing, maintenance, and a resident benefits package.\n\nHomebody\n\n(RXP) is an Entrata-integrated resident experience platform replacing ResidentPortal.",
+    "People Are Asking For It": "REDDIT\n\n\u201cWe are about to notice about 2,000 Seattle renters that as of July 1, they will no longer get access to bulk Internet at $15 a month and instead will need opt in and pay retail for it for $40 month. This is required by the Junk Fees law.\u201d\n\nX / Ben Maritz \u00b7 @benmaritz\n\n\u201cThe problem with bulk internet is that it's usually mandatory and it's usually a basic package. The consumer doesn't get choice. It's like the apartment owner choosing your refrigerator. They usually choose less than the best because they want to keep their\u2026\u201d\n\nX / Troyusrex \u00b7 @Troyusrex\n\n\u201cI may not be able to eat eight pepper bacon-wrapped filet mignons, but I have a few friends who can use two each. I can't fit 30 rolls of paper towels in the sink cabinet, but five of us can take six each, and use the economy to mop up the savings.\u201d\n\nAOL / WalletPop \u00b7 Sarah Gilbert (AOL)",
+    "The Verdict": "Should you build this?\n\nREASONS TO BUILD\n\nThe regulatory squeeze is real and dated: FTC $23M in December 2025, DC AG $434K this week, MA AG $500K, plus NMHC fee-transparency guidance, which means operators are actively looking for a compliant replacement for mandatory Resident Benefits Packages right now.\nResidents openly hate the current product on the record: 'total garbage,' 'useless,' 'disguised rent hike,' and the industry's own apartment forum says bulk WiFi forces double payment, so an opt-in transparent group-buy page has a story residents will actually accept.\nLocal vendors are already running the mechanic without a platform: bin cleaning, dryer vent, driveway, and balcony crews openly publish 20% off at 5-unit minimums, so the first supply side is pre-sold and the wedge category has real margin.\nThe buyer has budget and tech readiness: Entrata grew 24% to $509M serving 2.4M units in 2025, AI adoption in multifamily jumped from 21% to 89-94% in two years, and operators pay $10-$20/unit/month across 29 software categories, so a $3/unit tool fits the stack.\n\nREASONS TO NOT BUILD\n\nFour installed incumbents already ship the exact group-buy page the brief describes: ElevateOS Neighborhood Perks at 1,500+ communities, BuildingLink Advantage Network at 20+ years of condos, Amenify at 15M US homes with 100+ operators, and VTS Activate at 400K+ units, so the wedge is category depth, not the page itself.\nResidents do not search for this: 'apartment group buying' is zero per month on Google Ads and Google Trends for 'group buying' is flat to declining, so there is no organic pull and the Neighbrium founder has publicly documented that Google ads do not work in this category.\nThe sales motion is phone-and-conference-booth B2B against four installed platforms at a $3/unit price point, which means CAC runs hot while ARPU runs thin; a pure software founder with no multifamily Rolodex will not get the first PM meeting.\nVendor supply is local and fragmented; managing a bin-cleaning and dryer-vent pool in one metro is tractable, but replicating that pool across 20 metros is operational work no AI agent closes for you.\nRoast it with your agent\n\nPOTENTIAL PIVOT\n\nSell to regional property managers (10-30 buildings), not residents. Lead with a free Building Savings Audit framed by the FTC $23M, DC AG $434K, and MA AG $500K junk-fee settlements. Ship one category (recurring home services where local vendors already run 20% off at 5-unit minimums), price $3/unit/month plus 12% vendor take, and layer a managed-vendor-network upsell at $6/unit/month. Condo HOAs with no RXP installed are the second door.\n\nRun this angle with your agent",
+    "Founder Fit": "Not every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo operators with property-management or resident-community connections and...\nTeams pairing marketplace or SaaS product experience with local partnerships ...\nFounders skilled in growth experiments, unit economics, and trust-focused con...\nProduct-only founders without access to buildings, residents, or suppliers\nTeams lacking experience in local sales, marketplace operations, or customer ...\n\nA former regional property manager or multifamily ancillary-services operator who can walk into OPTECH, name ten junk-fee settlements by case number, and has a Rolodex of 20 regional PMs plus five local recurring-service vendors who will take their call. Second-best: a fee-transparency consultant or ex-ElevateOS/Amenify account executive with the same two Rolodexes. Pure software founder with no multifamily background loses to inertia; the buyer will not take the meeting. AI leverage ships the product fast; it does not close the first PM contract.\n\nWHAT IT DEMANDS\n\nB2B sales\n10\nMultifamily domain\n9\nVendor ops\n8\nBuild\n4\nCapital\n5\n\nTHE REALITY\n\nFIRST REVENUE\n\n90-120 days\n\nCAPITAL IN\n\n$15K-$40K\n\nDIFFICULTY\n\nHigh\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card",
+    "What You'd Sell": "The value ladder.\n\nOperator pays $2-$4 per unit per month for the group-buy module (below ElevateOS bundle, above Amenify floor) Vendor pays 10-15% take rate on cleared orders (Amenify charges 20% on gifts; undercut by 5-10 points) Resident pays nothing; sees per-unit price and threshold meter\n\n1\n\nLEAD MAGNET\n\nBuilding Savings Audit(Free)\n\nA one-page report for the property manager showing current RBP charges, bulk contract spend, and modeled savings if three local vendor categories ran as group buys. Delivered in 48 hours.\n\n2\n\nFRONTEND\n\nSingle-Building Pilot($500 one-time)\n\nOne 90-day pilot at one building in one category (bin cleaning or dryer vent). Flat fee, no SaaS commitment. Operator gets a compliance-ready case study, we get the proof.\n\n3\n\nCORE\n\nGroup Buy Module($3/unit/month + 12% vendor take)\n\nPer-building group-buy page inside the resident experience or as a standalone PWA. Operator pays per door, vendors pay on cleared orders. One category to start, add categories per quarter.\n\n4\n\nCONTINUITY\n\nManaged Vendor Network($6/unit/month all-in)\n\nView the full value ladder",
+    "The Plan": "If you started today.\nFirst up.\n\nResidents do not search for apartment group buying. The solution-side keywords show zero volume. The B2B keywords move but cost $12 to $84 a click, and the Neighbrium founder has already said in writing that Google ads do not work in this category; he ships door hangers, direct mail, and goes zip code by zip code. So the first channel is not paid, not SEO, not content. It is direct sales to two ends of the market at once: regional property managers who hold 20 to 200 buildings and local recurring-service vendors who already run building discounts.\n\nSee the detailed plan\nYear one, on a napkin.",
+    "Napkin Math": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nRegional PMs in one metro with 10-30 buildings\n~40 targets\nClose rate on free audit offer (assumption)\n15%\nSigned PMs year one\n6 PMs\nBuildings live per PM (3 pilot, 3 expansion)\n6 buildings\nUnits per building (Class B/C average)\n120 units\nSaaS: 6 bldgs x 120 units x $3/unit/mo x 12\n$26K ARR\nVendor take: 30% residents x $500/yr x 12%\n$13K ARR\nPilot fees: 6 x $500 one-time\n$3K\nManaged Network upsell on 2 PMs\n$26K ARR\nYear one total booked revenue\n$68K\n\nSix signed buildings in one metro gets to roughly $68K ARR year one. Two of five rows are assumptions, not sourced. The real floor is whether one regional PM signs; without that the model is zero.\n\nTHE CEILING IF IT COMPOUNDS\n$8M-$15M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cTiming scored 8/10 for \"Group-Buying Platform That Unlocks Collective\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nProblem\nI'd like a reply"
+  },
+  "newLayoutExpandedSections": {
+    "The Full Timing Case": {
+      "text": "8\n/10\nTIMING\n\nFTC $23M (Dec 2025), DC AG $434K (Dec 2026), MA AG $500K (2025), NMHC Dec 2025 fee-transparency guidance, and flat rent + 8-10% opex growth make 2026 the rewrite-the-fee-stack year.\n\nThe money is moving because the fee stack is being rewritten in court. In December 2025 the FTC won a $23 million settlement, plus $1 million to Colorado, against a multi-family operator over mandatory valet trash, package, utility, and smart home charges residents could not opt out of. Massachusetts AG Campbell hit Green Ocean for $500,000 over a mandatory Resident Benefits Package. Last week (December 2026), DC AG Schwalb settled with three more landlords for $434,000, including one case built squarely on auto-enrolling residents in a $45.95 per month 'resident benefit package' without disclosing it was optional. NMHC published fee-transparency guidance in December 2025 asking operators to separate extractive charges from legitimate value-add services. A product that lets a resident OPT IN to a visibly cheaper price (50% off groceries this week, bulk cleaning for the building, group pet supplies) is on the right side of this wave. A product that lets the operator bolt another mandatory line item onto the lease is the thing the FTC and state AGs are now actively killing.\n\nThe buyer is ready to buy, and the money is there to pay for it. Yardi Matrix and RealPage show national rent growth in the low single digits through 2024 and 2025, with some Sun Belt metros flat or negative, while operating expenses rose 8-10% a year. Entrata's S-1 (filed 2026) explicitly names its Homebody resident-facing financial and lifestyle offerings as an ARPU uplift channel; Entrata grew revenue 24% to $509M in 2025 across 2.4M units (about 10% of the US multifamily market). PropTech average deal size rose to $40.3M in 2H 2025, +12% versus 2H 2024, with commercial/multifamily holding 48% of investment share. On the operator side, AI usage jumped from 21% in 2024 to 34% in 2025, and 89-94% of operators have introduced AI in some form by 2026, so the buyer is comfortable adding a new vendor and sees software as a first-line answer. The bulk-internet ruling from FCC Chairman Carr (January 27, 2025) kept mandatory bulk contracts legal and left the proof case intact: the NAA says those contracts cut resident internet costs up to 50% versus retail. That is the number operators will use to sell the idea of group buying in other categories.\n\nThe honest counter. The same junk-fee crackdown that opens the door will punish any product positioned as another mandatory add-on. Opt-in, transparent, and clearly cheaper than the alternative are table stakes, not nice-to-haves. Resident-side demand still has to be proven for each new category, and the incumbent resident apps (ElevateOS Neighborhood Perks, Amenify, Zego, Homebody) are inside the account the day you pitch. The timing says 'now,' not 'easy.'\n\nTHE SIGNALS\n\nFTC + state AGs: $23M FTC settlement (Dec 2025), $500K MA AG settlement (2025), $434K DC AG settlement (Dec 2026), all tied to mandatory resident fees and RBPs.\nNMHC published fee-transparency guidance in December 2025 pushing operators to drop extractive add-ons.\nRent growth flat through 2024-2025, opex up 8-10% a year, so operators are hunting ancillary revenue harder than ever.\nEntrata grew 24% to $509M in 2025 serving 2.4M units (about 10% of US multifamily) and names resident-facing lifestyle offerings as its ARPU uplift lever.\nAI usage by multifamily operators: 21% (2024) \u2192 34% (2025) \u2192 89-94% (2026). The buyer is tech-ready.\nPropTech deal size +12% in 2H 2025, commercial/multifamily 48% of PropTech investment.\nFCC Jan 27, 2025 ruling kept bulk internet contracts legal; the NAA cites up to 50% savings versus retail as the proof case for group pricing at the building.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "ElevateOS": "https://www.elevateos.com/platform/engage/perks",
+        "Haven": "https://www.usehaven.ai/post/ai-and-resident-experience-property-management-glossary",
+        "Rental Housing Journal / Telecompetitor": "https://rentalhousingjournal.com/multifamily-groups-praise-fcc-decision-to-allow-bulk-internet-billing/",
+        "DC Office of the Attorney General": "https://oag.dc.gov/release/attorney-general-schwalb-secures-434000-three-dc",
+        "Clark Hill": "https://www.clarkhill.com/news-events/news/the-changing-legal-landscape-of-leasing-fees-coined-junk-fees/",
+        "\u201cMandatory Resident Benefits Package $50 - But this package feels like total garbage, nothing in it is even useful for me.\u201d\n\nTeamblind \u00b7 anonymous tech worker": "https://www.teamblind.com/post/landlord-pushing-absurd-costs-8s5wub30",
+        "\u201cWith our lease renewal offer, due this month, there is an additional $44.95/mo mandatory fee for this benefits package. It's very vague on what's included and how it works... After some digging, I'm": "https://rumllc.com/rethinking-resident-benefits-packages-prioritizing-transparency-and-tenant-trust/",
+        "\u201cFrom a tenant side - I hate it. I've had it at 2 properties and the speeds/bandwidth don't compare to your own modem and router. I had to get my own service thru spectrum, so now I'm double paying fo": "https://www.multifamilyinsiders.com/apartment-ideas/the-front-lines/24918-does-anyone-have-experience-with-bulk-wifi-on-their-property-pros-cons",
+        "VTS": "https://www.vts.com/news/vts-activate-multifamily-momentum-2025",
+        "AMENIFY": "https://amenify.ai/aiblog/amenify-reviews-from-property-managers",
+        "HARVARD JOINT CENTER FOR HOUSING STUDIES": "https://padpulse.io/blog/multi-unit-property-management",
+        "ELEVATEOS": "https://www.elevateos.com/blog/what-is-a-resident-experience-platform",
+        "ElevateOS\n\nINCUMBENT\n\nPerks are free for residents; the property manager owns the app.": "https://www.elevateos.com/platform/engage/perks",
+        "Five-Star Bins\n\nMultiple local vendors (bin cleaning, dryer vent, driveway, balcony, pressure washing) already run building/HOA group-discount programs, typically 20 percent off with 5+ unit minimums.": "https://www.five-starbins.com/services/hoa-bin-cleaning-programs/",
+        "Neighbrium\n\nA neighborhood (zip-code) group-buying app for home services (lawn care, cleaning, pest control).": "https://neighbrium.com/",
+        "Amenify\n\nThe installed incumbent in resident-side commerce.": "https://www.amenify.com/corporate",
+        "ElevateOS\n\nThe biggest installed incumbent in the resident experience category, at 1,500+ communities.": "https://www.elevateos.com/",
+        "909 (Gugonggu)\n\n909 (by Gugonggu) is the most literal direct competitor: an apartment group-buying platform, available on Google Play, launched in the past year, that pools apartment-complex residents": "https://play.google.com/store/apps/details?id=com.gugonggu.buyer",
+        "Zego\n\nMobile Doorman (owned by Global Payments) is a major resident experience app for multifamily, student, and corporate housing with payments, utility billing, maintenance, and a resident benefits": "https://www.gozego.com/platform/zego-mobile-doorman/",
+        "Homebody\n\n(RXP) is an Entrata-integrated resident experience platform replacing ResidentPortal.": "https://www.homebody.com/pm",
+        "\u201cWe are about to notice about 2,000 Seattle renters that as of July 1, they will no longer get access to bulk Internet at $15 a month and instead will need opt in and pay retail for it for $40 month.": "https://x.com/benmaritz/status/2129663690320531579",
+        "\u201cThe problem with bulk internet is that it's usually mandatory and it's usually a basic package. The consumer doesn't get choice. It's like the apartment owner choosing your refrigerator. They usually": "https://x.com/Troyusrex/status/2129943227474080097",
+        "\u201cI may not be able to eat eight pepper bacon-wrapped filet mignons, but I have a few friends who can use two each. I can't fit 30 rolls of paper towels in the sink cabinet, but five of us can take six": "https://www.aol.com/2008/12/08/save-your-budget-by-shop-pooling/"
+      }
+    },
+    "Proof & Signals (Full)": {
+      "text": "THE HARD NUMBERS\n\nVTS Activate Multifamily (resident experience platform) reported nearly 600,000 users across 400,000+ residential units in 5 countries as of June 2025. This is a direct competitive proxy: the property-manager-branded resident app already has serious scale. This is the hero demand signal because the buyer is the property manager, not the resident, and this is the installed base you compete against.\n\nVTS\n\nAmenify, one of the brief's named adjacent players, reports availability across 15 million homes in the United States and sells itself as an AI-powered resident commerce platform covering retail, dining, grocery, home services, and concierge. The category the brief wants to enter already has a dominant resident-commerce platform with national property-manager distribution.\n\nAMENIFY\n\nThe US multifamily market is large and concentrated: over 21 million apartment units nationwide with 62% in buildings of 20+ units; 95% of apartment properties with 50+ units are managed by a company, not an owner (Harvard Joint Center 2026, Yardi data on 103,761 properties). Property managers are the real gatekeeper to building-level liquidity.\n\nHARVARD JOINT CENTER FOR HOUSING STUDIES\n\nLaunch speed and incumbent breadth set a very high bar for a new entrant. ElevateOS launches most properties in about four weeks, sits on 7 PMS integrations (AppFolio, Entrata, MRI, RealPage, Rent Manager, ResMan, Yardi), and has already generated $100M+ in ancillary income across customers. A new building-level group-buy platform must integrate the same PMS set to even be considered by a property manager.\n\nELEVATEOS\n\nPEOPLE ARE ASKING FOR IT\n\n\u201cWe are about to notice about 2,000 Seattle renters that as of July 1, they will no longer get access to bulk Internet at $15 a month and instead will need opt in and pay retail for it for $40 month. This is required by the Junk Fees law.\u201d\n\nX / Ben Maritz \u00b7 @benmaritz\n\n\u201cThe problem with bulk internet is that it's usually mandatory and it's usually a basic package. The consumer doesn't get choice. It's like the apartment owner choosing your refrigerator. They usually choose less than the best because they want to keep their\u2026\u201d\n\nX / Troyusrex \u00b7 @Troyusrex\n\n\u201cI may not be able to eat eight pepper bacon-wrapped filet mignons, but I have a few friends who can use two each. I can't fit 30 rolls of paper towels in the sink cabinet, but five of us can take six each, and use the economy to mop up the savings.\u201d\n\nAOL / WalletPop \u00b7 Sarah Gilbert (AOL)\n\nWHAT THE RESEARCH SAYS\n\nLarge, concentrated audience: 22.4 million U.S. multifamily rental households estimated in 2025\nExisting resident platforms show distribution potential\u2014but not buying intent\nA South Korean apartment group-buying startup offers a direct, though geographically limited, precedent\n\nThe evidence supports testing this idea, not assuming product-market fit. The strongest signals are a large and digitally reachable apartment audience, property operators\u2019 investment in resident experience, and a direct international example of apartment-based group buying. Reported consumer discussion also points to frustrations with ordinary bulk shopping, but the supplied analysis does not include direct source URLs for those community posts. Crucially, the evidence does not establish U.S. residents\u2019 paid conversion, repeat purchases, or supplier profitability. A paid pilot in a few buildings is the appropriate next validation step.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "ElevateOS": "https://www.elevateos.com/platform/engage/perks",
+        "Haven": "https://www.usehaven.ai/post/ai-and-resident-experience-property-management-glossary",
+        "Rental Housing Journal / Telecompetitor": "https://rentalhousingjournal.com/multifamily-groups-praise-fcc-decision-to-allow-bulk-internet-billing/",
+        "DC Office of the Attorney General": "https://oag.dc.gov/release/attorney-general-schwalb-secures-434000-three-dc",
+        "Clark Hill": "https://www.clarkhill.com/news-events/news/the-changing-legal-landscape-of-leasing-fees-coined-junk-fees/",
+        "\u201cMandatory Resident Benefits Package $50 - But this package feels like total garbage, nothing in it is even useful for me.\u201d\n\nTeamblind \u00b7 anonymous tech worker": "https://www.teamblind.com/post/landlord-pushing-absurd-costs-8s5wub30",
+        "\u201cWith our lease renewal offer, due this month, there is an additional $44.95/mo mandatory fee for this benefits package. It's very vague on what's included and how it works... After some digging, I'm": "https://rumllc.com/rethinking-resident-benefits-packages-prioritizing-transparency-and-tenant-trust/",
+        "\u201cFrom a tenant side - I hate it. I've had it at 2 properties and the speeds/bandwidth don't compare to your own modem and router. I had to get my own service thru spectrum, so now I'm double paying fo": "https://www.multifamilyinsiders.com/apartment-ideas/the-front-lines/24918-does-anyone-have-experience-with-bulk-wifi-on-their-property-pros-cons",
+        "VTS": "https://www.vts.com/news/vts-activate-multifamily-momentum-2025",
+        "AMENIFY": "https://amenify.ai/aiblog/amenify-reviews-from-property-managers",
+        "HARVARD JOINT CENTER FOR HOUSING STUDIES": "https://padpulse.io/blog/multi-unit-property-management",
+        "ELEVATEOS": "https://www.elevateos.com/blog/what-is-a-resident-experience-platform",
+        "ElevateOS\n\nINCUMBENT\n\nPerks are free for residents; the property manager owns the app.": "https://www.elevateos.com/platform/engage/perks",
+        "Five-Star Bins\n\nMultiple local vendors (bin cleaning, dryer vent, driveway, balcony, pressure washing) already run building/HOA group-discount programs, typically 20 percent off with 5+ unit minimums.": "https://www.five-starbins.com/services/hoa-bin-cleaning-programs/",
+        "Neighbrium\n\nA neighborhood (zip-code) group-buying app for home services (lawn care, cleaning, pest control).": "https://neighbrium.com/",
+        "Amenify\n\nThe installed incumbent in resident-side commerce.": "https://www.amenify.com/corporate",
+        "ElevateOS\n\nThe biggest installed incumbent in the resident experience category, at 1,500+ communities.": "https://www.elevateos.com/",
+        "909 (Gugonggu)\n\n909 (by Gugonggu) is the most literal direct competitor: an apartment group-buying platform, available on Google Play, launched in the past year, that pools apartment-complex residents": "https://play.google.com/store/apps/details?id=com.gugonggu.buyer",
+        "Zego\n\nMobile Doorman (owned by Global Payments) is a major resident experience app for multifamily, student, and corporate housing with payments, utility billing, maintenance, and a resident benefits": "https://www.gozego.com/platform/zego-mobile-doorman/",
+        "Homebody\n\n(RXP) is an Entrata-integrated resident experience platform replacing ResidentPortal.": "https://www.homebody.com/pm",
+        "\u201cWe are about to notice about 2,000 Seattle renters that as of July 1, they will no longer get access to bulk Internet at $15 a month and instead will need opt in and pay retail for it for $40 month.": "https://x.com/benmaritz/status/2129663690320531579",
+        "\u201cThe problem with bulk internet is that it's usually mandatory and it's usually a basic package. The consumer doesn't get choice. It's like the apartment owner choosing your refrigerator. They usually": "https://x.com/Troyusrex/status/2129943227474080097",
+        "\u201cI may not be able to eat eight pepper bacon-wrapped filet mignons, but I have a few friends who can use two each. I can't fit 30 rolls of paper towels in the sink cabinet, but five of us can take six": "https://www.aol.com/2008/12/08/save-your-budget-by-shop-pooling/"
+      }
+    },
+    "The Opening (Full Market Analysis)": {
+      "text": "What everyone charges. Price is set and public at both ends. Floor: point tools at $1 to $3 per unit per month; Amenify's AutoGifts program delivers up to $900/year of resident value for roughly $1.15 per unit per month. Ceiling: Venn historically $40 per unit per month; Amenify's VIP tier reaches $150 per unit per month for 100-unit luxury properties. Middle: a Class A community pays 8 to 12 vendors at $10 to $20 per unit per month across 29 software categories, and that stack is what ElevateOS replaces for $0 up front plus a revenue share on service bookings. A new entrant has almost no price daylight to open.\n\nThe only direct US challenger (Neighbrium) already pivoted away. Hayden Abrevaya built Neighbrium to pool neighbors for home services at bulk rates. He moved from apartment buildings to single-family zip codes, dropped the 'wait for a group to form' threshold mechanic (residents would not wait), and now runs a scaling price model where one home can book at full price ($149 example) and the price drops as more neighbors sign up (down to $104.30 at 250). He publicly says Google Ads do not work for this; he uses door hangers and direct mail, zip-code by zip-code. After about a year he has 6K LinkedIn followers and no paid ads. That is the real cost of entry a US building-level challenger faces.\n\nWhere the gap actually is. The gap is not building-level liquidity (incumbents already have it) and it is not 'nobody is doing this' (six well-funded vendors are). The gap is category depth inside the perks feed. ElevateOS, BuildingLink, and Zego run broad marketplaces where any local vendor can post any offer: haircut 20% off, restaurant 15% off, dry cleaner buy one get one. Nobody runs a vertical-deep operator inside those feeds for a single high-frequency category, like internet, laundry, grocery, or pet, that fully owns the fulfillment and economics. A founder could ride the perks-feed rail as a vendor rather than fight the resident app as a competitor, or go direct-to-resident-association in condos where no incumbent is installed and residents, not property managers, control the budget.\n\nElevateOS: 1,500+ communities, $100M+ ancillary income, per-unit + revenue share, $0 start price\n\nBuildingLink: Advantage Network + resident marketplace, 20+ years installed, 4.6-star app\n\nAmenify: 15M US homes, 100+ operators, $0.25 to $150 per unit per month by tier, 20% take on gifts\n\nVenn: historically $40/unit/mo, now enterprise custom\n\nNeighbrium: pivoted from apartments to single-family zip codes, 6K followers, door-hanger GTM\n\n909 (Korea): the exact brief, shipped and working in dense Korean apartment complexes\n\nDIY alternative: group texts, Buy Nothing groups, Costco splits. Free, high-trust, hard to replace\n\nYour way in: Building-level liquidity: one physical address concentrates dozens to hundreds of households, so threshold offers actually clear and fulfillment is one stop, unlike neighborhood or city-wide group-buy sites.\n\nThe incumbent to beat: ElevateOS\n\nWHO\u2019S ALREADY IN THE MARKET\n\nElevateOS\n\nINCUMBENT\n\nPerks are free for residents; the property manager owns the app.\n\nFive-Star Bins\n\nMultiple local vendors (bin cleaning, dryer vent, driveway, balcony, pressure washing) already run building/HOA group-discount programs, typically 20 percent off with 5+ unit minimums.\n\nNeighbrium\n\nA neighborhood (zip-code) group-buying app for home services (lawn care, cleaning, pest control).\n\nAmenify\n\nThe installed incumbent in resident-side commerce.\n\nElevateOS\n\nThe biggest installed incumbent in the resident experience category, at 1,500+ communities.\n\n909 (Gugonggu)\n\n909 (by Gugonggu) is the most literal direct competitor: an apartment group-buying platform, available on Google Play, launched in the past year, that pools apartment-complex residents to buy groceries and local services at bulk discounts with free doorstep delivery.\n\nZego\n\nMobile Doorman (owned by Global Payments) is a major resident experience app for multifamily, student, and corporate housing with payments, utility billing, maintenance, and a resident benefits package.\n\nHomebody\n\n(RXP) is an Entrata-integrated resident experience platform replacing ResidentPortal.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "ElevateOS": "https://www.elevateos.com/platform/engage/perks",
+        "Haven": "https://www.usehaven.ai/post/ai-and-resident-experience-property-management-glossary",
+        "Rental Housing Journal / Telecompetitor": "https://rentalhousingjournal.com/multifamily-groups-praise-fcc-decision-to-allow-bulk-internet-billing/",
+        "DC Office of the Attorney General": "https://oag.dc.gov/release/attorney-general-schwalb-secures-434000-three-dc",
+        "Clark Hill": "https://www.clarkhill.com/news-events/news/the-changing-legal-landscape-of-leasing-fees-coined-junk-fees/",
+        "\u201cMandatory Resident Benefits Package $50 - But this package feels like total garbage, nothing in it is even useful for me.\u201d\n\nTeamblind \u00b7 anonymous tech worker": "https://www.teamblind.com/post/landlord-pushing-absurd-costs-8s5wub30",
+        "\u201cWith our lease renewal offer, due this month, there is an additional $44.95/mo mandatory fee for this benefits package. It's very vague on what's included and how it works... After some digging, I'm": "https://rumllc.com/rethinking-resident-benefits-packages-prioritizing-transparency-and-tenant-trust/",
+        "\u201cFrom a tenant side - I hate it. I've had it at 2 properties and the speeds/bandwidth don't compare to your own modem and router. I had to get my own service thru spectrum, so now I'm double paying fo": "https://www.multifamilyinsiders.com/apartment-ideas/the-front-lines/24918-does-anyone-have-experience-with-bulk-wifi-on-their-property-pros-cons",
+        "VTS": "https://www.vts.com/news/vts-activate-multifamily-momentum-2025",
+        "AMENIFY": "https://amenify.ai/aiblog/amenify-reviews-from-property-managers",
+        "HARVARD JOINT CENTER FOR HOUSING STUDIES": "https://padpulse.io/blog/multi-unit-property-management",
+        "ELEVATEOS": "https://www.elevateos.com/blog/what-is-a-resident-experience-platform",
+        "ElevateOS\n\nINCUMBENT\n\nPerks are free for residents; the property manager owns the app.": "https://www.elevateos.com/platform/engage/perks",
+        "Five-Star Bins\n\nMultiple local vendors (bin cleaning, dryer vent, driveway, balcony, pressure washing) already run building/HOA group-discount programs, typically 20 percent off with 5+ unit minimums.": "https://www.five-starbins.com/services/hoa-bin-cleaning-programs/",
+        "Neighbrium\n\nA neighborhood (zip-code) group-buying app for home services (lawn care, cleaning, pest control).": "https://neighbrium.com/",
+        "Amenify\n\nThe installed incumbent in resident-side commerce.": "https://www.amenify.com/corporate",
+        "ElevateOS\n\nThe biggest installed incumbent in the resident experience category, at 1,500+ communities.": "https://www.elevateos.com/",
+        "909 (Gugonggu)\n\n909 (by Gugonggu) is the most literal direct competitor: an apartment group-buying platform, available on Google Play, launched in the past year, that pools apartment-complex residents": "https://play.google.com/store/apps/details?id=com.gugonggu.buyer",
+        "Zego\n\nMobile Doorman (owned by Global Payments) is a major resident experience app for multifamily, student, and corporate housing with payments, utility billing, maintenance, and a resident benefits": "https://www.gozego.com/platform/zego-mobile-doorman/",
+        "Homebody\n\n(RXP) is an Entrata-integrated resident experience platform replacing ResidentPortal.": "https://www.homebody.com/pm",
+        "\u201cWe are about to notice about 2,000 Seattle renters that as of July 1, they will no longer get access to bulk Internet at $15 a month and instead will need opt in and pay retail for it for $40 month.": "https://x.com/benmaritz/status/2129663690320531579",
+        "\u201cThe problem with bulk internet is that it's usually mandatory and it's usually a basic package. The consumer doesn't get choice. It's like the apartment owner choosing your refrigerator. They usually": "https://x.com/Troyusrex/status/2129943227474080097",
+        "\u201cI may not be able to eat eight pepper bacon-wrapped filet mignons, but I have a few friends who can use two each. I can't fit 30 rolls of paper towels in the sink cabinet, but five of us can take six": "https://www.aol.com/2008/12/08/save-your-budget-by-shop-pooling/"
+      }
+    },
+    "The Detailed Plan": {
+      "text": "Launch a self-serve SaaS that lets apartment buildings publish group offers, track purchase thresholds, and enable residents to redeem individually\u2014without adding property staff workload or exposing personal purchase data. Start with building pages, automated reminders, and a savings estimator; then test paid offers across 3\u20135 buildings to find the strongest category and acquisition channel. Next, scale proven workflows into tiered subscriptions for more buildings and portfolios\u2014ready to turn building-level demand into repeatable SaaS revenue?\n\nTHE FIRST MOVES\n\n1\nWithin 7 days, schedule interviews with five residents, five property decision-makers, and five suppliers; ask about actual purchasing behavior, channel access, margins, and acceptable SaaS pricing.\n2\nWithin 7 days, create a category comparison sheet and request real supplier quotes for several candidate categories, scoring frequency, resident savings, supplier margin, fulfillment complexity, and regulatory exposure.\n3\nWithin 7 days, publish a pilot landing page and clickable building-page prototype with transparent threshold and refund terms; recruit three pilot buildings and track qualified interest separately from paid commitments.\n\nTHE MVP\n\nBuild a responsive, self-serve SaaS web app for building pages, offer creation, threshold tracking, reminders, individual checkout or supplier redemption, and threshold-failure refunds. Pilot with three to five buildings and a few low-complexity offers; compare categories and acquisition routes using paid orders, realized savings, fulfillment costs, and repeat use before choosing a launch wedge.\n\nWHERE THE FIRST USERS COME FROM\n\nResident associations and building organizers \u00b7 Resident organizers can test building demand without waiting for portfolio procurement, while enabling direct comparison of resident-led acquisition.\n\nProperty managers and resident-experience teams \u00b7 Property teams may offer efficient access to residents if the SaaS demonstrates useful benefits without adding staff work or exposing individual purchase data.\n\nLocal and regional suppliers \u00b7 Suppliers can bring offer inventory and an existing reason to reach dense residential clusters; compare this route against property- and resident-led acquisition.\n\nTIMELINE\n\n1-2 weeks\n\nBUDGET\n\n$0-10K\n\nTHE MILESTONE\n\nBy month 18, target 100 active buildings, at least 70% offer-threshold completion, positive SaaS gross margin, and documented repeat purchases in the first validated category.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "ElevateOS": "https://www.elevateos.com/platform/engage/perks",
+        "Haven": "https://www.usehaven.ai/post/ai-and-resident-experience-property-management-glossary",
+        "Rental Housing Journal / Telecompetitor": "https://rentalhousingjournal.com/multifamily-groups-praise-fcc-decision-to-allow-bulk-internet-billing/",
+        "DC Office of the Attorney General": "https://oag.dc.gov/release/attorney-general-schwalb-secures-434000-three-dc",
+        "Clark Hill": "https://www.clarkhill.com/news-events/news/the-changing-legal-landscape-of-leasing-fees-coined-junk-fees/",
+        "\u201cMandatory Resident Benefits Package $50 - But this package feels like total garbage, nothing in it is even useful for me.\u201d\n\nTeamblind \u00b7 anonymous tech worker": "https://www.teamblind.com/post/landlord-pushing-absurd-costs-8s5wub30",
+        "\u201cWith our lease renewal offer, due this month, there is an additional $44.95/mo mandatory fee for this benefits package. It's very vague on what's included and how it works... After some digging, I'm": "https://rumllc.com/rethinking-resident-benefits-packages-prioritizing-transparency-and-tenant-trust/",
+        "\u201cFrom a tenant side - I hate it. I've had it at 2 properties and the speeds/bandwidth don't compare to your own modem and router. I had to get my own service thru spectrum, so now I'm double paying fo": "https://www.multifamilyinsiders.com/apartment-ideas/the-front-lines/24918-does-anyone-have-experience-with-bulk-wifi-on-their-property-pros-cons",
+        "VTS": "https://www.vts.com/news/vts-activate-multifamily-momentum-2025",
+        "AMENIFY": "https://amenify.ai/aiblog/amenify-reviews-from-property-managers",
+        "HARVARD JOINT CENTER FOR HOUSING STUDIES": "https://padpulse.io/blog/multi-unit-property-management",
+        "ELEVATEOS": "https://www.elevateos.com/blog/what-is-a-resident-experience-platform",
+        "ElevateOS\n\nINCUMBENT\n\nPerks are free for residents; the property manager owns the app.": "https://www.elevateos.com/platform/engage/perks",
+        "Five-Star Bins\n\nMultiple local vendors (bin cleaning, dryer vent, driveway, balcony, pressure washing) already run building/HOA group-discount programs, typically 20 percent off with 5+ unit minimums.": "https://www.five-starbins.com/services/hoa-bin-cleaning-programs/",
+        "Neighbrium\n\nA neighborhood (zip-code) group-buying app for home services (lawn care, cleaning, pest control).": "https://neighbrium.com/",
+        "Amenify\n\nThe installed incumbent in resident-side commerce.": "https://www.amenify.com/corporate",
+        "ElevateOS\n\nThe biggest installed incumbent in the resident experience category, at 1,500+ communities.": "https://www.elevateos.com/",
+        "909 (Gugonggu)\n\n909 (by Gugonggu) is the most literal direct competitor: an apartment group-buying platform, available on Google Play, launched in the past year, that pools apartment-complex residents": "https://play.google.com/store/apps/details?id=com.gugonggu.buyer",
+        "Zego\n\nMobile Doorman (owned by Global Payments) is a major resident experience app for multifamily, student, and corporate housing with payments, utility billing, maintenance, and a resident benefits": "https://www.gozego.com/platform/zego-mobile-doorman/",
+        "Homebody\n\n(RXP) is an Entrata-integrated resident experience platform replacing ResidentPortal.": "https://www.homebody.com/pm",
+        "\u201cWe are about to notice about 2,000 Seattle renters that as of July 1, they will no longer get access to bulk Internet at $15 a month and instead will need opt in and pay retail for it for $40 month.": "https://x.com/benmaritz/status/2129663690320531579",
+        "\u201cThe problem with bulk internet is that it's usually mandatory and it's usually a basic package. The consumer doesn't get choice. It's like the apartment owner choosing your refrigerator. They usually": "https://x.com/Troyusrex/status/2129943227474080097",
+        "\u201cI may not be able to eat eight pepper bacon-wrapped filet mignons, but I have a few friends who can use two each. I can't fit 30 rolls of paper towels in the sink cabinet, but five of us can take six": "https://www.aol.com/2008/12/08/save-your-budget-by-shop-pooling/"
+      }
+    },
+    "The Full Value Ladder": {
+      "text": "1\n\nLEAD MAGNET\n\nBuilding Savings Audit(Free)\n\nA one-page report for the property manager showing current RBP charges, bulk contract spend, and modeled savings if three local vendor categories ran as group buys. Delivered in 48 hours.\n\n2\n\nFRONTEND\n\nSingle-Building Pilot($500 one-time)\n\nOne 90-day pilot at one building in one category (bin cleaning or dryer vent). Flat fee, no SaaS commitment. Operator gets a compliance-ready case study, we get the proof.\n\n3\n\nCORE\n\nGroup Buy Module($3/unit/month + 12% vendor take)\n\nPer-building group-buy page inside the resident experience or as a standalone PWA. Operator pays per door, vendors pay on cleared orders. One category to start, add categories per quarter.\n\n4\n\nCONTINUITY\n\nManaged Vendor Network($6/unit/month all-in)\n\nWe source, vet, and manage the local vendor pool per market. Operator gets category expansion and a quarterly savings report; we take 15% on all cleared orders. This is the ElevateOS-replacement tier.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "ElevateOS": "https://www.elevateos.com/platform/engage/perks",
+        "Haven": "https://www.usehaven.ai/post/ai-and-resident-experience-property-management-glossary",
+        "Rental Housing Journal / Telecompetitor": "https://rentalhousingjournal.com/multifamily-groups-praise-fcc-decision-to-allow-bulk-internet-billing/",
+        "DC Office of the Attorney General": "https://oag.dc.gov/release/attorney-general-schwalb-secures-434000-three-dc",
+        "Clark Hill": "https://www.clarkhill.com/news-events/news/the-changing-legal-landscape-of-leasing-fees-coined-junk-fees/",
+        "\u201cMandatory Resident Benefits Package $50 - But this package feels like total garbage, nothing in it is even useful for me.\u201d\n\nTeamblind \u00b7 anonymous tech worker": "https://www.teamblind.com/post/landlord-pushing-absurd-costs-8s5wub30",
+        "\u201cWith our lease renewal offer, due this month, there is an additional $44.95/mo mandatory fee for this benefits package. It's very vague on what's included and how it works... After some digging, I'm": "https://rumllc.com/rethinking-resident-benefits-packages-prioritizing-transparency-and-tenant-trust/",
+        "\u201cFrom a tenant side - I hate it. I've had it at 2 properties and the speeds/bandwidth don't compare to your own modem and router. I had to get my own service thru spectrum, so now I'm double paying fo": "https://www.multifamilyinsiders.com/apartment-ideas/the-front-lines/24918-does-anyone-have-experience-with-bulk-wifi-on-their-property-pros-cons",
+        "VTS": "https://www.vts.com/news/vts-activate-multifamily-momentum-2025",
+        "AMENIFY": "https://amenify.ai/aiblog/amenify-reviews-from-property-managers",
+        "HARVARD JOINT CENTER FOR HOUSING STUDIES": "https://padpulse.io/blog/multi-unit-property-management",
+        "ELEVATEOS": "https://www.elevateos.com/blog/what-is-a-resident-experience-platform",
+        "ElevateOS\n\nINCUMBENT\n\nPerks are free for residents; the property manager owns the app.": "https://www.elevateos.com/platform/engage/perks",
+        "Five-Star Bins\n\nMultiple local vendors (bin cleaning, dryer vent, driveway, balcony, pressure washing) already run building/HOA group-discount programs, typically 20 percent off with 5+ unit minimums.": "https://www.five-starbins.com/services/hoa-bin-cleaning-programs/",
+        "Neighbrium\n\nA neighborhood (zip-code) group-buying app for home services (lawn care, cleaning, pest control).": "https://neighbrium.com/",
+        "Amenify\n\nThe installed incumbent in resident-side commerce.": "https://www.amenify.com/corporate",
+        "ElevateOS\n\nThe biggest installed incumbent in the resident experience category, at 1,500+ communities.": "https://www.elevateos.com/",
+        "909 (Gugonggu)\n\n909 (by Gugonggu) is the most literal direct competitor: an apartment group-buying platform, available on Google Play, launched in the past year, that pools apartment-complex residents": "https://play.google.com/store/apps/details?id=com.gugonggu.buyer",
+        "Zego\n\nMobile Doorman (owned by Global Payments) is a major resident experience app for multifamily, student, and corporate housing with payments, utility billing, maintenance, and a resident benefits": "https://www.gozego.com/platform/zego-mobile-doorman/",
+        "Homebody\n\n(RXP) is an Entrata-integrated resident experience platform replacing ResidentPortal.": "https://www.homebody.com/pm",
+        "\u201cWe are about to notice about 2,000 Seattle renters that as of July 1, they will no longer get access to bulk Internet at $15 a month and instead will need opt in and pay retail for it for $40 month.": "https://x.com/benmaritz/status/2129663690320531579",
+        "\u201cThe problem with bulk internet is that it's usually mandatory and it's usually a basic package. The consumer doesn't get choice. It's like the apartment owner choosing your refrigerator. They usually": "https://x.com/Troyusrex/status/2129943227474080097",
+        "\u201cI may not be able to eat eight pepper bacon-wrapped filet mignons, but I have a few friends who can use two each. I can't fit 30 rolls of paper towels in the sink cabinet, but five of us can take six": "https://www.aol.com/2008/12/08/save-your-budget-by-shop-pooling/"
+      }
+    }
+  },
+  "glancePopups": {
+    "THE CEILING IF IT COMPOUNDS $8M-$15M ARR": {
+      "text": "Where the ceiling comes from.\nWHAT $8M ARR TAKES\n1,500 buildings x 150 units avg (ElevateOS scale)\n225,000 units\nSaaS at $3/unit/mo blended (Core tier)\n$8.1M ARR\nVendor take: 25% of residents x $600/yr x 12%\n$4.05M ARR\nManaged Network upsell on 20% of buildings\n$1.3M ARR\nAudit services + case-study content (assumption)\n$0.5M ARR\nCeiling is operator-led, not resident-led. At 1,500 buildings (ElevateOS scale) across SaaS + vendor take + managed tier, the honest ceiling is $8M to $15M ARR before you hit incumbent platform-replacement fights.\nTHE CEILING\nTHE NEXT STEP\nIf you're serious about building a cash-flowing business.",
+      "links": {
+        "ElevateOS": "https://www.elevateos.com/platform/engage/perks",
+        "Haven": "https://www.usehaven.ai/post/ai-and-resident-experience-property-management-glossary",
+        "Rental Housing Journal / Telecompetitor": "https://rentalhousingjournal.com/multifamily-groups-praise-fcc-decision-to-allow-bulk-internet-billing/",
+        "DC Office of the Attorney General": "https://oag.dc.gov/release/attorney-general-schwalb-secures-434000-three-dc",
+        "Clark Hill": "https://www.clarkhill.com/news-events/news/the-changing-legal-landscape-of-leasing-fees-coined-junk-fees/",
+        "\u201cMandatory Resident Benefits Package $50 - But this package feels like total garbage, nothing in it is even useful for me.\u201d\n\nTeamblind \u00b7 anonymous tech worker": "https://www.teamblind.com/post/landlord-pushing-absurd-costs-8s5wub30",
+        "\u201cWith our lease renewal offer, due this month, there is an additional $44.95/mo mandatory fee for this benefits package. It's very vague on what's included and how it works... After some digging, I'm": "https://rumllc.com/rethinking-resident-benefits-packages-prioritizing-transparency-and-tenant-trust/",
+        "\u201cFrom a tenant side - I hate it. I've had it at 2 properties and the speeds/bandwidth don't compare to your own modem and router. I had to get my own service thru spectrum, so now I'm double paying fo": "https://www.multifamilyinsiders.com/apartment-ideas/the-front-lines/24918-does-anyone-have-experience-with-bulk-wifi-on-their-property-pros-cons",
+        "VTS": "https://www.vts.com/news/vts-activate-multifamily-momentum-2025",
+        "AMENIFY": "https://amenify.ai/aiblog/amenify-reviews-from-property-managers",
+        "HARVARD JOINT CENTER FOR HOUSING STUDIES": "https://padpulse.io/blog/multi-unit-property-management",
+        "ELEVATEOS": "https://www.elevateos.com/blog/what-is-a-resident-experience-platform",
+        "ElevateOS\n\nINCUMBENT\n\nPerks are free for residents; the property manager owns the app.": "https://www.elevateos.com/platform/engage/perks",
+        "Five-Star Bins\n\nMultiple local vendors (bin cleaning, dryer vent, driveway, balcony, pressure washing) already run building/HOA group-discount programs, typically 20 percent off with 5+ unit minimums.": "https://www.five-starbins.com/services/hoa-bin-cleaning-programs/",
+        "Neighbrium\n\nA neighborhood (zip-code) group-buying app for home services (lawn care, cleaning, pest control).": "https://neighbrium.com/",
+        "Amenify\n\nThe installed incumbent in resident-side commerce.": "https://www.amenify.com/corporate",
+        "ElevateOS\n\nThe biggest installed incumbent in the resident experience category, at 1,500+ communities.": "https://www.elevateos.com/",
+        "909 (Gugonggu)\n\n909 (by Gugonggu) is the most literal direct competitor: an apartment group-buying platform, available on Google Play, launched in the past year, that pools apartment-complex residents": "https://play.google.com/store/apps/details?id=com.gugonggu.buyer",
+        "Zego\n\nMobile Doorman (owned by Global Payments) is a major resident experience app for multifamily, student, and corporate housing with payments, utility billing, maintenance, and a resident benefits": "https://www.gozego.com/platform/zego-mobile-doorman/",
+        "Homebody\n\n(RXP) is an Entrata-integrated resident experience platform replacing ResidentPortal.": "https://www.homebody.com/pm",
+        "\u201cWe are about to notice about 2,000 Seattle renters that as of July 1, they will no longer get access to bulk Internet at $15 a month and instead will need opt in and pay retail for it for $40 month.": "https://x.com/benmaritz/status/2129663690320531579",
+        "\u201cThe problem with bulk internet is that it's usually mandatory and it's usually a basic package. The consumer doesn't get choice. It's like the apartment owner choosing your refrigerator. They usually": "https://x.com/Troyusrex/status/2129943227474080097",
+        "\u201cI may not be able to eat eight pepper bacon-wrapped filet mignons, but I have a few friends who can use two each. I can't fit 30 rolls of paper towels in the sink cabinet, but five of us can take six": "https://www.aol.com/2008/12/08/save-your-budget-by-shop-pooling/"
+      }
+    }
+  },
+  "overallScore": null,
+  "painScore": null,
+  "timingScore": null,
+  "layoutDetected": "new",
+  "siteView": {
+    "version": "v3",
+    "dateLabel": "DEC 12, 2026",
+    "title": "Group-Buying Platform That Unlocks Collective Discounts for Apartment Residents",
+    "ibIndex": "6.0",
+    "tags": [
+      "SaaS",
+      "$8M-$15M ARR"
+    ],
+    "painSeverity": "7",
+    "hero": [
+      {
+        "label": "UNITS ON ONE COMPETITOR",
+        "lines": [
+          "400K+",
+          "VTS Activate Multifamily residents, June 2025"
+        ],
+        "prose": false
+      },
+      {
+        "label": "WHAT IT DEMANDS",
+        "lines": [
+          "B2B sales",
+          "Multifamily domain",
+          "Vendor ops",
+          "Build",
+          "Capital"
+        ],
+        "prose": false
+      },
+      {
+        "label": "THE REALITY",
+        "lines": [
+          "FIRST REVENUE",
+          "90-120 days",
+          "CAPITAL IN",
+          "$15K-$40K",
+          "DIFFICULTY",
+          "High"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "FIRST REVENUE",
+            "value": "90-120 days"
+          },
+          {
+            "label": "CAPITAL IN",
+            "value": "$15K-$40K"
+          },
+          {
+            "label": "DIFFICULTY",
+            "value": "High"
+          }
+        ]
+      },
+      {
+        "label": "UP AGAINST",
+        "lines": [
+          "ElevateOS",
+          "Perks are free for residents; the property manager owns the app.",
+          "+ 9 more mapped"
+        ],
+        "prose": false,
+        "href": "https://www.elevateos.com/platform/engage/perks"
+      },
+      {
+        "label": "THE PITCH",
+        "lines": [
+          "In December 2025 the FTC won a $23 million settlement against a multifamily operator for mandatory fees residents could not opt out of. Last week the DC Attorney General settled three more landlords for $434,000, one case built on auto-enrolling residents in a $45.95-a-month Resident Benefits Package. Residents call these packages 'total garbage' and 'a way to make the property management company more money without raising the rent.' Operators now need a compliant replacement for the fee stack, and they need it this year."
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHO IT'S FOR",
+        "lines": [
+          "US apartment and condo residents as collective buyers, with resident associations and property managers as distribution partners and local plus national suppliers as sellers."
+        ],
+        "prose": true
+      },
+      {
+        "label": "THE GAP",
+        "lines": [
+          "The group-buy page already ships inside every resident app. The gap is category depth"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHY NOW",
+        "lines": [
+          "FTC $23M + DC AG $434K + MA AG $500K: junk-fee enforcement is rewriting the resident-fee stack in 2025-2026"
+        ],
+        "prose": true
+      },
+      {
+        "label": "AT A GLANCE",
+        "lines": [
+          "Units on one competitor",
+          "400K+",
+          "Pricing",
+          "Free to $6/unit/month all-in",
+          "Year one",
+          "$50K-$90K",
+          "Ceiling",
+          "$8M-$15M ARR"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "Units on one competitor",
+            "value": "400K+"
+          },
+          {
+            "label": "Pricing",
+            "value": "Free to $6/unit/month all-in"
+          },
+          {
+            "label": "Year one",
+            "value": "$50K-$90K"
+          },
+          {
+            "label": "Ceiling",
+            "value": "$8M-$15M ARR"
+          }
+        ]
+      },
+      {
+        "label": "WHAT YOU SELL",
+        "lines": [
+          "Group Buy Module$3/unit/month + 12% ven\u2026"
+        ],
+        "prose": false,
+        "name": "Group Buy Module",
+        "price": "$3/unit/month + 12% ven\u2026"
+      },
+      {
+        "label": "BIGGEST RISK",
+        "lines": [
+          "ElevateOS, Amenify, or Homebody turns its existing group-buy feature from a sidecar into a vendor-marketplace priority before you lock in a 100-building refere\u2026"
+        ],
+        "prose": true
+      }
+    ],
+    "heroMore": null,
+    "sections": [
+      {
+        "id": "whyNow",
+        "kicker": "Why now",
+        "data": {
+          "headline": "FTC $23M + DC AG $434K + MA AG $500K: junk-fee enforcement is rewriting the resident-fee stack in 2025-2026",
+          "paragraphs": [
+            "The money is moving because the fee stack is being rewritten in court. In December 2025 the FTC won a $23 million settlement, plus $1 million to Colorado, against a multi-family operator over mandatory valet trash, package, utility, and smart home charges residents could not opt out of. Massachusetts AG Campbell hit Green Ocean for $500,000 over a mandatory Resident Benefits Package. Last week (December 2026), DC AG Schwalb settled with three more landlords for $434,000, including one case built squarely on auto-enrolling residents in a $45.95 per month 'resident benefit package' without disclosing it was optional. NMHC published fee-transparency guidance in December 2025 asking operators to separate extractive charges from legitimate value-add services. A product that lets a resident OPT IN to a visibly cheaper price (50% off groceries this week, bulk cleaning for the building, group pet supplies) is on the right side of this wave. A product that lets the operator bolt another mandatory line item onto the lease is the thing the FTC and state AGs are now actively killing.",
+            "The buyer is ready to buy, and the money is there to pay for it. Yardi Matrix and RealPage show national rent growth in the low single digits through 2024 and 2025, with some Sun Belt metros flat or negative, while operating expenses rose 8-10% a year. Entrata's S-1 (filed 2026) explicitly names its Homebody resident-facing financial and lifestyle offerings as an ARPU uplift channel; Entrata grew revenue 24% to $509M in 2025 across 2.4M units (about 10% of the US multifamily market). PropTech average deal size rose to $40.3M in 2H 2025, +12% versus 2H 2024, with commercial/multifamily holding 48% of investment share. On the operator side, AI usage jumped from 21% in 2024 to 34% in 2025, and 89-94% of operators have introduced AI in some form by 2026, so the buyer is comfortable adding a new vendor and sees software as a first-line answer. The bulk-internet ruling from FCC Chairman Carr (January 27, 2025) kept mandatory bulk contracts legal and left the proof case intact: the NAA says those contracts cut resident internet costs up to 50% versus retail. That is the number operators will use to sell the idea of group buying in other categories."
+          ],
+          "sources": [
+            {
+              "label": "Haven",
+              "href": "https://www.usehaven.ai/post/ai-and-resident-experience-property-management-glossary"
+            },
+            {
+              "label": "Rental Housing Journal / Telecompetitor",
+              "href": "https://rentalhousingjournal.com/multifamily-groups-praise-fcc-decision-to-allow-bulk-internet-billing/"
+            },
+            {
+              "label": "DC Office of the Attorney General",
+              "href": "https://oag.dc.gov/release/attorney-general-schwalb-secures-434000-three-dc"
+            },
+            {
+              "label": "Clark Hill",
+              "href": "https://www.clarkhill.com/news-events/news/the-changing-legal-landscape-of-leasing-fees-coined-junk-fees/"
+            }
+          ]
+        },
+        "more": {
+          "label": "See the full timing case",
+          "title": "The full timing case.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "/10"
+            },
+            {
+              "type": "h",
+              "text": "TIMING"
+            },
+            {
+              "type": "p",
+              "text": "FTC $23M (Dec 2025), DC AG $434K (Dec 2026), MA AG $500K (2025), NMHC Dec 2025 fee-transparency guidance, and flat rent + 8-10% opex growth make 2026 the rewrite-the-fee-stack year."
+            },
+            {
+              "type": "p",
+              "text": "The honest counter. The same junk-fee crackdown that opens the door will punish any product positioned as another mandatory add-on. Opt-in, transparent, and clearly cheaper than the alternative are table stakes, not nice-to-haves. Resident-side demand still has to be proven for each new category, and the incumbent resident apps (ElevateOS Neighborhood Perks, Amenify, Zego, Homebody) are inside the account the day you pitch. The timing says 'now,' not 'easy.'"
+            },
+            {
+              "type": "h",
+              "text": "THE SIGNALS"
+            },
+            {
+              "type": "p",
+              "text": "FTC + state AGs: $23M FTC settlement (Dec 2025), $500K MA AG settlement (2025), $434K DC AG settlement (Dec 2026), all tied to mandatory resident fees and RBPs."
+            },
+            {
+              "type": "p",
+              "text": "NMHC published fee-transparency guidance in December 2025 pushing operators to drop extractive add-ons."
+            },
+            {
+              "type": "p",
+              "text": "Rent growth flat through 2024-2025, opex up 8-10% a year, so operators are hunting ancillary revenue harder than ever."
+            },
+            {
+              "type": "p",
+              "text": "Entrata grew 24% to $509M in 2025 serving 2.4M units (about 10% of US multifamily) and names resident-facing lifestyle offerings as its ARPU uplift lever."
+            },
+            {
+              "type": "p",
+              "text": "AI usage by multifamily operators: 21% (2024) \u2192 34% (2025) \u2192 89-94% (2026). The buyer is tech-ready."
+            },
+            {
+              "type": "p",
+              "text": "PropTech deal size +12% in 2H 2025, commercial/multifamily 48% of PropTech investment."
+            },
+            {
+              "type": "p",
+              "text": "FCC Jan 27, 2025 ruling kept bulk internet contracts legal; the NAA cites up to 50% savings versus retail as the proof case for group pricing at the building."
+            }
+          ]
+        }
+      },
+      {
+        "id": "marketSnapshot",
+        "kicker": "Market snapshot",
+        "data": {
+          "title": "The receipts.",
+          "painSeverity": "7",
+          "quotes": [
+            {
+              "quote": "\u201cMandatory Resident Benefits Package $50 - But this package feels like total garbage, nothing in it is even useful for me.\u201d",
+              "source": "Teamblind \u00b7 anonymous tech worker",
+              "href": "https://www.teamblind.com/post/landlord-pushing-absurd-costs-8s5wub30",
+              "platform": null
+            },
+            {
+              "quote": "\u201cWith our lease renewal offer, due this month, there is an additional $44.95/mo mandatory fee for this benefits package. It's very vague on what's included and how it works... After some digging, I'm finding that it's useless to tenants and a way to make the\u2026\u201d",
+              "source": "Reddit via Red Umbrella Management \u00b7 anonymous tenant",
+              "href": "https://rumllc.com/rethinking-resident-benefits-packages-prioritizing-transparency-and-tenant-trust/",
+              "platform": null
+            },
+            {
+              "quote": "\u201cFrom a tenant side - I hate it. I've had it at 2 properties and the speeds/bandwidth don't compare to your own modem and router. I had to get my own service thru spectrum, so now I'm double paying for internet, once to the property and second to Spectrum.\u201d",
+              "source": "Multifamily Insiders \u00b7 David Darby",
+              "href": "https://www.multifamilyinsiders.com/apartment-ideas/the-front-lines/24918-does-anyone-have-experience-with-bulk-wifi-on-their-property-pros-cons",
+              "platform": null
+            }
+          ],
+          "receiptsLabel": "All 9 receipts, and where these people gather"
+        },
+        "more": {
+          "label": "All receipts",
+          "title": "Where the pain lives.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "\u201cI want to get a few neighbours together to save $ and split bulk orders: Costco, Butchers Box steaks (lol, a side of beef maybe), etc. How did you...\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/Frugal \u00b7 Reddit via Google"
+            },
+            {
+              "type": "p",
+              "text": "\u201cThe so called \"benefits\" are useless to me and I haven't been able to get the \"Resident Benefits Package\" removed.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/Virginia \u00b7 r/Virginia"
+            },
+            {
+              "type": "p",
+              "text": "\u201cI haven't run a single ad for Neighbrium yet. I'm trying to grow it without ads for as long as possible using tactics that feel almost old school: \u2022 Door hangers \u2022 Direct mail \u2022 A top down approach, going neighborhood by neighborhood instead of household by\u2026\u201d"
+            },
+            {
+              "type": "p",
+              "text": "Hayden Abrevaya (Neighbrium)"
+            },
+            {
+              "type": "h",
+              "text": "WHERE THEY GATHER"
+            },
+            {
+              "type": "p",
+              "text": "r/Frugal thread \"Anyone tried a buying club with neighbors?\" posted roughly 1 month ago drew 70+ comments; the asker wants to pool neighbors to split Costco and Butcher Box bulk orders. A similar r/foodhacks thread (\"neighbors buying products together?\") drew 20+ comments. The problem is real at a neighbor level, but surfaces as curiosity, not an active workflow.Visit"
+            },
+            {
+              "type": "p",
+              "text": "Multiple frugal and apartment subreddits host active neighbor-pooling discussions, with recent threads drawing 40 to 2,800 comments.Visit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "whitespace",
+        "kicker": "Whitespace",
+        "data": {
+          "gap": "The group-buy page already ships inside every resident app. The gap is category depth",
+          "wedge": [
+            "Building-level liquidity: one physical address concentrates dozens to hundreds of households, so threshold offers actually clear and fulfillment is one stop, unlike neighborhood or city-wide group-buy sites."
+          ],
+          "incumbent": {
+            "name": "ElevateOS",
+            "href": "https://www.elevateos.com/platform/engage/perks"
+          },
+          "other": []
+        },
+        "more": {
+          "label": "Understand the opening",
+          "title": "The opening.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "What everyone charges. Price is set and public at both ends. Floor: point tools at $1 to $3 per unit per month; Amenify's AutoGifts program delivers up to $900/year of resident value for roughly $1.15 per unit per month. Ceiling: Venn historically $40 per unit per month; Amenify's VIP tier reaches $150 per unit per month for 100-unit luxury properties. Middle: a Class A community pays 8 to 12 vendors at $10 to $20 per unit per month across 29 software categories, and that stack is what ElevateOS replaces for $0 up front plus a revenue share on service bookings. A new entrant has almost no price daylight to open."
+            },
+            {
+              "type": "p",
+              "text": "The only direct US challenger (Neighbrium) already pivoted away. Hayden Abrevaya built Neighbrium to pool neighbors for home services at bulk rates. He moved from apartment buildings to single-family zip codes, dropped the 'wait for a group to form' threshold mechanic (residents would not wait), and now runs a scaling price model where one home can book at full price ($149 example) and the price drops as more neighbors sign up (down to $104.30 at 250). He publicly says Google Ads do not work for this; he uses door hangers and direct mail, zip-code by zip-code. After about a year he has 6K LinkedIn followers and no paid ads. That is the real cost of entry a US building-level challenger faces."
+            },
+            {
+              "type": "p",
+              "text": "Where the gap actually is. The gap is not building-level liquidity (incumbents already have it) and it is not 'nobody is doing this' (six well-funded vendors are). The gap is category depth inside the perks feed. ElevateOS, BuildingLink, and Zego run broad marketplaces where any local vendor can post any offer: haircut 20% off, restaurant 15% off, dry cleaner buy one get one. Nobody runs a vertical-deep operator inside those feeds for a single high-frequency category, like internet, laundry, grocery, or pet, that fully owns the fulfillment and economics. A founder could ride the perks-feed rail as a vendor rather than fight the resident app as a competitor, or go direct-to-resident-association in condos where no incumbent is installed and residents, not property managers, control the budget."
+            },
+            {
+              "type": "p",
+              "text": "ElevateOS: 1,500+ communities, $100M+ ancillary income, per-unit + revenue share, $0 start price"
+            },
+            {
+              "type": "p",
+              "text": "BuildingLink: Advantage Network + resident marketplace, 20+ years installed, 4.6-star app"
+            },
+            {
+              "type": "p",
+              "text": "Amenify: 15M US homes, 100+ operators, $0.25 to $150 per unit per month by tier, 20% take on gifts"
+            },
+            {
+              "type": "p",
+              "text": "Venn: historically $40/unit/mo, now enterprise custom"
+            },
+            {
+              "type": "p",
+              "text": "Neighbrium: pivoted from apartments to single-family zip codes, 6K followers, door-hanger GTM"
+            },
+            {
+              "type": "p",
+              "text": "909 (Korea): the exact brief, shipped and working in dense Korean apartment complexes"
+            },
+            {
+              "type": "p",
+              "text": "DIY alternative: group texts, Buy Nothing groups, Costco splits. Free, high-trust, hard to replace"
+            },
+            {
+              "type": "p",
+              "text": "Your way in: Building-level liquidity: one physical address concentrates dozens to hundreds of households, so threshold offers actually clear and fulfillment is one stop, unlike neighborhood or city-wide group-buy sites."
+            },
+            {
+              "type": "h",
+              "text": "WHO\u2019S ALREADY IN THE MARKET"
+            }
+          ]
+        }
+      },
+      {
+        "id": "proof",
+        "kicker": "Proof & signals",
+        "data": {
+          "items": [
+            {
+              "text": "VTS Activate Multifamily (resident experience platform) reported nearly 600,000 users across 400,000+ residential units in 5 countries as of June 2025. This is a direct competitive proxy: the property-manager-branded resident app already has serious scale. This is the hero demand signal because the buyer is the property manager, not the resident, and this is the installed base you compete against.",
+              "source": "VTS",
+              "href": "https://www.vts.com/news/vts-activate-multifamily-momentum-2025"
+            },
+            {
+              "text": "Amenify, one of the brief's named adjacent players, reports availability across 15 million homes in the United States and sells itself as an AI-powered resident commerce platform covering retail, dining, grocery, home services, and concierge. The category the brief wants to enter already has a dominant resident-commerce platform with national property-manager distribution.",
+              "source": "AMENIFY",
+              "href": "https://amenify.ai/aiblog/amenify-reviews-from-property-managers"
+            },
+            {
+              "text": "The US multifamily market is large and concentrated: over 21 million apartment units nationwide with 62% in buildings of 20+ units; 95% of apartment properties with 50+ units are managed by a company, not an owner (Harvard Joint Center 2026, Yardi data on 103,761 properties). Property managers are the real gatekeeper to building-level liquidity.",
+              "source": "HARVARD JOINT CENTER FOR HOUSING STUDIES",
+              "href": "https://padpulse.io/blog/multi-unit-property-management"
+            },
+            {
+              "text": "Launch speed and incumbent breadth set a very high bar for a new entrant. ElevateOS launches most properties in about four weeks, sits on 7 PMS integrations (AppFolio, Entrata, MRI, RealPage, Rent Manager, ResMan, Yardi), and has already generated $100M+ in ancillary income across customers. A new building-level group-buy platform must integrate the same PMS set to even be considered by a property manager.",
+              "source": "ELEVATEOS",
+              "href": "https://www.elevateos.com/platform/engage/perks"
+            }
+          ]
+        },
+        "more": {
+          "label": "Explore the evidence",
+          "title": "Proof & signals.",
+          "blocks": [
+            {
+              "type": "h",
+              "text": "THE HARD NUMBERS"
+            },
+            {
+              "type": "h",
+              "text": "WHAT THE RESEARCH SAYS"
+            },
+            {
+              "type": "p",
+              "text": "Large, concentrated audience: 22.4 million U.S. multifamily rental households estimated in 2025"
+            },
+            {
+              "type": "p",
+              "text": "Existing resident platforms show distribution potential\u2014but not buying intent"
+            },
+            {
+              "type": "p",
+              "text": "A South Korean apartment group-buying startup offers a direct, though geographically limited, precedent"
+            },
+            {
+              "type": "p",
+              "text": "The evidence supports testing this idea, not assuming product-market fit. The strongest signals are a large and digitally reachable apartment audience, property operators\u2019 investment in resident experience, and a direct international example of apartment-based group buying. Reported consumer discussion also points to frustrations with ordinary bulk shopping, but the supplied analysis does not include direct source URLs for those community posts. Crucially, the evidence does not establish U.S. residents\u2019 paid conversion, repeat purchases, or supplier profitability. A paid pilot in a few buildings is the appropriate next validation step."
+            }
+          ]
+        }
+      },
+      {
+        "id": "competitors",
+        "kicker": "Who you're up against",
+        "data": {
+          "count": 10,
+          "players": [
+            {
+              "name": "ElevateOS",
+              "incumbent": true,
+              "description": "Perks are free for residents; the property manager owns the app.",
+              "href": "https://www.elevateos.com/platform/engage/perks"
+            },
+            {
+              "name": "Five-Star Bins",
+              "incumbent": false,
+              "description": "Multiple local vendors (bin cleaning, dryer vent, driveway, balcony, pressure washing) already run building/HOA group-discount programs, typically 20 percent off with 5+ unit minimums.",
+              "href": "https://www.five-starbins.com/services/hoa-bin-cleaning-programs/"
+            },
+            {
+              "name": "Neighbrium",
+              "incumbent": false,
+              "description": "A neighborhood (zip-code) group-buying app for home services (lawn care, cleaning, pest control).",
+              "href": "https://neighbrium.com/"
+            },
+            {
+              "name": "Amenify",
+              "incumbent": false,
+              "description": "The installed incumbent in resident-side commerce.",
+              "href": "https://amenify.ai/aiblog/amenify-reviews-from-property-managers"
+            },
+            {
+              "name": "ElevateOS",
+              "incumbent": false,
+              "description": "The biggest installed incumbent in the resident experience category, at 1,500+ communities.",
+              "href": "https://www.elevateos.com/platform/engage/perks"
+            },
+            {
+              "name": "909 (Gugonggu)",
+              "incumbent": false,
+              "description": "909 (by Gugonggu) is the most literal direct competitor: an apartment group-buying platform, available on Google Play, launched in the past year, that pools apartment-complex residents to buy groceries and local services at bulk discounts with free doorstep delivery.",
+              "href": "https://play.google.com/store/apps/details?id=com.gugonggu.buyer"
+            },
+            {
+              "name": "Zego",
+              "incumbent": false,
+              "description": "Mobile Doorman (owned by Global Payments) is a major resident experience app for multifamily, student, and corporate housing with payments, utility billing, maintenance, and a resident benefits package.",
+              "href": "https://www.gozego.com/platform/zego-mobile-doorman/"
+            },
+            {
+              "name": "Homebody",
+              "incumbent": false,
+              "description": "(RXP) is an Entrata-integrated resident experience platform replacing ResidentPortal.",
+              "href": "https://www.homebody.com/pm"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asking",
+        "kicker": "People are asking for it",
+        "data": {
+          "quotes": [
+            {
+              "quote": "\u201cWe are about to notice about 2,000 Seattle renters that as of July 1, they will no longer get access to bulk Internet at $15 a month and instead will need opt in and pay retail for it for $40 month. This is required by the Junk Fees law.\u201d",
+              "source": "X / Ben Maritz \u00b7 @benmaritz",
+              "href": "https://x.com/benmaritz/status/2129663690320531579",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cThe problem with bulk internet is that it's usually mandatory and it's usually a basic package. The consumer doesn't get choice. It's like the apartment owner choosing your refrigerator. They usually choose less than the best because they want to keep their\u2026\u201d",
+              "source": "X / Troyusrex \u00b7 @Troyusrex",
+              "href": "https://x.com/Troyusrex/status/2129943227474080097",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cI may not be able to eat eight pepper bacon-wrapped filet mignons, but I have a few friends who can use two each. I can't fit 30 rolls of paper towels in the sink cabinet, but five of us can take six each, and use the economy to mop up the savings.\u201d",
+              "source": "AOL / WalletPop \u00b7 Sarah Gilbert (AOL)",
+              "href": "https://www.aol.com/2008/12/08/save-your-budget-by-shop-pooling/",
+              "platform": "REDDIT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "verdict",
+        "kicker": "The verdict",
+        "data": {
+          "title": "Should you build this?",
+          "build": [
+            "The regulatory squeeze is real and dated: FTC $23M in December 2025, DC AG $434K this week, MA AG $500K, plus NMHC fee-transparency guidance, which means operators are actively looking for a compliant replacement for mandatory Resident Benefits Packages right now.",
+            "Residents openly hate the current product on the record: 'total garbage,' 'useless,' 'disguised rent hike,' and the industry's own apartment forum says bulk WiFi forces double payment, so an opt-in transparent group-buy page has a story residents will actually accept.",
+            "Local vendors are already running the mechanic without a platform: bin cleaning, dryer vent, driveway, and balcony crews openly publish 20% off at 5-unit minimums, so the first supply side is pre-sold and the wedge category has real margin.",
+            "The buyer has budget and tech readiness: Entrata grew 24% to $509M serving 2.4M units in 2025, AI adoption in multifamily jumped from 21% to 89-94% in two years, and operators pay $10-$20/unit/month across 29 software categories, so a $3/unit tool fits the stack."
+          ],
+          "notBuild": [
+            "Four installed incumbents already ship the exact group-buy page the brief describes: ElevateOS Neighborhood Perks at 1,500+ communities, BuildingLink Advantage Network at 20+ years of condos, Amenify at 15M US homes with 100+ operators, and VTS Activate at 400K+ units, so the wedge is category depth, not the page itself.",
+            "Residents do not search for this: 'apartment group buying' is zero per month on Google Ads and Google Trends for 'group buying' is flat to declining, so there is no organic pull and the Neighbrium founder has publicly documented that Google ads do not work in this category.",
+            "The sales motion is phone-and-conference-booth B2B against four installed platforms at a $3/unit price point, which means CAC runs hot while ARPU runs thin; a pure software founder with no multifamily Rolodex will not get the first PM meeting.",
+            "Vendor supply is local and fragmented; managing a bin-cleaning and dryer-vent pool in one metro is tractable, but replicating that pool across 20 metros is operational work no AI agent closes for you.",
+            "POTENTIAL PIVOT",
+            "Sell to regional property managers (10-30 buildings), not residents. Lead with a free Building Savings Audit framed by the FTC $23M, DC AG $434K, and MA AG $500K junk-fee settlements. Ship one category (recurring home services where local vendors already run 20% off at 5-unit minimums), price $3/unit/month plus 12% vendor take, and layer a managed-vendor-network upsell at $6/unit/month. Condo HOAs with no RXP installed are the second door."
+          ]
+        }
+      },
+      {
+        "id": "founderFit",
+        "kicker": "Founder fit",
+        "data": {
+          "title": "Not every good idea is good for you.",
+          "bestFor": [
+            "Solo operators with property-management or resident-community connections and...",
+            "Teams pairing marketplace or SaaS product experience with local partnerships ...",
+            "Founders skilled in growth experiments, unit economics, and trust-focused con...",
+            "Product-only founders without access to buildings, residents, or suppliers",
+            "Teams lacking experience in local sales, marketplace operations, or customer ..."
+          ],
+          "persona": [
+            "A former regional property manager or multifamily ancillary-services operator who can walk into OPTECH, name ten junk-fee settlements by case number, and has a Rolodex of 20 regional PMs plus five local recurring-service vendors who will take their call. Second-best: a fee-transparency consultant or ex-ElevateOS/Amenify account executive with the same two Rolodexes. Pure software founder with no multifamily background loses to inertia; the buyer will not take the meeting. AI leverage ships the product fast; it does not close the first PM contract."
+          ],
+          "demands": [
+            {
+              "label": "B2B sales",
+              "score": 10.0
+            },
+            {
+              "label": "Multifamily domain",
+              "score": 9.0
+            },
+            {
+              "label": "Vendor ops",
+              "score": 8.0
+            },
+            {
+              "label": "Build",
+              "score": 4.0
+            },
+            {
+              "label": "Capital",
+              "score": 5.0
+            }
+          ],
+          "reality": [
+            {
+              "label": "FIRST REVENUE",
+              "value": "90-120 days"
+            },
+            {
+              "label": "CAPITAL IN",
+              "value": "$15K-$40K"
+            },
+            {
+              "label": "DIFFICULTY",
+              "value": "High"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valueLadder",
+        "kicker": "What you'd sell",
+        "data": {
+          "title": "The value ladder.",
+          "intro": [
+            "Operator pays $2-$4 per unit per month for the group-buy module (below ElevateOS bundle, above Amenify floor) Vendor pays 10-15% take rate on cleared orders (Amenify charges 20% on gifts; undercut by 5-10 points) Resident pays nothing; sees per-unit price and threshold meter"
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "tier": "LEAD MAGNET",
+              "name": "Building Savings Audit",
+              "price": "Free",
+              "description": "A one-page report for the property manager showing current RBP charges, bulk contract spend, and modeled savings if three local vendor categories ran as group buys. Delivered in 48 hours."
+            },
+            {
+              "step": 2,
+              "tier": "FRONTEND",
+              "name": "Single-Building Pilot",
+              "price": "$500 one-time",
+              "description": "One 90-day pilot at one building in one category (bin cleaning or dryer vent). Flat fee, no SaaS commitment. Operator gets a compliance-ready case study, we get the proof."
+            },
+            {
+              "step": 3,
+              "tier": "CORE",
+              "name": "Group Buy Module",
+              "price": "$3/unit/month + 12% vendor take",
+              "description": "Per-building group-buy page inside the resident experience or as a standalone PWA. Operator pays per door, vendors pay on cleared orders. One category to start, add categories per quarter."
+            },
+            {
+              "step": 4,
+              "tier": "CONTINUITY",
+              "name": "Managed Vendor Network",
+              "price": "$6/unit/month all-in",
+              "description": ""
+            }
+          ]
+        },
+        "more": {
+          "label": "View the full value ladder",
+          "title": "The full value ladder.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "We source, vet, and manage the local vendor pool per market. Operator gets category expansion and a quarterly savings report; we take 15% on all cleared orders. This is the ElevateOS-replacement tier."
+            }
+          ]
+        }
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "data": {
+          "title": "If you started today.",
+          "subtitle": "First up.",
+          "paragraphs": [
+            "Residents do not search for apartment group buying. The solution-side keywords show zero volume. The B2B keywords move but cost $12 to $84 a click, and the Neighbrium founder has already said in writing that Google ads do not work in this category; he ships door hangers, direct mail, and goes zip code by zip code. So the first channel is not paid, not SEO, not content. It is direct sales to two ends of the market at once: regional property managers who hold 20 to 200 buildings and local recurring-service vendors who already run building discounts."
+          ]
+        },
+        "more": {
+          "label": "See the detailed plan",
+          "title": null,
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Launch a self-serve SaaS that lets apartment buildings publish group offers, track purchase thresholds, and enable residents to redeem individually\u2014without adding property staff workload or exposing personal purchase data. Start with building pages, automated reminders, and a savings estimator; then test paid offers across 3\u20135 buildings to find the strongest category and acquisition channel. Next, scale proven workflows into tiered subscriptions for more buildings and portfolios\u2014ready to turn building-level demand into repeatable SaaS revenue?"
+            },
+            {
+              "type": "h",
+              "text": "THE FIRST MOVES"
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, schedule interviews with five residents, five property decision-makers, and five suppliers; ask about actual purchasing behavior, channel access, margins, and acceptable SaaS pricing."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, create a category comparison sheet and request real supplier quotes for several candidate categories, scoring frequency, resident savings, supplier margin, fulfillment complexity, and regulatory exposure."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, publish a pilot landing page and clickable building-page prototype with transparent threshold and refund terms; recruit three pilot buildings and track qualified interest separately from paid commitments."
+            },
+            {
+              "type": "h",
+              "text": "THE MVP"
+            },
+            {
+              "type": "p",
+              "text": "Build a responsive, self-serve SaaS web app for building pages, offer creation, threshold tracking, reminders, individual checkout or supplier redemption, and threshold-failure refunds. Pilot with three to five buildings and a few low-complexity offers; compare categories and acquisition routes using paid orders, realized savings, fulfillment costs, and repeat use before choosing a launch wedge."
+            },
+            {
+              "type": "h",
+              "text": "WHERE THE FIRST USERS COME FROM"
+            },
+            {
+              "type": "p",
+              "text": "Resident associations and building organizers \u00b7 Resident organizers can test building demand without waiting for portfolio procurement, while enabling direct comparison of resident-led acquisition."
+            },
+            {
+              "type": "p",
+              "text": "Property managers and resident-experience teams \u00b7 Property teams may offer efficient access to residents if the SaaS demonstrates useful benefits without adding staff work or exposing individual purchase data."
+            },
+            {
+              "type": "p",
+              "text": "Local and regional suppliers \u00b7 Suppliers can bring offer inventory and an existing reason to reach dense residential clusters; compare this route against property- and resident-led acquisition."
+            },
+            {
+              "type": "h",
+              "text": "TIMELINE"
+            },
+            {
+              "type": "p",
+              "text": "1-2 weeks"
+            },
+            {
+              "type": "h",
+              "text": "BUDGET"
+            },
+            {
+              "type": "p",
+              "text": "$0-10K"
+            },
+            {
+              "type": "h",
+              "text": "THE MILESTONE"
+            },
+            {
+              "type": "p",
+              "text": "By month 18, target 100 active buildings, at least 70% offer-threshold completion, positive SaaS gross margin, and documented repeat purchases in the first validated category."
+            }
+          ]
+        }
+      },
+      {
+        "id": "napkin",
+        "kicker": "Napkin math",
+        "data": {
+          "title": "Year one, on a napkin.",
+          "intro": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.",
+          "rows": [
+            {
+              "label": "Regional PMs in one metro with 10-30 buildings",
+              "value": "~40 targets"
+            },
+            {
+              "label": "Close rate on free audit offer (assumption)",
+              "value": "15%"
+            },
+            {
+              "label": "Signed PMs year one",
+              "value": "6 PMs"
+            },
+            {
+              "label": "Buildings live per PM (3 pilot, 3 expansion)",
+              "value": "6 buildings"
+            },
+            {
+              "label": "Units per building (Class B/C average)",
+              "value": "120 units"
+            },
+            {
+              "label": "SaaS: 6 bldgs x 120 units x $3/unit/mo x 12",
+              "value": "$26K ARR"
+            },
+            {
+              "label": "Vendor take: 30% residents x $500/yr x 12%",
+              "value": "$13K ARR"
+            },
+            {
+              "label": "Pilot fees: 6 x $500 one-time",
+              "value": "$3K"
+            },
+            {
+              "label": "Managed Network upsell on 2 PMs",
+              "value": "$26K ARR"
+            },
+            {
+              "label": "Year one total booked revenue",
+              "value": "$68K"
+            }
+          ],
+          "summary": [
+            "Six signed buildings in one metro gets to roughly $68K ARR year one. Two of five rows are assumptions, not sourced. The real floor is whether one regional PM signs; without that the model is zero."
+          ],
+          "ceiling": "$8M-$15M ARR"
+        }
+      }
+    ],
+    "popups": [
+      {
+        "label": "THE CEILING IF IT COMPOUNDS $8M-$15M ARR",
+        "title": "Where the ceiling comes from.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "WHAT $8M ARR TAKES"
+          },
+          {
+            "type": "p",
+            "text": "1,500 buildings x 150 units avg (ElevateOS scale)"
+          },
+          {
+            "type": "p",
+            "text": "225,000 units"
+          },
+          {
+            "type": "p",
+            "text": "SaaS at $3/unit/mo blended (Core tier)"
+          },
+          {
+            "type": "h",
+            "text": "$8.1M ARR"
+          },
+          {
+            "type": "p",
+            "text": "Vendor take: 25% of residents x $600/yr x 12%"
+          },
+          {
+            "type": "h",
+            "text": "$4.05M ARR"
+          },
+          {
+            "type": "p",
+            "text": "Managed Network upsell on 20% of buildings"
+          },
+          {
+            "type": "h",
+            "text": "$1.3M ARR"
+          },
+          {
+            "type": "p",
+            "text": "Audit services + case-study content (assumption)"
+          },
+          {
+            "type": "h",
+            "text": "$0.5M ARR"
+          },
+          {
+            "type": "p",
+            "text": "Ceiling is operator-led, not resident-led. At 1,500 buildings (ElevateOS scale) across SaaS + vendor take + managed tier, the honest ceiling is $8M to $15M ARR before you hit incumbent platform-replacement fights."
+          },
+          {
+            "type": "h",
+            "text": "THE CEILING"
+          }
+        ]
+      }
+    ],
+    "inlineLinks": [
+      {
+        "text": "ElevateOS",
+        "href": "https://www.elevateos.com/platform/engage/perks"
+      },
+      {
+        "text": "Haven",
+        "href": "https://www.usehaven.ai/post/ai-and-resident-experience-property-management-glossary"
+      },
+      {
+        "text": "Rental Housing Journal / Telecompetitor",
+        "href": "https://rentalhousingjournal.com/multifamily-groups-praise-fcc-decision-to-allow-bulk-internet-billing/"
+      },
+      {
+        "text": "DC Office of the Attorney General",
+        "href": "https://oag.dc.gov/release/attorney-general-schwalb-secures-434000-three-dc"
+      },
+      {
+        "text": "Clark Hill",
+        "href": "https://www.clarkhill.com/news-events/news/the-changing-legal-landscape-of-leasing-fees-coined-junk-fees/"
+      },
+      {
+        "text": "VTS",
+        "href": "https://www.vts.com/news/vts-activate-multifamily-momentum-2025"
+      },
+      {
+        "text": "AMENIFY",
+        "href": "https://amenify.ai/aiblog/amenify-reviews-from-property-managers"
+      },
+      {
+        "text": "HARVARD JOINT CENTER FOR HOUSING STUDIES",
+        "href": "https://padpulse.io/blog/multi-unit-property-management"
+      },
+      {
+        "text": "ELEVATEOS",
+        "href": "https://www.elevateos.com/blog/what-is-a-resident-experience-platform"
+      },
+      {
+        "text": "The Startup Ideas Podcast",
+        "href": "https://www.youtube.com/@GregIsenberg"
+      },
+      {
+        "text": "Visit",
+        "href": "https://www.reddit.com/r/Frugal/comments/1xf5xev/anyone_tried_a_buying_club_with_neighbors/"
+      }
+    ],
+    "linkCount": 36,
+    "sourceUrl": "https://www.ideabrowser.com/hub/ideas/today"
+  },
+  "rawText": "Home\nBrowse\nAgents\nMy Stuff\nAbout me\nAccelerator\nProjects\nExample project\nConnect your AI\nTool deals\nAbout Ideabrowser\nHelp & training\n\u00a9 2026 Ideabrowser\n\u00b7\nLegal\nToggle Sidebar\nIdea of the Day\n1\nGo Pro\nS\n\nIDEA OF THE DAY\u00b7DEC 12, 2026\n\nPrevious\nBrowse all\nGroup-Buying Platform That Unlocks Collective Discounts for Apartment Residents\n\nIB Index 6.0\n\u00b7\nSaaS\n\u00b7\n$8M-$15M ARR\n\nCONCEPT MOCKUP\n\nUNITS ON ONE COMPETITOR\n\n400K+\n\nVTS Activate Multifamily residents, June 2025\n\nWHAT IT DEMANDS\n\nB2B sales\nMultifamily domain\nVendor ops\nBuild\nCapital\n\nTHE REALITY\n\nFIRST REVENUE\n90-120 days\nCAPITAL IN\n$15K-$40K\nDIFFICULTY\nHigh\n\nUP AGAINST\n\nElevateOS\n\nPerks are free for residents; the property manager owns the app.\n\n+ 9 more mapped\n\nTHE PITCH\n\nIn December 2025 the FTC won a $23 million settlement against a multifamily operator for mandatory fees residents could not opt out of. Last week the DC Attorney General settled three more landlords for $434,000, one case built on auto-enrolling residents in a $45.95-a-month Resident Benefits Package. Residents call these packages 'total garbage' and 'a way to make the property management company more money without raising the rent.' Operators now need a compliant replacement for the fee stack, and they need it this year.\n\nWHO IT'S FOR\n\nUS apartment and condo residents as collective buyers, with resident associations and property managers as distribution partners and local plus national suppliers as sellers.\n\nTHE GAP\n\nThe group-buy page already ships inside every resident app. The gap is category depth\n\nWHY NOW\n\nFTC $23M + DC AG $434K + MA AG $500K: junk-fee enforcement is rewriting the resident-fee stack in 2025-2026\n\nAT A GLANCE\n\nUnits on one competitor\n400K+\nPricing\nFree to $6/unit/month all-in\nYear one\n$50K-$90K\nCeiling\n$8M-$15M ARR\n\nWHAT YOU SELL\n\nGroup Buy Module$3/unit/month + 12% ven\u2026\n\nBIGGEST RISK\n\nElevateOS, Amenify, or Homebody turns its existing group-buy feature from a sidecar into a vendor-marketplace priority before you lock in a 100-building refere\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nFTC $23M + DC AG $434K + MA AG $500K: junk-fee enforcement is rewriting the resident-fee stack in 2025-2026\n\nThe money is moving because the fee stack is being rewritten in court. In December 2025 the FTC won a $23 million settlement, plus $1 million to Colorado, against a multi-family operator over mandatory valet trash, package, utility, and smart home charges residents could not opt out of. Massachusetts AG Campbell hit Green Ocean for $500,000 over a mandatory Resident Benefits Package. Last week (December 2026), DC AG Schwalb settled with three more landlords for $434,000, including one case built squarely on auto-enrolling residents in a $45.95 per month 'resident benefit package' without disclosing it was optional. NMHC published fee-transparency guidance in December 2025 asking operators to separate extractive charges from legitimate value-add services. A product that lets a resident OPT IN to a visibly cheaper price (50% off groceries this week, bulk cleaning for the building, group pet supplies) is on the right side of this wave. A product that lets the operator bolt another mandatory line item onto the lease is the thing the FTC and state AGs are now actively killing.\n\nThe buyer is ready to buy, and the money is there to pay for it. Yardi Matrix and RealPage show national rent growth in the low single digits through 2024 and 2025, with some Sun Belt metros flat or negative, while operating expenses rose 8-10% a year. Entrata's S-1 (filed 2026) explicitly names its Homebody resident-facing financial and lifestyle offerings as an ARPU uplift channel; Entrata grew revenue 24% to $509M in 2025 across 2.4M units (about 10% of the US multifamily market). PropTech average deal size rose to $40.3M in 2H 2025, +12% versus 2H 2024, with commercial/multifamily holding 48% of investment share. On the operator side, AI usage jumped from 21% in 2024 to 34% in 2025, and 89-94% of operators have introduced AI in some form by 2026, so the buyer is comfortable adding a new vendor and sees software as a first-line answer. The bulk-internet ruling from FCC Chairman Carr (January 27, 2025) kept mandatory bulk contracts legal and left the proof case intact: the NAA says those contracts cut resident internet costs up to 50% versus retail. That is the number operators will use to sell the idea of group buying in other categories.\n\nSOURCES\nHaven\nRental Housing Journal / Telecompetitor\nDC Office of the Attorney General\nClark Hill\nSee the full timing case\n\nMARKET SNAPSHOT\n\nThe receipts.\n\nPAIN\n\n7/10 SEVERITY\n\n\u201cMandatory Resident Benefits Package $50 - But this package feels like total garbage, nothing in it is even useful for me.\u201d\n\nTeamblind \u00b7 anonymous tech worker\n\n\u201cWith our lease renewal offer, due this month, there is an additional $44.95/mo mandatory fee for this benefits package. It's very vague on what's included and how it works... After some digging, I'm finding that it's useless to tenants and a way to make the\u2026\u201d\n\nReddit via Red Umbrella Management \u00b7 anonymous tenant\n\n\u201cFrom a tenant side - I hate it. I've had it at 2 properties and the speeds/bandwidth don't compare to your own modem and router. I had to get my own service thru spectrum, so now I'm double paying for internet, once to the property and second to Spectrum.\u201d\n\nMultifamily Insiders \u00b7 David Darby\n\nAll 9 receipts, and where these people gather\n\nWHITESPACE\n\nMARKET GAP\n\nThe group-buy page already ships inside every resident app. The gap is category depth\n\nUnderstand the opening\n\nTHE WEDGE\n\nBuilding-level liquidity: one physical address concentrates dozens to hundreds of households, so threshold offers actually clear and fulfillment is one stop, unlike neighborhood or city-wide group-buy sites.\n\nThe incumbent to beat: ElevateOS\n\nPROOF & SIGNALS\n\nVTS Activate Multifamily (resident experience platform) reported nearly 600,000 users across 400,000+ residential units in 5 countries as of June 2025. This is a direct competitive proxy: the property-manager-branded resident app already has serious scale. This is the hero demand signal because the buyer is the property manager, not the resident, and this is the installed base you compete against.\n\nVTS\n\nAmenify, one of the brief's named adjacent players, reports availability across 15 million homes in the United States and sells itself as an AI-powered resident commerce platform covering retail, dining, grocery, home services, and concierge. The category the brief wants to enter already has a dominant resident-commerce platform with national property-manager distribution.\n\nAMENIFY\n\nThe US multifamily market is large and concentrated: over 21 million apartment units nationwide with 62% in buildings of 20+ units; 95% of apartment properties with 50+ units are managed by a company, not an owner (Harvard Joint Center 2026, Yardi data on 103,761 properties). Property managers are the real gatekeeper to building-level liquidity.\n\nHARVARD JOINT CENTER FOR HOUSING STUDIES\n\nLaunch speed and incumbent breadth set a very high bar for a new entrant. ElevateOS launches most properties in about four weeks, sits on 7 PMS integrations (AppFolio, Entrata, MRI, RealPage, Rent Manager, ResMan, Yardi), and has already generated $100M+ in ancillary income across customers. A new building-level group-buy platform must integrate the same PMS set to even be considered by a property manager.\n\nELEVATEOS\nExplore the evidence\n\nWHO YOU'RE UP AGAINST\n\n10 PLAYERS\n\nElevateOS\n\nINCUMBENT\n\nPerks are free for residents; the property manager owns the app.\n\nFive-Star Bins\n\nMultiple local vendors (bin cleaning, dryer vent, driveway, balcony, pressure washing) already run building/HOA group-discount programs, typically 20 percent off with 5+ unit minimums.\n\nNeighbrium\n\nA neighborhood (zip-code) group-buying app for home services (lawn care, cleaning, pest control).\n\nAmenify\n\nThe installed incumbent in resident-side commerce.\n\nElevateOS\n\nThe biggest installed incumbent in the resident experience category, at 1,500+ communities.\n\n909 (Gugonggu)\n\n909 (by Gugonggu) is the most literal direct competitor: an apartment group-buying platform, available on Google Play, launched in the past year, that pools apartment-complex residents to buy groceries and local services at bulk discounts with free doorstep delivery.\n\nZego\n\nMobile Doorman (owned by Global Payments) is a major resident experience app for multifamily, student, and corporate housing with payments, utility billing, maintenance, and a resident benefits package.\n\nHomebody\n\n(RXP) is an Entrata-integrated resident experience platform replacing ResidentPortal.\n\nPEOPLE ARE ASKING FOR IT\n\nREDDIT\n\n\u201cWe are about to notice about 2,000 Seattle renters that as of July 1, they will no longer get access to bulk Internet at $15 a month and instead will need opt in and pay retail for it for $40 month. This is required by the Junk Fees law.\u201d\n\nX / Ben Maritz \u00b7 @benmaritz\n\n\u201cThe problem with bulk internet is that it's usually mandatory and it's usually a basic package. The consumer doesn't get choice. It's like the apartment owner choosing your refrigerator. They usually choose less than the best because they want to keep their\u2026\u201d\n\nX / Troyusrex \u00b7 @Troyusrex\n\n\u201cI may not be able to eat eight pepper bacon-wrapped filet mignons, but I have a few friends who can use two each. I can't fit 30 rolls of paper towels in the sink cabinet, but five of us can take six each, and use the economy to mop up the savings.\u201d\n\nAOL / WalletPop \u00b7 Sarah Gilbert (AOL)\n\nTHE VERDICT\n\nShould you build this?\n\nREASONS TO BUILD\n\nThe regulatory squeeze is real and dated: FTC $23M in December 2025, DC AG $434K this week, MA AG $500K, plus NMHC fee-transparency guidance, which means operators are actively looking for a compliant replacement for mandatory Resident Benefits Packages right now.\nResidents openly hate the current product on the record: 'total garbage,' 'useless,' 'disguised rent hike,' and the industry's own apartment forum says bulk WiFi forces double payment, so an opt-in transparent group-buy page has a story residents will actually accept.\nLocal vendors are already running the mechanic without a platform: bin cleaning, dryer vent, driveway, and balcony crews openly publish 20% off at 5-unit minimums, so the first supply side is pre-sold and the wedge category has real margin.\nThe buyer has budget and tech readiness: Entrata grew 24% to $509M serving 2.4M units in 2025, AI adoption in multifamily jumped from 21% to 89-94% in two years, and operators pay $10-$20/unit/month across 29 software categories, so a $3/unit tool fits the stack.\n\nREASONS TO NOT BUILD\n\nFour installed incumbents already ship the exact group-buy page the brief describes: ElevateOS Neighborhood Perks at 1,500+ communities, BuildingLink Advantage Network at 20+ years of condos, Amenify at 15M US homes with 100+ operators, and VTS Activate at 400K+ units, so the wedge is category depth, not the page itself.\nResidents do not search for this: 'apartment group buying' is zero per month on Google Ads and Google Trends for 'group buying' is flat to declining, so there is no organic pull and the Neighbrium founder has publicly documented that Google ads do not work in this category.\nThe sales motion is phone-and-conference-booth B2B against four installed platforms at a $3/unit price point, which means CAC runs hot while ARPU runs thin; a pure software founder with no multifamily Rolodex will not get the first PM meeting.\nVendor supply is local and fragmented; managing a bin-cleaning and dryer-vent pool in one metro is tractable, but replicating that pool across 20 metros is operational work no AI agent closes for you.\nRoast it with your agent\n\nPOTENTIAL PIVOT\n\nSell to regional property managers (10-30 buildings), not residents. Lead with a free Building Savings Audit framed by the FTC $23M, DC AG $434K, and MA AG $500K junk-fee settlements. Ship one category (recurring home services where local vendors already run 20% off at 5-unit minimums), price $3/unit/month plus 12% vendor take, and layer a managed-vendor-network upsell at $6/unit/month. Condo HOAs with no RXP installed are the second door.\n\nRun this angle with your agent\n\nFOUNDER FIT\n\nNot every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo operators with property-management or resident-community connections and...\nTeams pairing marketplace or SaaS product experience with local partnerships ...\nFounders skilled in growth experiments, unit economics, and trust-focused con...\nProduct-only founders without access to buildings, residents, or suppliers\nTeams lacking experience in local sales, marketplace operations, or customer ...\n\nA former regional property manager or multifamily ancillary-services operator who can walk into OPTECH, name ten junk-fee settlements by case number, and has a Rolodex of 20 regional PMs plus five local recurring-service vendors who will take their call. Second-best: a fee-transparency consultant or ex-ElevateOS/Amenify account executive with the same two Rolodexes. Pure software founder with no multifamily background loses to inertia; the buyer will not take the meeting. AI leverage ships the product fast; it does not close the first PM contract.\n\nWHAT IT DEMANDS\n\nB2B sales\n10\nMultifamily domain\n9\nVendor ops\n8\nBuild\n4\nCapital\n5\n\nTHE REALITY\n\nFIRST REVENUE\n\n90-120 days\n\nCAPITAL IN\n\n$15K-$40K\n\nDIFFICULTY\n\nHigh\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card\n\nWHAT YOU'D SELL\n\nThe value ladder.\n\nOperator pays $2-$4 per unit per month for the group-buy module (below ElevateOS bundle, above Amenify floor) Vendor pays 10-15% take rate on cleared orders (Amenify charges 20% on gifts; undercut by 5-10 points) Resident pays nothing; sees per-unit price and threshold meter\n\n1\n\nLEAD MAGNET\n\nBuilding Savings Audit(Free)\n\nA one-page report for the property manager showing current RBP charges, bulk contract spend, and modeled savings if three local vendor categories ran as group buys. Delivered in 48 hours.\n\n2\n\nFRONTEND\n\nSingle-Building Pilot($500 one-time)\n\nOne 90-day pilot at one building in one category (bin cleaning or dryer vent). Flat fee, no SaaS commitment. Operator gets a compliance-ready case study, we get the proof.\n\n3\n\nCORE\n\nGroup Buy Module($3/unit/month + 12% vendor take)\n\nPer-building group-buy page inside the resident experience or as a standalone PWA. Operator pays per door, vendors pay on cleared orders. One category to start, add categories per quarter.\n\n4\n\nCONTINUITY\n\nManaged Vendor Network($6/unit/month all-in)\n\nView the full value ladder\n\nTHE PLAN\n\nIf you started today.\nFirst up.\n\nResidents do not search for apartment group buying. The solution-side keywords show zero volume. The B2B keywords move but cost $12 to $84 a click, and the Neighbrium founder has already said in writing that Google ads do not work in this category; he ships door hangers, direct mail, and goes zip code by zip code. So the first channel is not paid, not SEO, not content. It is direct sales to two ends of the market at once: regional property managers who hold 20 to 200 buildings and local recurring-service vendors who already run building discounts.\n\nSee the detailed plan\nYear one, on a napkin.\nNAPKIN MATH\n\nWhat the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nRegional PMs in one metro with 10-30 buildings\n~40 targets\nClose rate on free audit offer (assumption)\n15%\nSigned PMs year one\n6 PMs\nBuildings live per PM (3 pilot, 3 expansion)\n6 buildings\nUnits per building (Class B/C average)\n120 units\nSaaS: 6 bldgs x 120 units x $3/unit/mo x 12\n$26K ARR\nVendor take: 30% residents x $500/yr x 12%\n$13K ARR\nPilot fees: 6 x $500 one-time\n$3K\nManaged Network upsell on 2 PMs\n$26K ARR\nYear one total booked revenue\n$68K\n\nSix signed buildings in one metro gets to roughly $68K ARR year one. Two of five rows are assumptions, not sourced. The real floor is whether one regional PM signs; without that the model is zero.\n\nTHE CEILING IF IT COMPOUNDS\n$8M-$15M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\nJam on it with your agent.\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cTiming scored 8/10 for \"Group-Buying Platform That Unlocks Collective\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nWhat'd you think of this idea?\nChef's kiss\nPretty interesting\nYou didn't bring the heat\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nFeature request\nProblem\nI'd like a reply\nSend feedback\nHide this widget on this device\nFeedback",
+  "status": "not_started",
+  "notes": "",
+  "_source_url": "https://www.ideabrowser.com/hub/ideas/today",
+  "_scraped_at": "2026-12-12T02:57:27.120482+00:00",
+  "_crawl_had_errors": true
+}
