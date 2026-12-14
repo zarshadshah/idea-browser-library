@@ -1,0 +1,1155 @@
+{
+  "id": "2026-12-14",
+  "date": "2026-12-14",
+  "title": "Preorder Page App That Turns a Creator's Idea Into a Paid Test in Minutes",
+  "tagline": "A solo creator opens a weekend ready to build a course, a membership, or a digital product. They have seen the playbook a hundred times on Indie Hackers and X: ...",
+  "badges": [],
+  "description": "A solo creator opens a weekend ready to build a course, a membership, or a digital product. They have seen the playbook a hundred times on Indie Hackers and X: build the landing page, ask for money, build only what sells. They still fail at it. One builder on X told his followers he burned a month on 8 apps, with 4 rejected by Apple and 4 getting zero users. Another watched most of his products die quietly because nobody knew they existed. Gumroad booked 37,006 paid creators in July 2025, but only 8,507 earned over $100 and 1,536 cleared $1,000. Most creators ship first and find out later.",
+  "scores": {
+    "opportunity": {
+      "score": null,
+      "label": ""
+    },
+    "problem": {
+      "score": null,
+      "label": ""
+    },
+    "feasibility": {
+      "score": null,
+      "label": ""
+    },
+    "whyNow": {
+      "score": null,
+      "label": ""
+    }
+  },
+  "keywords": [],
+  "marketGap": "",
+  "executionPlan": "",
+  "executionDifficulty": {
+    "score": null,
+    "note": ""
+  },
+  "categorization": {
+    "type": null,
+    "market": null,
+    "target": null,
+    "competitor": null
+  },
+  "communitySignals": {},
+  "communitySignalsDetail": "",
+  "communitySignalsRich": {},
+  "otherCommunitiesExtra": {},
+  "businessFitDeep": {},
+  "scoreCardsDeep": {},
+  "valueEquation": "",
+  "marketMatrix": "",
+  "acpFramework": "",
+  "valueLadderDetail": "",
+  "proofSignals": "",
+  "whyNowDetail": "",
+  "keywordAnalysisDetail": "",
+  "newLayoutSections": {
+    "At a Glance": "Active Gumroad sellers\n37,006\nPricing\nFree to $499 per launch\nYear one\n$60K-$140K\nCeiling\n$1.5M-$3M ARR\n\nWHAT YOU SELL\n\nCreator Plan$19/mo\n\nBIGGEST RISK\n\nGumroad ships a one-paragraph preorder generator. They already own the buyer, the checkout, and the brand. A 2-engineer sprint from Gumroad closes the wedge, a\u2026\n\nInterested?\nAdd to project\nBuild this idea",
+    "Why Now": "AI builders shipped 162% more sites in 9 months while creators moved to direct sales\n\nAT A GLANCE\n\nActive Gumroad sellers\n37,006\nPricing\nFree to $499 per launch\nYear one\n$60K-$140K\nCeiling\n$1.5M-$3M ARR\n\nWHAT YOU SELL\n\nCreator Plan$19/mo\n\nBIGGEST RISK\n\nGumroad ships a one-paragraph preorder generator. They already own the buyer, the checkout, and the brand. A 2-engineer sprint from Gumroad closes the wedge, a\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nAI builders shipped 162% more sites in 9 months while creators moved to direct sales\n\nTwo curves cross in 2026. The creator economy hits $310B this year, up 23% from 2025, and 95% of creators now sell direct to fans. Paid memberships (88% adoption), courses (53%), and coaching (51%) are the top three revenue sources: the exact products this tool pre-sells. The buyer pool for a quick paid-demand test is at its biggest point ever, and the money has moved from brand deals to direct checkout.\n\nAt the same time, prompt-to-page tools finally work. Lovable, Bolt, and v0 can ship a full-stack landing page with Supabase and Stripe wired in under 10 minutes from a plain-English prompt. Sites built with Lovable, Emergent, and Base44 grew 162.6% in nine months (5,309 homepages in Dec 2025 to 13,939 in Sep 2026). The AI website builder market itself jumped from $2.69B to $3.24B in a single year. A creator with no code can now get a credible landing page and a working checkout from one paragraph, which was not true in 2024.",
+    "Proof & Signals": "In July 2025, Gumroad founder Sahil Lavingia posted that 37,006 creators made money on Gumroad that month, with 8,507 earning over $100 and 1,536 over $1,000: a concrete ceiling on the paying-creator buyer pool for an adjacent tool.\n\nSAHIL LAVINGIA ON X\n\nA survey of 1,128 course creators found that 85.8% charge less than $100 for their primary course, and 82.5% have served fewer than 300 students: most buyers for a preorder tool run low-ticket, low-volume launches.\n\nLEARNING REVOLUTION ELEARNING STATISTICS 2026\n\nKajabi reports more than 100,000 creators have collectively earned over $9B on its platform (April 2025): a paying creator segment at 100K+ scale exists for direct-to-audience course sales.\n\nKLASIO CITING KAJABI\n\nPayhip reports over 130,000 creators using it to sell digital products including online courses, ebooks, and memberships: another lower-cost platform with a six-figure creator base in the same buyer pool.\n\nHOPP CREATOR ECONOMY STATISTICS\nExplore the evidence",
+    "Market Snapshot": "The receipts.\n\nPAIN\n\n7/10 SEVERITY\n\n\u201cI wasted a month building 8 apps without validating demand. 4 got rejected by Apple. The other 4 got zero users. If you're building apps with AI, here's what I wish someone had told me before I started.\u201d\n\nX / @marcdly_ \u00b7 @marcdly_\n\n\u201cA waitlist is not sales. Do the maths before you celebrate it. When we opened one for an in-person class, I didn't assume everyone on it would buy. So I worked backwards. Our goal: 12 to 16 paid seats. Our planning guess: somewhere between 1 in 5 and 1 in 10\u2026\u201d\n\nX / @iamrobertsmart \u00b7 @iamrobertsmart\n\n\u201cDon't build a waitlist. It is lying to you. People sign up before they see the price. Infomercials knew better: test marketing.\u201d\n\nX / @NoCodeProCode \u00b7 @NoCodeProCode\n\nAll 8 receipts, and where these people gather",
+    "Whitespace": "MARKET GAP\n\nThe tools exist. Nobody has stitched them for the preorder moment\n\nUnderstand the opening\n\nTHE WEDGE\n\nOne input, two outputs in minutes: a landing page and a working payment link, aimed at creators who find Gumroad, Carrd, Stripe links, and Kickstarter too much tool-stitching for a quick demand test.\n\nThe incumbent to beat: Gumroad\n\nPROOF & SIGNALS\n\nIn July 2025, Gumroad founder Sahil Lavingia posted that 37,006 creators made money on Gumroad that month, with 8,507 earning over $100 and 1,536 over $1,000: a concrete ceiling on the paying-creator buyer pool for an adjacent tool.\n\nSAHIL LAVINGIA ON X\n\nA survey of 1,128 course creators found that 85.8% charge less than $100 for their primary course, and 82.5% have served fewer than 300 students: most buyers for a preorder tool run low-ticket, low-volume launches.\n\nLEARNING REVOLUTION ELEARNING STATISTICS 2026\n\nKajabi reports more than 100,000 creators have collectively earned over $9B on its platform (April 2025): a paying creator segment at 100K+ scale exists for direct-to-audience course sales.\n\nKLASIO CITING KAJABI\n\nPayhip reports over 130,000 creators using it to sell digital products including online courses, ebooks, and memberships: another lower-cost platform with a six-figure creator base in the same buyer pool.\n\nHOPP CREATOR ECONOMY STATISTICS\nExplore the evidence",
+    "Who You're Up Against": "9 PLAYERS\n\nGumroad\n\nINCUMBENT\n\nThe default preorder platform for creators: flat 10% fee per sale with no monthly cost, and it already ships a Pre-order product type where creators set a release date and collect card details upfront.\n\nKit\n\nPayhip\n\nThe cheaper Gumroad clone with 130,000+ creators: free plan at 5% per sale with every feature included, Plus at $29/mo (2%), Pro at $99/mo (0%), and it sells to the exact same low-ticket digital-product creator.\n\nStripe Payment Links\n\nCreators make a product in the Stripe dashboard, get a hosted URL, paste it behind a button, and start collecting preorders at the standard 2.9% + $0.30 per US card charge.\n\nCarrd\n\nThe cheapest and most recommended one-page builder for validation: Pro Standard at $19/year adds custom domains, forms, and Stripe/PayPal/Gumroad widgets, with a free tier covering 3 sites.\n\nFigma Make\n\nFigma's AI landing page generator: one prompt produces a complete, publishable landing page bundled into existing Figma seats, so the AI-prompt-to-page core of this idea already ships from a tool the design-aware creator already pays for.\n\nLandingi Lunar\n\nLandingi's Lunar is a prompt-to-landing-page generator priced from about \u00a320/mo, with a full editor and 400+ templates: the generic \"AI landing page from a brief\" category is already crowded with mid-market SaaS offerings aimed at marketers, not creators.\n\nKickstarter\n\nThe crowdfunding alternative for anything physical: 5% platform fee plus ~3% + $0.20 per pledge processing (8-10% all-in, only if the goal is met), but creators still need BackerKit or Kickstarter's pledge manager after the campaign for surveys and shipping.",
+    "People Are Asking For It": "REDDIT\n\n\u201cValidate an idea before you spend any time building it. For courses, spin up an MVP landing page. Presell it. Send an onboarding survey. Then build what people told you they wanted in the course. This is the simplest way to de-risk your business.\u201d\n\nX / @CoreyWilksPsyD \u00b7 @CoreyWilksPsyD\n\n\u201cI use a landing page that can accept payments (free on Mailchimp) in combination with prospective customer conversations to validate my ideas... In five days I was able to get 7 users to pay me up front for two months before I even started on the software\u2026\u201d\n\nIndie Hackers\n\n\u201cBuild a landing page and ask for money. How: Use Carrd or another landing page builder. Build a landing page with a \"pre-order\" button.\u201d\n\nX / @IndieHackers \u00b7 @IndieHackers",
+    "The Verdict": "Should you build this?\n\nREASONS TO BUILD\n\nThe paid preorder page is already the default advice on Indie Hackers and X, so you are selling a tool for a job creators already know they need, not teaching the job.\nPricing by the launch ($49 one-shot, $499 done-with-you) matches how creators actually buy (2-4 launches a year), and beats one Gumroad sale on a $500 course, so the first yes is easy to say.\nDistribution is winnable by a small operator: the first 100 customers live in Reddit threads with 80-110 comments and X reply sections, and Gumroad will not DM 20 creators a day or post daily teardowns.\nTiming stacks: creators moving to direct sales (95% adoption), AI page builders up 20% YoY, and prompt-to-paid-page tools finally match the pitch creators have been hacking together with Carrd and Stripe for years.\n\nREASONS TO NOT BUILD\n\nGumroad already ships a Pre-order product type at 10% + $0.50 with no monthly fee and owns the buyer; a two-engineer sprint to add a one-paragraph generator closes the wedge and the creator never switches.\nSearch is effectively dead: 10/mo for preorder landing page, 170 for Gumroad alternative, flat Google Trends, so you cannot buy growth and must grind community comments one at a time for a year.\nA direct competitor (preorder.page) already owns the category domain and publishes the exact 7-day playbook, so the positioning fight starts on day one, not year two.\nCreators run 2-4 launches a year, so $19/mo subscription churns hard, and the $49 one-shot model demands constant top-of-funnel; without an existing 5K+ creator audience, year one lands at $12K-$18K not $60K+.\nRoast it with your agent",
+    "Founder Fit": "Not every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo creator-economy operators with an audience and experience launching digi...\nTechnical-business pairs skilled in hosted payments, SaaS workflows, and crea...\nTechnical founders without creator access or experience selling to small busi...\nCreators seeking a passive software business without customer support or trus...\n\nA creator-economy operator who already has 5K+ engaged followers in the course, membership, or indie-builder crowd. Someone like a course coach, a creator newsletter writer, or a Gumroad power-seller who pivots to tools. They do not need to build the tech; coding agents ship a prompt-to-page app in a weekend. What they need is the trust and reach to get into the comment sections and DMs the first 100 customers live in. A cold-start solo builder with no audience will spend 6 months on distribution before the first paid kit.\n\nWHAT IT DEMANDS\n\nDistribution\n10\nCreator trust\n9\nSales grit\n8\nProduct taste\n7\nTechnical build\n3\n\nTHE REALITY\n\nFIRST REVENUE\n\n30-60 days\n\nCAPITAL IN\n\n$2K-$10K\n\nDIFFICULTY\n\nHigh\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card",
+    "What You'd Sell": "The value ladder.\n\nFrontend: $49 one-time per launch. Core: Creator plan at $19/mo for unlimited launches, saved defaults, dashboard. Continuity: $499 done-with-you launch pack for $500+ courses and memberships.\n\n1\n\nLEAD MAGNET\n\nPreorder Page Teardown(Free)\n\nPaste any live preorder URL and get a scored report on page copy, price anchor, and checkout friction. Captures email and shows the tool as the fix.\n\n2\n\nFRONTEND\n\nOne-Shot Launch Kit($49 one-time)\n\nOne paragraph in, hosted page plus Stripe checkout out in under 10 minutes. Cap counter, waitlist-to-buy flow, 7-day email sequence included. 30 days of edits.\n\n3\n\nCORE\n\nCreator Plan($19/mo)\n\nUnlimited launches, saved brand defaults, past-test dashboard, A/B price tests. Built for the creator who runs 4-plus pre-sales a year.\n\n4\n\nCONTINUITY\n\nDone-With-You Launch($499 per launch)\n\nView the full value ladder",
+    "The Plan": "If you started today.\nFirst up.\n\nSearch is dead for this product. The core solution terms run at 10 to 170 searches a month, and the trend line is flat. The first 100 customers do not come from Google. They come from the exact threads where creators already ask what to use: r/Entrepreneur, r/SaaS, r/onlinecourses, Indie Hackers, and the reply guys under every X post about validation. Those threads pull 80 to 110 comments each, and the top answers today are Carrd plus Stripe or Gumroad. The wedge is being the better answer in those comments, every time, for six months.\n\nSee the detailed plan\nYear one, on a napkin.",
+    "Napkin Math": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nReddit + X comments per day (assumption)\n20\nFree teardowns captured per month (assumption)\n400\nTeardown to $49 kit conversion (assumption)\n5%\nPaid one-shot launches per month\n20\nRevenue from $49 kits (month 6)\n$980/mo\nCreator Plan upgrades at $19/mo (assumption 15%)\n3/mo new\nCreator Plan MRR by month 12\n~$570\nDone-with-you launches per month (assumption)\n1\nDWY revenue at $499\n$499/mo\nTotal month 12 revenue\n~$2,050/mo\nYear 1 total (ramp from $0)\n$12K-$18K\n\nYear one from a cold start is small: the sales motion is one-at-a-time in communities. A founder with an existing creator audience (5K+ engaged followers) skips the first 4 months of grinding and lands at $60K-$140K year one. Every row above month 3 is an assumption; the price points are verified against Gumroad, Payhip, Kit, and Carrd.\n\nTHE CEILING IF IT COMPOUNDS\n$1.5M-$3M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 7/10 for \"Preorder Page App That Turns a Creator's Idea\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nProblem\nI'd like a reply"
+  },
+  "newLayoutExpandedSections": {
+    "The Full Timing Case": {
+      "text": "7\n/10\nTIMING\n\nCreator economy up 23% to $310B, AI page tool sites grew 162% in 9 months, and direct-to-fan hit 95% adoption; the window is open but the same curves invite competitors.\n\nTwo curves cross in 2026. The creator economy hits $310B this year, up 23% from 2025, and 95% of creators now sell direct to fans. Paid memberships (88% adoption), courses (53%), and coaching (51%) are the top three revenue sources: the exact products this tool pre-sells. The buyer pool for a quick paid-demand test is at its biggest point ever, and the money has moved from brand deals to direct checkout.\n\nAt the same time, prompt-to-page tools finally work. Lovable, Bolt, and v0 can ship a full-stack landing page with Supabase and Stripe wired in under 10 minutes from a plain-English prompt. Sites built with Lovable, Emergent, and Base44 grew 162.6% in nine months (5,309 homepages in Dec 2025 to 13,939 in Sep 2026). The AI website builder market itself jumped from $2.69B to $3.24B in a single year. A creator with no code can now get a credible landing page and a working checkout from one paragraph, which was not true in 2024.\n\nTHE SIGNALS\n\nCreator economy at $310B in 2026, up 23% YoY (Grand View Research).\n95% of creators use direct-to-fan models; subscriptions are the fastest-growing channel (Vetra 2026 report).\nCircle 2026 survey: paid memberships 88%, courses 53%, coaching 51%. The three products this tool pre-sells are the top three creator revenue types.\nLovable + Bolt + v0 ship full-stack apps with Stripe in under 10 minutes from a prompt (HostAdvice 2026 test).\nSites built with Lovable, Emergent, and Base44 grew 162.6% in nine months, Dec 2025 to Sep 2026 (Suff Digital).\nAI website builder market: $2.69B (2025) to $3.24B (2026), +20% YoY (Precedence Research).\nCounter: the general prompt-to-app tools are the reason this is possible AND the reason the window is short. Lovable already ships the capability. The founder's edge has to be creator-specific defaults (course pages, preorder cap counters, waitlist-to-buy flow), distribution into creator communities, and speed, not a better page builder.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Gumroad": "https://gumroad.com",
+        "Grand View Research": "https://www.shortsintel.com/statistics/creator-economy",
+        "Circle 2026 survey": "https://fungies.io/creator-economy-statistics-2026-4/",
+        "Vetra Mobile creator report, 2026": "https://vetramobile.com/blog/creator-economy-trends",
+        "Precedence Research": "https://blog.mean.ceo/ai-website-builder-statistics/",
+        "\u201cI wasted a month building 8 apps without validating demand. 4 got rejected by Apple. The other 4 got zero users. If you're building apps with AI, here's what I wish someone had told me before I start": "https://x.com/marcdly_/status/2129635943741366767",
+        "\u201cA waitlist is not sales. Do the maths before you celebrate it. When we opened one for an in-person class, I didn't assume everyone on it would buy. So I worked backwards. Our goal: 12 to 16 paid seat": "https://x.com/iamrobertsmart/status/2130993362652024948",
+        "\u201cDon't build a waitlist. It is lying to you. People sign up before they see the price. Infomercials knew better: test marketing.\u201d\n\nX / @NoCodeProCode \u00b7 @NoCodeProCode": "https://x.com/NoCodeProCode/status/2130603556826734752",
+        "SAHIL LAVINGIA ON X": "https://x.com/shl/status/1951391560588992795",
+        "LEARNING REVOLUTION ELEARNING STATISTICS 2026": "https://www.learningrevolution.net/elearning-statistics/",
+        "KLASIO CITING KAJABI": "https://klasio.com/blog/13589/online-course-creator-trends",
+        "HOPP CREATOR ECONOMY STATISTICS": "https://www.hopp.co/post/creator-economy-statistics",
+        "Gumroad\n\nINCUMBENT\n\nThe default preorder platform for creators: flat 10% fee per sale with no monthly cost, and it already ships a Pre-order product type where creators set a release date and collect": "https://gumroad.com",
+        "Kit": "https://kit.com/pricing",
+        "Payhip\n\nThe cheaper Gumroad clone with 130,000+ creators: free plan at 5% per sale with every feature included, Plus at $29/mo (2%), Pro at $99/mo (0%), and it sells to the exact same low-ticket digit": "https://payhip.com/pricing",
+        "Stripe Payment Links\n\nCreators make a product in the Stripe dashboard, get a hosted URL, paste it behind a button, and start collecting preorders at the standard 2.9% + $0.30 per US card charge.": "https://stripe.com/payments/payment-links",
+        "Carrd\n\nThe cheapest and most recommended one-page builder for validation: Pro Standard at $19/year adds custom domains, forms, and Stripe/PayPal/Gumroad widgets, with a free tier covering 3 sites.": "https://carrd.co",
+        "Figma Make\n\nFigma's AI landing page generator: one prompt produces a complete, publishable landing page bundled into existing Figma seats, so the AI-prompt-to-page core of this idea already ships from": "https://www.figma.com/solutions/ai-landing-page-generator/",
+        "Landingi Lunar\n\nLandingi's Lunar is a prompt-to-landing-page generator priced from about \u00a320/mo, with a full editor and 400+ templates: the generic \"AI landing page from a brief\" category is already c": "https://landingi.com/landing-page/ai-landing-page-generator/",
+        "Kickstarter\n\nThe crowdfunding alternative for anything physical: 5% platform fee plus ~3% + $0.20 per pledge processing (8-10% all-in, only if the goal is met), but creators still need BackerKit or Ki": "https://www.kickstarter.com/help/fees",
+        "\u201cValidate an idea before you spend any time building it. For courses, spin up an MVP landing page. Presell it. Send an onboarding survey. Then build what people told you they wanted in the course. Thi": "https://x.com/CoreyWilksPsyD/status/1656997385774460931",
+        "\u201cI use a landing page that can accept payments (free on Mailchimp) in combination with prospective customer conversations to validate my ideas... In five days I was able to get 7 users to pay me up fr": "https://www.indiehackers.com/post/how-i-validate-ideas-and-generate-mrr-immediately-system-8f522c8ff0",
+        "\u201cBuild a landing page and ask for money. How: Use Carrd or another landing page builder. Build a landing page with a \"pre-order\" button.\u201d\n\nX / @IndieHackers \u00b7 @IndieHackers": "https://x.com/IndieHackers/status/1737896320315101490"
+      }
+    },
+    "Proof & Signals (Full)": {
+      "text": "THE HARD NUMBERS\n\nIn July 2025, Gumroad founder Sahil Lavingia posted that 37,006 creators made money on Gumroad that month, with 8,507 earning over $100 and 1,536 over $1,000: a concrete ceiling on the paying-creator buyer pool for an adjacent tool.\n\nSAHIL LAVINGIA ON X\n\nA survey of 1,128 course creators found that 85.8% charge less than $100 for their primary course, and 82.5% have served fewer than 300 students: most buyers for a preorder tool run low-ticket, low-volume launches.\n\nLEARNING REVOLUTION ELEARNING STATISTICS 2026\n\nKajabi reports more than 100,000 creators have collectively earned over $9B on its platform (April 2025): a paying creator segment at 100K+ scale exists for direct-to-audience course sales.\n\nKLASIO CITING KAJABI\n\nPayhip reports over 130,000 creators using it to sell digital products including online courses, ebooks, and memberships: another lower-cost platform with a six-figure creator base in the same buyer pool.\n\nHOPP CREATOR ECONOMY STATISTICS\n\nPEOPLE ARE ASKING FOR IT\n\n\u201cValidate an idea before you spend any time building it. For courses, spin up an MVP landing page. Presell it. Send an onboarding survey. Then build what people told you they wanted in the course. This is the simplest way to de-risk your business.\u201d\n\nX / @CoreyWilksPsyD \u00b7 @CoreyWilksPsyD\n\n\u201cI use a landing page that can accept payments (free on Mailchimp) in combination with prospective customer conversations to validate my ideas... In five days I was able to get 7 users to pay me up front for two months before I even started on the software\u2026\u201d\n\nIndie Hackers\n\n\u201cBuild a landing page and ask for money. How: Use Carrd or another landing page builder. Build a landing page with a \"pre-order\" button.\u201d\n\nX / @IndieHackers \u00b7 @IndieHackers\n\nWHAT THE RESEARCH SAYS\n\nCreator monetization is growing\u2014but that validates the market context, not this tool\nThe workflow gap is plausible; willingness to pay remains unproven\nNo direct product traction, paid pilots, or preorder conversion evidence was supplied\n\nThe evidence supports an adjacent-market opportunity, not validated demand for a dedicated preorder-page generator. Creator advertising and creator-software estimates point to a growing ecosystem, while the analyses identify a plausible job: help creators test paid demand before building and avoid stitching together pages, checkout, email, and tracking. But the supplied data reports no Shipmas users, revenue, paid pilots, conversion results, or willingness-to-pay evidence. Existing tools cover much of the proposed functionality, so the strongest test is a paid pilot for a complete presale workflow\u2014not a page generator alone.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Gumroad": "https://gumroad.com",
+        "Grand View Research": "https://www.shortsintel.com/statistics/creator-economy",
+        "Circle 2026 survey": "https://fungies.io/creator-economy-statistics-2026-4/",
+        "Vetra Mobile creator report, 2026": "https://vetramobile.com/blog/creator-economy-trends",
+        "Precedence Research": "https://blog.mean.ceo/ai-website-builder-statistics/",
+        "\u201cI wasted a month building 8 apps without validating demand. 4 got rejected by Apple. The other 4 got zero users. If you're building apps with AI, here's what I wish someone had told me before I start": "https://x.com/marcdly_/status/2129635943741366767",
+        "\u201cA waitlist is not sales. Do the maths before you celebrate it. When we opened one for an in-person class, I didn't assume everyone on it would buy. So I worked backwards. Our goal: 12 to 16 paid seat": "https://x.com/iamrobertsmart/status/2130993362652024948",
+        "\u201cDon't build a waitlist. It is lying to you. People sign up before they see the price. Infomercials knew better: test marketing.\u201d\n\nX / @NoCodeProCode \u00b7 @NoCodeProCode": "https://x.com/NoCodeProCode/status/2130603556826734752",
+        "SAHIL LAVINGIA ON X": "https://x.com/shl/status/1951391560588992795",
+        "LEARNING REVOLUTION ELEARNING STATISTICS 2026": "https://www.learningrevolution.net/elearning-statistics/",
+        "KLASIO CITING KAJABI": "https://klasio.com/blog/13589/online-course-creator-trends",
+        "HOPP CREATOR ECONOMY STATISTICS": "https://www.hopp.co/post/creator-economy-statistics",
+        "Gumroad\n\nINCUMBENT\n\nThe default preorder platform for creators: flat 10% fee per sale with no monthly cost, and it already ships a Pre-order product type where creators set a release date and collect": "https://gumroad.com",
+        "Kit": "https://kit.com/pricing",
+        "Payhip\n\nThe cheaper Gumroad clone with 130,000+ creators: free plan at 5% per sale with every feature included, Plus at $29/mo (2%), Pro at $99/mo (0%), and it sells to the exact same low-ticket digit": "https://payhip.com/pricing",
+        "Stripe Payment Links\n\nCreators make a product in the Stripe dashboard, get a hosted URL, paste it behind a button, and start collecting preorders at the standard 2.9% + $0.30 per US card charge.": "https://stripe.com/payments/payment-links",
+        "Carrd\n\nThe cheapest and most recommended one-page builder for validation: Pro Standard at $19/year adds custom domains, forms, and Stripe/PayPal/Gumroad widgets, with a free tier covering 3 sites.": "https://carrd.co",
+        "Figma Make\n\nFigma's AI landing page generator: one prompt produces a complete, publishable landing page bundled into existing Figma seats, so the AI-prompt-to-page core of this idea already ships from": "https://www.figma.com/solutions/ai-landing-page-generator/",
+        "Landingi Lunar\n\nLandingi's Lunar is a prompt-to-landing-page generator priced from about \u00a320/mo, with a full editor and 400+ templates: the generic \"AI landing page from a brief\" category is already c": "https://landingi.com/landing-page/ai-landing-page-generator/",
+        "Kickstarter\n\nThe crowdfunding alternative for anything physical: 5% platform fee plus ~3% + $0.20 per pledge processing (8-10% all-in, only if the goal is met), but creators still need BackerKit or Ki": "https://www.kickstarter.com/help/fees",
+        "\u201cValidate an idea before you spend any time building it. For courses, spin up an MVP landing page. Presell it. Send an onboarding survey. Then build what people told you they wanted in the course. Thi": "https://x.com/CoreyWilksPsyD/status/1656997385774460931",
+        "\u201cI use a landing page that can accept payments (free on Mailchimp) in combination with prospective customer conversations to validate my ideas... In five days I was able to get 7 users to pay me up fr": "https://www.indiehackers.com/post/how-i-validate-ideas-and-generate-mrr-immediately-system-8f522c8ff0",
+        "\u201cBuild a landing page and ask for money. How: Use Carrd or another landing page builder. Build a landing page with a \"pre-order\" button.\u201d\n\nX / @IndieHackers \u00b7 @IndieHackers": "https://x.com/IndieHackers/status/1737896320315101490"
+      }
+    },
+    "The Opening (Full Market Analysis)": {
+      "text": "Every piece of the preorder stack already ships. Gumroad gives creators a hosted page and a Pre-order product type at 10% + $0.50 per sale with no monthly fee. Payhip does it cheaper at 5% on the free plan. Kit bundles email and a Commerce checkout at 3.5% plus 30 cents per sale. Carrd builds a one-page site for $19 a year with a Stripe or Gumroad widget. Stripe Payment Links give any creator a hosted checkout for free. The DIY playbook (Carrd page plus Stripe link plus Zapier to a spreadsheet) is a named 7-day build inside creator communities.\n\nThe direct competitor is already live. preorder.page sits on the exact category domain, publishes the DIY playbook, and sells a dedicated preorder builder. Generic AI page tools like Figma Make, Jotform, Unbounce AI, Landingi Lunar, Base44, Sitekick and CodeDesign all ship prompt-to-page for $20 to $200 a month. None of them target creators, none output a working payment link, and none wire in a cap counter or a waitlist-to-buy flow by default.\n\nThe incumbent risk is Gumroad, not a new AI page tool. A two-engineer sprint from Gumroad to add 'write me a preorder page from this product description' closes the wedge. The founder has to earn the creator relationship fast enough that the first 1,000 buyers never try Gumroad's version.\n\nGumroad: the real incumbent. A hosted page, Pre-order product type, and 10% + $0.50 per sale with no monthly cost. Every creator in this buyer pool has a Gumroad account already.\n\nCarrd plus Stripe Payment Links: the actual DIY status quo. $19 a year plus 2.9% + $0.30 per sale, stitched by the creator in an afternoon.\n\nPayhip: Gumroad for 5%. Free plan, 130,000+ creators, same buyer, same product shape. Cheaper, less brand.\n\nGeneric AI page tools (Figma Make, Jotform, Unbounce, Landingi Lunar, Base44, Sitekick, CodeDesign): prompt-to-page is a commodity feature at $20-$200/mo. None target creators or output a working payment link.\n\nKickstarter: 8-10% all-in, built for a product launch event with a goal and video, not a weekend validation test for a $49 course.\n\npreorder.page: already owns the category domain, publishes the exact playbook, and is pitching a dedicated preorder builder. A direct competitor is on the board, not a theoretical risk.\n\nYour way in: One input, two outputs in minutes: a landing page and a working payment link, aimed at creators who find Gumroad, Carrd, Stripe links, and Kickstarter too much tool-stitching for a quick demand test.\n\nThe incumbent to beat: Gumroad\n\nWHO\u2019S ALREADY IN THE MARKET\n\nGumroad\n\nINCUMBENT\n\nThe default preorder platform for creators: flat 10% fee per sale with no monthly cost, and it already ships a Pre-order product type where creators set a release date and collect card details upfront.\n\nKit\n\nPayhip\n\nThe cheaper Gumroad clone with 130,000+ creators: free plan at 5% per sale with every feature included, Plus at $29/mo (2%), Pro at $99/mo (0%), and it sells to the exact same low-ticket digital-product creator.\n\nStripe Payment Links\n\nCreators make a product in the Stripe dashboard, get a hosted URL, paste it behind a button, and start collecting preorders at the standard 2.9% + $0.30 per US card charge.\n\nCarrd\n\nThe cheapest and most recommended one-page builder for validation: Pro Standard at $19/year adds custom domains, forms, and Stripe/PayPal/Gumroad widgets, with a free tier covering 3 sites.\n\nFigma Make\n\nFigma's AI landing page generator: one prompt produces a complete, publishable landing page bundled into existing Figma seats, so the AI-prompt-to-page core of this idea already ships from a tool the design-aware creator already pays for.\n\nLandingi Lunar\n\nLandingi's Lunar is a prompt-to-landing-page generator priced from about \u00a320/mo, with a full editor and 400+ templates: the generic \"AI landing page from a brief\" category is already crowded with mid-market SaaS offerings aimed at marketers, not creators.\n\nKickstarter\n\nThe crowdfunding alternative for anything physical: 5% platform fee plus ~3% + $0.20 per pledge processing (8-10% all-in, only if the goal is met), but creators still need BackerKit or Kickstarter's pledge manager after the campaign for surveys and shipping.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Gumroad": "https://gumroad.com",
+        "Grand View Research": "https://www.shortsintel.com/statistics/creator-economy",
+        "Circle 2026 survey": "https://fungies.io/creator-economy-statistics-2026-4/",
+        "Vetra Mobile creator report, 2026": "https://vetramobile.com/blog/creator-economy-trends",
+        "Precedence Research": "https://blog.mean.ceo/ai-website-builder-statistics/",
+        "\u201cI wasted a month building 8 apps without validating demand. 4 got rejected by Apple. The other 4 got zero users. If you're building apps with AI, here's what I wish someone had told me before I start": "https://x.com/marcdly_/status/2129635943741366767",
+        "\u201cA waitlist is not sales. Do the maths before you celebrate it. When we opened one for an in-person class, I didn't assume everyone on it would buy. So I worked backwards. Our goal: 12 to 16 paid seat": "https://x.com/iamrobertsmart/status/2130993362652024948",
+        "\u201cDon't build a waitlist. It is lying to you. People sign up before they see the price. Infomercials knew better: test marketing.\u201d\n\nX / @NoCodeProCode \u00b7 @NoCodeProCode": "https://x.com/NoCodeProCode/status/2130603556826734752",
+        "SAHIL LAVINGIA ON X": "https://x.com/shl/status/1951391560588992795",
+        "LEARNING REVOLUTION ELEARNING STATISTICS 2026": "https://www.learningrevolution.net/elearning-statistics/",
+        "KLASIO CITING KAJABI": "https://klasio.com/blog/13589/online-course-creator-trends",
+        "HOPP CREATOR ECONOMY STATISTICS": "https://www.hopp.co/post/creator-economy-statistics",
+        "Gumroad\n\nINCUMBENT\n\nThe default preorder platform for creators: flat 10% fee per sale with no monthly cost, and it already ships a Pre-order product type where creators set a release date and collect": "https://gumroad.com",
+        "Kit": "https://kit.com/pricing",
+        "Payhip\n\nThe cheaper Gumroad clone with 130,000+ creators: free plan at 5% per sale with every feature included, Plus at $29/mo (2%), Pro at $99/mo (0%), and it sells to the exact same low-ticket digit": "https://payhip.com/pricing",
+        "Stripe Payment Links\n\nCreators make a product in the Stripe dashboard, get a hosted URL, paste it behind a button, and start collecting preorders at the standard 2.9% + $0.30 per US card charge.": "https://stripe.com/payments/payment-links",
+        "Carrd\n\nThe cheapest and most recommended one-page builder for validation: Pro Standard at $19/year adds custom domains, forms, and Stripe/PayPal/Gumroad widgets, with a free tier covering 3 sites.": "https://carrd.co",
+        "Figma Make\n\nFigma's AI landing page generator: one prompt produces a complete, publishable landing page bundled into existing Figma seats, so the AI-prompt-to-page core of this idea already ships from": "https://www.figma.com/solutions/ai-landing-page-generator/",
+        "Landingi Lunar\n\nLandingi's Lunar is a prompt-to-landing-page generator priced from about \u00a320/mo, with a full editor and 400+ templates: the generic \"AI landing page from a brief\" category is already c": "https://landingi.com/landing-page/ai-landing-page-generator/",
+        "Kickstarter\n\nThe crowdfunding alternative for anything physical: 5% platform fee plus ~3% + $0.20 per pledge processing (8-10% all-in, only if the goal is met), but creators still need BackerKit or Ki": "https://www.kickstarter.com/help/fees",
+        "\u201cValidate an idea before you spend any time building it. For courses, spin up an MVP landing page. Presell it. Send an onboarding survey. Then build what people told you they wanted in the course. Thi": "https://x.com/CoreyWilksPsyD/status/1656997385774460931",
+        "\u201cI use a landing page that can accept payments (free on Mailchimp) in combination with prospective customer conversations to validate my ideas... In five days I was able to get 7 users to pay me up fr": "https://www.indiehackers.com/post/how-i-validate-ideas-and-generate-mrr-immediately-system-8f522c8ff0",
+        "\u201cBuild a landing page and ask for money. How: Use Carrd or another landing page builder. Build a landing page with a \"pre-order\" button.\u201d\n\nX / @IndieHackers \u00b7 @IndieHackers": "https://x.com/IndieHackers/status/1737896320315101490"
+      }
+    },
+    "The Detailed Plan": {
+      "text": "Launch a self-serve presale SaaS that helps creators publish a preorder page, accept payments, and test demand\u2014with clear delivery and refund terms built in. Start with 20\u201330 creators and integrate hosted checkout plus campaign analytics to track visits, sales, and refunds. Then validate repeat use and pricing before expanding into multi-campaign tools and creator integrations. Ready to turn presales into a repeatable workflow?\n\nTHE FIRST MOVES\n\n1\nWithin 7 days, schedule 10 interviews with creators who have launched or are preparing a paid course, download, or community; ask them to walk through their actual workflow and costs.\n2\nCreate a simple product page and presale readiness checker that tests the core positioning and collects applications from creators with a launch planned within 60 days.\n3\nRecruit the first 5 pilot creators and agree on campaign measures, including time to publish, paid commitments, refunds, support time, and willingness to pay.\n\nTHE MVP\n\nValidate with 20\u201330 audience-owning creators who have a defined offer and launch planned within 30\u201360 days. Build a self-serve web MVP for editable page generation, hosted checkout integration, waitlist or preorder options, clear delivery and refund disclosures, basic campaign analytics, and customer updates.\n\nWHERE THE FIRST USERS COME FROM\n\nCreator, newsletter, course, and digital-product communities \u00b7 Reach creators already discussing product launches, platform choices, and validation; use communities for research and qualified pilot recruitment.\n\nEducational search content \u00b7 Creators actively search for help selling digital products and preselling courses, although these adjacent keywords do not by themselves prove demand for this SaaS.\n\nCreator educator and launch-coach partnerships \u00b7 Creator educators and launch coaches can introduce the product to creators who already have audiences and near-term launch plans.\n\nTIMELINE\n\n1-2 weeks\n\nBUDGET\n\n$0-10K\n\nTHE MILESTONE\n\nWithin 12 months, reach 500 active creator accounts, 100 creators running paid campaigns, and at least 30% of eligible pilot users paying or returning for a second campaign, while keeping refunds and support costs manageable.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Gumroad": "https://gumroad.com",
+        "Grand View Research": "https://www.shortsintel.com/statistics/creator-economy",
+        "Circle 2026 survey": "https://fungies.io/creator-economy-statistics-2026-4/",
+        "Vetra Mobile creator report, 2026": "https://vetramobile.com/blog/creator-economy-trends",
+        "Precedence Research": "https://blog.mean.ceo/ai-website-builder-statistics/",
+        "\u201cI wasted a month building 8 apps without validating demand. 4 got rejected by Apple. The other 4 got zero users. If you're building apps with AI, here's what I wish someone had told me before I start": "https://x.com/marcdly_/status/2129635943741366767",
+        "\u201cA waitlist is not sales. Do the maths before you celebrate it. When we opened one for an in-person class, I didn't assume everyone on it would buy. So I worked backwards. Our goal: 12 to 16 paid seat": "https://x.com/iamrobertsmart/status/2130993362652024948",
+        "\u201cDon't build a waitlist. It is lying to you. People sign up before they see the price. Infomercials knew better: test marketing.\u201d\n\nX / @NoCodeProCode \u00b7 @NoCodeProCode": "https://x.com/NoCodeProCode/status/2130603556826734752",
+        "SAHIL LAVINGIA ON X": "https://x.com/shl/status/1951391560588992795",
+        "LEARNING REVOLUTION ELEARNING STATISTICS 2026": "https://www.learningrevolution.net/elearning-statistics/",
+        "KLASIO CITING KAJABI": "https://klasio.com/blog/13589/online-course-creator-trends",
+        "HOPP CREATOR ECONOMY STATISTICS": "https://www.hopp.co/post/creator-economy-statistics",
+        "Gumroad\n\nINCUMBENT\n\nThe default preorder platform for creators: flat 10% fee per sale with no monthly cost, and it already ships a Pre-order product type where creators set a release date and collect": "https://gumroad.com",
+        "Kit": "https://kit.com/pricing",
+        "Payhip\n\nThe cheaper Gumroad clone with 130,000+ creators: free plan at 5% per sale with every feature included, Plus at $29/mo (2%), Pro at $99/mo (0%), and it sells to the exact same low-ticket digit": "https://payhip.com/pricing",
+        "Stripe Payment Links\n\nCreators make a product in the Stripe dashboard, get a hosted URL, paste it behind a button, and start collecting preorders at the standard 2.9% + $0.30 per US card charge.": "https://stripe.com/payments/payment-links",
+        "Carrd\n\nThe cheapest and most recommended one-page builder for validation: Pro Standard at $19/year adds custom domains, forms, and Stripe/PayPal/Gumroad widgets, with a free tier covering 3 sites.": "https://carrd.co",
+        "Figma Make\n\nFigma's AI landing page generator: one prompt produces a complete, publishable landing page bundled into existing Figma seats, so the AI-prompt-to-page core of this idea already ships from": "https://www.figma.com/solutions/ai-landing-page-generator/",
+        "Landingi Lunar\n\nLandingi's Lunar is a prompt-to-landing-page generator priced from about \u00a320/mo, with a full editor and 400+ templates: the generic \"AI landing page from a brief\" category is already c": "https://landingi.com/landing-page/ai-landing-page-generator/",
+        "Kickstarter\n\nThe crowdfunding alternative for anything physical: 5% platform fee plus ~3% + $0.20 per pledge processing (8-10% all-in, only if the goal is met), but creators still need BackerKit or Ki": "https://www.kickstarter.com/help/fees",
+        "\u201cValidate an idea before you spend any time building it. For courses, spin up an MVP landing page. Presell it. Send an onboarding survey. Then build what people told you they wanted in the course. Thi": "https://x.com/CoreyWilksPsyD/status/1656997385774460931",
+        "\u201cI use a landing page that can accept payments (free on Mailchimp) in combination with prospective customer conversations to validate my ideas... In five days I was able to get 7 users to pay me up fr": "https://www.indiehackers.com/post/how-i-validate-ideas-and-generate-mrr-immediately-system-8f522c8ff0",
+        "\u201cBuild a landing page and ask for money. How: Use Carrd or another landing page builder. Build a landing page with a \"pre-order\" button.\u201d\n\nX / @IndieHackers \u00b7 @IndieHackers": "https://x.com/IndieHackers/status/1737896320315101490"
+      }
+    },
+    "The Full Value Ladder": {
+      "text": "1\n\nLEAD MAGNET\n\nPreorder Page Teardown(Free)\n\nPaste any live preorder URL and get a scored report on page copy, price anchor, and checkout friction. Captures email and shows the tool as the fix.\n\n2\n\nFRONTEND\n\nOne-Shot Launch Kit($49 one-time)\n\nOne paragraph in, hosted page plus Stripe checkout out in under 10 minutes. Cap counter, waitlist-to-buy flow, 7-day email sequence included. 30 days of edits.\n\n3\n\nCORE\n\nCreator Plan($19/mo)\n\nUnlimited launches, saved brand defaults, past-test dashboard, A/B price tests. Built for the creator who runs 4-plus pre-sales a year.\n\n4\n\nCONTINUITY\n\nDone-With-You Launch($499 per launch)\n\nCustom page build, copy pass, Stripe review, and a 30-minute launch call. For coaches and course creators pre-selling $500+ offers.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Gumroad": "https://gumroad.com",
+        "Grand View Research": "https://www.shortsintel.com/statistics/creator-economy",
+        "Circle 2026 survey": "https://fungies.io/creator-economy-statistics-2026-4/",
+        "Vetra Mobile creator report, 2026": "https://vetramobile.com/blog/creator-economy-trends",
+        "Precedence Research": "https://blog.mean.ceo/ai-website-builder-statistics/",
+        "\u201cI wasted a month building 8 apps without validating demand. 4 got rejected by Apple. The other 4 got zero users. If you're building apps with AI, here's what I wish someone had told me before I start": "https://x.com/marcdly_/status/2129635943741366767",
+        "\u201cA waitlist is not sales. Do the maths before you celebrate it. When we opened one for an in-person class, I didn't assume everyone on it would buy. So I worked backwards. Our goal: 12 to 16 paid seat": "https://x.com/iamrobertsmart/status/2130993362652024948",
+        "\u201cDon't build a waitlist. It is lying to you. People sign up before they see the price. Infomercials knew better: test marketing.\u201d\n\nX / @NoCodeProCode \u00b7 @NoCodeProCode": "https://x.com/NoCodeProCode/status/2130603556826734752",
+        "SAHIL LAVINGIA ON X": "https://x.com/shl/status/1951391560588992795",
+        "LEARNING REVOLUTION ELEARNING STATISTICS 2026": "https://www.learningrevolution.net/elearning-statistics/",
+        "KLASIO CITING KAJABI": "https://klasio.com/blog/13589/online-course-creator-trends",
+        "HOPP CREATOR ECONOMY STATISTICS": "https://www.hopp.co/post/creator-economy-statistics",
+        "Gumroad\n\nINCUMBENT\n\nThe default preorder platform for creators: flat 10% fee per sale with no monthly cost, and it already ships a Pre-order product type where creators set a release date and collect": "https://gumroad.com",
+        "Kit": "https://kit.com/pricing",
+        "Payhip\n\nThe cheaper Gumroad clone with 130,000+ creators: free plan at 5% per sale with every feature included, Plus at $29/mo (2%), Pro at $99/mo (0%), and it sells to the exact same low-ticket digit": "https://payhip.com/pricing",
+        "Stripe Payment Links\n\nCreators make a product in the Stripe dashboard, get a hosted URL, paste it behind a button, and start collecting preorders at the standard 2.9% + $0.30 per US card charge.": "https://stripe.com/payments/payment-links",
+        "Carrd\n\nThe cheapest and most recommended one-page builder for validation: Pro Standard at $19/year adds custom domains, forms, and Stripe/PayPal/Gumroad widgets, with a free tier covering 3 sites.": "https://carrd.co",
+        "Figma Make\n\nFigma's AI landing page generator: one prompt produces a complete, publishable landing page bundled into existing Figma seats, so the AI-prompt-to-page core of this idea already ships from": "https://www.figma.com/solutions/ai-landing-page-generator/",
+        "Landingi Lunar\n\nLandingi's Lunar is a prompt-to-landing-page generator priced from about \u00a320/mo, with a full editor and 400+ templates: the generic \"AI landing page from a brief\" category is already c": "https://landingi.com/landing-page/ai-landing-page-generator/",
+        "Kickstarter\n\nThe crowdfunding alternative for anything physical: 5% platform fee plus ~3% + $0.20 per pledge processing (8-10% all-in, only if the goal is met), but creators still need BackerKit or Ki": "https://www.kickstarter.com/help/fees",
+        "\u201cValidate an idea before you spend any time building it. For courses, spin up an MVP landing page. Presell it. Send an onboarding survey. Then build what people told you they wanted in the course. Thi": "https://x.com/CoreyWilksPsyD/status/1656997385774460931",
+        "\u201cI use a landing page that can accept payments (free on Mailchimp) in combination with prospective customer conversations to validate my ideas... In five days I was able to get 7 users to pay me up fr": "https://www.indiehackers.com/post/how-i-validate-ideas-and-generate-mrr-immediately-system-8f522c8ff0",
+        "\u201cBuild a landing page and ask for money. How: Use Carrd or another landing page builder. Build a landing page with a \"pre-order\" button.\u201d\n\nX / @IndieHackers \u00b7 @IndieHackers": "https://x.com/IndieHackers/status/1737896320315101490"
+      }
+    }
+  },
+  "glancePopups": {
+    "THE CEILING IF IT COMPOUNDS $1.5M-$3M ARR": {
+      "text": "Where the ceiling comes from.\nWHAT $1.5M ARR TAKES\nPaying creators on Gumroad/mo (verified, July 2025)\nSerious creators earning $100+/mo on Gumroad\n8,507\nTarget: 3% of serious creators on $19/mo plan\n255\nCreator Plan ARR at $19/mo\n~$58K\nOne-shot kits: 500 launches/mo at $49\n~$294K ARR\nDone-with-you: 15/mo at $499\n~$90K ARR\nAffiliate rev-share from Stripe/Kit referrals\n~$50K ARR\nEnterprise: 10 course platforms at $2K/mo white-label\n~$240K ARR\nPaid teardown reports (bulk, agencies)\n~$120K ARR\nHonest ceiling is $1.5M-$3M ARR, not the brief's $500K. It requires stacking 5 revenue streams against a buyer pool capped at ~10K serious paying creators on Gumroad plus ~130K on Payhip. The $500K ARR target is realistic in year 2-3 if the one-shot kit hits ~500 launches/month and Creator Plan holds 200+ subscribers. Above $3M, the founder is competing with Gumroad and Kit directly, and that fight is not winnable on tooling alone.\nTHE CEILING\nTHE NEXT STEP\nIf you're serious about building a cash-flowing business.",
+      "links": {
+        "Gumroad": "https://gumroad.com",
+        "Grand View Research": "https://www.shortsintel.com/statistics/creator-economy",
+        "Circle 2026 survey": "https://fungies.io/creator-economy-statistics-2026-4/",
+        "Vetra Mobile creator report, 2026": "https://vetramobile.com/blog/creator-economy-trends",
+        "Precedence Research": "https://blog.mean.ceo/ai-website-builder-statistics/",
+        "\u201cI wasted a month building 8 apps without validating demand. 4 got rejected by Apple. The other 4 got zero users. If you're building apps with AI, here's what I wish someone had told me before I start": "https://x.com/marcdly_/status/2129635943741366767",
+        "\u201cA waitlist is not sales. Do the maths before you celebrate it. When we opened one for an in-person class, I didn't assume everyone on it would buy. So I worked backwards. Our goal: 12 to 16 paid seat": "https://x.com/iamrobertsmart/status/2130993362652024948",
+        "\u201cDon't build a waitlist. It is lying to you. People sign up before they see the price. Infomercials knew better: test marketing.\u201d\n\nX / @NoCodeProCode \u00b7 @NoCodeProCode": "https://x.com/NoCodeProCode/status/2130603556826734752",
+        "SAHIL LAVINGIA ON X": "https://x.com/shl/status/1951391560588992795",
+        "LEARNING REVOLUTION ELEARNING STATISTICS 2026": "https://www.learningrevolution.net/elearning-statistics/",
+        "KLASIO CITING KAJABI": "https://klasio.com/blog/13589/online-course-creator-trends",
+        "HOPP CREATOR ECONOMY STATISTICS": "https://www.hopp.co/post/creator-economy-statistics",
+        "Gumroad\n\nINCUMBENT\n\nThe default preorder platform for creators: flat 10% fee per sale with no monthly cost, and it already ships a Pre-order product type where creators set a release date and collect": "https://gumroad.com",
+        "Kit": "https://kit.com/pricing",
+        "Payhip\n\nThe cheaper Gumroad clone with 130,000+ creators: free plan at 5% per sale with every feature included, Plus at $29/mo (2%), Pro at $99/mo (0%), and it sells to the exact same low-ticket digit": "https://payhip.com/pricing",
+        "Stripe Payment Links\n\nCreators make a product in the Stripe dashboard, get a hosted URL, paste it behind a button, and start collecting preorders at the standard 2.9% + $0.30 per US card charge.": "https://stripe.com/payments/payment-links",
+        "Carrd\n\nThe cheapest and most recommended one-page builder for validation: Pro Standard at $19/year adds custom domains, forms, and Stripe/PayPal/Gumroad widgets, with a free tier covering 3 sites.": "https://carrd.co",
+        "Figma Make\n\nFigma's AI landing page generator: one prompt produces a complete, publishable landing page bundled into existing Figma seats, so the AI-prompt-to-page core of this idea already ships from": "https://www.figma.com/solutions/ai-landing-page-generator/",
+        "Landingi Lunar\n\nLandingi's Lunar is a prompt-to-landing-page generator priced from about \u00a320/mo, with a full editor and 400+ templates: the generic \"AI landing page from a brief\" category is already c": "https://landingi.com/landing-page/ai-landing-page-generator/",
+        "Kickstarter\n\nThe crowdfunding alternative for anything physical: 5% platform fee plus ~3% + $0.20 per pledge processing (8-10% all-in, only if the goal is met), but creators still need BackerKit or Ki": "https://www.kickstarter.com/help/fees",
+        "\u201cValidate an idea before you spend any time building it. For courses, spin up an MVP landing page. Presell it. Send an onboarding survey. Then build what people told you they wanted in the course. Thi": "https://x.com/CoreyWilksPsyD/status/1656997385774460931",
+        "\u201cI use a landing page that can accept payments (free on Mailchimp) in combination with prospective customer conversations to validate my ideas... In five days I was able to get 7 users to pay me up fr": "https://www.indiehackers.com/post/how-i-validate-ideas-and-generate-mrr-immediately-system-8f522c8ff0",
+        "\u201cBuild a landing page and ask for money. How: Use Carrd or another landing page builder. Build a landing page with a \"pre-order\" button.\u201d\n\nX / @IndieHackers \u00b7 @IndieHackers": "https://x.com/IndieHackers/status/1737896320315101490"
+      }
+    }
+  },
+  "overallScore": null,
+  "painScore": null,
+  "timingScore": null,
+  "layoutDetected": "new",
+  "siteView": {
+    "version": "v3",
+    "dateLabel": "DEC 14, 2026",
+    "title": "Preorder Page App That Turns a Creator's Idea Into a Paid Test in Minutes",
+    "ibIndex": "6.3",
+    "tags": [
+      "SaaS",
+      "$1.5M-$3M ARR"
+    ],
+    "painSeverity": "7",
+    "hero": [
+      {
+        "label": "ACTIVE GUMROAD SELLERS",
+        "lines": [
+          "37,006",
+          "paid creators in one month, Aug 2025"
+        ],
+        "prose": false
+      },
+      {
+        "label": "WHAT IT DEMANDS",
+        "lines": [
+          "Distribution",
+          "Creator trust",
+          "Sales grit",
+          "Product taste",
+          "Technical build"
+        ],
+        "prose": false
+      },
+      {
+        "label": "THE REALITY",
+        "lines": [
+          "FIRST REVENUE",
+          "30-60 days",
+          "CAPITAL IN",
+          "$2K-$10K",
+          "DIFFICULTY",
+          "High"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "FIRST REVENUE",
+            "value": "30-60 days"
+          },
+          {
+            "label": "CAPITAL IN",
+            "value": "$2K-$10K"
+          },
+          {
+            "label": "DIFFICULTY",
+            "value": "High"
+          }
+        ]
+      },
+      {
+        "label": "UP AGAINST",
+        "lines": [
+          "Gumroad",
+          "The default preorder platform for creators: flat 10% fee per sale with no monthly cost, and it already ships\u2026",
+          "+ 8 more mapped"
+        ],
+        "prose": false,
+        "href": "https://gumroad.com"
+      },
+      {
+        "label": "THE PITCH",
+        "lines": [
+          "A solo creator opens a weekend ready to build a course, a membership, or a digital product. They have seen the playbook a hundred times on Indie Hackers and X: build the landing page, ask for money, build only what sells. They still fail at it. One builder on X told his followers he burned a month on 8 apps, with 4 rejected by Apple and 4 getting zero users. Another watched most of his products die quietly because nobody knew they existed. Gumroad booked 37,006 paid creators in July 2025, but only 8,507 earned over $100 and 1,536 cleared $1,000. Most creators ship first and find out later."
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHO IT'S FOR",
+        "lines": [
+          "Solo creators about to build a course, digital product, or paid community who want to pre-sell to prove demand before writing the thing."
+        ],
+        "prose": true
+      },
+      {
+        "label": "THE GAP",
+        "lines": [
+          "The tools exist. Nobody has stitched them for the preorder moment"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHY NOW",
+        "lines": [
+          "AI builders shipped 162% more sites in 9 months while creators moved to direct sales"
+        ],
+        "prose": true
+      },
+      {
+        "label": "AT A GLANCE",
+        "lines": [
+          "Active Gumroad sellers",
+          "37,006",
+          "Pricing",
+          "Free to $499 per launch",
+          "Year one",
+          "$60K-$140K",
+          "Ceiling",
+          "$1.5M-$3M ARR"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "Active Gumroad sellers",
+            "value": "37,006"
+          },
+          {
+            "label": "Pricing",
+            "value": "Free to $499 per launch"
+          },
+          {
+            "label": "Year one",
+            "value": "$60K-$140K"
+          },
+          {
+            "label": "Ceiling",
+            "value": "$1.5M-$3M ARR"
+          }
+        ]
+      },
+      {
+        "label": "WHAT YOU SELL",
+        "lines": [
+          "Creator Plan$19/mo"
+        ],
+        "prose": false,
+        "name": "Creator Plan",
+        "price": "$19/mo"
+      },
+      {
+        "label": "BIGGEST RISK",
+        "lines": [
+          "Gumroad ships a one-paragraph preorder generator. They already own the buyer, the checkout, and the brand. A 2-engineer sprint from Gumroad closes the wedge, a\u2026"
+        ],
+        "prose": true
+      }
+    ],
+    "heroMore": null,
+    "sections": [
+      {
+        "id": "whyNow",
+        "kicker": "Why now",
+        "data": {
+          "headline": "AI builders shipped 162% more sites in 9 months while creators moved to direct sales",
+          "paragraphs": [
+            "Two curves cross in 2026. The creator economy hits $310B this year, up 23% from 2025, and 95% of creators now sell direct to fans. Paid memberships (88% adoption), courses (53%), and coaching (51%) are the top three revenue sources: the exact products this tool pre-sells. The buyer pool for a quick paid-demand test is at its biggest point ever, and the money has moved from brand deals to direct checkout.",
+            "At the same time, prompt-to-page tools finally work. Lovable, Bolt, and v0 can ship a full-stack landing page with Supabase and Stripe wired in under 10 minutes from a plain-English prompt. Sites built with Lovable, Emergent, and Base44 grew 162.6% in nine months (5,309 homepages in Dec 2025 to 13,939 in Sep 2026). The AI website builder market itself jumped from $2.69B to $3.24B in a single year. A creator with no code can now get a credible landing page and a working checkout from one paragraph, which was not true in 2024."
+          ],
+          "sources": [
+            {
+              "label": "Grand View Research",
+              "href": "https://www.shortsintel.com/statistics/creator-economy"
+            },
+            {
+              "label": "Circle 2026 survey",
+              "href": "https://fungies.io/creator-economy-statistics-2026-4/"
+            },
+            {
+              "label": "Vetra Mobile creator report, 2026",
+              "href": "https://vetramobile.com/blog/creator-economy-trends"
+            },
+            {
+              "label": "Precedence Research",
+              "href": "https://blog.mean.ceo/ai-website-builder-statistics/"
+            }
+          ]
+        },
+        "more": {
+          "label": "See the full timing case",
+          "title": "The full timing case.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "/10"
+            },
+            {
+              "type": "h",
+              "text": "TIMING"
+            },
+            {
+              "type": "p",
+              "text": "Creator economy up 23% to $310B, AI page tool sites grew 162% in 9 months, and direct-to-fan hit 95% adoption; the window is open but the same curves invite competitors."
+            },
+            {
+              "type": "h",
+              "text": "THE SIGNALS"
+            },
+            {
+              "type": "p",
+              "text": "Creator economy at $310B in 2026, up 23% YoY (Grand View Research)."
+            },
+            {
+              "type": "p",
+              "text": "95% of creators use direct-to-fan models; subscriptions are the fastest-growing channel (Vetra 2026 report)."
+            },
+            {
+              "type": "p",
+              "text": "Circle 2026 survey: paid memberships 88%, courses 53%, coaching 51%. The three products this tool pre-sells are the top three creator revenue types."
+            },
+            {
+              "type": "p",
+              "text": "Lovable + Bolt + v0 ship full-stack apps with Stripe in under 10 minutes from a prompt (HostAdvice 2026 test)."
+            },
+            {
+              "type": "p",
+              "text": "Sites built with Lovable, Emergent, and Base44 grew 162.6% in nine months, Dec 2025 to Sep 2026 (Suff Digital)."
+            },
+            {
+              "type": "p",
+              "text": "AI website builder market: $2.69B (2025) to $3.24B (2026), +20% YoY (Precedence Research)."
+            },
+            {
+              "type": "p",
+              "text": "Counter: the general prompt-to-app tools are the reason this is possible AND the reason the window is short. Lovable already ships the capability. The founder's edge has to be creator-specific defaults (course pages, preorder cap counters, waitlist-to-buy flow), distribution into creator communities, and speed, not a better page builder."
+            }
+          ]
+        }
+      },
+      {
+        "id": "marketSnapshot",
+        "kicker": "Market snapshot",
+        "data": {
+          "title": "The receipts.",
+          "painSeverity": "7",
+          "quotes": [
+            {
+              "quote": "\u201cI wasted a month building 8 apps without validating demand. 4 got rejected by Apple. The other 4 got zero users. If you're building apps with AI, here's what I wish someone had told me before I started.\u201d",
+              "source": "X / @marcdly_ \u00b7 @marcdly_",
+              "href": "https://x.com/marcdly_/status/2129635943741366767",
+              "platform": null
+            },
+            {
+              "quote": "\u201cA waitlist is not sales. Do the maths before you celebrate it. When we opened one for an in-person class, I didn't assume everyone on it would buy. So I worked backwards. Our goal: 12 to 16 paid seats. Our planning guess: somewhere between 1 in 5 and 1 in 10\u2026\u201d",
+              "source": "X / @iamrobertsmart \u00b7 @iamrobertsmart",
+              "href": "https://x.com/iamrobertsmart/status/2130993362652024948",
+              "platform": null
+            },
+            {
+              "quote": "\u201cDon't build a waitlist. It is lying to you. People sign up before they see the price. Infomercials knew better: test marketing.\u201d",
+              "source": "X / @NoCodeProCode \u00b7 @NoCodeProCode",
+              "href": "https://x.com/NoCodeProCode/status/2130603556826734752",
+              "platform": null
+            }
+          ],
+          "receiptsLabel": "All 8 receipts, and where these people gather"
+        },
+        "more": {
+          "label": "All receipts",
+          "title": "Where the pain lives.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "\u201ci've built a lot of products. some were really good. most of them died quietly 'cause nobody knew they existed. the problem was never the product. it was that i had no one to show it to.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "X / @amitkushh \u00b7 @amitkushh"
+            },
+            {
+              "type": "p",
+              "text": "\u201cDescribe your idea and it spins up a complete validation campaign in under 30 seconds. What you get is a real landing page that collects emails, gathers feedback, and measures purchase intent before the product exists.\u201d"
+            },
+            {
+              "type": "h",
+              "text": "WHERE THEY GATHER"
+            },
+            {
+              "type": "p",
+              "text": "A recent r/Entrepreneur thread \"I validated my startup idea with just a landing page\" pulled 110+ comments, with top commenters recommending preorder checkout to test pricing: the behavior is live and very active on Reddit.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/SaaS thread \"The fastest way to validate your startup idea\" (posted 1 year ago, Oct 2025) pulled 80+ comments recommending a landing page plus \"Get Early Access\" button: core behavior the product targets.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/onlinecourses thread \"How I presell a course before recording every lesson\" posted 1 week ago (early Dec 2026) shows the tactic is actively discussed right now, not a dated idea.Visit"
+            },
+            {
+              "type": "p",
+              "text": "YouTube shows a steady stream of tutorials on preselling courses before building them, including videos titled \"How to Pre-Sell Your Course Before Recording a Single Video\" and \"The Pre-Sell Proof Loop: Validate a Digital Product Before You Build It\": content demand confirms the practice is widespread."
+            },
+            {
+              "type": "p",
+              "text": "Across multiple Indie Hackers threads, the default recommended stack for a preorder page is Carrd plus a payment processor: the problem the new tool solves is the stitching, not awareness of the tactic.Visit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "whitespace",
+        "kicker": "Whitespace",
+        "data": {
+          "gap": "The tools exist. Nobody has stitched them for the preorder moment",
+          "wedge": [
+            "One input, two outputs in minutes: a landing page and a working payment link, aimed at creators who find Gumroad, Carrd, Stripe links, and Kickstarter too much tool-stitching for a quick demand test."
+          ],
+          "incumbent": {
+            "name": "Gumroad",
+            "href": "https://gumroad.com"
+          },
+          "other": []
+        },
+        "more": {
+          "label": "Understand the opening",
+          "title": "The opening.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Every piece of the preorder stack already ships. Gumroad gives creators a hosted page and a Pre-order product type at 10% + $0.50 per sale with no monthly fee. Payhip does it cheaper at 5% on the free plan. Kit bundles email and a Commerce checkout at 3.5% plus 30 cents per sale. Carrd builds a one-page site for $19 a year with a Stripe or Gumroad widget. Stripe Payment Links give any creator a hosted checkout for free. The DIY playbook (Carrd page plus Stripe link plus Zapier to a spreadsheet) is a named 7-day build inside creator communities."
+            },
+            {
+              "type": "p",
+              "text": "The direct competitor is already live. preorder.page sits on the exact category domain, publishes the DIY playbook, and sells a dedicated preorder builder. Generic AI page tools like Figma Make, Jotform, Unbounce AI, Landingi Lunar, Base44, Sitekick and CodeDesign all ship prompt-to-page for $20 to $200 a month. None of them target creators, none output a working payment link, and none wire in a cap counter or a waitlist-to-buy flow by default."
+            },
+            {
+              "type": "p",
+              "text": "The incumbent risk is Gumroad, not a new AI page tool. A two-engineer sprint from Gumroad to add 'write me a preorder page from this product description' closes the wedge. The founder has to earn the creator relationship fast enough that the first 1,000 buyers never try Gumroad's version."
+            },
+            {
+              "type": "p",
+              "text": "Gumroad: the real incumbent. A hosted page, Pre-order product type, and 10% + $0.50 per sale with no monthly cost. Every creator in this buyer pool has a Gumroad account already."
+            },
+            {
+              "type": "p",
+              "text": "Carrd plus Stripe Payment Links: the actual DIY status quo. $19 a year plus 2.9% + $0.30 per sale, stitched by the creator in an afternoon."
+            },
+            {
+              "type": "p",
+              "text": "Payhip: Gumroad for 5%. Free plan, 130,000+ creators, same buyer, same product shape. Cheaper, less brand."
+            },
+            {
+              "type": "p",
+              "text": "Generic AI page tools (Figma Make, Jotform, Unbounce, Landingi Lunar, Base44, Sitekick, CodeDesign): prompt-to-page is a commodity feature at $20-$200/mo. None target creators or output a working payment link."
+            },
+            {
+              "type": "p",
+              "text": "Kickstarter: 8-10% all-in, built for a product launch event with a goal and video, not a weekend validation test for a $49 course."
+            },
+            {
+              "type": "p",
+              "text": "preorder.page: already owns the category domain, publishes the exact playbook, and is pitching a dedicated preorder builder. A direct competitor is on the board, not a theoretical risk."
+            },
+            {
+              "type": "p",
+              "text": "Your way in: One input, two outputs in minutes: a landing page and a working payment link, aimed at creators who find Gumroad, Carrd, Stripe links, and Kickstarter too much tool-stitching for a quick demand test."
+            },
+            {
+              "type": "h",
+              "text": "WHO\u2019S ALREADY IN THE MARKET"
+            }
+          ]
+        }
+      },
+      {
+        "id": "proof",
+        "kicker": "Proof & signals",
+        "data": {
+          "items": [
+            {
+              "text": "In July 2025, Gumroad founder Sahil Lavingia posted that 37,006 creators made money on Gumroad that month, with 8,507 earning over $100 and 1,536 over $1,000: a concrete ceiling on the paying-creator buyer pool for an adjacent tool.",
+              "source": "SAHIL LAVINGIA ON X",
+              "href": "https://x.com/shl/status/1951391560588992795"
+            },
+            {
+              "text": "A survey of 1,128 course creators found that 85.8% charge less than $100 for their primary course, and 82.5% have served fewer than 300 students: most buyers for a preorder tool run low-ticket, low-volume launches.",
+              "source": "LEARNING REVOLUTION ELEARNING STATISTICS 2026",
+              "href": "https://www.learningrevolution.net/elearning-statistics/"
+            },
+            {
+              "text": "Kajabi reports more than 100,000 creators have collectively earned over $9B on its platform (April 2025): a paying creator segment at 100K+ scale exists for direct-to-audience course sales.",
+              "source": "KLASIO CITING KAJABI",
+              "href": "https://klasio.com/blog/13589/online-course-creator-trends"
+            },
+            {
+              "text": "Payhip reports over 130,000 creators using it to sell digital products including online courses, ebooks, and memberships: another lower-cost platform with a six-figure creator base in the same buyer pool.",
+              "source": "HOPP CREATOR ECONOMY STATISTICS",
+              "href": "https://www.hopp.co/post/creator-economy-statistics"
+            }
+          ]
+        },
+        "more": {
+          "label": "Explore the evidence",
+          "title": "Proof & signals.",
+          "blocks": [
+            {
+              "type": "h",
+              "text": "THE HARD NUMBERS"
+            },
+            {
+              "type": "h",
+              "text": "WHAT THE RESEARCH SAYS"
+            },
+            {
+              "type": "p",
+              "text": "Creator monetization is growing\u2014but that validates the market context, not this tool"
+            },
+            {
+              "type": "p",
+              "text": "The workflow gap is plausible; willingness to pay remains unproven"
+            },
+            {
+              "type": "p",
+              "text": "No direct product traction, paid pilots, or preorder conversion evidence was supplied"
+            },
+            {
+              "type": "p",
+              "text": "The evidence supports an adjacent-market opportunity, not validated demand for a dedicated preorder-page generator. Creator advertising and creator-software estimates point to a growing ecosystem, while the analyses identify a plausible job: help creators test paid demand before building and avoid stitching together pages, checkout, email, and tracking. But the supplied data reports no Shipmas users, revenue, paid pilots, conversion results, or willingness-to-pay evidence. Existing tools cover much of the proposed functionality, so the strongest test is a paid pilot for a complete presale workflow\u2014not a page generator alone."
+            }
+          ]
+        }
+      },
+      {
+        "id": "competitors",
+        "kicker": "Who you're up against",
+        "data": {
+          "count": 9,
+          "players": [
+            {
+              "name": "Gumroad",
+              "incumbent": true,
+              "description": "The default preorder platform for creators: flat 10% fee per sale with no monthly cost, and it already ships a Pre-order product type where creators set a release date and collect card details upfront.",
+              "href": "https://gumroad.com"
+            },
+            {
+              "name": "Kit",
+              "incumbent": false,
+              "description": "",
+              "href": "https://kit.com/pricing"
+            },
+            {
+              "name": "Payhip",
+              "incumbent": false,
+              "description": "The cheaper Gumroad clone with 130,000+ creators: free plan at 5% per sale with every feature included, Plus at $29/mo (2%), Pro at $99/mo (0%), and it sells to the exact same low-ticket digital-product creator.",
+              "href": "https://payhip.com/pricing"
+            },
+            {
+              "name": "Stripe Payment Links",
+              "incumbent": false,
+              "description": "Creators make a product in the Stripe dashboard, get a hosted URL, paste it behind a button, and start collecting preorders at the standard 2.9% + $0.30 per US card charge.",
+              "href": "https://stripe.com/payments/payment-links"
+            },
+            {
+              "name": "Carrd",
+              "incumbent": false,
+              "description": "The cheapest and most recommended one-page builder for validation: Pro Standard at $19/year adds custom domains, forms, and Stripe/PayPal/Gumroad widgets, with a free tier covering 3 sites.",
+              "href": "https://carrd.co"
+            },
+            {
+              "name": "Figma Make",
+              "incumbent": false,
+              "description": "Figma's AI landing page generator: one prompt produces a complete, publishable landing page bundled into existing Figma seats, so the AI-prompt-to-page core of this idea already ships from a tool the design-aware creator already pays for.",
+              "href": "https://www.figma.com/solutions/ai-landing-page-generator/"
+            },
+            {
+              "name": "Landingi Lunar",
+              "incumbent": false,
+              "description": "Landingi's Lunar is a prompt-to-landing-page generator priced from about \u00a320/mo, with a full editor and 400+ templates: the generic \"AI landing page from a brief\" category is already crowded with mid-market SaaS offerings aimed at marketers, not creators.",
+              "href": "https://landingi.com/landing-page/ai-landing-page-generator/"
+            },
+            {
+              "name": "Kickstarter",
+              "incumbent": false,
+              "description": "The crowdfunding alternative for anything physical: 5% platform fee plus ~3% + $0.20 per pledge processing (8-10% all-in, only if the goal is met), but creators still need BackerKit or Kickstarter's pledge manager after the campaign for surveys and shipping.",
+              "href": "https://www.kickstarter.com/help/fees"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asking",
+        "kicker": "People are asking for it",
+        "data": {
+          "quotes": [
+            {
+              "quote": "\u201cValidate an idea before you spend any time building it. For courses, spin up an MVP landing page. Presell it. Send an onboarding survey. Then build what people told you they wanted in the course. This is the simplest way to de-risk your business.\u201d",
+              "source": "X / @CoreyWilksPsyD \u00b7 @CoreyWilksPsyD",
+              "href": "https://x.com/CoreyWilksPsyD/status/1656997385774460931",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cI use a landing page that can accept payments (free on Mailchimp) in combination with prospective customer conversations to validate my ideas... In five days I was able to get 7 users to pay me up front for two months before I even started on the software\u2026\u201d",
+              "source": "Indie Hackers",
+              "href": "https://www.indiehackers.com/post/how-i-validate-ideas-and-generate-mrr-immediately-system-8f522c8ff0",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cBuild a landing page and ask for money. How: Use Carrd or another landing page builder. Build a landing page with a \"pre-order\" button.\u201d",
+              "source": "X / @IndieHackers \u00b7 @IndieHackers",
+              "href": "https://x.com/IndieHackers/status/1737896320315101490",
+              "platform": "REDDIT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "verdict",
+        "kicker": "The verdict",
+        "data": {
+          "title": "Should you build this?",
+          "build": [
+            "The paid preorder page is already the default advice on Indie Hackers and X, so you are selling a tool for a job creators already know they need, not teaching the job.",
+            "Pricing by the launch ($49 one-shot, $499 done-with-you) matches how creators actually buy (2-4 launches a year), and beats one Gumroad sale on a $500 course, so the first yes is easy to say.",
+            "Distribution is winnable by a small operator: the first 100 customers live in Reddit threads with 80-110 comments and X reply sections, and Gumroad will not DM 20 creators a day or post daily teardowns.",
+            "Timing stacks: creators moving to direct sales (95% adoption), AI page builders up 20% YoY, and prompt-to-paid-page tools finally match the pitch creators have been hacking together with Carrd and Stripe for years."
+          ],
+          "notBuild": [
+            "Gumroad already ships a Pre-order product type at 10% + $0.50 with no monthly fee and owns the buyer; a two-engineer sprint to add a one-paragraph generator closes the wedge and the creator never switches.",
+            "Search is effectively dead: 10/mo for preorder landing page, 170 for Gumroad alternative, flat Google Trends, so you cannot buy growth and must grind community comments one at a time for a year.",
+            "A direct competitor (preorder.page) already owns the category domain and publishes the exact 7-day playbook, so the positioning fight starts on day one, not year two.",
+            "Creators run 2-4 launches a year, so $19/mo subscription churns hard, and the $49 one-shot model demands constant top-of-funnel; without an existing 5K+ creator audience, year one lands at $12K-$18K not $60K+."
+          ]
+        }
+      },
+      {
+        "id": "founderFit",
+        "kicker": "Founder fit",
+        "data": {
+          "title": "Not every good idea is good for you.",
+          "bestFor": [
+            "Solo creator-economy operators with an audience and experience launching digi...",
+            "Technical-business pairs skilled in hosted payments, SaaS workflows, and crea...",
+            "Technical founders without creator access or experience selling to small busi...",
+            "Creators seeking a passive software business without customer support or trus..."
+          ],
+          "persona": [
+            "A creator-economy operator who already has 5K+ engaged followers in the course, membership, or indie-builder crowd. Someone like a course coach, a creator newsletter writer, or a Gumroad power-seller who pivots to tools. They do not need to build the tech; coding agents ship a prompt-to-page app in a weekend. What they need is the trust and reach to get into the comment sections and DMs the first 100 customers live in. A cold-start solo builder with no audience will spend 6 months on distribution before the first paid kit."
+          ],
+          "demands": [
+            {
+              "label": "Distribution",
+              "score": 10.0
+            },
+            {
+              "label": "Creator trust",
+              "score": 9.0
+            },
+            {
+              "label": "Sales grit",
+              "score": 8.0
+            },
+            {
+              "label": "Product taste",
+              "score": 7.0
+            },
+            {
+              "label": "Technical build",
+              "score": 3.0
+            }
+          ],
+          "reality": [
+            {
+              "label": "FIRST REVENUE",
+              "value": "30-60 days"
+            },
+            {
+              "label": "CAPITAL IN",
+              "value": "$2K-$10K"
+            },
+            {
+              "label": "DIFFICULTY",
+              "value": "High"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valueLadder",
+        "kicker": "What you'd sell",
+        "data": {
+          "title": "The value ladder.",
+          "intro": [
+            "Frontend: $49 one-time per launch. Core: Creator plan at $19/mo for unlimited launches, saved defaults, dashboard. Continuity: $499 done-with-you launch pack for $500+ courses and memberships."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "tier": "LEAD MAGNET",
+              "name": "Preorder Page Teardown",
+              "price": "Free",
+              "description": "Paste any live preorder URL and get a scored report on page copy, price anchor, and checkout friction. Captures email and shows the tool as the fix."
+            },
+            {
+              "step": 2,
+              "tier": "FRONTEND",
+              "name": "One-Shot Launch Kit",
+              "price": "$49 one-time",
+              "description": "One paragraph in, hosted page plus Stripe checkout out in under 10 minutes. Cap counter, waitlist-to-buy flow, 7-day email sequence included. 30 days of edits."
+            },
+            {
+              "step": 3,
+              "tier": "CORE",
+              "name": "Creator Plan",
+              "price": "$19/mo",
+              "description": "Unlimited launches, saved brand defaults, past-test dashboard, A/B price tests. Built for the creator who runs 4-plus pre-sales a year."
+            },
+            {
+              "step": 4,
+              "tier": "CONTINUITY",
+              "name": "Done-With-You Launch",
+              "price": "$499 per launch",
+              "description": ""
+            }
+          ]
+        },
+        "more": {
+          "label": "View the full value ladder",
+          "title": "The full value ladder.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Custom page build, copy pass, Stripe review, and a 30-minute launch call. For coaches and course creators pre-selling $500+ offers."
+            }
+          ]
+        }
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "data": {
+          "title": "If you started today.",
+          "subtitle": "First up.",
+          "paragraphs": [
+            "Search is dead for this product. The core solution terms run at 10 to 170 searches a month, and the trend line is flat. The first 100 customers do not come from Google. They come from the exact threads where creators already ask what to use: r/Entrepreneur, r/SaaS, r/onlinecourses, Indie Hackers, and the reply guys under every X post about validation. Those threads pull 80 to 110 comments each, and the top answers today are Carrd plus Stripe or Gumroad. The wedge is being the better answer in those comments, every time, for six months."
+          ]
+        },
+        "more": {
+          "label": "See the detailed plan",
+          "title": null,
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Launch a self-serve presale SaaS that helps creators publish a preorder page, accept payments, and test demand\u2014with clear delivery and refund terms built in. Start with 20\u201330 creators and integrate hosted checkout plus campaign analytics to track visits, sales, and refunds. Then validate repeat use and pricing before expanding into multi-campaign tools and creator integrations. Ready to turn presales into a repeatable workflow?"
+            },
+            {
+              "type": "h",
+              "text": "THE FIRST MOVES"
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, schedule 10 interviews with creators who have launched or are preparing a paid course, download, or community; ask them to walk through their actual workflow and costs."
+            },
+            {
+              "type": "p",
+              "text": "Create a simple product page and presale readiness checker that tests the core positioning and collects applications from creators with a launch planned within 60 days."
+            },
+            {
+              "type": "p",
+              "text": "Recruit the first 5 pilot creators and agree on campaign measures, including time to publish, paid commitments, refunds, support time, and willingness to pay."
+            },
+            {
+              "type": "h",
+              "text": "THE MVP"
+            },
+            {
+              "type": "p",
+              "text": "Validate with 20\u201330 audience-owning creators who have a defined offer and launch planned within 30\u201360 days. Build a self-serve web MVP for editable page generation, hosted checkout integration, waitlist or preorder options, clear delivery and refund disclosures, basic campaign analytics, and customer updates."
+            },
+            {
+              "type": "h",
+              "text": "WHERE THE FIRST USERS COME FROM"
+            },
+            {
+              "type": "p",
+              "text": "Creator, newsletter, course, and digital-product communities \u00b7 Reach creators already discussing product launches, platform choices, and validation; use communities for research and qualified pilot recruitment."
+            },
+            {
+              "type": "p",
+              "text": "Educational search content \u00b7 Creators actively search for help selling digital products and preselling courses, although these adjacent keywords do not by themselves prove demand for this SaaS."
+            },
+            {
+              "type": "p",
+              "text": "Creator educator and launch-coach partnerships \u00b7 Creator educators and launch coaches can introduce the product to creators who already have audiences and near-term launch plans."
+            },
+            {
+              "type": "h",
+              "text": "TIMELINE"
+            },
+            {
+              "type": "p",
+              "text": "1-2 weeks"
+            },
+            {
+              "type": "h",
+              "text": "BUDGET"
+            },
+            {
+              "type": "p",
+              "text": "$0-10K"
+            },
+            {
+              "type": "h",
+              "text": "THE MILESTONE"
+            },
+            {
+              "type": "p",
+              "text": "Within 12 months, reach 500 active creator accounts, 100 creators running paid campaigns, and at least 30% of eligible pilot users paying or returning for a second campaign, while keeping refunds and support costs manageable."
+            }
+          ]
+        }
+      },
+      {
+        "id": "napkin",
+        "kicker": "Napkin math",
+        "data": {
+          "title": "Year one, on a napkin.",
+          "intro": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.",
+          "rows": [
+            {
+              "label": "Reddit + X comments per day (assumption)",
+              "value": "20"
+            },
+            {
+              "label": "Free teardowns captured per month (assumption)",
+              "value": "400"
+            },
+            {
+              "label": "Teardown to $49 kit conversion (assumption)",
+              "value": "5%"
+            },
+            {
+              "label": "Paid one-shot launches per month",
+              "value": "20"
+            },
+            {
+              "label": "Revenue from $49 kits (month 6)",
+              "value": "$980/mo"
+            },
+            {
+              "label": "Creator Plan upgrades at $19/mo (assumption 15%)",
+              "value": "3/mo new"
+            },
+            {
+              "label": "Creator Plan MRR by month 12",
+              "value": "~$570"
+            },
+            {
+              "label": "Done-with-you launches per month (assumption)",
+              "value": "1"
+            },
+            {
+              "label": "DWY revenue at $499",
+              "value": "$499/mo"
+            },
+            {
+              "label": "Total month 12 revenue",
+              "value": "~$2,050/mo"
+            },
+            {
+              "label": "Year 1 total (ramp from $0)",
+              "value": "$12K-$18K"
+            }
+          ],
+          "summary": [
+            "Year one from a cold start is small: the sales motion is one-at-a-time in communities. A founder with an existing creator audience (5K+ engaged followers) skips the first 4 months of grinding and lands at $60K-$140K year one. Every row above month 3 is an assumption; the price points are verified against Gumroad, Payhip, Kit, and Carrd."
+          ],
+          "ceiling": "$1.5M-$3M ARR"
+        }
+      }
+    ],
+    "popups": [
+      {
+        "label": "THE CEILING IF IT COMPOUNDS $1.5M-$3M ARR",
+        "title": "Where the ceiling comes from.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "WHAT $1.5M ARR TAKES"
+          },
+          {
+            "type": "p",
+            "text": "Paying creators on Gumroad/mo (verified, July 2025)"
+          },
+          {
+            "type": "p",
+            "text": "Serious creators earning $100+/mo on Gumroad"
+          },
+          {
+            "type": "p",
+            "text": "8,507"
+          },
+          {
+            "type": "p",
+            "text": "Target: 3% of serious creators on $19/mo plan"
+          },
+          {
+            "type": "p",
+            "text": "255"
+          },
+          {
+            "type": "p",
+            "text": "Creator Plan ARR at $19/mo"
+          },
+          {
+            "type": "p",
+            "text": "~$58K"
+          },
+          {
+            "type": "p",
+            "text": "One-shot kits: 500 launches/mo at $49"
+          },
+          {
+            "type": "h",
+            "text": "~$294K ARR"
+          },
+          {
+            "type": "p",
+            "text": "Done-with-you: 15/mo at $499"
+          },
+          {
+            "type": "h",
+            "text": "~$90K ARR"
+          },
+          {
+            "type": "p",
+            "text": "Affiliate rev-share from Stripe/Kit referrals"
+          },
+          {
+            "type": "h",
+            "text": "~$50K ARR"
+          },
+          {
+            "type": "p",
+            "text": "Enterprise: 10 course platforms at $2K/mo white-label"
+          },
+          {
+            "type": "h",
+            "text": "~$240K ARR"
+          },
+          {
+            "type": "p",
+            "text": "Paid teardown reports (bulk, agencies)"
+          },
+          {
+            "type": "h",
+            "text": "~$120K ARR"
+          },
+          {
+            "type": "p",
+            "text": "Honest ceiling is $1.5M-$3M ARR, not the brief's $500K. It requires stacking 5 revenue streams against a buyer pool capped at ~10K serious paying creators on Gumroad plus ~130K on Payhip. The $500K ARR target is realistic in year 2-3 if the one-shot kit hits ~500 launches/month and Creator Plan holds 200+ subscribers. Above $3M, the founder is competing with Gumroad and Kit directly, and that fight is not winnable on tooling alone."
+          },
+          {
+            "type": "h",
+            "text": "THE CEILING"
+          }
+        ]
+      }
+    ],
+    "inlineLinks": [
+      {
+        "text": "Gumroad",
+        "href": "https://gumroad.com"
+      },
+      {
+        "text": "Grand View Research",
+        "href": "https://www.shortsintel.com/statistics/creator-economy"
+      },
+      {
+        "text": "Circle 2026 survey",
+        "href": "https://fungies.io/creator-economy-statistics-2026-4/"
+      },
+      {
+        "text": "Vetra Mobile creator report, 2026",
+        "href": "https://vetramobile.com/blog/creator-economy-trends"
+      },
+      {
+        "text": "Precedence Research",
+        "href": "https://blog.mean.ceo/ai-website-builder-statistics/"
+      },
+      {
+        "text": "SAHIL LAVINGIA ON X",
+        "href": "https://x.com/shl/status/1951391560588992795"
+      },
+      {
+        "text": "LEARNING REVOLUTION ELEARNING STATISTICS 2026",
+        "href": "https://www.learningrevolution.net/elearning-statistics/"
+      },
+      {
+        "text": "KLASIO CITING KAJABI",
+        "href": "https://klasio.com/blog/13589/online-course-creator-trends"
+      },
+      {
+        "text": "HOPP CREATOR ECONOMY STATISTICS",
+        "href": "https://www.hopp.co/post/creator-economy-statistics"
+      },
+      {
+        "text": "Kit",
+        "href": "https://kit.com/pricing"
+      },
+      {
+        "text": "The Startup Ideas Podcast",
+        "href": "https://www.youtube.com/@GregIsenberg"
+      },
+      {
+        "text": "Visit",
+        "href": "https://www.reddit.com/r/Entrepreneur/comments/1nwejy6/i_validated_my_startup_idea_with_just_a_landing/"
+      }
+    ],
+    "linkCount": 37,
+    "sourceUrl": "https://www.ideabrowser.com/hub/ideas/today"
+  },
+  "rawText": "Home\nBrowse\nAgents\nMy Stuff\nAbout me\nAccelerator\nProjects\nExample project\nConnect your AI\nTool deals\nAbout Ideabrowser\nHelp & training\n\u00a9 2026 Ideabrowser\n\u00b7\nLegal\nToggle Sidebar\nIdea of the Day\n1\nGo Pro\nS\n\nIDEA OF THE DAY\u00b7DEC 14, 2026\n\nPrevious\nBrowse all\nPreorder Page App That Turns a Creator's Idea Into a Paid Test in Minutes\n\nIB Index 6.3\n\u00b7\nSaaS\n\u00b7\n$1.5M-$3M ARR\n\nCONCEPT MOCKUP\n\nACTIVE GUMROAD SELLERS\n\n37,006\n\npaid creators in one month, Aug 2025\n\nWHAT IT DEMANDS\n\nDistribution\nCreator trust\nSales grit\nProduct taste\nTechnical build\n\nTHE REALITY\n\nFIRST REVENUE\n30-60 days\nCAPITAL IN\n$2K-$10K\nDIFFICULTY\nHigh\n\nUP AGAINST\n\nGumroad\n\nThe default preorder platform for creators: flat 10% fee per sale with no monthly cost, and it already ships\u2026\n\n+ 8 more mapped\n\nTHE PITCH\n\nA solo creator opens a weekend ready to build a course, a membership, or a digital product. They have seen the playbook a hundred times on Indie Hackers and X: build the landing page, ask for money, build only what sells. They still fail at it. One builder on X told his followers he burned a month on 8 apps, with 4 rejected by Apple and 4 getting zero users. Another watched most of his products die quietly because nobody knew they existed. Gumroad booked 37,006 paid creators in July 2025, but only 8,507 earned over $100 and 1,536 cleared $1,000. Most creators ship first and find out later.\n\nWHO IT'S FOR\n\nSolo creators about to build a course, digital product, or paid community who want to pre-sell to prove demand before writing the thing.\n\nTHE GAP\n\nThe tools exist. Nobody has stitched them for the preorder moment\n\nWHY NOW\n\nAI builders shipped 162% more sites in 9 months while creators moved to direct sales\n\nAT A GLANCE\n\nActive Gumroad sellers\n37,006\nPricing\nFree to $499 per launch\nYear one\n$60K-$140K\nCeiling\n$1.5M-$3M ARR\n\nWHAT YOU SELL\n\nCreator Plan$19/mo\n\nBIGGEST RISK\n\nGumroad ships a one-paragraph preorder generator. They already own the buyer, the checkout, and the brand. A 2-engineer sprint from Gumroad closes the wedge, a\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nAI builders shipped 162% more sites in 9 months while creators moved to direct sales\n\nTwo curves cross in 2026. The creator economy hits $310B this year, up 23% from 2025, and 95% of creators now sell direct to fans. Paid memberships (88% adoption), courses (53%), and coaching (51%) are the top three revenue sources: the exact products this tool pre-sells. The buyer pool for a quick paid-demand test is at its biggest point ever, and the money has moved from brand deals to direct checkout.\n\nAt the same time, prompt-to-page tools finally work. Lovable, Bolt, and v0 can ship a full-stack landing page with Supabase and Stripe wired in under 10 minutes from a plain-English prompt. Sites built with Lovable, Emergent, and Base44 grew 162.6% in nine months (5,309 homepages in Dec 2025 to 13,939 in Sep 2026). The AI website builder market itself jumped from $2.69B to $3.24B in a single year. A creator with no code can now get a credible landing page and a working checkout from one paragraph, which was not true in 2024.\n\nSOURCES\nGrand View Research\nCircle 2026 survey\nVetra Mobile creator report, 2026\nPrecedence Research\nSee the full timing case\n\nMARKET SNAPSHOT\n\nThe receipts.\n\nPAIN\n\n7/10 SEVERITY\n\n\u201cI wasted a month building 8 apps without validating demand. 4 got rejected by Apple. The other 4 got zero users. If you're building apps with AI, here's what I wish someone had told me before I started.\u201d\n\nX / @marcdly_ \u00b7 @marcdly_\n\n\u201cA waitlist is not sales. Do the maths before you celebrate it. When we opened one for an in-person class, I didn't assume everyone on it would buy. So I worked backwards. Our goal: 12 to 16 paid seats. Our planning guess: somewhere between 1 in 5 and 1 in 10\u2026\u201d\n\nX / @iamrobertsmart \u00b7 @iamrobertsmart\n\n\u201cDon't build a waitlist. It is lying to you. People sign up before they see the price. Infomercials knew better: test marketing.\u201d\n\nX / @NoCodeProCode \u00b7 @NoCodeProCode\n\nAll 8 receipts, and where these people gather\n\nWHITESPACE\n\nMARKET GAP\n\nThe tools exist. Nobody has stitched them for the preorder moment\n\nUnderstand the opening\n\nTHE WEDGE\n\nOne input, two outputs in minutes: a landing page and a working payment link, aimed at creators who find Gumroad, Carrd, Stripe links, and Kickstarter too much tool-stitching for a quick demand test.\n\nThe incumbent to beat: Gumroad\n\nPROOF & SIGNALS\n\nIn July 2025, Gumroad founder Sahil Lavingia posted that 37,006 creators made money on Gumroad that month, with 8,507 earning over $100 and 1,536 over $1,000: a concrete ceiling on the paying-creator buyer pool for an adjacent tool.\n\nSAHIL LAVINGIA ON X\n\nA survey of 1,128 course creators found that 85.8% charge less than $100 for their primary course, and 82.5% have served fewer than 300 students: most buyers for a preorder tool run low-ticket, low-volume launches.\n\nLEARNING REVOLUTION ELEARNING STATISTICS 2026\n\nKajabi reports more than 100,000 creators have collectively earned over $9B on its platform (April 2025): a paying creator segment at 100K+ scale exists for direct-to-audience course sales.\n\nKLASIO CITING KAJABI\n\nPayhip reports over 130,000 creators using it to sell digital products including online courses, ebooks, and memberships: another lower-cost platform with a six-figure creator base in the same buyer pool.\n\nHOPP CREATOR ECONOMY STATISTICS\nExplore the evidence\n\nWHO YOU'RE UP AGAINST\n\n9 PLAYERS\n\nGumroad\n\nINCUMBENT\n\nThe default preorder platform for creators: flat 10% fee per sale with no monthly cost, and it already ships a Pre-order product type where creators set a release date and collect card details upfront.\n\nKit\n\nPayhip\n\nThe cheaper Gumroad clone with 130,000+ creators: free plan at 5% per sale with every feature included, Plus at $29/mo (2%), Pro at $99/mo (0%), and it sells to the exact same low-ticket digital-product creator.\n\nStripe Payment Links\n\nCreators make a product in the Stripe dashboard, get a hosted URL, paste it behind a button, and start collecting preorders at the standard 2.9% + $0.30 per US card charge.\n\nCarrd\n\nThe cheapest and most recommended one-page builder for validation: Pro Standard at $19/year adds custom domains, forms, and Stripe/PayPal/Gumroad widgets, with a free tier covering 3 sites.\n\nFigma Make\n\nFigma's AI landing page generator: one prompt produces a complete, publishable landing page bundled into existing Figma seats, so the AI-prompt-to-page core of this idea already ships from a tool the design-aware creator already pays for.\n\nLandingi Lunar\n\nLandingi's Lunar is a prompt-to-landing-page generator priced from about \u00a320/mo, with a full editor and 400+ templates: the generic \"AI landing page from a brief\" category is already crowded with mid-market SaaS offerings aimed at marketers, not creators.\n\nKickstarter\n\nThe crowdfunding alternative for anything physical: 5% platform fee plus ~3% + $0.20 per pledge processing (8-10% all-in, only if the goal is met), but creators still need BackerKit or Kickstarter's pledge manager after the campaign for surveys and shipping.\n\nPEOPLE ARE ASKING FOR IT\n\nREDDIT\n\n\u201cValidate an idea before you spend any time building it. For courses, spin up an MVP landing page. Presell it. Send an onboarding survey. Then build what people told you they wanted in the course. This is the simplest way to de-risk your business.\u201d\n\nX / @CoreyWilksPsyD \u00b7 @CoreyWilksPsyD\n\n\u201cI use a landing page that can accept payments (free on Mailchimp) in combination with prospective customer conversations to validate my ideas... In five days I was able to get 7 users to pay me up front for two months before I even started on the software\u2026\u201d\n\nIndie Hackers\n\n\u201cBuild a landing page and ask for money. How: Use Carrd or another landing page builder. Build a landing page with a \"pre-order\" button.\u201d\n\nX / @IndieHackers \u00b7 @IndieHackers\n\nTHE VERDICT\n\nShould you build this?\n\nREASONS TO BUILD\n\nThe paid preorder page is already the default advice on Indie Hackers and X, so you are selling a tool for a job creators already know they need, not teaching the job.\nPricing by the launch ($49 one-shot, $499 done-with-you) matches how creators actually buy (2-4 launches a year), and beats one Gumroad sale on a $500 course, so the first yes is easy to say.\nDistribution is winnable by a small operator: the first 100 customers live in Reddit threads with 80-110 comments and X reply sections, and Gumroad will not DM 20 creators a day or post daily teardowns.\nTiming stacks: creators moving to direct sales (95% adoption), AI page builders up 20% YoY, and prompt-to-paid-page tools finally match the pitch creators have been hacking together with Carrd and Stripe for years.\n\nREASONS TO NOT BUILD\n\nGumroad already ships a Pre-order product type at 10% + $0.50 with no monthly fee and owns the buyer; a two-engineer sprint to add a one-paragraph generator closes the wedge and the creator never switches.\nSearch is effectively dead: 10/mo for preorder landing page, 170 for Gumroad alternative, flat Google Trends, so you cannot buy growth and must grind community comments one at a time for a year.\nA direct competitor (preorder.page) already owns the category domain and publishes the exact 7-day playbook, so the positioning fight starts on day one, not year two.\nCreators run 2-4 launches a year, so $19/mo subscription churns hard, and the $49 one-shot model demands constant top-of-funnel; without an existing 5K+ creator audience, year one lands at $12K-$18K not $60K+.\nRoast it with your agent\n\nFOUNDER FIT\n\nNot every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo creator-economy operators with an audience and experience launching digi...\nTechnical-business pairs skilled in hosted payments, SaaS workflows, and crea...\nTechnical founders without creator access or experience selling to small busi...\nCreators seeking a passive software business without customer support or trus...\n\nA creator-economy operator who already has 5K+ engaged followers in the course, membership, or indie-builder crowd. Someone like a course coach, a creator newsletter writer, or a Gumroad power-seller who pivots to tools. They do not need to build the tech; coding agents ship a prompt-to-page app in a weekend. What they need is the trust and reach to get into the comment sections and DMs the first 100 customers live in. A cold-start solo builder with no audience will spend 6 months on distribution before the first paid kit.\n\nWHAT IT DEMANDS\n\nDistribution\n10\nCreator trust\n9\nSales grit\n8\nProduct taste\n7\nTechnical build\n3\n\nTHE REALITY\n\nFIRST REVENUE\n\n30-60 days\n\nCAPITAL IN\n\n$2K-$10K\n\nDIFFICULTY\n\nHigh\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card\n\nWHAT YOU'D SELL\n\nThe value ladder.\n\nFrontend: $49 one-time per launch. Core: Creator plan at $19/mo for unlimited launches, saved defaults, dashboard. Continuity: $499 done-with-you launch pack for $500+ courses and memberships.\n\n1\n\nLEAD MAGNET\n\nPreorder Page Teardown(Free)\n\nPaste any live preorder URL and get a scored report on page copy, price anchor, and checkout friction. Captures email and shows the tool as the fix.\n\n2\n\nFRONTEND\n\nOne-Shot Launch Kit($49 one-time)\n\nOne paragraph in, hosted page plus Stripe checkout out in under 10 minutes. Cap counter, waitlist-to-buy flow, 7-day email sequence included. 30 days of edits.\n\n3\n\nCORE\n\nCreator Plan($19/mo)\n\nUnlimited launches, saved brand defaults, past-test dashboard, A/B price tests. Built for the creator who runs 4-plus pre-sales a year.\n\n4\n\nCONTINUITY\n\nDone-With-You Launch($499 per launch)\n\nView the full value ladder\n\nTHE PLAN\n\nIf you started today.\nFirst up.\n\nSearch is dead for this product. The core solution terms run at 10 to 170 searches a month, and the trend line is flat. The first 100 customers do not come from Google. They come from the exact threads where creators already ask what to use: r/Entrepreneur, r/SaaS, r/onlinecourses, Indie Hackers, and the reply guys under every X post about validation. Those threads pull 80 to 110 comments each, and the top answers today are Carrd plus Stripe or Gumroad. The wedge is being the better answer in those comments, every time, for six months.\n\nSee the detailed plan\nYear one, on a napkin.\nNAPKIN MATH\n\nWhat the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nReddit + X comments per day (assumption)\n20\nFree teardowns captured per month (assumption)\n400\nTeardown to $49 kit conversion (assumption)\n5%\nPaid one-shot launches per month\n20\nRevenue from $49 kits (month 6)\n$980/mo\nCreator Plan upgrades at $19/mo (assumption 15%)\n3/mo new\nCreator Plan MRR by month 12\n~$570\nDone-with-you launches per month (assumption)\n1\nDWY revenue at $499\n$499/mo\nTotal month 12 revenue\n~$2,050/mo\nYear 1 total (ramp from $0)\n$12K-$18K\n\nYear one from a cold start is small: the sales motion is one-at-a-time in communities. A founder with an existing creator audience (5K+ engaged followers) skips the first 4 months of grinding and lands at $60K-$140K year one. Every row above month 3 is an assumption; the price points are verified against Gumroad, Payhip, Kit, and Carrd.\n\nTHE CEILING IF IT COMPOUNDS\n$1.5M-$3M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\nJam on it with your agent.\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 7/10 for \"Preorder Page App That Turns a Creator's Idea\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nWhat'd you think of this idea?\nChef's kiss\nPretty interesting\nYou didn't bring the heat\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nFeature request\nProblem\nI'd like a reply\nSend feedback\nHide this widget on this device\nFeedback",
+  "status": "not_started",
+  "notes": "",
+  "_source_url": "https://www.ideabrowser.com/hub/ideas/today",
+  "_scraped_at": "2026-12-14T03:32:59.325479+00:00",
+  "_crawl_had_errors": true
+}
