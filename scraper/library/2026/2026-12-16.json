@@ -1,0 +1,1102 @@
+{
+  "id": "2026-12-16",
+  "date": "2026-12-16",
+  "title": "SaaS Platform That Turns Job Descriptions Into Agent Operating Specs",
+  "tagline": "Gartner says 71% of CIOs will ship an agentic AI project in the next 12 months. Only 21% have governance for it. Gartner also predicts over 40% of agentic AI pr...",
+  "badges": [],
+  "description": "Gartner says 71% of CIOs will ship an agentic AI project in the next 12 months. Only 21% have governance for it. Gartner also predicts over 40% of agentic AI projects get canceled by end of 2027, and the cited reasons are not model quality: escalating costs, unclear business value, inadequate risk controls. Operators in r/AI_Agents (500K+ members) keep posting the same four failure modes: bad instructions, missing context, tool problems, false completion. One team sent false info to twelve prospects before they caught it. A r/n8n operator put it plainly: agents are great at exposing your missing SOPs.",
+  "scores": {
+    "opportunity": {
+      "score": null,
+      "label": ""
+    },
+    "problem": {
+      "score": null,
+      "label": ""
+    },
+    "feasibility": {
+      "score": null,
+      "label": ""
+    },
+    "whyNow": {
+      "score": null,
+      "label": ""
+    }
+  },
+  "keywords": [],
+  "marketGap": "",
+  "executionPlan": "",
+  "executionDifficulty": {
+    "score": null,
+    "note": ""
+  },
+  "categorization": {
+    "type": null,
+    "market": null,
+    "target": null,
+    "competitor": null
+  },
+  "communitySignals": {},
+  "communitySignalsDetail": "",
+  "communitySignalsRich": {},
+  "otherCommunitiesExtra": {},
+  "businessFitDeep": {},
+  "scoreCardsDeep": {},
+  "valueEquation": "",
+  "marketMatrix": "",
+  "acpFramework": "",
+  "valueLadderDetail": "",
+  "proofSignals": "",
+  "whyNowDetail": "",
+  "keywordAnalysisDetail": "",
+  "newLayoutSections": {
+    "At a Glance": "Community size\n500K+\nPricing\n$0 to $499-$1,500/mo\nYear one\n$80K-$120K\nCeiling\n$1.5M-$3M ARR\n\nWHAT YOU SELL\n\nSpec Governance (Solo/Team)$49/mo solo, $199/mo te\u2026\n\nBIGGEST RISK\n\nConcept or a16z's next bet ships a self-serve tier at $29-$99 and owns the top of the funnel through enterprise logos. The wedge survives only if the founder s\u2026\n\nInterested?\nAdd to project\nBuild this idea",
+    "Why Now": "71% of CIOs will ship agents in 12 months; only 21% have the governance to keep them alive\n\nAT A GLANCE\n\nCommunity size\n500K+\nPricing\n$0 to $499-$1,500/mo\nYear one\n$80K-$120K\nCeiling\n$1.5M-$3M ARR\n\nWHAT YOU SELL\n\nSpec Governance (Solo/Team)$49/mo solo, $199/mo te\u2026\n\nBIGGEST RISK\n\nConcept or a16z's next bet ships a self-serve tier at $29-$99 and owns the top of the funnel through enterprise logos. The wedge survives only if the founder s\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\n71% of CIOs will ship agents in 12 months; only 21% have the governance to keep them alive\n\nThree numbers set the clock. Gartner forecasts worldwide AI agent software spending hits $206.5B in 2026, up 139% from $86.4B in 2025, and climbs to $376.3B in 2027. 40% of enterprise apps will include a task-specific agent by year-end, up from under 5% a year ago. 71% of CIOs plan to deploy agentic AI in the next 12 months. Only 21% have governance in place. The spend is real, the deploys are real, and the operating manual is missing.\n\nGartner also predicts over 40% of agentic AI projects get canceled by the end of 2027. The cited causes are not model quality: escalating costs, unclear business value, inadequate risk controls. That is a job-description problem. A spec that names the role, the tools, the escalation paths, and what good work looks like is exactly the artifact the 40%-cancelled projects did not write. The buyers will show up because the cancellation wave is already starting, and a founder has roughly a 12-month window to be the vendor who prevents the write-off.",
+    "Proof & Signals": "Operator (Concept's product) is live with at least one named early customer, robotics-data firm Mecka, but neither pricing nor revenue has been disclosed, so there is no public money signal yet for agent-onboarding software.\n\nCHIP DISPATCH (REPORTING ON CONCEPT/A16Z)\n\nYouTube shows active creator content around the problem: tutorials on AGENTS.md files, \"Prompt Engineering for AI Agents (FULL GUIDE)\", \"AI SOPs and Systems (Skills vs. Prompts)\", and \"Ultimate AI Tool for SOPs & Workflows 2026\" are all getting published, which is content demand for the topic even if direct-product search is thin.\n\nYOUTUBE\n\nOn the same day a16z led Concept's $18M round, it also wrote a $35M check to Formal for network access controls aimed at AI agents. a16z is backing multiple agent-infrastructure bets at once, so a new entrant should expect well-funded competition to appear in adjacent slots (access, governance, onboarding) in short order.\n\nAI.LOUNGE.AI\n\nGartner's September 2026 forecast puts worldwide AI agent software spending at $206.5B in 2026, up 139% from $86.4B in 2025, with the segment projected to reach $376.3B in 2027, making it the fastest-growing enterprise software category on record.\n\nGARTNER (VIA ENTERPRISE DNA, REPORTING MAY 19 AND SEPT 16, 2026 GARTNER FORECASTS)\nExplore the evidence",
+    "Market Snapshot": "The receipts.\n\nPAIN\n\n8/10 SEVERITY\n\n\u201cAI agents keep failing at complex features. I think the problem is context, not capability.\u201d\n\nr/AI_Agents \u00b7 u/ (post title, r/AI_Agents, 20+ comments)\n\n\u201cPrompt-based rules are suggestions, not constraints. Re-prompting fixes one case, breaks two. Post-hoc evals tell you what already went wrong.\u201d\n\nr/PromptEngineering\n\n\u201cStandard SOP formats were designed for linear human processes. Step 1, step 2, step 3, sign here. They work fine for a checklist procedure.\u201d\n\nr/copilotstudio\n\nAll 10 receipts, and where these people gather",
+    "Whitespace": "MARKET GAP\n\nNobody charges SaaS for a one-shot spec doc; the funded players charge for the agent that runs it\n\nUnderstand the opening\n\nTHE WEDGE\n\nA lightweight spec generator sits between raw ChatGPT/Claude prompts and a funded, heavy agent-onboarding platform: fast, standardized, portable across agent runtimes.\n\nThe incumbent to beat: Concept\n\nPROOF & SIGNALS\n\nOperator (Concept's product) is live with at least one named early customer, robotics-data firm Mecka, but neither pricing nor revenue has been disclosed, so there is no public money signal yet for agent-onboarding software.\n\nCHIP DISPATCH (REPORTING ON CONCEPT/A16Z)\n\nYouTube shows active creator content around the problem: tutorials on AGENTS.md files, \"Prompt Engineering for AI Agents (FULL GUIDE)\", \"AI SOPs and Systems (Skills vs. Prompts)\", and \"Ultimate AI Tool for SOPs & Workflows 2026\" are all getting published, which is content demand for the topic even if direct-product search is thin.\n\nYOUTUBE\n\nOn the same day a16z led Concept's $18M round, it also wrote a $35M check to Formal for network access controls aimed at AI agents. a16z is backing multiple agent-infrastructure bets at once, so a new entrant should expect well-funded competition to appear in adjacent slots (access, governance, onboarding) in short order.\n\nAI.LOUNGE.AI\n\nGartner's September 2026 forecast puts worldwide AI agent software spending at $206.5B in 2026, up 139% from $86.4B in 2025, with the segment projected to reach $376.3B in 2027, making it the fastest-growing enterprise software category on record.\n\nGARTNER (VIA ENTERPRISE DNA, REPORTING MAY 19 AND SEPT 16, 2026 GARTNER FORECASTS)\nExplore the evidence",
+    "Who You're Up Against": "10 PLAYERS\n\nConcept (via TechCrunch/CryptoBriefing)\n\nConcept (YC/a16z, San Francisco) came out of stealth Dec 8, 2026 with an $18M seed led by a16z, plus Abstract, Definition, Conviction, and angels from Ramp, OpenAI and DeepMind; its first product Operator is an AI agent onboarded like a hire with a mission statement, job description, tools and access.\n\nConcept\n\nINCUMBENT\n\n(YC/a16z, San Francisco) launched Dec 8, 2026 with an $18M seed led by a16z and its first product Operator, an AI agent you \"hire for a job, not a task\" with a job description, tools, access, and a 30/60/90-day plan.\n\nLindy\n\nThe leading \"AI employee\" platform for small teams: Team plan starts at $29.99/user/month for 3,000 credits (also sold as $49.99 for 5,000 credits), scaling to $199.99/user/month, with every active workspace user billed.\n\nRelevance AI\n\nCalls itself an \"AI Workforce\" platform where you build and run specialist agents.\n\nAGENTS.md\n\nThe free, open standard for agent instruction files, stewarded by the Agentic AI Foundation under the Linux Foundation.\n\nPromptLayer\n\nThe leading \"prompt-as-CMS\" platform for versioning, logging, and non-engineer prompt editing (customers include Shopify and Adobe).\n\nPromptHub\n\nSells Git-style prompt versioning: branches, PR reviews, evals.\n\nSpecCraft\n\nSells a one-time ZIP of nine chained \"agent skills\" that install a PM workflow directly into Claude Code, Cursor, and other agents.",
+    "People Are Asking For It": "REDDIT\n\n\u201cAgents are great at tasks but bad at jobs. They don't know the company's goals or what matters this week, so they wait to be prompted. Operator is the agent you hire for a job. You onboard it like a new hire, with a job description and goals for its first\u2026\u201d\n\nX / @tkkong (Concept cofounder) \u00b7 @tkkong (Taylor Kong, Concept cofounder, ex-Ramp #20)\n\n\u201cYou have a very expensive chatbot with amnesia. Stop thinking \"system prompt.\" Start thinking \"employee handbook with a Constitution at the top.\"\u201d\n\nr/LocalLLaMA \u00b7 r/LocalLLaMA OP\n\n\u201cYour AI agent doesn't need another prompt. It needs... What's the failure you keep seeing in your own agents: bad instructions, missing context, tool problems or false completion?\u201d\n\nr/AI_Agents \u00b7 r/AI_Agents OP",
+    "The Verdict": "Should you build this?\n\nREASONS TO BUILD\n\nThe pain is already in production and expensive: one r/AI_Agents thread documents an agent sending false info to twelve prospects before the team caught it, which is exactly the failure a signed-off spec prevents.\nThe timing is loud: a16z led an $18M round for Concept on Dec 8, 2026 on this exact thesis (agents are great at tasks, bad at jobs, hire them with a JD), so the category frame is validated by the biggest check writer in software.\nThe audience is concentrated and reachable without SEO: r/AI_Agents has 500K+ members, a Nov 26 X thread on agent architecture hit 792K views, and failure-mode threads trend weekly, so a founder who posts daily can be in front of every live-agent operator inside a quarter.\nPricing anchors are in place: Lindy charges up to $199/user/mo, Relevance up to $234/mo, PromptLayer up to $500/mo, so a $49 solo / $199 team / $499+ fleet plan is inside the market a buyer already pays.\n\nREASONS TO NOT BUILD\n\nThe spec-doc slot is already free or near-free: AGENTS.md is a Linux Foundation standard adopted by 60K+ repos, MDCreator is free to start, SpecCraft sells nine agent skills for $99 lifetime, and Open Agent Spec is MIT-licensed, so a paid monthly SaaS whose only job is \"paste JD, get doc\" has no uncontested shelf.\nThe runtimes bundle the feature for existing customers: Lindy at $29.99-$199.99/user and Relevance at $19-$234/mo already ship a spec UI (role, tools, rules, goals) inside the product that executes the agent, and they can ship \"import AGENTS.md\" plus versioning in a weekend sprint.\nSearch demand on the brief's solution terms is zero on Google Ads, so distribution is a years-long grind of showing up in comments, and a founder without existing credibility in r/AI_Agents or r/n8n loses to free templates before the first paid customer.\nConcept raised $18M with angels from Ramp, OpenAI, and DeepMind to own the agent-as-employee framing end-to-end, so a lightweight generator competes for mindshare against a funded incumbent that will out-content and out-sell at the enterprise logo layer.\nRoast it with your agent\n\nPOTENTIAL PIVOT\n\nKeep the customer (small teams and agencies running live agents) and keep the spec-document mechanic. Change the money: free generator with runtime exports as lead magnet, $49 one-time role template pack as frontend, $49/$199/mo governance plan (version control, PR review, eval binding) as core, $499-$1,500/mo Fleet plan for 10+ agents across multiple runtimes as the ARR driver. The wedge is runtime-agnostic governance, not another spec editor.\n\nRun this angle with your agent",
+    "Founder Fit": "Not every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo founder with automation-agency experience and enough technical skill to ...\nTeam pairing an AI engineer with an agency operator or B2B product lead\nSolo nontechnical founders without access to agencies or agent-building teams\nFounders focused on one-off AI content tools rather than ongoing workflows\n\nA founder who has already put an agent in front of customers, felt the four failure modes, and has credibility in the r/AI_Agents, r/n8n, or r/PromptEngineering communities. Ideally an ops lead at an agency or small team who ran an SDR or support agent, wrote the spec in a Notion doc, and watched it break. Code is cheap with AI agents; what wins here is a point of view on what a good spec looks like and a face the failure-mode threads already recognize. A pure engineer with no community presence loses to AGENTS.md and Concept.\n\nWHAT IT DEMANDS\n\nDistribution\n10\nDomain depth\n9\nSales\n5\nContent\n8\nCapital\n3\n\nTHE REALITY\n\nFIRST REVENUE\n\n60-90 days\n\nCAPITAL IN\n\n$10K-$30K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card",
+    "What You'd Sell": "The value ladder.\n\nLead with the free generator as the top-of-funnel. Paid plan starts the moment the doc needs to change. Role template library is the reorder-buy.\n\n1\n\nLEAD MAGNET\n\nFree JD-to-Spec Generator($0)\n\nPaste a job description, get an AGENTS.md spec plus runtime-specific exports (Lindy, Relevance, n8n, Claude Code). No login for the first doc. Email-gated for the second.\n\n2\n\nFRONTEND\n\nRole Template Pack($49 one-time)\n\n20 pre-built agent specs for SDR, support, bookkeeping, recruiting, and ops roles. Each ships with inputs, decision tree, tools, irreversible-action list, escalation path, and a starter eval set. Buy once, keep forever.\n\n3\n\nCORE\n\nSpec Governance (Solo/Team)($49/mo solo, $199/mo team)\n\nVersion control, PR review, eval binding, and runtime sync for live agent specs. When the ops lead edits the spec, the eval must pass before the agent ships. Priced below Lindy, above PromptHub.\n\n4\n\nCONTINUITY\n\nFleet Plan($499-$1,500/mo)\n\nView the full value ladder",
+    "The Plan": "If you started today.\nFirst up.\n\nNobody Googles \"agent spec generator\" or \"AI agent onboarding\". Google Ads returns zero monthly searches on the brief's core solution terms. Demand sits one layer over at \"AI agent builder\" (6,600/mo) and \"context engineering\" (4,400/mo), where buyers shop for a runtime, not a doc. SEO is not the wedge. The first 100 customers come one thread at a time, from the exact places operators of live agents already complain.\n\nSee the detailed plan\nYear one, on a napkin.",
+    "Napkin Math": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nFree spec generations in year one (assumption)\n15,000\nReddit/X comment-led visits per month (assumption)\n2,500\nGenerator-to-email conversion (assumption)\n20%\nEmails captured per month\n500\nEmail-to-paid conversion (assumption)\n2%\nNew paid accounts per month\n10\nMix: 70% solo at $49, 30% team at $199\n$79 blended\nNew MRR added per month\n$790\nRole Template Pack sales at $49 (assumption 40/mo)\n$1,960/mo\nMonth 12 MRR (with ~15% churn-adjusted stack)\n~$8,500\nYear-one booked revenue\n$80K-$120K\n\nMost rows are assumptions. The anchor facts are real: PromptHub charges $12-$20/user, Lindy $29.99-$199.99, PromptLayer $49-$500, so the $49 solo and $199 team prices are inside the market. The r/AI_Agents 500K-member base and the 792K-view X thread prove the traffic exists. What is unknown is conversion, because nobody searches for this label yet and the category is distribution-led, not search-led. Year-one $80K-$120K assumes a founder who posts daily in the failure threads and ships three creator sponsorships.\n\nTHE CEILING IF IT COMPOUNDS\n$1.5M-$3M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 8/10 for \"SaaS Platform That Turns Job Descriptions Int\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nProblem\nI'd like a reply"
+  },
+  "newLayoutExpandedSections": {
+    "The Full Timing Case": {
+      "text": "7\n/10\nTIMING\n\na16z just put $18M on the thesis (Dec 8, 2026), AGENTS.md crossed 60K repos, Gartner named context engineering a 2026 trend; the window is roughly 12 months before Lindy or Concept bundles this for free.\n\nThree numbers set the clock. Gartner forecasts worldwide AI agent software spending hits $206.5B in 2026, up 139% from $86.4B in 2025, and climbs to $376.3B in 2027. 40% of enterprise apps will include a task-specific agent by year-end, up from under 5% a year ago. 71% of CIOs plan to deploy agentic AI in the next 12 months. Only 21% have governance in place. The spend is real, the deploys are real, and the operating manual is missing.\n\nGartner also predicts over 40% of agentic AI projects get canceled by the end of 2027. The cited causes are not model quality: escalating costs, unclear business value, inadequate risk controls. That is a job-description problem. A spec that names the role, the tools, the escalation paths, and what good work looks like is exactly the artifact the 40%-cancelled projects did not write. The buyers will show up because the cancellation wave is already starting, and a founder has roughly a 12-month window to be the vendor who prevents the write-off.\n\nThe format war is over at the same time. AGENTS.md crossed 60,000 open-source repos by October 2026, is stewarded by the Linux Foundation, ships by default in create-next-app since March 2026, and Claude Code added native support on Sept 18, 2026. Every major agent runtime now reads the same Markdown spec. A generator that outputs a clean AGENTS.md-style doc is portable across Cursor, Codex, Claude Code, Lindy, Relevance, and whatever ships next quarter. Gartner named context engineering a top strategic technology trend for 2026, which is Gartner for \"stop writing prompts, start writing the instruction set.\"\n\nThe honest counter. Google Trends on \"AI agent builder\" is down 83-90% from its May peak, so broad shopping interest in the category is cooling just as a16z writes $18M to Concept for the same thesis. The timing works for a wedge that owns a specific slice (team governance, multi-runtime portability, role templates) and sells to operators already running production agents. It does not work for a generic \"paste JD, get doc\" SaaS trying to out-market a funded incumbent. Now is the moment to pick the slice and ship, not the moment to go wide.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Concept": "https://concept.dev",
+        "Gartner": "https://enterprisedna.co/resources/news/gartner-worldwide-ai-spending-2-59-trillion-2026/",
+        "Gartner press release, June 25, 2025": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+        "informationweek.com": "https://informationweek.com/machine-learning-ai/why-ai-pilots-become-innovation-theater-and-how-to-scale",
+        "atlan.com": "https://atlan.com/know/2026-year-of-context-engines/",
+        "\u201cAI agents keep failing at complex features. I think the problem is context, not capability.\u201d\n\nr/AI_Agents \u00b7 u/ (post title, r/AI_Agents, 20+ comments)": "https://www.reddit.com/r/AI_Agents/comments/1oydjmt/ai_agents_keep_failing_at_complex_features_i/",
+        "\u201cPrompt-based rules are suggestions, not constraints. Re-prompting fixes one case, breaks two. Post-hoc evals tell you what already went wrong.\u201d\n\nr/PromptEngineering": "https://www.reddit.com/r/PromptEngineering/comments/1svf35h/for_everyone_trying_to_fix_agents_and_llms_with/",
+        "\u201cStandard SOP formats were designed for linear human processes. Step 1, step 2, step 3, sign here. They work fine for a checklist procedure.\u201d\n\nr/copilotstudio": "https://www.reddit.com/r/copilotstudio/comments/1sl7fkm/how_do_you_actually_write_an_sop_for_a_copilot/",
+        "CHIP DISPATCH (REPORTING ON CONCEPT/A16Z)": "https://chipdispatch.com/articles/concept-lands-18m-from-a16z-for-ai-agent-you-onboard-like-an-employee",
+        "YOUTUBE": "https://www.youtube.com/results?search_query=AI+agent+system+prompt+template+SOP",
+        "AI.LOUNGE.AI": "https://ai.lounge.ai/deals/concept-raises-18m-seed-led-by-andreessen-horowitz-for-operator-ai-agent",
+        "GARTNER (VIA ENTERPRISE DNA, REPORTING MAY 19 AND SEPT 16, 2026 GARTNER FORECASTS)": "https://enterprisedna.co/resources/news/gartner-worldwide-ai-spending-2-59-trillion-2026/",
+        "Concept (via TechCrunch/CryptoBriefing)\n\nConcept (YC/a16z, San Francisco) came out of stealth Dec 8, 2026 with an $18M seed led by a16z, plus Abstract, Definition, Conviction, and angels from Ramp, Op": "https://cryptobriefing.com/concept-raises-18m-ai-agents-coworkers/",
+        "Concept\n\nINCUMBENT\n\n(YC/a16z, San Francisco) launched Dec 8, 2026 with an $18M seed led by a16z and its first product Operator, an AI agent you \"hire for a job, not a task\" with a job description, too": "https://concept.dev",
+        "Lindy\n\nThe leading \"AI employee\" platform for small teams: Team plan starts at $29.99/user/month for 3,000 credits (also sold as $49.99 for 5,000 credits), scaling to $199.99/user/month, with every ac": "https://www.lindy.ai/pricing",
+        "Relevance AI\n\nCalls itself an \"AI Workforce\" platform where you build and run specialist agents.": "https://relevanceai.com/docs/get-started/pricing.md",
+        "AGENTS.md\n\nThe free, open standard for agent instruction files, stewarded by the Agentic AI Foundation under the Linux Foundation.": "https://agents.md",
+        "PromptLayer\n\nThe leading \"prompt-as-CMS\" platform for versioning, logging, and non-engineer prompt editing (customers include Shopify and Adobe).": "https://www.promptlayer.com/pricing",
+        "PromptHub\n\nSells Git-style prompt versioning: branches, PR reviews, evals.": "https://www.prompthub.us/pricing",
+        "SpecCraft\n\nSells a one-time ZIP of nine chained \"agent skills\" that install a PM workflow directly into Claude Code, Cursor, and other agents.": "https://speccraft-skills.com/",
+        "\u201cAgents are great at tasks but bad at jobs. They don't know the company's goals or what matters this week, so they wait to be prompted. Operator is the agent you hire for a job. You onboard it like a": "https://x.com/tkkong/status/2130346676603019713",
+        "\u201cYou have a very expensive chatbot with amnesia. Stop thinking \"system prompt.\" Start thinking \"employee handbook with a Constitution at the top.\"\u201d\n\nr/LocalLLaMA \u00b7 r/LocalLLaMA OP": "https://www.reddit.com/r/LocalLLaMA/comments/1rev8jl/prompts_arent_enough_for_longrunning_agents_they/",
+        "\u201cYour AI agent doesn't need another prompt. It needs... What's the failure you keep seeing in your own agents: bad instructions, missing context, tool problems or false completion?\u201d\n\nr/AI_Agents \u00b7 r/A": "https://www.reddit.com/r/AI_Agents/comments/1vco6uo/your_ai_agent_doesnt_need_another_prompt_it_needs/"
+      }
+    },
+    "Proof & Signals (Full)": {
+      "text": "THE HARD NUMBERS\n\nOperator (Concept's product) is live with at least one named early customer, robotics-data firm Mecka, but neither pricing nor revenue has been disclosed, so there is no public money signal yet for agent-onboarding software.\n\nCHIP DISPATCH (REPORTING ON CONCEPT/A16Z)\n\nYouTube shows active creator content around the problem: tutorials on AGENTS.md files, \"Prompt Engineering for AI Agents (FULL GUIDE)\", \"AI SOPs and Systems (Skills vs. Prompts)\", and \"Ultimate AI Tool for SOPs & Workflows 2026\" are all getting published, which is content demand for the topic even if direct-product search is thin.\n\nYOUTUBE\n\nOn the same day a16z led Concept's $18M round, it also wrote a $35M check to Formal for network access controls aimed at AI agents. a16z is backing multiple agent-infrastructure bets at once, so a new entrant should expect well-funded competition to appear in adjacent slots (access, governance, onboarding) in short order.\n\nAI.LOUNGE.AI\n\nGartner's September 2026 forecast puts worldwide AI agent software spending at $206.5B in 2026, up 139% from $86.4B in 2025, with the segment projected to reach $376.3B in 2027, making it the fastest-growing enterprise software category on record.\n\nGARTNER (VIA ENTERPRISE DNA, REPORTING MAY 19 AND SEPT 16, 2026 GARTNER FORECASTS)\n\nPEOPLE ARE ASKING FOR IT\n\n\u201cAgents are great at tasks but bad at jobs. They don't know the company's goals or what matters this week, so they wait to be prompted. Operator is the agent you hire for a job. You onboard it like a new hire, with a job description and goals for its first\u2026\u201d\n\nX / @tkkong (Concept cofounder) \u00b7 @tkkong (Taylor Kong, Concept cofounder, ex-Ramp #20)\n\n\u201cYou have a very expensive chatbot with amnesia. Stop thinking \"system prompt.\" Start thinking \"employee handbook with a Constitution at the top.\"\u201d\n\nr/LocalLLaMA \u00b7 r/LocalLLaMA OP\n\n\u201cYour AI agent doesn't need another prompt. It needs... What's the failure you keep seeing in your own agents: bad instructions, missing context, tool problems or false completion?\u201d\n\nr/AI_Agents \u00b7 r/AI_Agents OP\n\nWHAT THE RESEARCH SAYS\n\nA funded agent company is already onboarding agents from job descriptions\u2014strong evidence the concept resonates, but also direct competition.\nSearch interest is strong for AI agents generally; the closest reported training keyword is much smaller and does not show clear growth.\nNo supplied evidence yet shows customers paying for this generator, returning to it, or preferring it to a well-written prompt.\n\nThe evidence validates an emerging problem area more than this particular product. Concept\u2019s Operator is a concrete analogue: its reported onboarding uses a job description, mission, goals, and tool access. Broader AI-agent searches, hiring, and adoption forecasts point to a growing category. However, the closest reported keyword has only 720 searches and weak growth, community figures are not linked to verifiable URLs in the supplied data, and there is no evidence of product-specific payment, retention, or better outcomes than a general-purpose AI prompt. The clearest next test is a real-task comparison with agencies or teams deploying multiple agents.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Concept": "https://concept.dev",
+        "Gartner": "https://enterprisedna.co/resources/news/gartner-worldwide-ai-spending-2-59-trillion-2026/",
+        "Gartner press release, June 25, 2025": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+        "informationweek.com": "https://informationweek.com/machine-learning-ai/why-ai-pilots-become-innovation-theater-and-how-to-scale",
+        "atlan.com": "https://atlan.com/know/2026-year-of-context-engines/",
+        "\u201cAI agents keep failing at complex features. I think the problem is context, not capability.\u201d\n\nr/AI_Agents \u00b7 u/ (post title, r/AI_Agents, 20+ comments)": "https://www.reddit.com/r/AI_Agents/comments/1oydjmt/ai_agents_keep_failing_at_complex_features_i/",
+        "\u201cPrompt-based rules are suggestions, not constraints. Re-prompting fixes one case, breaks two. Post-hoc evals tell you what already went wrong.\u201d\n\nr/PromptEngineering": "https://www.reddit.com/r/PromptEngineering/comments/1svf35h/for_everyone_trying_to_fix_agents_and_llms_with/",
+        "\u201cStandard SOP formats were designed for linear human processes. Step 1, step 2, step 3, sign here. They work fine for a checklist procedure.\u201d\n\nr/copilotstudio": "https://www.reddit.com/r/copilotstudio/comments/1sl7fkm/how_do_you_actually_write_an_sop_for_a_copilot/",
+        "CHIP DISPATCH (REPORTING ON CONCEPT/A16Z)": "https://chipdispatch.com/articles/concept-lands-18m-from-a16z-for-ai-agent-you-onboard-like-an-employee",
+        "YOUTUBE": "https://www.youtube.com/results?search_query=AI+agent+system+prompt+template+SOP",
+        "AI.LOUNGE.AI": "https://ai.lounge.ai/deals/concept-raises-18m-seed-led-by-andreessen-horowitz-for-operator-ai-agent",
+        "GARTNER (VIA ENTERPRISE DNA, REPORTING MAY 19 AND SEPT 16, 2026 GARTNER FORECASTS)": "https://enterprisedna.co/resources/news/gartner-worldwide-ai-spending-2-59-trillion-2026/",
+        "Concept (via TechCrunch/CryptoBriefing)\n\nConcept (YC/a16z, San Francisco) came out of stealth Dec 8, 2026 with an $18M seed led by a16z, plus Abstract, Definition, Conviction, and angels from Ramp, Op": "https://cryptobriefing.com/concept-raises-18m-ai-agents-coworkers/",
+        "Concept\n\nINCUMBENT\n\n(YC/a16z, San Francisco) launched Dec 8, 2026 with an $18M seed led by a16z and its first product Operator, an AI agent you \"hire for a job, not a task\" with a job description, too": "https://concept.dev",
+        "Lindy\n\nThe leading \"AI employee\" platform for small teams: Team plan starts at $29.99/user/month for 3,000 credits (also sold as $49.99 for 5,000 credits), scaling to $199.99/user/month, with every ac": "https://www.lindy.ai/pricing",
+        "Relevance AI\n\nCalls itself an \"AI Workforce\" platform where you build and run specialist agents.": "https://relevanceai.com/docs/get-started/pricing.md",
+        "AGENTS.md\n\nThe free, open standard for agent instruction files, stewarded by the Agentic AI Foundation under the Linux Foundation.": "https://agents.md",
+        "PromptLayer\n\nThe leading \"prompt-as-CMS\" platform for versioning, logging, and non-engineer prompt editing (customers include Shopify and Adobe).": "https://www.promptlayer.com/pricing",
+        "PromptHub\n\nSells Git-style prompt versioning: branches, PR reviews, evals.": "https://www.prompthub.us/pricing",
+        "SpecCraft\n\nSells a one-time ZIP of nine chained \"agent skills\" that install a PM workflow directly into Claude Code, Cursor, and other agents.": "https://speccraft-skills.com/",
+        "\u201cAgents are great at tasks but bad at jobs. They don't know the company's goals or what matters this week, so they wait to be prompted. Operator is the agent you hire for a job. You onboard it like a": "https://x.com/tkkong/status/2130346676603019713",
+        "\u201cYou have a very expensive chatbot with amnesia. Stop thinking \"system prompt.\" Start thinking \"employee handbook with a Constitution at the top.\"\u201d\n\nr/LocalLLaMA \u00b7 r/LocalLLaMA OP": "https://www.reddit.com/r/LocalLLaMA/comments/1rev8jl/prompts_arent_enough_for_longrunning_agents_they/",
+        "\u201cYour AI agent doesn't need another prompt. It needs... What's the failure you keep seeing in your own agents: bad instructions, missing context, tool problems or false completion?\u201d\n\nr/AI_Agents \u00b7 r/A": "https://www.reddit.com/r/AI_Agents/comments/1vco6uo/your_ai_agent_doesnt_need_another_prompt_it_needs/"
+      }
+    },
+    "The Opening (Full Market Analysis)": {
+      "text": "The real competitor is not one company, it is a stack that already covers the job from three sides. At the top, Concept just raised $18M from a16z (Dec 8, 2026) for Operator, an agent you hire with a job description, tools, access, and a 30/60/90-day plan. Concept does not sell a doc, it sells the agent plus the onboarding. Pricing is invite-only. A founder targeting the same framing walks into a market the biggest VC in software just named.\n\nIn the middle sit the AI employee platforms small teams already buy from. Lindy runs from $29.99 to $199.99 per active user per month, every workspace user billed, with ~$50M raised. Relevance AI runs from $19/mo (Pro, 2,500 Actions) to $234/mo (Team, 7,000 Actions) to Enterprise custom. Both bundle a spec UI (role, tools, rules, goals) inside the platform that executes the agent, for free. A standalone doc generator has to beat a feature these buyers already get at $19 to $30 a seat.\n\nThe gap is not 'turn a JD into a spec doc,' because that gap is closing in real time. The gap is the governance layer for non-technical operators running agents in production: version history, change review, eval cases pinned to the spec, incident replay against a specific spec version, and shareable spec templates by job role (SDR, L1 support, bookkeeper). That job is SOP software for AI workers, not a prompt generator. Concept will close the onboarding gap top-down with capital. Relevance and Lindy close it from inside their runtimes. PromptHub closes the prompt-governance gap for engineers. Nobody has built the version-controlled, role-templated spec hub for the small team or agency that runs its agents on n8n, Zapier, Make, or a mix. A new entrant can own that slot, but it must start as the governance layer, not the generator.\n\nYour way in: A lightweight spec generator sits between raw ChatGPT/Claude prompts and a funded, heavy agent-onboarding platform: fast, standardized, portable across agent runtimes.\n\nThe incumbent to beat: Concept\n\nWHO\u2019S ALREADY IN THE MARKET\n\nConcept (via TechCrunch/CryptoBriefing)\n\nConcept (YC/a16z, San Francisco) came out of stealth Dec 8, 2026 with an $18M seed led by a16z, plus Abstract, Definition, Conviction, and angels from Ramp, OpenAI and DeepMind; its first product Operator is an AI agent onboarded like a hire with a mission statement, job description, tools and access.\n\nConcept\n\nINCUMBENT\n\n(YC/a16z, San Francisco) launched Dec 8, 2026 with an $18M seed led by a16z and its first product Operator, an AI agent you \"hire for a job, not a task\" with a job description, tools, access, and a 30/60/90-day plan.\n\nLindy\n\nThe leading \"AI employee\" platform for small teams: Team plan starts at $29.99/user/month for 3,000 credits (also sold as $49.99 for 5,000 credits), scaling to $199.99/user/month, with every active workspace user billed.\n\nRelevance AI\n\nCalls itself an \"AI Workforce\" platform where you build and run specialist agents.\n\nAGENTS.md\n\nThe free, open standard for agent instruction files, stewarded by the Agentic AI Foundation under the Linux Foundation.\n\nPromptLayer\n\nThe leading \"prompt-as-CMS\" platform for versioning, logging, and non-engineer prompt editing (customers include Shopify and Adobe).\n\nPromptHub\n\nSells Git-style prompt versioning: branches, PR reviews, evals.\n\nSpecCraft\n\nSells a one-time ZIP of nine chained \"agent skills\" that install a PM workflow directly into Claude Code, Cursor, and other agents.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Concept": "https://concept.dev",
+        "Gartner": "https://enterprisedna.co/resources/news/gartner-worldwide-ai-spending-2-59-trillion-2026/",
+        "Gartner press release, June 25, 2025": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+        "informationweek.com": "https://informationweek.com/machine-learning-ai/why-ai-pilots-become-innovation-theater-and-how-to-scale",
+        "atlan.com": "https://atlan.com/know/2026-year-of-context-engines/",
+        "\u201cAI agents keep failing at complex features. I think the problem is context, not capability.\u201d\n\nr/AI_Agents \u00b7 u/ (post title, r/AI_Agents, 20+ comments)": "https://www.reddit.com/r/AI_Agents/comments/1oydjmt/ai_agents_keep_failing_at_complex_features_i/",
+        "\u201cPrompt-based rules are suggestions, not constraints. Re-prompting fixes one case, breaks two. Post-hoc evals tell you what already went wrong.\u201d\n\nr/PromptEngineering": "https://www.reddit.com/r/PromptEngineering/comments/1svf35h/for_everyone_trying_to_fix_agents_and_llms_with/",
+        "\u201cStandard SOP formats were designed for linear human processes. Step 1, step 2, step 3, sign here. They work fine for a checklist procedure.\u201d\n\nr/copilotstudio": "https://www.reddit.com/r/copilotstudio/comments/1sl7fkm/how_do_you_actually_write_an_sop_for_a_copilot/",
+        "CHIP DISPATCH (REPORTING ON CONCEPT/A16Z)": "https://chipdispatch.com/articles/concept-lands-18m-from-a16z-for-ai-agent-you-onboard-like-an-employee",
+        "YOUTUBE": "https://www.youtube.com/results?search_query=AI+agent+system+prompt+template+SOP",
+        "AI.LOUNGE.AI": "https://ai.lounge.ai/deals/concept-raises-18m-seed-led-by-andreessen-horowitz-for-operator-ai-agent",
+        "GARTNER (VIA ENTERPRISE DNA, REPORTING MAY 19 AND SEPT 16, 2026 GARTNER FORECASTS)": "https://enterprisedna.co/resources/news/gartner-worldwide-ai-spending-2-59-trillion-2026/",
+        "Concept (via TechCrunch/CryptoBriefing)\n\nConcept (YC/a16z, San Francisco) came out of stealth Dec 8, 2026 with an $18M seed led by a16z, plus Abstract, Definition, Conviction, and angels from Ramp, Op": "https://cryptobriefing.com/concept-raises-18m-ai-agents-coworkers/",
+        "Concept\n\nINCUMBENT\n\n(YC/a16z, San Francisco) launched Dec 8, 2026 with an $18M seed led by a16z and its first product Operator, an AI agent you \"hire for a job, not a task\" with a job description, too": "https://concept.dev",
+        "Lindy\n\nThe leading \"AI employee\" platform for small teams: Team plan starts at $29.99/user/month for 3,000 credits (also sold as $49.99 for 5,000 credits), scaling to $199.99/user/month, with every ac": "https://www.lindy.ai/pricing",
+        "Relevance AI\n\nCalls itself an \"AI Workforce\" platform where you build and run specialist agents.": "https://relevanceai.com/docs/get-started/pricing.md",
+        "AGENTS.md\n\nThe free, open standard for agent instruction files, stewarded by the Agentic AI Foundation under the Linux Foundation.": "https://agents.md",
+        "PromptLayer\n\nThe leading \"prompt-as-CMS\" platform for versioning, logging, and non-engineer prompt editing (customers include Shopify and Adobe).": "https://www.promptlayer.com/pricing",
+        "PromptHub\n\nSells Git-style prompt versioning: branches, PR reviews, evals.": "https://www.prompthub.us/pricing",
+        "SpecCraft\n\nSells a one-time ZIP of nine chained \"agent skills\" that install a PM workflow directly into Claude Code, Cursor, and other agents.": "https://speccraft-skills.com/",
+        "\u201cAgents are great at tasks but bad at jobs. They don't know the company's goals or what matters this week, so they wait to be prompted. Operator is the agent you hire for a job. You onboard it like a": "https://x.com/tkkong/status/2130346676603019713",
+        "\u201cYou have a very expensive chatbot with amnesia. Stop thinking \"system prompt.\" Start thinking \"employee handbook with a Constitution at the top.\"\u201d\n\nr/LocalLLaMA \u00b7 r/LocalLLaMA OP": "https://www.reddit.com/r/LocalLLaMA/comments/1rev8jl/prompts_arent_enough_for_longrunning_agents_they/",
+        "\u201cYour AI agent doesn't need another prompt. It needs... What's the failure you keep seeing in your own agents: bad instructions, missing context, tool problems or false completion?\u201d\n\nr/AI_Agents \u00b7 r/A": "https://www.reddit.com/r/AI_Agents/comments/1vco6uo/your_ai_agent_doesnt_need_another_prompt_it_needs/"
+      }
+    },
+    "The Detailed Plan": {
+      "text": "Launch a self-serve SaaS that turns job descriptions and SOPs into reviewable agent specifications\u2014with clearly labeled assumptions and unanswered questions, not just polished prose. Start with editable drafts and Markdown/JSON exports, then test real setup-time savings against a strong AI prompt through agency pilots. Next, add team workspaces and version history where repeat use proves demand; can you turn one-off drafts into a workflow teams rely on every quarter?\n\nTHE FIRST MOVES\n\n1\nWithin 7 days, verify the Concept/Operator competitive claims and interview at least five agencies or teams with multiple deployed agents.\n2\nWithin 7 days, create a clickable intake and output prototype that labels source-backed facts, assumptions, and unanswered questions.\n3\nWithin 7 days, recruit three pilot users and define a prompt-baseline test measuring time saved, missing requirements, reviewer edits, and willingness to pay.\n\nTHE MVP\n\nLaunch a self-serve SaaS generator for agencies and teams deploying multiple agents. Include assumption labels, missing-information questions, human editing, and Markdown/JSON export; compare it against a carefully written general-purpose AI prompt before expanding features.\n\nWHERE THE FIRST USERS COME FROM\n\nFounder-led agency outreach \u00b7 Agencies may repeat agent setup across client projects, making time savings measurable.\n\nAgent-builder communities and forums \u00b7 Builders and operators discuss agent setup, role design, and implementation in practitioner communities.\n\nSEO and product-led content \u00b7 Practical educational content can capture broad agent interest and demonstrate the product\u2019s specific value.\n\nTIMELINE\n\n1-2 weeks\n\nBUDGET\n\n$0-10K\n\nTHE MILESTONE\n\nBy month 12, reach 50 paying team or agency accounts, with at least half creating or updating multiple specifications per quarter.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Concept": "https://concept.dev",
+        "Gartner": "https://enterprisedna.co/resources/news/gartner-worldwide-ai-spending-2-59-trillion-2026/",
+        "Gartner press release, June 25, 2025": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+        "informationweek.com": "https://informationweek.com/machine-learning-ai/why-ai-pilots-become-innovation-theater-and-how-to-scale",
+        "atlan.com": "https://atlan.com/know/2026-year-of-context-engines/",
+        "\u201cAI agents keep failing at complex features. I think the problem is context, not capability.\u201d\n\nr/AI_Agents \u00b7 u/ (post title, r/AI_Agents, 20+ comments)": "https://www.reddit.com/r/AI_Agents/comments/1oydjmt/ai_agents_keep_failing_at_complex_features_i/",
+        "\u201cPrompt-based rules are suggestions, not constraints. Re-prompting fixes one case, breaks two. Post-hoc evals tell you what already went wrong.\u201d\n\nr/PromptEngineering": "https://www.reddit.com/r/PromptEngineering/comments/1svf35h/for_everyone_trying_to_fix_agents_and_llms_with/",
+        "\u201cStandard SOP formats were designed for linear human processes. Step 1, step 2, step 3, sign here. They work fine for a checklist procedure.\u201d\n\nr/copilotstudio": "https://www.reddit.com/r/copilotstudio/comments/1sl7fkm/how_do_you_actually_write_an_sop_for_a_copilot/",
+        "CHIP DISPATCH (REPORTING ON CONCEPT/A16Z)": "https://chipdispatch.com/articles/concept-lands-18m-from-a16z-for-ai-agent-you-onboard-like-an-employee",
+        "YOUTUBE": "https://www.youtube.com/results?search_query=AI+agent+system+prompt+template+SOP",
+        "AI.LOUNGE.AI": "https://ai.lounge.ai/deals/concept-raises-18m-seed-led-by-andreessen-horowitz-for-operator-ai-agent",
+        "GARTNER (VIA ENTERPRISE DNA, REPORTING MAY 19 AND SEPT 16, 2026 GARTNER FORECASTS)": "https://enterprisedna.co/resources/news/gartner-worldwide-ai-spending-2-59-trillion-2026/",
+        "Concept (via TechCrunch/CryptoBriefing)\n\nConcept (YC/a16z, San Francisco) came out of stealth Dec 8, 2026 with an $18M seed led by a16z, plus Abstract, Definition, Conviction, and angels from Ramp, Op": "https://cryptobriefing.com/concept-raises-18m-ai-agents-coworkers/",
+        "Concept\n\nINCUMBENT\n\n(YC/a16z, San Francisco) launched Dec 8, 2026 with an $18M seed led by a16z and its first product Operator, an AI agent you \"hire for a job, not a task\" with a job description, too": "https://concept.dev",
+        "Lindy\n\nThe leading \"AI employee\" platform for small teams: Team plan starts at $29.99/user/month for 3,000 credits (also sold as $49.99 for 5,000 credits), scaling to $199.99/user/month, with every ac": "https://www.lindy.ai/pricing",
+        "Relevance AI\n\nCalls itself an \"AI Workforce\" platform where you build and run specialist agents.": "https://relevanceai.com/docs/get-started/pricing.md",
+        "AGENTS.md\n\nThe free, open standard for agent instruction files, stewarded by the Agentic AI Foundation under the Linux Foundation.": "https://agents.md",
+        "PromptLayer\n\nThe leading \"prompt-as-CMS\" platform for versioning, logging, and non-engineer prompt editing (customers include Shopify and Adobe).": "https://www.promptlayer.com/pricing",
+        "PromptHub\n\nSells Git-style prompt versioning: branches, PR reviews, evals.": "https://www.prompthub.us/pricing",
+        "SpecCraft\n\nSells a one-time ZIP of nine chained \"agent skills\" that install a PM workflow directly into Claude Code, Cursor, and other agents.": "https://speccraft-skills.com/",
+        "\u201cAgents are great at tasks but bad at jobs. They don't know the company's goals or what matters this week, so they wait to be prompted. Operator is the agent you hire for a job. You onboard it like a": "https://x.com/tkkong/status/2130346676603019713",
+        "\u201cYou have a very expensive chatbot with amnesia. Stop thinking \"system prompt.\" Start thinking \"employee handbook with a Constitution at the top.\"\u201d\n\nr/LocalLLaMA \u00b7 r/LocalLLaMA OP": "https://www.reddit.com/r/LocalLLaMA/comments/1rev8jl/prompts_arent_enough_for_longrunning_agents_they/",
+        "\u201cYour AI agent doesn't need another prompt. It needs... What's the failure you keep seeing in your own agents: bad instructions, missing context, tool problems or false completion?\u201d\n\nr/AI_Agents \u00b7 r/A": "https://www.reddit.com/r/AI_Agents/comments/1vco6uo/your_ai_agent_doesnt_need_another_prompt_it_needs/"
+      }
+    },
+    "The Full Value Ladder": {
+      "text": "1\n\nLEAD MAGNET\n\nFree JD-to-Spec Generator($0)\n\nPaste a job description, get an AGENTS.md spec plus runtime-specific exports (Lindy, Relevance, n8n, Claude Code). No login for the first doc. Email-gated for the second.\n\n2\n\nFRONTEND\n\nRole Template Pack($49 one-time)\n\n20 pre-built agent specs for SDR, support, bookkeeping, recruiting, and ops roles. Each ships with inputs, decision tree, tools, irreversible-action list, escalation path, and a starter eval set. Buy once, keep forever.\n\n3\n\nCORE\n\nSpec Governance (Solo/Team)($49/mo solo, $199/mo team)\n\nVersion control, PR review, eval binding, and runtime sync for live agent specs. When the ops lead edits the spec, the eval must pass before the agent ships. Priced below Lindy, above PromptHub.\n\n4\n\nCONTINUITY\n\nFleet Plan($499-$1,500/mo)\n\nMulti-agent, multi-runtime teams running 10+ agents. SSO, audit log, custom eval packs, and a shared role library across the company. This is where the $500K ARR target actually lives.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Concept": "https://concept.dev",
+        "Gartner": "https://enterprisedna.co/resources/news/gartner-worldwide-ai-spending-2-59-trillion-2026/",
+        "Gartner press release, June 25, 2025": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+        "informationweek.com": "https://informationweek.com/machine-learning-ai/why-ai-pilots-become-innovation-theater-and-how-to-scale",
+        "atlan.com": "https://atlan.com/know/2026-year-of-context-engines/",
+        "\u201cAI agents keep failing at complex features. I think the problem is context, not capability.\u201d\n\nr/AI_Agents \u00b7 u/ (post title, r/AI_Agents, 20+ comments)": "https://www.reddit.com/r/AI_Agents/comments/1oydjmt/ai_agents_keep_failing_at_complex_features_i/",
+        "\u201cPrompt-based rules are suggestions, not constraints. Re-prompting fixes one case, breaks two. Post-hoc evals tell you what already went wrong.\u201d\n\nr/PromptEngineering": "https://www.reddit.com/r/PromptEngineering/comments/1svf35h/for_everyone_trying_to_fix_agents_and_llms_with/",
+        "\u201cStandard SOP formats were designed for linear human processes. Step 1, step 2, step 3, sign here. They work fine for a checklist procedure.\u201d\n\nr/copilotstudio": "https://www.reddit.com/r/copilotstudio/comments/1sl7fkm/how_do_you_actually_write_an_sop_for_a_copilot/",
+        "CHIP DISPATCH (REPORTING ON CONCEPT/A16Z)": "https://chipdispatch.com/articles/concept-lands-18m-from-a16z-for-ai-agent-you-onboard-like-an-employee",
+        "YOUTUBE": "https://www.youtube.com/results?search_query=AI+agent+system+prompt+template+SOP",
+        "AI.LOUNGE.AI": "https://ai.lounge.ai/deals/concept-raises-18m-seed-led-by-andreessen-horowitz-for-operator-ai-agent",
+        "GARTNER (VIA ENTERPRISE DNA, REPORTING MAY 19 AND SEPT 16, 2026 GARTNER FORECASTS)": "https://enterprisedna.co/resources/news/gartner-worldwide-ai-spending-2-59-trillion-2026/",
+        "Concept (via TechCrunch/CryptoBriefing)\n\nConcept (YC/a16z, San Francisco) came out of stealth Dec 8, 2026 with an $18M seed led by a16z, plus Abstract, Definition, Conviction, and angels from Ramp, Op": "https://cryptobriefing.com/concept-raises-18m-ai-agents-coworkers/",
+        "Concept\n\nINCUMBENT\n\n(YC/a16z, San Francisco) launched Dec 8, 2026 with an $18M seed led by a16z and its first product Operator, an AI agent you \"hire for a job, not a task\" with a job description, too": "https://concept.dev",
+        "Lindy\n\nThe leading \"AI employee\" platform for small teams: Team plan starts at $29.99/user/month for 3,000 credits (also sold as $49.99 for 5,000 credits), scaling to $199.99/user/month, with every ac": "https://www.lindy.ai/pricing",
+        "Relevance AI\n\nCalls itself an \"AI Workforce\" platform where you build and run specialist agents.": "https://relevanceai.com/docs/get-started/pricing.md",
+        "AGENTS.md\n\nThe free, open standard for agent instruction files, stewarded by the Agentic AI Foundation under the Linux Foundation.": "https://agents.md",
+        "PromptLayer\n\nThe leading \"prompt-as-CMS\" platform for versioning, logging, and non-engineer prompt editing (customers include Shopify and Adobe).": "https://www.promptlayer.com/pricing",
+        "PromptHub\n\nSells Git-style prompt versioning: branches, PR reviews, evals.": "https://www.prompthub.us/pricing",
+        "SpecCraft\n\nSells a one-time ZIP of nine chained \"agent skills\" that install a PM workflow directly into Claude Code, Cursor, and other agents.": "https://speccraft-skills.com/",
+        "\u201cAgents are great at tasks but bad at jobs. They don't know the company's goals or what matters this week, so they wait to be prompted. Operator is the agent you hire for a job. You onboard it like a": "https://x.com/tkkong/status/2130346676603019713",
+        "\u201cYou have a very expensive chatbot with amnesia. Stop thinking \"system prompt.\" Start thinking \"employee handbook with a Constitution at the top.\"\u201d\n\nr/LocalLLaMA \u00b7 r/LocalLLaMA OP": "https://www.reddit.com/r/LocalLLaMA/comments/1rev8jl/prompts_arent_enough_for_longrunning_agents_they/",
+        "\u201cYour AI agent doesn't need another prompt. It needs... What's the failure you keep seeing in your own agents: bad instructions, missing context, tool problems or false completion?\u201d\n\nr/AI_Agents \u00b7 r/A": "https://www.reddit.com/r/AI_Agents/comments/1vco6uo/your_ai_agent_doesnt_need_another_prompt_it_needs/"
+      }
+    }
+  },
+  "glancePopups": {
+    "THE CEILING IF IT COMPOUNDS $1.5M-$3M ARR": {
+      "text": "Where the ceiling comes from.\nWHAT $1.5M ARR TAKES\nSolo plan at $49/mo, 2,000 accounts at steady state\n$1.18M ARR\nTeam plan at $199/mo, 400 teams\n$955K ARR\nFleet plan at $999/mo blended, 50 accounts\n$600K ARR\nRole Template Pack, 500/mo at $49\n$294K/yr\nCreator affiliate/sponsor rev-share (assumption)\n$50K-$100K/yr\nServices: custom role libraries for enterprise (assumption)\n$150K-$300K/yr\nThe honest ceiling is $1.5M-$3M ARR, not the brief's $500K line. The cap is set by three forces: the free spec layer is a race (AGENTS.md, Open Agent Spec, MDCreator), the runtime layer (Lindy, Relevance) can bundle governance at any time for existing customers, and Concept's $18M lets it buy the top of the market. A standalone governance SaaS can reach $500K-$1M ARR with a tight ICP, and $2M-$3M if the Fleet plan lands 50+ accounts. Above $3M, the runtimes acquire or compete it away.\nTHE CEILING\nTHE NEXT STEP\nIf you're serious about building a cash-flowing business.",
+      "links": {
+        "Concept": "https://concept.dev",
+        "Gartner": "https://enterprisedna.co/resources/news/gartner-worldwide-ai-spending-2-59-trillion-2026/",
+        "Gartner press release, June 25, 2025": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027",
+        "informationweek.com": "https://informationweek.com/machine-learning-ai/why-ai-pilots-become-innovation-theater-and-how-to-scale",
+        "atlan.com": "https://atlan.com/know/2026-year-of-context-engines/",
+        "\u201cAI agents keep failing at complex features. I think the problem is context, not capability.\u201d\n\nr/AI_Agents \u00b7 u/ (post title, r/AI_Agents, 20+ comments)": "https://www.reddit.com/r/AI_Agents/comments/1oydjmt/ai_agents_keep_failing_at_complex_features_i/",
+        "\u201cPrompt-based rules are suggestions, not constraints. Re-prompting fixes one case, breaks two. Post-hoc evals tell you what already went wrong.\u201d\n\nr/PromptEngineering": "https://www.reddit.com/r/PromptEngineering/comments/1svf35h/for_everyone_trying_to_fix_agents_and_llms_with/",
+        "\u201cStandard SOP formats were designed for linear human processes. Step 1, step 2, step 3, sign here. They work fine for a checklist procedure.\u201d\n\nr/copilotstudio": "https://www.reddit.com/r/copilotstudio/comments/1sl7fkm/how_do_you_actually_write_an_sop_for_a_copilot/",
+        "CHIP DISPATCH (REPORTING ON CONCEPT/A16Z)": "https://chipdispatch.com/articles/concept-lands-18m-from-a16z-for-ai-agent-you-onboard-like-an-employee",
+        "YOUTUBE": "https://www.youtube.com/results?search_query=AI+agent+system+prompt+template+SOP",
+        "AI.LOUNGE.AI": "https://ai.lounge.ai/deals/concept-raises-18m-seed-led-by-andreessen-horowitz-for-operator-ai-agent",
+        "GARTNER (VIA ENTERPRISE DNA, REPORTING MAY 19 AND SEPT 16, 2026 GARTNER FORECASTS)": "https://enterprisedna.co/resources/news/gartner-worldwide-ai-spending-2-59-trillion-2026/",
+        "Concept (via TechCrunch/CryptoBriefing)\n\nConcept (YC/a16z, San Francisco) came out of stealth Dec 8, 2026 with an $18M seed led by a16z, plus Abstract, Definition, Conviction, and angels from Ramp, Op": "https://cryptobriefing.com/concept-raises-18m-ai-agents-coworkers/",
+        "Concept\n\nINCUMBENT\n\n(YC/a16z, San Francisco) launched Dec 8, 2026 with an $18M seed led by a16z and its first product Operator, an AI agent you \"hire for a job, not a task\" with a job description, too": "https://concept.dev",
+        "Lindy\n\nThe leading \"AI employee\" platform for small teams: Team plan starts at $29.99/user/month for 3,000 credits (also sold as $49.99 for 5,000 credits), scaling to $199.99/user/month, with every ac": "https://www.lindy.ai/pricing",
+        "Relevance AI\n\nCalls itself an \"AI Workforce\" platform where you build and run specialist agents.": "https://relevanceai.com/docs/get-started/pricing.md",
+        "AGENTS.md\n\nThe free, open standard for agent instruction files, stewarded by the Agentic AI Foundation under the Linux Foundation.": "https://agents.md",
+        "PromptLayer\n\nThe leading \"prompt-as-CMS\" platform for versioning, logging, and non-engineer prompt editing (customers include Shopify and Adobe).": "https://www.promptlayer.com/pricing",
+        "PromptHub\n\nSells Git-style prompt versioning: branches, PR reviews, evals.": "https://www.prompthub.us/pricing",
+        "SpecCraft\n\nSells a one-time ZIP of nine chained \"agent skills\" that install a PM workflow directly into Claude Code, Cursor, and other agents.": "https://speccraft-skills.com/",
+        "\u201cAgents are great at tasks but bad at jobs. They don't know the company's goals or what matters this week, so they wait to be prompted. Operator is the agent you hire for a job. You onboard it like a": "https://x.com/tkkong/status/2130346676603019713",
+        "\u201cYou have a very expensive chatbot with amnesia. Stop thinking \"system prompt.\" Start thinking \"employee handbook with a Constitution at the top.\"\u201d\n\nr/LocalLLaMA \u00b7 r/LocalLLaMA OP": "https://www.reddit.com/r/LocalLLaMA/comments/1rev8jl/prompts_arent_enough_for_longrunning_agents_they/",
+        "\u201cYour AI agent doesn't need another prompt. It needs... What's the failure you keep seeing in your own agents: bad instructions, missing context, tool problems or false completion?\u201d\n\nr/AI_Agents \u00b7 r/A": "https://www.reddit.com/r/AI_Agents/comments/1vco6uo/your_ai_agent_doesnt_need_another_prompt_it_needs/"
+      }
+    }
+  },
+  "overallScore": null,
+  "painScore": null,
+  "timingScore": null,
+  "layoutDetected": "new",
+  "siteView": {
+    "version": "v3",
+    "dateLabel": "DEC 16, 2026",
+    "title": "SaaS Platform That Turns Job Descriptions Into Agent Operating Specs",
+    "ibIndex": "6.8",
+    "tags": [
+      "B2B",
+      "SaaS",
+      "$1.5M-$3M ARR"
+    ],
+    "painSeverity": "8",
+    "hero": [
+      {
+        "label": "COMMUNITY SIZE",
+        "lines": [
+          "500K+",
+          "r/AI_Agents builders discussing this pain weekly"
+        ],
+        "prose": false
+      },
+      {
+        "label": "WHAT IT DEMANDS",
+        "lines": [
+          "Distribution",
+          "Domain depth",
+          "Sales",
+          "Content",
+          "Capital"
+        ],
+        "prose": false
+      },
+      {
+        "label": "THE REALITY",
+        "lines": [
+          "FIRST REVENUE",
+          "60-90 days",
+          "CAPITAL IN",
+          "$10K-$30K",
+          "DIFFICULTY",
+          "Moderate"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "FIRST REVENUE",
+            "value": "60-90 days"
+          },
+          {
+            "label": "CAPITAL IN",
+            "value": "$10K-$30K"
+          },
+          {
+            "label": "DIFFICULTY",
+            "value": "Moderate"
+          }
+        ]
+      },
+      {
+        "label": "UP AGAINST",
+        "lines": [
+          "Concept",
+          "(YC/a16z, San Francisco) launched Dec 8, 2026 with an $18M seed led by a16z and its first product Operator, a\u2026",
+          "+ 9 more mapped"
+        ],
+        "prose": false,
+        "href": "https://concept.dev"
+      },
+      {
+        "label": "THE PITCH",
+        "lines": [
+          "Gartner says 71% of CIOs will ship an agentic AI project in the next 12 months. Only 21% have governance for it. Gartner also predicts over 40% of agentic AI projects get canceled by end of 2027, and the cited reasons are not model quality: escalating costs, unclear business value, inadequate risk controls. Operators in r/AI_Agents (500K+ members) keep posting the same four failure modes: bad instructions, missing context, tool problems, false completion. One team sent false info to twelve prospects before they caught it. A r/n8n operator put it plainly: agents are great at exposing your missing SOPs."
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHO IT'S FOR",
+        "lines": [
+          "Small teams and agencies deploying AI agents for real jobs (ops, support, sales, back-office roles)."
+        ],
+        "prose": true
+      },
+      {
+        "label": "THE GAP",
+        "lines": [
+          "Nobody charges SaaS for a one-shot spec doc; the funded players charge for the agent that runs it"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHY NOW",
+        "lines": [
+          "71% of CIOs will ship agents in 12 months; only 21% have the governance to keep them alive"
+        ],
+        "prose": true
+      },
+      {
+        "label": "AT A GLANCE",
+        "lines": [
+          "Community size",
+          "500K+",
+          "Pricing",
+          "$0 to $499-$1,500/mo",
+          "Year one",
+          "$80K-$120K",
+          "Ceiling",
+          "$1.5M-$3M ARR"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "Community size",
+            "value": "500K+"
+          },
+          {
+            "label": "Pricing",
+            "value": "$0 to $499-$1,500/mo"
+          },
+          {
+            "label": "Year one",
+            "value": "$80K-$120K"
+          },
+          {
+            "label": "Ceiling",
+            "value": "$1.5M-$3M ARR"
+          }
+        ]
+      },
+      {
+        "label": "WHAT YOU SELL",
+        "lines": [
+          "Spec Governance (Solo/Team)$49/mo solo, $199/mo te\u2026"
+        ],
+        "prose": false,
+        "name": "Spec Governance (Solo/Team)",
+        "price": "$49/mo solo, $199/mo te\u2026"
+      },
+      {
+        "label": "BIGGEST RISK",
+        "lines": [
+          "Concept or a16z's next bet ships a self-serve tier at $29-$99 and owns the top of the funnel through enterprise logos. The wedge survives only if the founder s\u2026"
+        ],
+        "prose": true
+      }
+    ],
+    "heroMore": null,
+    "sections": [
+      {
+        "id": "whyNow",
+        "kicker": "Why now",
+        "data": {
+          "headline": "71% of CIOs will ship agents in 12 months; only 21% have the governance to keep them alive",
+          "paragraphs": [
+            "Three numbers set the clock. Gartner forecasts worldwide AI agent software spending hits $206.5B in 2026, up 139% from $86.4B in 2025, and climbs to $376.3B in 2027. 40% of enterprise apps will include a task-specific agent by year-end, up from under 5% a year ago. 71% of CIOs plan to deploy agentic AI in the next 12 months. Only 21% have governance in place. The spend is real, the deploys are real, and the operating manual is missing.",
+            "Gartner also predicts over 40% of agentic AI projects get canceled by the end of 2027. The cited causes are not model quality: escalating costs, unclear business value, inadequate risk controls. That is a job-description problem. A spec that names the role, the tools, the escalation paths, and what good work looks like is exactly the artifact the 40%-cancelled projects did not write. The buyers will show up because the cancellation wave is already starting, and a founder has roughly a 12-month window to be the vendor who prevents the write-off."
+          ],
+          "sources": [
+            {
+              "label": "Gartner",
+              "href": "https://enterprisedna.co/resources/news/gartner-worldwide-ai-spending-2-59-trillion-2026/"
+            },
+            {
+              "label": "Gartner press release, June 25, 2025",
+              "href": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+            },
+            {
+              "label": "informationweek.com",
+              "href": "https://informationweek.com/machine-learning-ai/why-ai-pilots-become-innovation-theater-and-how-to-scale"
+            },
+            {
+              "label": "atlan.com",
+              "href": "https://atlan.com/know/2026-year-of-context-engines/"
+            }
+          ]
+        },
+        "more": {
+          "label": "See the full timing case",
+          "title": "The full timing case.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "7"
+            },
+            {
+              "type": "p",
+              "text": "/10"
+            },
+            {
+              "type": "h",
+              "text": "TIMING"
+            },
+            {
+              "type": "p",
+              "text": "a16z just put $18M on the thesis (Dec 8, 2026), AGENTS.md crossed 60K repos, Gartner named context engineering a 2026 trend; the window is roughly 12 months before Lindy or Concept bundles this for free."
+            },
+            {
+              "type": "p",
+              "text": "The format war is over at the same time. AGENTS.md crossed 60,000 open-source repos by October 2026, is stewarded by the Linux Foundation, ships by default in create-next-app since March 2026, and Claude Code added native support on Sept 18, 2026. Every major agent runtime now reads the same Markdown spec. A generator that outputs a clean AGENTS.md-style doc is portable across Cursor, Codex, Claude Code, Lindy, Relevance, and whatever ships next quarter. Gartner named context engineering a top strategic technology trend for 2026, which is Gartner for \"stop writing prompts, start writing the instruction set.\""
+            },
+            {
+              "type": "p",
+              "text": "The honest counter. Google Trends on \"AI agent builder\" is down 83-90% from its May peak, so broad shopping interest in the category is cooling just as a16z writes $18M to Concept for the same thesis. The timing works for a wedge that owns a specific slice (team governance, multi-runtime portability, role templates) and sells to operators already running production agents. It does not work for a generic \"paste JD, get doc\" SaaS trying to out-market a funded incumbent. Now is the moment to pick the slice and ship, not the moment to go wide."
+            }
+          ]
+        }
+      },
+      {
+        "id": "marketSnapshot",
+        "kicker": "Market snapshot",
+        "data": {
+          "title": "The receipts.",
+          "painSeverity": "8",
+          "quotes": [
+            {
+              "quote": "\u201cAI agents keep failing at complex features. I think the problem is context, not capability.\u201d",
+              "source": "r/AI_Agents \u00b7 u/ (post title, r/AI_Agents, 20+ comments)",
+              "href": "https://www.reddit.com/r/AI_Agents/comments/1oydjmt/ai_agents_keep_failing_at_complex_features_i/",
+              "platform": null
+            },
+            {
+              "quote": "\u201cPrompt-based rules are suggestions, not constraints. Re-prompting fixes one case, breaks two. Post-hoc evals tell you what already went wrong.\u201d",
+              "source": "r/PromptEngineering",
+              "href": "https://www.reddit.com/r/PromptEngineering/comments/1svf35h/for_everyone_trying_to_fix_agents_and_llms_with/",
+              "platform": null
+            },
+            {
+              "quote": "\u201cStandard SOP formats were designed for linear human processes. Step 1, step 2, step 3, sign here. They work fine for a checklist procedure.\u201d",
+              "source": "r/copilotstudio",
+              "href": "https://www.reddit.com/r/copilotstudio/comments/1sl7fkm/how_do_you_actually_write_an_sop_for_a_copilot/",
+              "platform": null
+            }
+          ],
+          "receiptsLabel": "All 10 receipts, and where these people gather"
+        },
+        "more": {
+          "label": "All receipts",
+          "title": "Where the pain lives.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "\u201cAI agents are great\u2026 at exposing your missing SOPs. Playbook I wish I'd run first: Write one-page, \"agent-proof\" SOPs per workflow: Inputs, Decision tree, Output, Irreversible actions, \"Never do...\"\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/n8n \u00b7 r/n8n OP"
+            },
+            {
+              "type": "p",
+              "text": "\u201cYour AI agent is hallucinating in production and your users... Twelve prospects got false information before they caught it. The problem is everyone treats AI agents like search engines with personality.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "\u201cStandard SOP formats were designed for linear human processes. Step 1, step 2, step 3, sign here. They work fine for a checklist procedure. They fall...\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/copilotstudio \u00b7 r/copilotstudio OP"
+            },
+            {
+              "type": "p",
+              "text": "\u201cThe agent stops following formatting rules. It starts being \"helpful\" in ways the system prompt explicitly tells it not to. It forgets...\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/ClaudeAI \u00b7 r/ClaudeAI OP"
+            },
+            {
+              "type": "h",
+              "text": "WHERE THEY GATHER"
+            },
+            {
+              "type": "p",
+              "text": "r/AI_Agents has 500,800+ followers, an active community of people building and running AI agents; thread titles show recurring complaints about agents failing from missing context and structure, not model capability.Visit"
+            },
+            {
+              "type": "p",
+              "text": "The AI SOP generator category has indie builders shipping product right now: an r/buildinpublic post from 9 months ago describes a launched tool that takes a plain-English process and turns it into a structured SOP, work instruction, or policy, no templates to fight.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/AI_Agents has 500,800+ followers, the single largest venue where small teams and agencies discuss how to make agents actually work; the discourse there centers on structure and context failures, the exact wedge this idea targets, which outweighs the near-zero search demand for solution-specific terms.Visit"
+            },
+            {
+              "type": "p",
+              "text": "A recent \"AI agents in production: what problems are you actually facing?\" thread in r/AI_Agents drew 30+ comments 2 months ago, confirming operators of live agents gather here to discuss failure modes, not just hobbyists.Visit"
+            },
+            {
+              "type": "p",
+              "text": "A Nov 26, 2026 X thread listing the \"six layers to a working agentic system\" hit 792K views, 3.7K likes, 292 reposts; a follow-up checklist thread of 80+ requirements (Dec 7) drew another 51K views. Operators treat \"the prompt is not enough\" as settled.Visit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "whitespace",
+        "kicker": "Whitespace",
+        "data": {
+          "gap": "Nobody charges SaaS for a one-shot spec doc; the funded players charge for the agent that runs it",
+          "wedge": [
+            "A lightweight spec generator sits between raw ChatGPT/Claude prompts and a funded, heavy agent-onboarding platform: fast, standardized, portable across agent runtimes."
+          ],
+          "incumbent": {
+            "name": "Concept",
+            "href": "https://concept.dev"
+          },
+          "other": []
+        },
+        "more": {
+          "label": "Understand the opening",
+          "title": "The opening.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The real competitor is not one company, it is a stack that already covers the job from three sides. At the top, Concept just raised $18M from a16z (Dec 8, 2026) for Operator, an agent you hire with a job description, tools, access, and a 30/60/90-day plan. Concept does not sell a doc, it sells the agent plus the onboarding. Pricing is invite-only. A founder targeting the same framing walks into a market the biggest VC in software just named."
+            },
+            {
+              "type": "p",
+              "text": "In the middle sit the AI employee platforms small teams already buy from. Lindy runs from $29.99 to $199.99 per active user per month, every workspace user billed, with ~$50M raised. Relevance AI runs from $19/mo (Pro, 2,500 Actions) to $234/mo (Team, 7,000 Actions) to Enterprise custom. Both bundle a spec UI (role, tools, rules, goals) inside the platform that executes the agent, for free. A standalone doc generator has to beat a feature these buyers already get at $19 to $30 a seat."
+            },
+            {
+              "type": "p",
+              "text": "The gap is not 'turn a JD into a spec doc,' because that gap is closing in real time. The gap is the governance layer for non-technical operators running agents in production: version history, change review, eval cases pinned to the spec, incident replay against a specific spec version, and shareable spec templates by job role (SDR, L1 support, bookkeeper). That job is SOP software for AI workers, not a prompt generator. Concept will close the onboarding gap top-down with capital. Relevance and Lindy close it from inside their runtimes. PromptHub closes the prompt-governance gap for engineers. Nobody has built the version-controlled, role-templated spec hub for the small team or agency that runs its agents on n8n, Zapier, Make, or a mix. A new entrant can own that slot, but it must start as the governance layer, not the generator."
+            },
+            {
+              "type": "p",
+              "text": "Your way in: A lightweight spec generator sits between raw ChatGPT/Claude prompts and a funded, heavy agent-onboarding platform: fast, standardized, portable across agent runtimes."
+            },
+            {
+              "type": "h",
+              "text": "WHO\u2019S ALREADY IN THE MARKET"
+            }
+          ]
+        }
+      },
+      {
+        "id": "proof",
+        "kicker": "Proof & signals",
+        "data": {
+          "items": [
+            {
+              "text": "Operator (Concept's product) is live with at least one named early customer, robotics-data firm Mecka, but neither pricing nor revenue has been disclosed, so there is no public money signal yet for agent-onboarding software.",
+              "source": "CHIP DISPATCH (REPORTING ON CONCEPT/A16Z)",
+              "href": "https://chipdispatch.com/articles/concept-lands-18m-from-a16z-for-ai-agent-you-onboard-like-an-employee"
+            },
+            {
+              "text": "YouTube shows active creator content around the problem: tutorials on AGENTS.md files, \"Prompt Engineering for AI Agents (FULL GUIDE)\", \"AI SOPs and Systems (Skills vs. Prompts)\", and \"Ultimate AI Tool for SOPs & Workflows 2026\" are all getting published, which is content demand for the topic even if direct-product search is thin.",
+              "source": "YOUTUBE",
+              "href": "https://www.youtube.com/results?search_query=AI+agent+system+prompt+template+SOP"
+            },
+            {
+              "text": "On the same day a16z led Concept's $18M round, it also wrote a $35M check to Formal for network access controls aimed at AI agents. a16z is backing multiple agent-infrastructure bets at once, so a new entrant should expect well-funded competition to appear in adjacent slots (access, governance, onboarding) in short order.",
+              "source": "AI.LOUNGE.AI",
+              "href": "https://ai.lounge.ai/deals/concept-raises-18m-seed-led-by-andreessen-horowitz-for-operator-ai-agent"
+            },
+            {
+              "text": "Gartner's September 2026 forecast puts worldwide AI agent software spending at $206.5B in 2026, up 139% from $86.4B in 2025, with the segment projected to reach $376.3B in 2027, making it the fastest-growing enterprise software category on record. GARTNER (VIA ENTERPRISE DNA, REPORTING MAY 19 AND SEPT 16, 2026 GARTNER FORECASTS)",
+              "source": null,
+              "href": null
+            }
+          ]
+        },
+        "more": {
+          "label": "Explore the evidence",
+          "title": "Proof & signals.",
+          "blocks": [
+            {
+              "type": "h",
+              "text": "THE HARD NUMBERS"
+            },
+            {
+              "type": "h",
+              "text": "WHAT THE RESEARCH SAYS"
+            },
+            {
+              "type": "p",
+              "text": "A funded agent company is already onboarding agents from job descriptions\u2014strong evidence the concept resonates, but also direct competition."
+            },
+            {
+              "type": "p",
+              "text": "Search interest is strong for AI agents generally; the closest reported training keyword is much smaller and does not show clear growth."
+            },
+            {
+              "type": "p",
+              "text": "No supplied evidence yet shows customers paying for this generator, returning to it, or preferring it to a well-written prompt."
+            },
+            {
+              "type": "p",
+              "text": "The evidence validates an emerging problem area more than this particular product. Concept\u2019s Operator is a concrete analogue: its reported onboarding uses a job description, mission, goals, and tool access. Broader AI-agent searches, hiring, and adoption forecasts point to a growing category. However, the closest reported keyword has only 720 searches and weak growth, community figures are not linked to verifiable URLs in the supplied data, and there is no evidence of product-specific payment, retention, or better outcomes than a general-purpose AI prompt. The clearest next test is a real-task comparison with agencies or teams deploying multiple agents."
+            }
+          ]
+        }
+      },
+      {
+        "id": "competitors",
+        "kicker": "Who you're up against",
+        "data": {
+          "count": 10,
+          "players": [
+            {
+              "name": "Concept (via TechCrunch/CryptoBriefing)",
+              "incumbent": false,
+              "description": "Concept (YC/a16z, San Francisco) came out of stealth Dec 8, 2026 with an $18M seed led by a16z, plus Abstract, Definition, Conviction, and angels from Ramp, OpenAI and DeepMind; its first product Operator is an AI agent onboarded like a hire with a mission statement, job description, tools and access.",
+              "href": "https://cryptobriefing.com/concept-raises-18m-ai-agents-coworkers/"
+            },
+            {
+              "name": "Concept",
+              "incumbent": true,
+              "description": "(YC/a16z, San Francisco) launched Dec 8, 2026 with an $18M seed led by a16z and its first product Operator, an AI agent you \"hire for a job, not a task\" with a job description, tools, access, and a 30/60/90-day plan.",
+              "href": "https://concept.dev"
+            },
+            {
+              "name": "Lindy",
+              "incumbent": false,
+              "description": "The leading \"AI employee\" platform for small teams: Team plan starts at $29.99/user/month for 3,000 credits (also sold as $49.99 for 5,000 credits), scaling to $199.99/user/month, with every active workspace user billed.",
+              "href": "https://www.lindy.ai/pricing"
+            },
+            {
+              "name": "Relevance AI",
+              "incumbent": false,
+              "description": "Calls itself an \"AI Workforce\" platform where you build and run specialist agents.",
+              "href": "https://relevanceai.com/docs/get-started/pricing.md"
+            },
+            {
+              "name": "AGENTS.md",
+              "incumbent": false,
+              "description": "The free, open standard for agent instruction files, stewarded by the Agentic AI Foundation under the Linux Foundation.",
+              "href": "https://agents.md"
+            },
+            {
+              "name": "PromptLayer",
+              "incumbent": false,
+              "description": "The leading \"prompt-as-CMS\" platform for versioning, logging, and non-engineer prompt editing (customers include Shopify and Adobe).",
+              "href": "https://www.promptlayer.com/pricing"
+            },
+            {
+              "name": "PromptHub",
+              "incumbent": false,
+              "description": "Sells Git-style prompt versioning: branches, PR reviews, evals.",
+              "href": "https://www.prompthub.us/pricing"
+            },
+            {
+              "name": "SpecCraft",
+              "incumbent": false,
+              "description": "Sells a one-time ZIP of nine chained \"agent skills\" that install a PM workflow directly into Claude Code, Cursor, and other agents.",
+              "href": "https://speccraft-skills.com/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asking",
+        "kicker": "People are asking for it",
+        "data": {
+          "quotes": [
+            {
+              "quote": "\u201cAgents are great at tasks but bad at jobs. They don't know the company's goals or what matters this week, so they wait to be prompted. Operator is the agent you hire for a job. You onboard it like a new hire, with a job description and goals for its first\u2026\u201d",
+              "source": "X / @tkkong (Concept cofounder) \u00b7 @tkkong (Taylor Kong, Concept cofounder, ex-Ramp #20)",
+              "href": "https://x.com/tkkong/status/2130346676603019713",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cYou have a very expensive chatbot with amnesia. Stop thinking \"system prompt.\" Start thinking \"employee handbook with a Constitution at the top.\"\u201d",
+              "source": "r/LocalLLaMA \u00b7 r/LocalLLaMA OP",
+              "href": "https://www.reddit.com/r/LocalLLaMA/comments/1rev8jl/prompts_arent_enough_for_longrunning_agents_they/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cYour AI agent doesn't need another prompt. It needs... What's the failure you keep seeing in your own agents: bad instructions, missing context, tool problems or false completion?\u201d",
+              "source": "r/AI_Agents \u00b7 r/AI_Agents OP",
+              "href": "https://www.reddit.com/r/AI_Agents/comments/1vco6uo/your_ai_agent_doesnt_need_another_prompt_it_needs/",
+              "platform": "REDDIT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "verdict",
+        "kicker": "The verdict",
+        "data": {
+          "title": "Should you build this?",
+          "build": [
+            "The pain is already in production and expensive: one r/AI_Agents thread documents an agent sending false info to twelve prospects before the team caught it, which is exactly the failure a signed-off spec prevents.",
+            "The timing is loud: a16z led an $18M round for Concept on Dec 8, 2026 on this exact thesis (agents are great at tasks, bad at jobs, hire them with a JD), so the category frame is validated by the biggest check writer in software.",
+            "The audience is concentrated and reachable without SEO: r/AI_Agents has 500K+ members, a Nov 26 X thread on agent architecture hit 792K views, and failure-mode threads trend weekly, so a founder who posts daily can be in front of every live-agent operator inside a quarter.",
+            "Pricing anchors are in place: Lindy charges up to $199/user/mo, Relevance up to $234/mo, PromptLayer up to $500/mo, so a $49 solo / $199 team / $499+ fleet plan is inside the market a buyer already pays."
+          ],
+          "notBuild": [
+            "The spec-doc slot is already free or near-free: AGENTS.md is a Linux Foundation standard adopted by 60K+ repos, MDCreator is free to start, SpecCraft sells nine agent skills for $99 lifetime, and Open Agent Spec is MIT-licensed, so a paid monthly SaaS whose only job is \"paste JD, get doc\" has no uncontested shelf.",
+            "The runtimes bundle the feature for existing customers: Lindy at $29.99-$199.99/user and Relevance at $19-$234/mo already ship a spec UI (role, tools, rules, goals) inside the product that executes the agent, and they can ship \"import AGENTS.md\" plus versioning in a weekend sprint.",
+            "Search demand on the brief's solution terms is zero on Google Ads, so distribution is a years-long grind of showing up in comments, and a founder without existing credibility in r/AI_Agents or r/n8n loses to free templates before the first paid customer.",
+            "Concept raised $18M with angels from Ramp, OpenAI, and DeepMind to own the agent-as-employee framing end-to-end, so a lightweight generator competes for mindshare against a funded incumbent that will out-content and out-sell at the enterprise logo layer.",
+            "POTENTIAL PIVOT",
+            "Keep the customer (small teams and agencies running live agents) and keep the spec-document mechanic. Change the money: free generator with runtime exports as lead magnet, $49 one-time role template pack as frontend, $49/$199/mo governance plan (version control, PR review, eval binding) as core, $499-$1,500/mo Fleet plan for 10+ agents across multiple runtimes as the ARR driver. The wedge is runtime-agnostic governance, not another spec editor."
+          ]
+        }
+      },
+      {
+        "id": "founderFit",
+        "kicker": "Founder fit",
+        "data": {
+          "title": "Not every good idea is good for you.",
+          "bestFor": [
+            "Solo founder with automation-agency experience and enough technical skill to ...",
+            "Team pairing an AI engineer with an agency operator or B2B product lead",
+            "Solo nontechnical founders without access to agencies or agent-building teams",
+            "Founders focused on one-off AI content tools rather than ongoing workflows"
+          ],
+          "persona": [
+            "A founder who has already put an agent in front of customers, felt the four failure modes, and has credibility in the r/AI_Agents, r/n8n, or r/PromptEngineering communities. Ideally an ops lead at an agency or small team who ran an SDR or support agent, wrote the spec in a Notion doc, and watched it break. Code is cheap with AI agents; what wins here is a point of view on what a good spec looks like and a face the failure-mode threads already recognize. A pure engineer with no community presence loses to AGENTS.md and Concept."
+          ],
+          "demands": [
+            {
+              "label": "Distribution",
+              "score": 10.0
+            },
+            {
+              "label": "Domain depth",
+              "score": 9.0
+            },
+            {
+              "label": "Sales",
+              "score": 5.0
+            },
+            {
+              "label": "Content",
+              "score": 8.0
+            },
+            {
+              "label": "Capital",
+              "score": 3.0
+            }
+          ],
+          "reality": [
+            {
+              "label": "FIRST REVENUE",
+              "value": "60-90 days"
+            },
+            {
+              "label": "CAPITAL IN",
+              "value": "$10K-$30K"
+            },
+            {
+              "label": "DIFFICULTY",
+              "value": "Moderate"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valueLadder",
+        "kicker": "What you'd sell",
+        "data": {
+          "title": "The value ladder.",
+          "intro": [
+            "Lead with the free generator as the top-of-funnel. Paid plan starts the moment the doc needs to change. Role template library is the reorder-buy."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "tier": "LEAD MAGNET",
+              "name": "Free JD-to-Spec Generator",
+              "price": "$0",
+              "description": "Paste a job description, get an AGENTS.md spec plus runtime-specific exports (Lindy, Relevance, n8n, Claude Code). No login for the first doc. Email-gated for the second."
+            },
+            {
+              "step": 2,
+              "tier": "FRONTEND",
+              "name": "Role Template Pack",
+              "price": "$49 one-time",
+              "description": "20 pre-built agent specs for SDR, support, bookkeeping, recruiting, and ops roles. Each ships with inputs, decision tree, tools, irreversible-action list, escalation path, and a starter eval set. Buy once, keep forever."
+            },
+            {
+              "step": 3,
+              "tier": "CORE",
+              "name": "Spec Governance (Solo/Team)",
+              "price": "$49/mo solo, $199/mo team",
+              "description": "Version control, PR review, eval binding, and runtime sync for live agent specs. When the ops lead edits the spec, the eval must pass before the agent ships. Priced below Lindy, above PromptHub."
+            },
+            {
+              "step": 4,
+              "tier": "CONTINUITY",
+              "name": "Fleet Plan",
+              "price": "$499-$1,500/mo",
+              "description": ""
+            }
+          ]
+        },
+        "more": {
+          "label": "View the full value ladder",
+          "title": "The full value ladder.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Multi-agent, multi-runtime teams running 10+ agents. SSO, audit log, custom eval packs, and a shared role library across the company. This is where the $500K ARR target actually lives."
+            }
+          ]
+        }
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "data": {
+          "title": "If you started today.",
+          "subtitle": "First up.",
+          "paragraphs": [
+            "Nobody Googles \"agent spec generator\" or \"AI agent onboarding\". Google Ads returns zero monthly searches on the brief's core solution terms. Demand sits one layer over at \"AI agent builder\" (6,600/mo) and \"context engineering\" (4,400/mo), where buyers shop for a runtime, not a doc. SEO is not the wedge. The first 100 customers come one thread at a time, from the exact places operators of live agents already complain."
+          ]
+        },
+        "more": {
+          "label": "See the detailed plan",
+          "title": null,
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Launch a self-serve SaaS that turns job descriptions and SOPs into reviewable agent specifications\u2014with clearly labeled assumptions and unanswered questions, not just polished prose. Start with editable drafts and Markdown/JSON exports, then test real setup-time savings against a strong AI prompt through agency pilots. Next, add team workspaces and version history where repeat use proves demand; can you turn one-off drafts into a workflow teams rely on every quarter?"
+            },
+            {
+              "type": "h",
+              "text": "THE FIRST MOVES"
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, verify the Concept/Operator competitive claims and interview at least five agencies or teams with multiple deployed agents."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, create a clickable intake and output prototype that labels source-backed facts, assumptions, and unanswered questions."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, recruit three pilot users and define a prompt-baseline test measuring time saved, missing requirements, reviewer edits, and willingness to pay."
+            },
+            {
+              "type": "h",
+              "text": "THE MVP"
+            },
+            {
+              "type": "p",
+              "text": "Launch a self-serve SaaS generator for agencies and teams deploying multiple agents. Include assumption labels, missing-information questions, human editing, and Markdown/JSON export; compare it against a carefully written general-purpose AI prompt before expanding features."
+            },
+            {
+              "type": "h",
+              "text": "WHERE THE FIRST USERS COME FROM"
+            },
+            {
+              "type": "p",
+              "text": "Founder-led agency outreach \u00b7 Agencies may repeat agent setup across client projects, making time savings measurable."
+            },
+            {
+              "type": "p",
+              "text": "Agent-builder communities and forums \u00b7 Builders and operators discuss agent setup, role design, and implementation in practitioner communities."
+            },
+            {
+              "type": "p",
+              "text": "SEO and product-led content \u00b7 Practical educational content can capture broad agent interest and demonstrate the product\u2019s specific value."
+            },
+            {
+              "type": "h",
+              "text": "TIMELINE"
+            },
+            {
+              "type": "p",
+              "text": "1-2 weeks"
+            },
+            {
+              "type": "h",
+              "text": "BUDGET"
+            },
+            {
+              "type": "p",
+              "text": "$0-10K"
+            },
+            {
+              "type": "h",
+              "text": "THE MILESTONE"
+            },
+            {
+              "type": "p",
+              "text": "By month 12, reach 50 paying team or agency accounts, with at least half creating or updating multiple specifications per quarter."
+            }
+          ]
+        }
+      },
+      {
+        "id": "napkin",
+        "kicker": "Napkin math",
+        "data": {
+          "title": "Year one, on a napkin.",
+          "intro": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.",
+          "rows": [
+            {
+              "label": "Free spec generations in year one (assumption)",
+              "value": "15,000"
+            },
+            {
+              "label": "Reddit/X comment-led visits per month (assumption)",
+              "value": "2,500"
+            },
+            {
+              "label": "Generator-to-email conversion (assumption)",
+              "value": "20%"
+            },
+            {
+              "label": "Emails captured per month",
+              "value": "500"
+            },
+            {
+              "label": "Email-to-paid conversion (assumption)",
+              "value": "2%"
+            },
+            {
+              "label": "New paid accounts per month",
+              "value": "10"
+            },
+            {
+              "label": "Mix: 70% solo at $49, 30% team at $199",
+              "value": "$79 blended"
+            },
+            {
+              "label": "New MRR added per month",
+              "value": "$790"
+            },
+            {
+              "label": "Role Template Pack sales at $49 (assumption 40/mo)",
+              "value": "$1,960/mo"
+            },
+            {
+              "label": "Month 12 MRR (with ~15% churn-adjusted stack)",
+              "value": "~$8,500"
+            },
+            {
+              "label": "Year-one booked revenue",
+              "value": "$80K-$120K"
+            }
+          ],
+          "summary": [
+            "Most rows are assumptions. The anchor facts are real: PromptHub charges $12-$20/user, Lindy $29.99-$199.99, PromptLayer $49-$500, so the $49 solo and $199 team prices are inside the market. The r/AI_Agents 500K-member base and the 792K-view X thread prove the traffic exists. What is unknown is conversion, because nobody searches for this label yet and the category is distribution-led, not search-led. Year-one $80K-$120K assumes a founder who posts daily in the failure threads and ships three creator sponsorships."
+          ],
+          "ceiling": "$1.5M-$3M ARR"
+        }
+      }
+    ],
+    "popups": [
+      {
+        "label": "THE CEILING IF IT COMPOUNDS $1.5M-$3M ARR",
+        "title": "Where the ceiling comes from.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "WHAT $1.5M ARR TAKES"
+          },
+          {
+            "type": "p",
+            "text": "Solo plan at $49/mo, 2,000 accounts at steady state"
+          },
+          {
+            "type": "h",
+            "text": "$1.18M ARR"
+          },
+          {
+            "type": "p",
+            "text": "Team plan at $199/mo, 400 teams"
+          },
+          {
+            "type": "h",
+            "text": "$955K ARR"
+          },
+          {
+            "type": "p",
+            "text": "Fleet plan at $999/mo blended, 50 accounts"
+          },
+          {
+            "type": "h",
+            "text": "$600K ARR"
+          },
+          {
+            "type": "p",
+            "text": "Role Template Pack, 500/mo at $49"
+          },
+          {
+            "type": "p",
+            "text": "$294K/yr"
+          },
+          {
+            "type": "p",
+            "text": "Creator affiliate/sponsor rev-share (assumption)"
+          },
+          {
+            "type": "p",
+            "text": "$50K-$100K/yr"
+          },
+          {
+            "type": "p",
+            "text": "Services: custom role libraries for enterprise (assumption)"
+          },
+          {
+            "type": "p",
+            "text": "$150K-$300K/yr"
+          },
+          {
+            "type": "p",
+            "text": "The honest ceiling is $1.5M-$3M ARR, not the brief's $500K line. The cap is set by three forces: the free spec layer is a race (AGENTS.md, Open Agent Spec, MDCreator), the runtime layer (Lindy, Relevance) can bundle governance at any time for existing customers, and Concept's $18M lets it buy the top of the market. A standalone governance SaaS can reach $500K-$1M ARR with a tight ICP, and $2M-$3M if the Fleet plan lands 50+ accounts. Above $3M, the runtimes acquire or compete it away."
+          },
+          {
+            "type": "h",
+            "text": "THE CEILING"
+          }
+        ]
+      }
+    ],
+    "inlineLinks": [
+      {
+        "text": "Concept",
+        "href": "https://concept.dev"
+      },
+      {
+        "text": "Gartner",
+        "href": "https://enterprisedna.co/resources/news/gartner-worldwide-ai-spending-2-59-trillion-2026/"
+      },
+      {
+        "text": "Gartner press release, June 25, 2025",
+        "href": "https://www.gartner.com/en/newsroom/press-releases/2025-06-25-gartner-predicts-over-40-percent-of-agentic-ai-projects-will-be-canceled-by-end-of-2027"
+      },
+      {
+        "text": "informationweek.com",
+        "href": "https://informationweek.com/machine-learning-ai/why-ai-pilots-become-innovation-theater-and-how-to-scale"
+      },
+      {
+        "text": "atlan.com",
+        "href": "https://atlan.com/know/2026-year-of-context-engines/"
+      },
+      {
+        "text": "CHIP DISPATCH (REPORTING ON CONCEPT/A16Z)",
+        "href": "https://chipdispatch.com/articles/concept-lands-18m-from-a16z-for-ai-agent-you-onboard-like-an-employee"
+      },
+      {
+        "text": "YOUTUBE",
+        "href": "https://www.youtube.com/results?search_query=AI+agent+system+prompt+template+SOP"
+      },
+      {
+        "text": "AI.LOUNGE.AI",
+        "href": "https://ai.lounge.ai/deals/concept-raises-18m-seed-led-by-andreessen-horowitz-for-operator-ai-agent"
+      },
+      {
+        "text": "The Startup Ideas Podcast",
+        "href": "https://www.youtube.com/@GregIsenberg"
+      },
+      {
+        "text": "Visit",
+        "href": "https://www.reddit.com/r/AI_Agents/"
+      }
+    ],
+    "linkCount": 39,
+    "sourceUrl": "https://www.ideabrowser.com/hub/ideas/today"
+  },
+  "rawText": "Home\nBrowse\nAgents\nMy Stuff\nAbout me\nAccelerator\nProjects\nExample project\nConnect your AI\nTool deals\nAbout Ideabrowser\nHelp & training\n\u00a9 2026 Ideabrowser\n\u00b7\nLegal\nToggle Sidebar\nIdea of the Day\n1\nGo Pro\nS\n\nIDEA OF THE DAY\u00b7DEC 16, 2026\n\nPrevious\nBrowse all\nSaaS Platform That Turns Job Descriptions Into Agent Operating Specs\n\nIB Index 6.8\n\u00b7\nB2B \u00b7 SaaS\n\u00b7\n$1.5M-$3M ARR\n\nCONCEPT MOCKUP\n\nCOMMUNITY SIZE\n\n500K+\n\nr/AI_Agents builders discussing this pain weekly\n\nWHAT IT DEMANDS\n\nDistribution\nDomain depth\nSales\nContent\nCapital\n\nTHE REALITY\n\nFIRST REVENUE\n60-90 days\nCAPITAL IN\n$10K-$30K\nDIFFICULTY\nModerate\n\nUP AGAINST\n\nConcept\n\n(YC/a16z, San Francisco) launched Dec 8, 2026 with an $18M seed led by a16z and its first product Operator, a\u2026\n\n+ 9 more mapped\n\nTHE PITCH\n\nGartner says 71% of CIOs will ship an agentic AI project in the next 12 months. Only 21% have governance for it. Gartner also predicts over 40% of agentic AI projects get canceled by end of 2027, and the cited reasons are not model quality: escalating costs, unclear business value, inadequate risk controls. Operators in r/AI_Agents (500K+ members) keep posting the same four failure modes: bad instructions, missing context, tool problems, false completion. One team sent false info to twelve prospects before they caught it. A r/n8n operator put it plainly: agents are great at exposing your missing SOPs.\n\nWHO IT'S FOR\n\nSmall teams and agencies deploying AI agents for real jobs (ops, support, sales, back-office roles).\n\nTHE GAP\n\nNobody charges SaaS for a one-shot spec doc; the funded players charge for the agent that runs it\n\nWHY NOW\n\n71% of CIOs will ship agents in 12 months; only 21% have the governance to keep them alive\n\nAT A GLANCE\n\nCommunity size\n500K+\nPricing\n$0 to $499-$1,500/mo\nYear one\n$80K-$120K\nCeiling\n$1.5M-$3M ARR\n\nWHAT YOU SELL\n\nSpec Governance (Solo/Team)$49/mo solo, $199/mo te\u2026\n\nBIGGEST RISK\n\nConcept or a16z's next bet ships a self-serve tier at $29-$99 and owns the top of the funnel through enterprise logos. The wedge survives only if the founder s\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\n71% of CIOs will ship agents in 12 months; only 21% have the governance to keep them alive\n\nThree numbers set the clock. Gartner forecasts worldwide AI agent software spending hits $206.5B in 2026, up 139% from $86.4B in 2025, and climbs to $376.3B in 2027. 40% of enterprise apps will include a task-specific agent by year-end, up from under 5% a year ago. 71% of CIOs plan to deploy agentic AI in the next 12 months. Only 21% have governance in place. The spend is real, the deploys are real, and the operating manual is missing.\n\nGartner also predicts over 40% of agentic AI projects get canceled by the end of 2027. The cited causes are not model quality: escalating costs, unclear business value, inadequate risk controls. That is a job-description problem. A spec that names the role, the tools, the escalation paths, and what good work looks like is exactly the artifact the 40%-cancelled projects did not write. The buyers will show up because the cancellation wave is already starting, and a founder has roughly a 12-month window to be the vendor who prevents the write-off.\n\nSOURCES\nGartner\nGartner press release, June 25, 2025\ninformationweek.com\natlan.com\nSee the full timing case\n\nMARKET SNAPSHOT\n\nThe receipts.\n\nPAIN\n\n8/10 SEVERITY\n\n\u201cAI agents keep failing at complex features. I think the problem is context, not capability.\u201d\n\nr/AI_Agents \u00b7 u/ (post title, r/AI_Agents, 20+ comments)\n\n\u201cPrompt-based rules are suggestions, not constraints. Re-prompting fixes one case, breaks two. Post-hoc evals tell you what already went wrong.\u201d\n\nr/PromptEngineering\n\n\u201cStandard SOP formats were designed for linear human processes. Step 1, step 2, step 3, sign here. They work fine for a checklist procedure.\u201d\n\nr/copilotstudio\n\nAll 10 receipts, and where these people gather\n\nWHITESPACE\n\nMARKET GAP\n\nNobody charges SaaS for a one-shot spec doc; the funded players charge for the agent that runs it\n\nUnderstand the opening\n\nTHE WEDGE\n\nA lightweight spec generator sits between raw ChatGPT/Claude prompts and a funded, heavy agent-onboarding platform: fast, standardized, portable across agent runtimes.\n\nThe incumbent to beat: Concept\n\nPROOF & SIGNALS\n\nOperator (Concept's product) is live with at least one named early customer, robotics-data firm Mecka, but neither pricing nor revenue has been disclosed, so there is no public money signal yet for agent-onboarding software.\n\nCHIP DISPATCH (REPORTING ON CONCEPT/A16Z)\n\nYouTube shows active creator content around the problem: tutorials on AGENTS.md files, \"Prompt Engineering for AI Agents (FULL GUIDE)\", \"AI SOPs and Systems (Skills vs. Prompts)\", and \"Ultimate AI Tool for SOPs & Workflows 2026\" are all getting published, which is content demand for the topic even if direct-product search is thin.\n\nYOUTUBE\n\nOn the same day a16z led Concept's $18M round, it also wrote a $35M check to Formal for network access controls aimed at AI agents. a16z is backing multiple agent-infrastructure bets at once, so a new entrant should expect well-funded competition to appear in adjacent slots (access, governance, onboarding) in short order.\n\nAI.LOUNGE.AI\n\nGartner's September 2026 forecast puts worldwide AI agent software spending at $206.5B in 2026, up 139% from $86.4B in 2025, with the segment projected to reach $376.3B in 2027, making it the fastest-growing enterprise software category on record.\n\nGARTNER (VIA ENTERPRISE DNA, REPORTING MAY 19 AND SEPT 16, 2026 GARTNER FORECASTS)\nExplore the evidence\n\nWHO YOU'RE UP AGAINST\n\n10 PLAYERS\n\nConcept (via TechCrunch/CryptoBriefing)\n\nConcept (YC/a16z, San Francisco) came out of stealth Dec 8, 2026 with an $18M seed led by a16z, plus Abstract, Definition, Conviction, and angels from Ramp, OpenAI and DeepMind; its first product Operator is an AI agent onboarded like a hire with a mission statement, job description, tools and access.\n\nConcept\n\nINCUMBENT\n\n(YC/a16z, San Francisco) launched Dec 8, 2026 with an $18M seed led by a16z and its first product Operator, an AI agent you \"hire for a job, not a task\" with a job description, tools, access, and a 30/60/90-day plan.\n\nLindy\n\nThe leading \"AI employee\" platform for small teams: Team plan starts at $29.99/user/month for 3,000 credits (also sold as $49.99 for 5,000 credits), scaling to $199.99/user/month, with every active workspace user billed.\n\nRelevance AI\n\nCalls itself an \"AI Workforce\" platform where you build and run specialist agents.\n\nAGENTS.md\n\nThe free, open standard for agent instruction files, stewarded by the Agentic AI Foundation under the Linux Foundation.\n\nPromptLayer\n\nThe leading \"prompt-as-CMS\" platform for versioning, logging, and non-engineer prompt editing (customers include Shopify and Adobe).\n\nPromptHub\n\nSells Git-style prompt versioning: branches, PR reviews, evals.\n\nSpecCraft\n\nSells a one-time ZIP of nine chained \"agent skills\" that install a PM workflow directly into Claude Code, Cursor, and other agents.\n\nPEOPLE ARE ASKING FOR IT\n\nREDDIT\n\n\u201cAgents are great at tasks but bad at jobs. They don't know the company's goals or what matters this week, so they wait to be prompted. Operator is the agent you hire for a job. You onboard it like a new hire, with a job description and goals for its first\u2026\u201d\n\nX / @tkkong (Concept cofounder) \u00b7 @tkkong (Taylor Kong, Concept cofounder, ex-Ramp #20)\n\n\u201cYou have a very expensive chatbot with amnesia. Stop thinking \"system prompt.\" Start thinking \"employee handbook with a Constitution at the top.\"\u201d\n\nr/LocalLLaMA \u00b7 r/LocalLLaMA OP\n\n\u201cYour AI agent doesn't need another prompt. It needs... What's the failure you keep seeing in your own agents: bad instructions, missing context, tool problems or false completion?\u201d\n\nr/AI_Agents \u00b7 r/AI_Agents OP\n\nTHE VERDICT\n\nShould you build this?\n\nREASONS TO BUILD\n\nThe pain is already in production and expensive: one r/AI_Agents thread documents an agent sending false info to twelve prospects before the team caught it, which is exactly the failure a signed-off spec prevents.\nThe timing is loud: a16z led an $18M round for Concept on Dec 8, 2026 on this exact thesis (agents are great at tasks, bad at jobs, hire them with a JD), so the category frame is validated by the biggest check writer in software.\nThe audience is concentrated and reachable without SEO: r/AI_Agents has 500K+ members, a Nov 26 X thread on agent architecture hit 792K views, and failure-mode threads trend weekly, so a founder who posts daily can be in front of every live-agent operator inside a quarter.\nPricing anchors are in place: Lindy charges up to $199/user/mo, Relevance up to $234/mo, PromptLayer up to $500/mo, so a $49 solo / $199 team / $499+ fleet plan is inside the market a buyer already pays.\n\nREASONS TO NOT BUILD\n\nThe spec-doc slot is already free or near-free: AGENTS.md is a Linux Foundation standard adopted by 60K+ repos, MDCreator is free to start, SpecCraft sells nine agent skills for $99 lifetime, and Open Agent Spec is MIT-licensed, so a paid monthly SaaS whose only job is \"paste JD, get doc\" has no uncontested shelf.\nThe runtimes bundle the feature for existing customers: Lindy at $29.99-$199.99/user and Relevance at $19-$234/mo already ship a spec UI (role, tools, rules, goals) inside the product that executes the agent, and they can ship \"import AGENTS.md\" plus versioning in a weekend sprint.\nSearch demand on the brief's solution terms is zero on Google Ads, so distribution is a years-long grind of showing up in comments, and a founder without existing credibility in r/AI_Agents or r/n8n loses to free templates before the first paid customer.\nConcept raised $18M with angels from Ramp, OpenAI, and DeepMind to own the agent-as-employee framing end-to-end, so a lightweight generator competes for mindshare against a funded incumbent that will out-content and out-sell at the enterprise logo layer.\nRoast it with your agent\n\nPOTENTIAL PIVOT\n\nKeep the customer (small teams and agencies running live agents) and keep the spec-document mechanic. Change the money: free generator with runtime exports as lead magnet, $49 one-time role template pack as frontend, $49/$199/mo governance plan (version control, PR review, eval binding) as core, $499-$1,500/mo Fleet plan for 10+ agents across multiple runtimes as the ARR driver. The wedge is runtime-agnostic governance, not another spec editor.\n\nRun this angle with your agent\n\nFOUNDER FIT\n\nNot every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo founder with automation-agency experience and enough technical skill to ...\nTeam pairing an AI engineer with an agency operator or B2B product lead\nSolo nontechnical founders without access to agencies or agent-building teams\nFounders focused on one-off AI content tools rather than ongoing workflows\n\nA founder who has already put an agent in front of customers, felt the four failure modes, and has credibility in the r/AI_Agents, r/n8n, or r/PromptEngineering communities. Ideally an ops lead at an agency or small team who ran an SDR or support agent, wrote the spec in a Notion doc, and watched it break. Code is cheap with AI agents; what wins here is a point of view on what a good spec looks like and a face the failure-mode threads already recognize. A pure engineer with no community presence loses to AGENTS.md and Concept.\n\nWHAT IT DEMANDS\n\nDistribution\n10\nDomain depth\n9\nSales\n5\nContent\n8\nCapital\n3\n\nTHE REALITY\n\nFIRST REVENUE\n\n60-90 days\n\nCAPITAL IN\n\n$10K-$30K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card\n\nWHAT YOU'D SELL\n\nThe value ladder.\n\nLead with the free generator as the top-of-funnel. Paid plan starts the moment the doc needs to change. Role template library is the reorder-buy.\n\n1\n\nLEAD MAGNET\n\nFree JD-to-Spec Generator($0)\n\nPaste a job description, get an AGENTS.md spec plus runtime-specific exports (Lindy, Relevance, n8n, Claude Code). No login for the first doc. Email-gated for the second.\n\n2\n\nFRONTEND\n\nRole Template Pack($49 one-time)\n\n20 pre-built agent specs for SDR, support, bookkeeping, recruiting, and ops roles. Each ships with inputs, decision tree, tools, irreversible-action list, escalation path, and a starter eval set. Buy once, keep forever.\n\n3\n\nCORE\n\nSpec Governance (Solo/Team)($49/mo solo, $199/mo team)\n\nVersion control, PR review, eval binding, and runtime sync for live agent specs. When the ops lead edits the spec, the eval must pass before the agent ships. Priced below Lindy, above PromptHub.\n\n4\n\nCONTINUITY\n\nFleet Plan($499-$1,500/mo)\n\nView the full value ladder\n\nTHE PLAN\n\nIf you started today.\nFirst up.\n\nNobody Googles \"agent spec generator\" or \"AI agent onboarding\". Google Ads returns zero monthly searches on the brief's core solution terms. Demand sits one layer over at \"AI agent builder\" (6,600/mo) and \"context engineering\" (4,400/mo), where buyers shop for a runtime, not a doc. SEO is not the wedge. The first 100 customers come one thread at a time, from the exact places operators of live agents already complain.\n\nSee the detailed plan\nYear one, on a napkin.\nNAPKIN MATH\n\nWhat the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nFree spec generations in year one (assumption)\n15,000\nReddit/X comment-led visits per month (assumption)\n2,500\nGenerator-to-email conversion (assumption)\n20%\nEmails captured per month\n500\nEmail-to-paid conversion (assumption)\n2%\nNew paid accounts per month\n10\nMix: 70% solo at $49, 30% team at $199\n$79 blended\nNew MRR added per month\n$790\nRole Template Pack sales at $49 (assumption 40/mo)\n$1,960/mo\nMonth 12 MRR (with ~15% churn-adjusted stack)\n~$8,500\nYear-one booked revenue\n$80K-$120K\n\nMost rows are assumptions. The anchor facts are real: PromptHub charges $12-$20/user, Lindy $29.99-$199.99, PromptLayer $49-$500, so the $49 solo and $199 team prices are inside the market. The r/AI_Agents 500K-member base and the 792K-view X thread prove the traffic exists. What is unknown is conversion, because nobody searches for this label yet and the category is distribution-led, not search-led. Year-one $80K-$120K assumes a founder who posts daily in the failure threads and ships three creator sponsorships.\n\nTHE CEILING IF IT COMPOUNDS\n$1.5M-$3M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\nJam on it with your agent.\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 8/10 for \"SaaS Platform That Turns Job Descriptions Int\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nWhat'd you think of this idea?\nChef's kiss\nPretty interesting\nYou didn't bring the heat\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nFeature request\nProblem\nI'd like a reply\nSend feedback\nHide this widget on this device\nFeedback",
+  "status": "not_started",
+  "notes": "",
+  "_source_url": "https://www.ideabrowser.com/hub/ideas/today",
+  "_scraped_at": "2026-12-16T02:42:44.413048+00:00",
+  "_crawl_had_errors": true
+}
