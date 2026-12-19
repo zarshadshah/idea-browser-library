@@ -1,0 +1,1190 @@
+{
+  "id": "2026-12-19",
+  "date": "2026-12-19",
+  "title": "QR Release App that Collects and Files Model Releases in Seconds for Photographers",
+  "tagline": "A wedding photographer shoots 40 people at a venue, hands out paper releases, loses three, and one subject goes silent. A stock shooter uploads to Getty and get...",
+  "badges": [],
+  "description": "A wedding photographer shoots 40 people at a venue, hands out paper releases, loses three, and one subject goes silent. A stock shooter uploads to Getty and gets rejected because their 2015 template has no biometric or AI clause. An Easy Release user in 2024 asks the developer to add 'send the release to the model to sign later' and in 2025 is still asking. The model release stopped being a filing problem in 2025 and started being a legal one: Getty rewrote its forms for 2026 with biometric and AI consent, 23 states passed or expanded biometric privacy laws, and the EU AI Act turned on for general-purpose model providers on August\u2026",
+  "scores": {
+    "opportunity": {
+      "score": null,
+      "label": ""
+    },
+    "problem": {
+      "score": null,
+      "label": ""
+    },
+    "feasibility": {
+      "score": null,
+      "label": ""
+    },
+    "whyNow": {
+      "score": null,
+      "label": ""
+    }
+  },
+  "keywords": [],
+  "marketGap": "",
+  "executionPlan": "",
+  "executionDifficulty": {
+    "score": null,
+    "note": ""
+  },
+  "categorization": {
+    "type": null,
+    "market": null,
+    "target": null,
+    "competitor": null
+  },
+  "communitySignals": {},
+  "communitySignalsDetail": "",
+  "communitySignalsRich": {},
+  "otherCommunitiesExtra": {},
+  "businessFitDeep": {},
+  "scoreCardsDeep": {},
+  "valueEquation": "",
+  "marketMatrix": "",
+  "acpFramework": "",
+  "valueLadderDetail": "",
+  "proofSignals": "",
+  "whyNowDetail": "",
+  "keywordAnalysisDetail": "",
+  "newLayoutSections": {
+    "At a Glance": "Search demand\n~1,700/mo\nPricing\nFree to $99/year add-on\nYear one\n$30K-$80K\nCeiling\n$1M-$2M ARR\n\nWHAT YOU SELL\n\nEvent Pack$49/year or $19/event\n\nBIGGEST RISK\n\nPrice ceiling is set by Easy Release at $9.99/year. If the Event Pack and Compliance Updates do not convert, the model is a $19/year solo app competing against\u2026\n\nInterested?\nAdd to project\nBuild this idea",
+    "Why Now": "23 states, Getty's 2026 form, and the EU AI Act rewrote what a release must say\n\nAT A GLANCE\n\nSearch demand\n~1,700/mo\nPricing\nFree to $99/year add-on\nYear one\n$30K-$80K\nCeiling\n$1M-$2M ARR\n\nWHAT YOU SELL\n\nEvent Pack$49/year or $19/event\n\nBIGGEST RISK\n\nPrice ceiling is set by Easy Release at $9.99/year. If the Event Pack and Compliance Updates do not convert, the model is a $19/year solo app competing against\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\n23 states, Getty's 2026 form, and the EU AI Act rewrote what a release must say\n\nThe model release used to be a one-page CYA. In 2025 and 2026 it became a live legal instrument, and the content on the page changed under photographers' feet. Getty Images now requires its 2026 forms or an approved digital app, and the Enhanced Model Release adds explicit biometric and AI consent language. Only two apps clear that bar: Easy Release and Model Release App. A photographer who shoots stock and uses a generic paper form is already out of compliance on their next submission.\n\nThe legal floor under the release moved at the same time. 23 US states passed or expanded biometric privacy laws by 2025. Colorado's biometric amendments took effect July 1, 2025. Maryland's Online Data Privacy Act took effect October 1, 2025. Delaware and New Jersey turned on comprehensive privacy laws in January 2025. New York and Michigan filed BIPA-style bills in 2025. On August 2, 2025, the EU AI Act's rules for general-purpose AI providers kicked in, including a training-data summary requirement that pushes documented consent up the stack. The UK High Court ruled in Getty v Stability AI on November 4, 2025. New York's AI Transparency in Advertising and Synthetic Performer Disclosure Law took effect June 9, 2026. The American Society of Media Photographers told members in a 2025 field guide to add an AI clause stating the subject does not consent to AI cloning without a separate rider. On r/WeddingPhotography, a photographer with a long-booked client who suddenly said 'no AI at all' admitted they had no contract to fall back on.",
+    "Proof & Signals": "Getty Images' official contributor guidance lists only TWO approved model release apps: SnapSign (iOS/Android) and Easy Release (iOS/Android), each requiring a subscription and the specific in-app enhanced template; any new entrant without Getty approval cannot serve the stock photo buyer at all.\n\nEXPERTPHOTOGRAPHY (CITING GETTY IMAGES CONTRIBUTOR GUIDANCE)\n\nUnsplash accepts only three types of model release for contributor submissions: Easy Release app, SignNow (its chosen digital e-sign tool), or hand-signed Getty Images paper releases; new apps need platform approval to be accepted at all.\n\nUNSPLASH\n\nGetty Images requires its \"latest approved (2026) releases\" with an Enhanced Model Release that adds biometric/AI consent language; contributors must either print and ink-sign Getty's 2026 forms or use an approved digital app with the Enhanced template (only Easy Release and Model Release App qualify).\n\nGETTY IMAGES CONTRIBUTOR DOCS\n\nThe EU AI Act's core provisions for general-purpose AI providers apply from August 2, 2025, including a requirement to publish a training-content summary; a Nightjar explainer flags this as the trigger for photographers and tool vendors to document source-data consent.\n\nNIGHTJAR (AI TRAINING-DATA GOVERNANCE EXPLAINER)\nExplore the evidence",
+    "Market Snapshot": "The receipts.\n\nDEMAND\n\nSEARCH\n\n\u201cphoto consent form\u201d\n\n390/mo\n-34% YoY\n2026\n\nSEARCH VOLUME\n\nUS \u00b7 PER MO\n\n\u201cphotography model release form\u201d\n\n\u25b2 85%\n390/mo\n\n\u201cvideographer release form\u201d\n\n\u25b2 23%\n320/mo\n\n\u201cmodel release form template\u201d\n\n\u25bc 72%\n320/mo\n\nPAIN\n\n6/10 SEVERITY\n\n\u201cNow when I started using model releases I did the whole paper thing and it was a pain in the butt. So now I use an app and there are several apps out there that work great.\u201d\n\nReckless Pixels blog (photographer post) \u00b7 Reckless Pixels (photographer)\n\n\u201cI provided a model release for her father to sign, but she informed me that he signed it and then lost it. I issued another release for her to sign, but I haven't received any communication from her since.\u201d\n\nJustAnswer (photographer question) \u00b7 Anonymous photographer\n\n\u201cI'm now taking photos that require social distancing. Even handing someone a stylus that's been hand-sanitized isn't safe during COVID-19. I'd like to be able to email the release to the model for them to sign and return via email. Is this possible?\u201d\n\nEasy Release App Store review (Tarasuetx) \u00b7 Tarasuetx (App Store review)\n\nAll 8 receipts, and where these people gather",
+    "Whitespace": "MARKET GAP\n\nTwo Getty-approved apps at $10-$40/year own it. The CRMs circle. No one owns the event job\n\nUnderstand the opening\n\nTHE WEDGE\n\nQR-to-phone signing with automatic filing beats paper (lost, slow, awkward) and beats apps like Easy Release that still require handing over the photographer's device to each subject.\n\nThe incumbent to beat: Easy Release Pro - Google Play listing\n\nPROOF & SIGNALS\n\nGetty Images' official contributor guidance lists only TWO approved model release apps: SnapSign (iOS/Android) and Easy Release (iOS/Android), each requiring a subscription and the specific in-app enhanced template; any new entrant without Getty approval cannot serve the stock photo buyer at all.\n\nEXPERTPHOTOGRAPHY (CITING GETTY IMAGES CONTRIBUTOR GUIDANCE)\n\nUnsplash accepts only three types of model release for contributor submissions: Easy Release app, SignNow (its chosen digital e-sign tool), or hand-signed Getty Images paper releases; new apps need platform approval to be accepted at all.\n\nUNSPLASH\n\nGetty Images requires its \"latest approved (2026) releases\" with an Enhanced Model Release that adds biometric/AI consent language; contributors must either print and ink-sign Getty's 2026 forms or use an approved digital app with the Enhanced template (only Easy Release and Model Release App qualify).\n\nGETTY IMAGES CONTRIBUTOR DOCS\n\nThe EU AI Act's core provisions for general-purpose AI providers apply from August 2, 2025, including a requirement to publish a training-content summary; a Nightjar explainer flags this as the trigger for photographers and tool vendors to document source-data consent.\n\nNIGHTJAR (AI TRAINING-DATA GOVERNANCE EXPLAINER)\nExplore the evidence",
+    "Who You're Up Against": "7 PLAYERS\n\nEasy Release Pro - Google Play listing\n\nINCUMBENT\n\nEasy Release Pro 5 (ApplicationGap LLC) already ships ReleaseQR: the subject scans the photographer's QR to start a release.\n\nModel Release App blog\n\nA third incumbent, \"Model Release App\" (modelrelease.app), already ships remote signing, group events, account-based cloud history, and a public integrity validator; it is pitched explicitly as the choice for photographers who need remote signing versus Easy Release's offline workflow.\n\nHoneyBook\n\n, the biggest creative CRM, ships attorney-reviewed photography contract templates that explicitly include a model release block; plans run $29/mo Starter, $49/mo Essentials, $109/mo Premium (billed yearly).\n\nDubsado\n\n, the other major creative CRM for photographers, provides e-signed contracts with countersigning, time-stamped records, and model release templates; priced $335/yr Starter and $525/yr Premier.\n\nAdobe Acrobat\n\nAdobe Scan plus Adobe Acrobat Reader is the free DIY stack photographers actually use for releases when they do not want to pay: scan a paper form, fill and sign it in Acrobat Reader, email the PDF.\n\n500px\n\n, the pro-photographer portfolio and stock marketplace, has its own in-app model release create-export-attach workflow, meaning the biggest stock platforms are closing the gap directly inside their contributor apps.\n\nModel Release Form (YISM Studios)\n\nA low-end iOS app called \"Model Release Form\" by YISM Studios sells for $1.99 one-time with form builder, e-signatures, and offline PDF export, showing the hard price floor at the solo-photographer end of the market.",
+    "People Are Asking For It": "REDDIT\n\n\u201cThis app is extremely buggy, if you're a professional and need to rely on acquiring a model release in an efficient and trustworthy system, avoid this app.\u201d\n\nEasy Release App Store review (Azz3879) \u00b7 Azz3879 (App Store review, 2022-04-11)\n\n\u201cWhich leads me to a question is there a way you can develop inside of this app so that if this happens I can send the release form to the model to be signed?\u201d\n\nEasy Release App Store review (UserUserNumbers) \u00b7 UserUserNumbers (App Store review, 2022-04-22)\n\n\u201cLove this app and been using it for several years. I would love to have the option to create one release for multiple models to sign, instead of creating one for each. This is useful for photographs that includes more than one person.\u201d\n\nEasy Release App Store review (quochuy) \u00b7 quochuy (App Store review, 2019-04-30)",
+    "The Verdict": "Should you build this?\n\nREASONS TO BUILD\n\nGetty just rewrote the model release for 2026 with biometric and AI consent language, and photographers who shoot stock must use an approved app or paper; that forced upgrade cycle is a rare clean opening to enter.\nThree apps already charge for this and have paying users, so demand is proven, pricing is known ($10-$40/year), and the buyer does not have to be educated that a model release matters.\nThe real underserved job is the event shoot: one QR, 40 signers, one roster, one export. Easy Release users have been asking for multi-signer for years and still do not have it, which is a clean wedge for a $49/year Event Pack.\nA working photographer with Reddit presence and one lawyer contact can ship the compliant template library, answer the AI-panic threads honestly, and own the SEO on 'AI model release' before any incumbent reacts.\n\nREASONS TO NOT BUILD\n\nThe QR-to-phone feature the founder thought was the wedge has shipped in all three incumbents already; leading with 'faster signing' walks into a crowded fight at a $10/year price ceiling.\nUnsplash accepts only Easy Release, SignNow, or paper Getty releases, and Getty approves only two apps. Without that approval, the highest-value segment (stock contributors) cannot use the product at all, and approval is a slow trust process.\nSolution-side search is dead: 'model release app' gets 30/mo, 'photo release QR code' gets zero. Every customer has to be hand-sourced from Reddit, ASMP, and cold DMs for the first year, which is a sales grind not a growth loop.\nHoneyBook and Dubsado already bundle a release with booking and invoicing at $29-$109/mo, so any photographer growing past solo work will roll the release into a CRM rather than pay a standalone tool.\nRoast it with your agent\n\nPOTENTIAL PIVOT\n\nDrop \"QR signing\" as the headline feature (it is table-stakes). Lead with the 2026 AI/biometric/state-BIPA compliant template library plus a true multi-signer Event Pack. Target event and commercial shooters first, not wedding solos. Price $19/yr Solo, $49/yr Event, $99/yr Compliance add-on. Distribute through Reddit, ASMP, and cold DMs to event shooters, not paid search.\n\nRun this angle with your agent",
+    "Founder Fit": "Not every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo product builders with SaaS skills and experience serving photographers\nTeams pairing photography-industry knowledge with secure product engineering\nCommercial or event photographers who understand release collection and can v...\nFounders without access to photographers for fast customer validation\nTeams lacking experience with privacy, e-signatures, or secure data handling\n\nA working photographer who shoots events or commercial, already knows the release pain firsthand, has a Reddit or ASMP presence, and has a lawyer friend who can co-sign the AI/biometric template library. Not a general SaaS founder. The wedge is credibility on the 2026 legal shifts and access to the event-shooter network, not the code.\n\nWHAT IT DEMANDS\n\nDistribution\n9\nDomain depth\n8\nSales\n7\nBuild\n3\nCapital\n2\n\nTHE REALITY\n\nFIRST REVENUE\n\n60-90 days\n\nCAPITAL IN\n\n$5K-$15K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card",
+    "What You'd Sell": "The value ladder.\n\nFrontend tool priced at the market rate ($19/year) so switching from Easy Release or SnapSign is a wash. Event pack as the real wedge: one QR, one release, many signers, roster view, CSV export of who signed. AI and biometric consent rider as the continuity: quarterly template updates tracking Getty, ASMP, state BIPA laws, and EU AI Act changes.\n\n1\n\nLEAD MAGNET\n\n2026 AI-Ready Release PDF(Free)\n\nLawyer-reviewed model release with Getty-aligned AI, biometric, and synthetic performer clauses. Fillable PDF, email gate.\n\n2\n\nFRONTEND\n\nSolo Plan($19/year)\n\nQR-to-phone signing, cloud filing, Getty 2026 templates, cryptographic PDF, unlimited individual releases. Matches SnapSign and Model Release App pricing so switching costs nothing.\n\n3\n\nCORE\n\nEvent Pack($49/year or $19/event)\n\nOne QR for a whole shoot, up to 200 signers on one release, roster view, CSV export, image-to-signer linking. The job no incumbent does well.\n\n4\n\nCONTINUITY\n\nCompliance Updates($99/year add-on)\n\nView the full value ladder",
+    "The Plan": "If you started today.\nFirst up.\n\nSolution-side search is dead. 'Model release app' gets 30 US searches a month. 'Model release software' gets zero. 'Photo release QR code' gets zero. Running ads against 'model release form' (720/mo) is possible but fights the incumbents on Google at $2-$5 CPC. Paid search is not the wedge.\n\nSee the detailed plan\nYear one, on a napkin.",
+    "Napkin Math": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nPDF downloads from Reddit, SEO, ASMP posts (90 days)\n500\nEmail capture rate (assumption, 40%)\n200 emails\nSolo Plan conversion (assumption, 8%)\n16 paid\nSolo Plan price\n$19/year\nSolo Plan revenue (90 days)\n$304\nEvent Pack trials from cold outreach (assumption)\n30 shooters\nEvent Pack conversion (assumption, 20%)\n6 paid\nEvent Pack price\n$49/year\nEvent Pack revenue (90 days)\n$294\n90-day total revenue\n~$600\nYear-one run rate if motion holds\n$30K-$80K\n\nYear-one realistic: a solo founder who works the communities hits $30K-$80K ARR. The Solo Plan alone cannot clear six figures at $19/year; the Event Pack and Compliance Updates have to work.\n\nTHE CEILING IF IT COMPOUNDS\n$1M-$2M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cTiming scored 7/10 for \"QR Release App that Collects and Files Model\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nProblem\nI'd like a reply\n2026"
+  },
+  "newLayoutExpandedSections": {
+    "The Full Timing Case": {
+      "text": "7\n/10\nTIMING\n\n2025-2026 legal shifts (Getty 2026 Enhanced Release, EU AI Act Aug 2025, 23 state BIPA laws, NY synthetic performer law June 2026, ASMP AI field guide) force release content to change; that is a real why-now the incumbents are only partially addressing.\n\nThe model release used to be a one-page CYA. In 2025 and 2026 it became a live legal instrument, and the content on the page changed under photographers' feet. Getty Images now requires its 2026 forms or an approved digital app, and the Enhanced Model Release adds explicit biometric and AI consent language. Only two apps clear that bar: Easy Release and Model Release App. A photographer who shoots stock and uses a generic paper form is already out of compliance on their next submission.\n\nThe legal floor under the release moved at the same time. 23 US states passed or expanded biometric privacy laws by 2025. Colorado's biometric amendments took effect July 1, 2025. Maryland's Online Data Privacy Act took effect October 1, 2025. Delaware and New Jersey turned on comprehensive privacy laws in January 2025. New York and Michigan filed BIPA-style bills in 2025. On August 2, 2025, the EU AI Act's rules for general-purpose AI providers kicked in, including a training-data summary requirement that pushes documented consent up the stack. The UK High Court ruled in Getty v Stability AI on November 4, 2025. New York's AI Transparency in Advertising and Synthetic Performer Disclosure Law took effect June 9, 2026. The American Society of Media Photographers told members in a 2025 field guide to add an AI clause stating the subject does not consent to AI cloning without a separate rider. On r/WeddingPhotography, a photographer with a long-booked client who suddenly said 'no AI at all' admitted they had no contract to fall back on.\n\nTHE SIGNALS\n\nContent, not speed, is the new pain. A release signed in 20 seconds on the wrong template is still the wrong release.\nThe honest counter: none of these laws name 'model release app' as the required tool. A photographer can staple an AI addendum to a paper release and be compliant. The wedge has to be auditable, versioned, searchable records, not just a faster pen.\nThe second counter: the two Getty-approved apps already sell the compliant templates for $10-$20/year. A new entrant must get platform approval or sell a different job (events, AI consent rider, image-to-release linking) to matter.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Easy Release Pro - Google Play listing": "https://play.google.com/store/apps/details?id=com.applicationgap.easyreleasepro&hl=en",
+        "Getty Images contributor docs": "https://contributors.gettyimages.com/article/7822",
+        "Nightjar": "https://nightjar.so/help-desk/how-can-i-ensure-the-training-data-for-my-ai-photography-tool-is-ethically-sourced",
+        "Chocianaite": "https://www.chocianaite.com/post/the-ai-lawsuit-that-every-jewellery-brand-using-model-photography-should-read",
+        "stateofsurveillance.org": "https://stateofsurveillance.org/guides/basic/23-states-biometric-privacy-laws/",
+        "\u201cNow when I started using model releases I did the whole paper thing and it was a pain in the butt. So now I use an app and there are several apps out there that work great.\u201d\n\nReckless Pixels blog (ph": "https://recklesspixels.wordpress.com/tag/model-mayhem/",
+        "\u201cI provided a model release for her father to sign, but she informed me that he signed it and then lost it. I issued another release for her to sign, but I haven't received any communication from her": "https://www.justanswer.com/law/4my3g-hello-photographer-just-shot-photo-shoot-spread.html",
+        "\u201cI'm now taking photos that require social distancing. Even handing someone a stylus that's been hand-sanitized isn't safe during COVID-19. I'd like to be able to email the release to the model for th": "https://modelreleasepro.com/apps/easyrelease/",
+        "EXPERTPHOTOGRAPHY (CITING GETTY IMAGES CONTRIBUTOR GUIDANCE)": "https://expertphotography.com/best-model-release-apps",
+        "UNSPLASH": "https://unsplash.com/blog/p/b830828f-c74c-43cd-a80d-390739f4e5eb",
+        "GETTY IMAGES CONTRIBUTOR DOCS": "https://contributors.gettyimages.com/article/7822",
+        "NIGHTJAR (AI TRAINING-DATA GOVERNANCE EXPLAINER)": "https://nightjar.so/help-desk/how-can-i-ensure-the-training-data-for-my-ai-photography-tool-is-ethically-sourced",
+        "Easy Release Pro - Google Play listing\n\nINCUMBENT\n\nEasy Release Pro 5 (ApplicationGap LLC) already ships ReleaseQR: the subject scans the photographer's QR to start a release.": "https://play.google.com/store/apps/details?id=com.applicationgap.easyreleasepro&hl=en",
+        "Model Release App blog\n\nA third incumbent, \"Model Release App\" (modelrelease.app), already ships remote signing, group events, account-based cloud history, and a public integrity validator; it is pitc": "https://modelrelease.app/blog/articles/easy-release-vs-model-release-app/",
+        "HoneyBook\n\n, the biggest creative CRM, ships attorney-reviewed photography contract templates that explicitly include a model release block; plans run $29/mo Starter, $49/mo Essentials, $109/mo Premiu": "https://www.honeybook.com/photography-contract-templates",
+        "Dubsado\n\n, the other major creative CRM for photographers, provides e-signed contracts with countersigning, time-stamped records, and model release templates; priced $335/yr Starter and $525/yr Premie": "https://useflori.com/compare/honeybook-vs-dubsado",
+        "Adobe Acrobat\n\nAdobe Scan plus Adobe Acrobat Reader is the free DIY stack photographers actually use for releases when they do not want to pay: scan a paper form, fill and sign it in Acrobat Reader, e": "https://expertphotography.com/best-model-release-apps",
+        "500px\n\n, the pro-photographer portfolio and stock marketplace, has its own in-app model release create-export-attach workflow, meaning the biggest stock platforms are closing the gap directly inside t": "https://www.pixsy.com/photography/the-5-best-portfolio-websites-for-photographers",
+        "Model Release Form (YISM Studios)\n\nA low-end iOS app called \"Model Release Form\" by YISM Studios sells for $1.99 one-time with form builder, e-signatures, and offline PDF export, showing the hard pric": "https://apps.apple.com/pg/app/model-release-form/id6744301174",
+        "\u201cThis app is extremely buggy, if you're a professional and need to rely on acquiring a model release in an efficient and trustworthy system, avoid this app.\u201d\n\nEasy Release App Store review (Azz3879) \u00b7": "https://appgrooves.com/app/easy-release-model-release-app-by-applicationgap-llc",
+        "\u201cWhich leads me to a question is there a way you can develop inside of this app so that if this happens I can send the release form to the model to be signed?\u201d\n\nEasy Release App Store review (UserUser": "https://appgrooves.com/app/easy-release-model-release-app-by-applicationgap-llc",
+        "\u201cLove this app and been using it for several years. I would love to have the option to create one release for multiple models to sign, instead of creating one for each. This is useful for photographs": "https://apps.apple.com/gb/app/easy-release-model-releases/id360835268"
+      }
+    },
+    "Proof & Signals (Full)": {
+      "text": "THE HARD NUMBERS\n\nGetty Images' official contributor guidance lists only TWO approved model release apps: SnapSign (iOS/Android) and Easy Release (iOS/Android), each requiring a subscription and the specific in-app enhanced template; any new entrant without Getty approval cannot serve the stock photo buyer at all.\n\nEXPERTPHOTOGRAPHY (CITING GETTY IMAGES CONTRIBUTOR GUIDANCE)\n\nUnsplash accepts only three types of model release for contributor submissions: Easy Release app, SignNow (its chosen digital e-sign tool), or hand-signed Getty Images paper releases; new apps need platform approval to be accepted at all.\n\nUNSPLASH\n\nGetty Images requires its \"latest approved (2026) releases\" with an Enhanced Model Release that adds biometric/AI consent language; contributors must either print and ink-sign Getty's 2026 forms or use an approved digital app with the Enhanced template (only Easy Release and Model Release App qualify).\n\nGETTY IMAGES CONTRIBUTOR DOCS\n\nThe EU AI Act's core provisions for general-purpose AI providers apply from August 2, 2025, including a requirement to publish a training-content summary; a Nightjar explainer flags this as the trigger for photographers and tool vendors to document source-data consent.\n\nNIGHTJAR (AI TRAINING-DATA GOVERNANCE EXPLAINER)\n\nPEOPLE ARE ASKING FOR IT\n\n\u201cThis app is extremely buggy, if you're a professional and need to rely on acquiring a model release in an efficient and trustworthy system, avoid this app.\u201d\n\nEasy Release App Store review (Azz3879) \u00b7 Azz3879 (App Store review, 2022-04-11)\n\n\u201cWhich leads me to a question is there a way you can develop inside of this app so that if this happens I can send the release form to the model to be signed?\u201d\n\nEasy Release App Store review (UserUserNumbers) \u00b7 UserUserNumbers (App Store review, 2022-04-22)\n\n\u201cLove this app and been using it for several years. I would love to have the option to create one release for multiple models to sign, instead of creating one for each. This is useful for photographs that includes more than one person.\u201d\n\nEasy Release App Store review (quochuy) \u00b7 quochuy (App Store review, 2019-04-30)\n\nWHAT THE RESEARCH SAYS\n\nSearch interest points to a photography-form workflow\u2014but not yet a paying market\nCompetitors already offer QR signing, events, and release storage\nExisting low prices make willingness to pay the key unanswered test\n\nThe evidence supports a real, recurring workflow problem around collecting, organizing, and retrieving photo releases, and shows that customers can already buy dedicated release software. Photography-specific search terms are a useful directional signal; competitor products and pricing provide stronger evidence that the workflow has users. However, the supplied data contains no verified customer counts, paid pilots, repeat-use data, or willingness-to-pay results for this proposed product. Demand is most plausible among high-volume event and production teams, but QR signing itself is not a market gap.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Easy Release Pro - Google Play listing": "https://play.google.com/store/apps/details?id=com.applicationgap.easyreleasepro&hl=en",
+        "Getty Images contributor docs": "https://contributors.gettyimages.com/article/7822",
+        "Nightjar": "https://nightjar.so/help-desk/how-can-i-ensure-the-training-data-for-my-ai-photography-tool-is-ethically-sourced",
+        "Chocianaite": "https://www.chocianaite.com/post/the-ai-lawsuit-that-every-jewellery-brand-using-model-photography-should-read",
+        "stateofsurveillance.org": "https://stateofsurveillance.org/guides/basic/23-states-biometric-privacy-laws/",
+        "\u201cNow when I started using model releases I did the whole paper thing and it was a pain in the butt. So now I use an app and there are several apps out there that work great.\u201d\n\nReckless Pixels blog (ph": "https://recklesspixels.wordpress.com/tag/model-mayhem/",
+        "\u201cI provided a model release for her father to sign, but she informed me that he signed it and then lost it. I issued another release for her to sign, but I haven't received any communication from her": "https://www.justanswer.com/law/4my3g-hello-photographer-just-shot-photo-shoot-spread.html",
+        "\u201cI'm now taking photos that require social distancing. Even handing someone a stylus that's been hand-sanitized isn't safe during COVID-19. I'd like to be able to email the release to the model for th": "https://modelreleasepro.com/apps/easyrelease/",
+        "EXPERTPHOTOGRAPHY (CITING GETTY IMAGES CONTRIBUTOR GUIDANCE)": "https://expertphotography.com/best-model-release-apps",
+        "UNSPLASH": "https://unsplash.com/blog/p/b830828f-c74c-43cd-a80d-390739f4e5eb",
+        "GETTY IMAGES CONTRIBUTOR DOCS": "https://contributors.gettyimages.com/article/7822",
+        "NIGHTJAR (AI TRAINING-DATA GOVERNANCE EXPLAINER)": "https://nightjar.so/help-desk/how-can-i-ensure-the-training-data-for-my-ai-photography-tool-is-ethically-sourced",
+        "Easy Release Pro - Google Play listing\n\nINCUMBENT\n\nEasy Release Pro 5 (ApplicationGap LLC) already ships ReleaseQR: the subject scans the photographer's QR to start a release.": "https://play.google.com/store/apps/details?id=com.applicationgap.easyreleasepro&hl=en",
+        "Model Release App blog\n\nA third incumbent, \"Model Release App\" (modelrelease.app), already ships remote signing, group events, account-based cloud history, and a public integrity validator; it is pitc": "https://modelrelease.app/blog/articles/easy-release-vs-model-release-app/",
+        "HoneyBook\n\n, the biggest creative CRM, ships attorney-reviewed photography contract templates that explicitly include a model release block; plans run $29/mo Starter, $49/mo Essentials, $109/mo Premiu": "https://www.honeybook.com/photography-contract-templates",
+        "Dubsado\n\n, the other major creative CRM for photographers, provides e-signed contracts with countersigning, time-stamped records, and model release templates; priced $335/yr Starter and $525/yr Premie": "https://useflori.com/compare/honeybook-vs-dubsado",
+        "Adobe Acrobat\n\nAdobe Scan plus Adobe Acrobat Reader is the free DIY stack photographers actually use for releases when they do not want to pay: scan a paper form, fill and sign it in Acrobat Reader, e": "https://expertphotography.com/best-model-release-apps",
+        "500px\n\n, the pro-photographer portfolio and stock marketplace, has its own in-app model release create-export-attach workflow, meaning the biggest stock platforms are closing the gap directly inside t": "https://www.pixsy.com/photography/the-5-best-portfolio-websites-for-photographers",
+        "Model Release Form (YISM Studios)\n\nA low-end iOS app called \"Model Release Form\" by YISM Studios sells for $1.99 one-time with form builder, e-signatures, and offline PDF export, showing the hard pric": "https://apps.apple.com/pg/app/model-release-form/id6744301174",
+        "\u201cThis app is extremely buggy, if you're a professional and need to rely on acquiring a model release in an efficient and trustworthy system, avoid this app.\u201d\n\nEasy Release App Store review (Azz3879) \u00b7": "https://appgrooves.com/app/easy-release-model-release-app-by-applicationgap-llc",
+        "\u201cWhich leads me to a question is there a way you can develop inside of this app so that if this happens I can send the release form to the model to be signed?\u201d\n\nEasy Release App Store review (UserUser": "https://appgrooves.com/app/easy-release-model-release-app-by-applicationgap-llc",
+        "\u201cLove this app and been using it for several years. I would love to have the option to create one release for multiple models to sign, instead of creating one for each. This is useful for photographs": "https://apps.apple.com/gb/app/easy-release-model-releases/id360835268"
+      }
+    },
+    "The Opening (Full Market Analysis)": {
+      "text": "The model-release category has two Getty-approved dedicated apps and a floor. Easy Release Pro 5 is the 15-year leader, Getty-approved, with ReleaseQR (QR-start signing), PAdES-signed PDFs, cloud save, and 34 languages, all for $9.99/year. The second Getty-approved app ships under two names from the same developer (SnapSign and Model Release App, same App Store listing) at $2.99/month or $19.99/year, with remote email-link signing and a free tier capped at 5 contracts. A YISM Studios app at $1.99 one-time marks the price floor. That is the dedicated category.\n\nAround the edges, the creative CRMs will eat into the job for any photographer who already pays for one. HoneyBook ($29-$109/mo) ships attorney-reviewed photo contracts with a model release block. Dubsado ($335-$525/yr) offers countersigned e-sign and model release templates. For wedding and portrait photographers already in a CRM, the release gets bundled with the booking and invoice, not bought separately.\n\nThe DIY stack is the real competitor to any paid app. Adobe Scan plus Adobe Acrobat Reader is free. 500px, a major stock platform, now ships in-app release create-export-attach. The stock platforms are closing the gap directly.\n\nThe gatekeepers are the hardest wall. Getty approves two apps for its Enhanced Model Release. Unsplash accepts only Easy Release, SignNow, or scanned Getty paper. A new entrant cannot sell stock contributors without platform approval, which is a sales cycle, not a feature.\n\nThe gap is not QR. QR is already in Easy Release, and remote signing is already in Model Release App. The gap is the event job (one QR, one release, many signers, roster view, CSV export), paired with current AI and biometric clause language that stock, agency, and commercial shooters cannot afford to miss.\n\nEasy Release Pro 5: $9.99/year, Getty-approved, already ships ReleaseQR (subject scans QR to start a release), PAdES cryptographic PDFs, cloud save, 34 languages. The category incumbent since 2010.\n\nSnapSign / Model Release App (same developer, Aleh Hutnikau, same App Store listing ID 6479212302 that has been renamed from SnapSign to Model Release App): $2.99/mo or $19.99/yr Basic, $39.99/yr Premium (adds Group Events). Getty-approved per the official contributors page, remote signing via email/browser link, free tier with a 5-contract lifetime cap.\n\nModel Release Form (YISM): $1.99 one-time. Form builder, signatures, PDF export. The price floor.\n\nHoneyBook: $29-$109/mo. Creative CRM with attorney-reviewed photo contracts that include a model release block. Bundles release with booking and invoicing.\n\nDubsado: $335-$525/yr. Creative CRM with countersigned e-sign and dedicated model release templates.\n\nAdobe Scan + Adobe Acrobat Reader: free. The DIY status quo most hobbyists and plenty of pros actually use.\n\n500px: in-app release create-export-attach. The stock platform itself is becoming the release tool.\n\nUnsplash gatekeeps: accepts only Easy Release, SignNow, or scanned Getty paper. A new app needs platform approval to be used for submissions.\n\nYour way in: QR-to-phone signing with automatic filing beats paper (lost, slow, awkward) and beats apps like Easy Release that still require handing over the photographer's device to each subject.\n\nThe incumbent to beat: Easy Release Pro - Google Play listing\n\nWHO\u2019S ALREADY IN THE MARKET\n\nEasy Release Pro - Google Play listing\n\nINCUMBENT\n\nEasy Release Pro 5 (ApplicationGap LLC) already ships ReleaseQR: the subject scans the photographer's QR to start a release.\n\nModel Release App blog\n\nA third incumbent, \"Model Release App\" (modelrelease.app), already ships remote signing, group events, account-based cloud history, and a public integrity validator; it is pitched explicitly as the choice for photographers who need remote signing versus Easy Release's offline workflow.\n\nHoneyBook\n\n, the biggest creative CRM, ships attorney-reviewed photography contract templates that explicitly include a model release block; plans run $29/mo Starter, $49/mo Essentials, $109/mo Premium (billed yearly).\n\nDubsado\n\n, the other major creative CRM for photographers, provides e-signed contracts with countersigning, time-stamped records, and model release templates; priced $335/yr Starter and $525/yr Premier.\n\nAdobe Acrobat\n\nAdobe Scan plus Adobe Acrobat Reader is the free DIY stack photographers actually use for releases when they do not want to pay: scan a paper form, fill and sign it in Acrobat Reader, email the PDF.\n\n500px\n\n, the pro-photographer portfolio and stock marketplace, has its own in-app model release create-export-attach workflow, meaning the biggest stock platforms are closing the gap directly inside their contributor apps.\n\nModel Release Form (YISM Studios)\n\nA low-end iOS app called \"Model Release Form\" by YISM Studios sells for $1.99 one-time with form builder, e-signatures, and offline PDF export, showing the hard price floor at the solo-photographer end of the market.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Easy Release Pro - Google Play listing": "https://play.google.com/store/apps/details?id=com.applicationgap.easyreleasepro&hl=en",
+        "Getty Images contributor docs": "https://contributors.gettyimages.com/article/7822",
+        "Nightjar": "https://nightjar.so/help-desk/how-can-i-ensure-the-training-data-for-my-ai-photography-tool-is-ethically-sourced",
+        "Chocianaite": "https://www.chocianaite.com/post/the-ai-lawsuit-that-every-jewellery-brand-using-model-photography-should-read",
+        "stateofsurveillance.org": "https://stateofsurveillance.org/guides/basic/23-states-biometric-privacy-laws/",
+        "\u201cNow when I started using model releases I did the whole paper thing and it was a pain in the butt. So now I use an app and there are several apps out there that work great.\u201d\n\nReckless Pixels blog (ph": "https://recklesspixels.wordpress.com/tag/model-mayhem/",
+        "\u201cI provided a model release for her father to sign, but she informed me that he signed it and then lost it. I issued another release for her to sign, but I haven't received any communication from her": "https://www.justanswer.com/law/4my3g-hello-photographer-just-shot-photo-shoot-spread.html",
+        "\u201cI'm now taking photos that require social distancing. Even handing someone a stylus that's been hand-sanitized isn't safe during COVID-19. I'd like to be able to email the release to the model for th": "https://modelreleasepro.com/apps/easyrelease/",
+        "EXPERTPHOTOGRAPHY (CITING GETTY IMAGES CONTRIBUTOR GUIDANCE)": "https://expertphotography.com/best-model-release-apps",
+        "UNSPLASH": "https://unsplash.com/blog/p/b830828f-c74c-43cd-a80d-390739f4e5eb",
+        "GETTY IMAGES CONTRIBUTOR DOCS": "https://contributors.gettyimages.com/article/7822",
+        "NIGHTJAR (AI TRAINING-DATA GOVERNANCE EXPLAINER)": "https://nightjar.so/help-desk/how-can-i-ensure-the-training-data-for-my-ai-photography-tool-is-ethically-sourced",
+        "Easy Release Pro - Google Play listing\n\nINCUMBENT\n\nEasy Release Pro 5 (ApplicationGap LLC) already ships ReleaseQR: the subject scans the photographer's QR to start a release.": "https://play.google.com/store/apps/details?id=com.applicationgap.easyreleasepro&hl=en",
+        "Model Release App blog\n\nA third incumbent, \"Model Release App\" (modelrelease.app), already ships remote signing, group events, account-based cloud history, and a public integrity validator; it is pitc": "https://modelrelease.app/blog/articles/easy-release-vs-model-release-app/",
+        "HoneyBook\n\n, the biggest creative CRM, ships attorney-reviewed photography contract templates that explicitly include a model release block; plans run $29/mo Starter, $49/mo Essentials, $109/mo Premiu": "https://www.honeybook.com/photography-contract-templates",
+        "Dubsado\n\n, the other major creative CRM for photographers, provides e-signed contracts with countersigning, time-stamped records, and model release templates; priced $335/yr Starter and $525/yr Premie": "https://useflori.com/compare/honeybook-vs-dubsado",
+        "Adobe Acrobat\n\nAdobe Scan plus Adobe Acrobat Reader is the free DIY stack photographers actually use for releases when they do not want to pay: scan a paper form, fill and sign it in Acrobat Reader, e": "https://expertphotography.com/best-model-release-apps",
+        "500px\n\n, the pro-photographer portfolio and stock marketplace, has its own in-app model release create-export-attach workflow, meaning the biggest stock platforms are closing the gap directly inside t": "https://www.pixsy.com/photography/the-5-best-portfolio-websites-for-photographers",
+        "Model Release Form (YISM Studios)\n\nA low-end iOS app called \"Model Release Form\" by YISM Studios sells for $1.99 one-time with form builder, e-signatures, and offline PDF export, showing the hard pric": "https://apps.apple.com/pg/app/model-release-form/id6744301174",
+        "\u201cThis app is extremely buggy, if you're a professional and need to rely on acquiring a model release in an efficient and trustworthy system, avoid this app.\u201d\n\nEasy Release App Store review (Azz3879) \u00b7": "https://appgrooves.com/app/easy-release-model-release-app-by-applicationgap-llc",
+        "\u201cWhich leads me to a question is there a way you can develop inside of this app so that if this happens I can send the release form to the model to be signed?\u201d\n\nEasy Release App Store review (UserUser": "https://appgrooves.com/app/easy-release-model-release-app-by-applicationgap-llc",
+        "\u201cLove this app and been using it for several years. I would love to have the option to create one release for multiple models to sign, instead of creating one for each. This is useful for photographs": "https://apps.apple.com/gb/app/easy-release-model-releases/id360835268"
+      }
+    },
+    "The Detailed Plan": {
+      "text": "Launch a browser-first SaaS that lets photographers create shoot-specific QR links, collect phone-signed releases, and automatically file searchable PDFs\u2014going beyond QR signing with accurate project tracking. First, validate the workflow through interviews and 5\u201310 shoot pilots; then build the MVP with secure storage, completion status, and export. Next, prove repeat use and paid demand before scaling into event credits and team subscriptions\u2014ready to make every release easy to find?\n\nTHE FIRST MOVES\n\n1\nWithin 7 days, schedule 10 structured interviews with event photographers and production crews, including questions about actual release frequency and current spending.\n2\nWithin 7 days, compare the current QR, event, storage, and pricing workflows of at least three direct competitors and record the specific gaps users confirm.\n3\nWithin 7 days, create a one-page pilot offer and clickable QR-signing demo; recruit five photographers to test it on a real or simulated shoot.\n\nTHE MVP\n\nFirst validate the workflow with interviews and live or simulated shoot pilots; then build a browser-first SaaS MVP with project-specific QR and short links, phone signing, signer-copy delivery, completion status, secure PDFs, searchable project filing, and export. Instrument completion time, failure rate, duplicates, and filing accuracy, and defer native apps, complex integrations, image matching, and broad legal-template coverage until users demonstrate demand.\n\nWHERE THE FIRST USERS COME FROM\n\nSEO and workflow content \u00b7 Photographers already seek practical guidance on forms, releases, and shoot workflows; audience-specific search content is more qualified than broad e-signature terms.\n\nPhotography communities and educator partnerships \u00b7 Communities provide access to photographers for discovery and pilot recruitment, though discussion and engagement should not be mistaken for purchase intent.\n\nFounder-led outreach to event shooters and production teams \u00b7 Direct conversations and pilots with frequent users provide the fastest test of workflow fit, repeat use, and willingness to pay.\n\nTIMELINE\n\n1-2 weeks\n\nBUDGET\n\n$0-10K\n\nTHE MILESTONE\n\nWithin 12 months, reach 100 paying accounts, including at least 20 repeat-use event or team customers, while maintaining high filing accuracy and measurable second-shoot retention.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Easy Release Pro - Google Play listing": "https://play.google.com/store/apps/details?id=com.applicationgap.easyreleasepro&hl=en",
+        "Getty Images contributor docs": "https://contributors.gettyimages.com/article/7822",
+        "Nightjar": "https://nightjar.so/help-desk/how-can-i-ensure-the-training-data-for-my-ai-photography-tool-is-ethically-sourced",
+        "Chocianaite": "https://www.chocianaite.com/post/the-ai-lawsuit-that-every-jewellery-brand-using-model-photography-should-read",
+        "stateofsurveillance.org": "https://stateofsurveillance.org/guides/basic/23-states-biometric-privacy-laws/",
+        "\u201cNow when I started using model releases I did the whole paper thing and it was a pain in the butt. So now I use an app and there are several apps out there that work great.\u201d\n\nReckless Pixels blog (ph": "https://recklesspixels.wordpress.com/tag/model-mayhem/",
+        "\u201cI provided a model release for her father to sign, but she informed me that he signed it and then lost it. I issued another release for her to sign, but I haven't received any communication from her": "https://www.justanswer.com/law/4my3g-hello-photographer-just-shot-photo-shoot-spread.html",
+        "\u201cI'm now taking photos that require social distancing. Even handing someone a stylus that's been hand-sanitized isn't safe during COVID-19. I'd like to be able to email the release to the model for th": "https://modelreleasepro.com/apps/easyrelease/",
+        "EXPERTPHOTOGRAPHY (CITING GETTY IMAGES CONTRIBUTOR GUIDANCE)": "https://expertphotography.com/best-model-release-apps",
+        "UNSPLASH": "https://unsplash.com/blog/p/b830828f-c74c-43cd-a80d-390739f4e5eb",
+        "GETTY IMAGES CONTRIBUTOR DOCS": "https://contributors.gettyimages.com/article/7822",
+        "NIGHTJAR (AI TRAINING-DATA GOVERNANCE EXPLAINER)": "https://nightjar.so/help-desk/how-can-i-ensure-the-training-data-for-my-ai-photography-tool-is-ethically-sourced",
+        "Easy Release Pro - Google Play listing\n\nINCUMBENT\n\nEasy Release Pro 5 (ApplicationGap LLC) already ships ReleaseQR: the subject scans the photographer's QR to start a release.": "https://play.google.com/store/apps/details?id=com.applicationgap.easyreleasepro&hl=en",
+        "Model Release App blog\n\nA third incumbent, \"Model Release App\" (modelrelease.app), already ships remote signing, group events, account-based cloud history, and a public integrity validator; it is pitc": "https://modelrelease.app/blog/articles/easy-release-vs-model-release-app/",
+        "HoneyBook\n\n, the biggest creative CRM, ships attorney-reviewed photography contract templates that explicitly include a model release block; plans run $29/mo Starter, $49/mo Essentials, $109/mo Premiu": "https://www.honeybook.com/photography-contract-templates",
+        "Dubsado\n\n, the other major creative CRM for photographers, provides e-signed contracts with countersigning, time-stamped records, and model release templates; priced $335/yr Starter and $525/yr Premie": "https://useflori.com/compare/honeybook-vs-dubsado",
+        "Adobe Acrobat\n\nAdobe Scan plus Adobe Acrobat Reader is the free DIY stack photographers actually use for releases when they do not want to pay: scan a paper form, fill and sign it in Acrobat Reader, e": "https://expertphotography.com/best-model-release-apps",
+        "500px\n\n, the pro-photographer portfolio and stock marketplace, has its own in-app model release create-export-attach workflow, meaning the biggest stock platforms are closing the gap directly inside t": "https://www.pixsy.com/photography/the-5-best-portfolio-websites-for-photographers",
+        "Model Release Form (YISM Studios)\n\nA low-end iOS app called \"Model Release Form\" by YISM Studios sells for $1.99 one-time with form builder, e-signatures, and offline PDF export, showing the hard pric": "https://apps.apple.com/pg/app/model-release-form/id6744301174",
+        "\u201cThis app is extremely buggy, if you're a professional and need to rely on acquiring a model release in an efficient and trustworthy system, avoid this app.\u201d\n\nEasy Release App Store review (Azz3879) \u00b7": "https://appgrooves.com/app/easy-release-model-release-app-by-applicationgap-llc",
+        "\u201cWhich leads me to a question is there a way you can develop inside of this app so that if this happens I can send the release form to the model to be signed?\u201d\n\nEasy Release App Store review (UserUser": "https://appgrooves.com/app/easy-release-model-release-app-by-applicationgap-llc",
+        "\u201cLove this app and been using it for several years. I would love to have the option to create one release for multiple models to sign, instead of creating one for each. This is useful for photographs": "https://apps.apple.com/gb/app/easy-release-model-releases/id360835268"
+      }
+    },
+    "The Full Value Ladder": {
+      "text": "1\n\nLEAD MAGNET\n\n2026 AI-Ready Release PDF(Free)\n\nLawyer-reviewed model release with Getty-aligned AI, biometric, and synthetic performer clauses. Fillable PDF, email gate.\n\n2\n\nFRONTEND\n\nSolo Plan($19/year)\n\nQR-to-phone signing, cloud filing, Getty 2026 templates, cryptographic PDF, unlimited individual releases. Matches SnapSign and Model Release App pricing so switching costs nothing.\n\n3\n\nCORE\n\nEvent Pack($49/year or $19/event)\n\nOne QR for a whole shoot, up to 200 signers on one release, roster view, CSV export, image-to-signer linking. The job no incumbent does well.\n\n4\n\nCONTINUITY\n\nCompliance Updates($99/year add-on)\n\nQuarterly template updates for Getty, ASMP, state BIPA laws, EU AI Act. Audit log of every signed release and which template version signed. Sold to commercial, stock, and agency shooters.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Easy Release Pro - Google Play listing": "https://play.google.com/store/apps/details?id=com.applicationgap.easyreleasepro&hl=en",
+        "Getty Images contributor docs": "https://contributors.gettyimages.com/article/7822",
+        "Nightjar": "https://nightjar.so/help-desk/how-can-i-ensure-the-training-data-for-my-ai-photography-tool-is-ethically-sourced",
+        "Chocianaite": "https://www.chocianaite.com/post/the-ai-lawsuit-that-every-jewellery-brand-using-model-photography-should-read",
+        "stateofsurveillance.org": "https://stateofsurveillance.org/guides/basic/23-states-biometric-privacy-laws/",
+        "\u201cNow when I started using model releases I did the whole paper thing and it was a pain in the butt. So now I use an app and there are several apps out there that work great.\u201d\n\nReckless Pixels blog (ph": "https://recklesspixels.wordpress.com/tag/model-mayhem/",
+        "\u201cI provided a model release for her father to sign, but she informed me that he signed it and then lost it. I issued another release for her to sign, but I haven't received any communication from her": "https://www.justanswer.com/law/4my3g-hello-photographer-just-shot-photo-shoot-spread.html",
+        "\u201cI'm now taking photos that require social distancing. Even handing someone a stylus that's been hand-sanitized isn't safe during COVID-19. I'd like to be able to email the release to the model for th": "https://modelreleasepro.com/apps/easyrelease/",
+        "EXPERTPHOTOGRAPHY (CITING GETTY IMAGES CONTRIBUTOR GUIDANCE)": "https://expertphotography.com/best-model-release-apps",
+        "UNSPLASH": "https://unsplash.com/blog/p/b830828f-c74c-43cd-a80d-390739f4e5eb",
+        "GETTY IMAGES CONTRIBUTOR DOCS": "https://contributors.gettyimages.com/article/7822",
+        "NIGHTJAR (AI TRAINING-DATA GOVERNANCE EXPLAINER)": "https://nightjar.so/help-desk/how-can-i-ensure-the-training-data-for-my-ai-photography-tool-is-ethically-sourced",
+        "Easy Release Pro - Google Play listing\n\nINCUMBENT\n\nEasy Release Pro 5 (ApplicationGap LLC) already ships ReleaseQR: the subject scans the photographer's QR to start a release.": "https://play.google.com/store/apps/details?id=com.applicationgap.easyreleasepro&hl=en",
+        "Model Release App blog\n\nA third incumbent, \"Model Release App\" (modelrelease.app), already ships remote signing, group events, account-based cloud history, and a public integrity validator; it is pitc": "https://modelrelease.app/blog/articles/easy-release-vs-model-release-app/",
+        "HoneyBook\n\n, the biggest creative CRM, ships attorney-reviewed photography contract templates that explicitly include a model release block; plans run $29/mo Starter, $49/mo Essentials, $109/mo Premiu": "https://www.honeybook.com/photography-contract-templates",
+        "Dubsado\n\n, the other major creative CRM for photographers, provides e-signed contracts with countersigning, time-stamped records, and model release templates; priced $335/yr Starter and $525/yr Premie": "https://useflori.com/compare/honeybook-vs-dubsado",
+        "Adobe Acrobat\n\nAdobe Scan plus Adobe Acrobat Reader is the free DIY stack photographers actually use for releases when they do not want to pay: scan a paper form, fill and sign it in Acrobat Reader, e": "https://expertphotography.com/best-model-release-apps",
+        "500px\n\n, the pro-photographer portfolio and stock marketplace, has its own in-app model release create-export-attach workflow, meaning the biggest stock platforms are closing the gap directly inside t": "https://www.pixsy.com/photography/the-5-best-portfolio-websites-for-photographers",
+        "Model Release Form (YISM Studios)\n\nA low-end iOS app called \"Model Release Form\" by YISM Studios sells for $1.99 one-time with form builder, e-signatures, and offline PDF export, showing the hard pric": "https://apps.apple.com/pg/app/model-release-form/id6744301174",
+        "\u201cThis app is extremely buggy, if you're a professional and need to rely on acquiring a model release in an efficient and trustworthy system, avoid this app.\u201d\n\nEasy Release App Store review (Azz3879) \u00b7": "https://appgrooves.com/app/easy-release-model-release-app-by-applicationgap-llc",
+        "\u201cWhich leads me to a question is there a way you can develop inside of this app so that if this happens I can send the release form to the model to be signed?\u201d\n\nEasy Release App Store review (UserUser": "https://appgrooves.com/app/easy-release-model-release-app-by-applicationgap-llc",
+        "\u201cLove this app and been using it for several years. I would love to have the option to create one release for multiple models to sign, instead of creating one for each. This is useful for photographs": "https://apps.apple.com/gb/app/easy-release-model-releases/id360835268"
+      }
+    }
+  },
+  "glancePopups": {
+    "THE CEILING IF IT COMPOUNDS $1M-$2M ARR": {
+      "text": "Where the ceiling comes from.\nWHAT $1M ARR TAKES\nUS freelance/event photographers who collect releases (assumption)\n~150,000\nRealistic paid reach at year 3 (assumption, 3%)\n4,500\nSolo Plan ARPU blend\nSolo Plan revenue at steady state\n$85K\nEvent Pack attach rate (assumption, 25%)\n1,125 buyers\nEvent Pack ARPU\nEvent Pack revenue\n$55K\nCompliance Updates attach (assumption, 8%)\n360 buyers\nCompliance ARPU\n$99/year\nCompliance revenue\n$36K\nServices: custom release drafting for agencies (assumption)\n$40K\nAffiliate: lawyer and insurance partners (assumption)\n$15K\nTotal steady-state annual revenue\n~$230K\nThis is not a venture outcome. The honest ceiling is a $1-2M lifestyle SaaS. The two paths past that are an acquisition by HoneyBook or Dubsado, or platform approval from Getty/Unsplash/Adobe Stock that unlocks the stock-contributor base (tens of thousands worldwide).\nTHE CEILING\nTHE NEXT STEP\nIf you're serious about building a cash-flowing business.",
+      "links": {
+        "Easy Release Pro - Google Play listing": "https://play.google.com/store/apps/details?id=com.applicationgap.easyreleasepro&hl=en",
+        "Getty Images contributor docs": "https://contributors.gettyimages.com/article/7822",
+        "Nightjar": "https://nightjar.so/help-desk/how-can-i-ensure-the-training-data-for-my-ai-photography-tool-is-ethically-sourced",
+        "Chocianaite": "https://www.chocianaite.com/post/the-ai-lawsuit-that-every-jewellery-brand-using-model-photography-should-read",
+        "stateofsurveillance.org": "https://stateofsurveillance.org/guides/basic/23-states-biometric-privacy-laws/",
+        "\u201cNow when I started using model releases I did the whole paper thing and it was a pain in the butt. So now I use an app and there are several apps out there that work great.\u201d\n\nReckless Pixels blog (ph": "https://recklesspixels.wordpress.com/tag/model-mayhem/",
+        "\u201cI provided a model release for her father to sign, but she informed me that he signed it and then lost it. I issued another release for her to sign, but I haven't received any communication from her": "https://www.justanswer.com/law/4my3g-hello-photographer-just-shot-photo-shoot-spread.html",
+        "\u201cI'm now taking photos that require social distancing. Even handing someone a stylus that's been hand-sanitized isn't safe during COVID-19. I'd like to be able to email the release to the model for th": "https://modelreleasepro.com/apps/easyrelease/",
+        "EXPERTPHOTOGRAPHY (CITING GETTY IMAGES CONTRIBUTOR GUIDANCE)": "https://expertphotography.com/best-model-release-apps",
+        "UNSPLASH": "https://unsplash.com/blog/p/b830828f-c74c-43cd-a80d-390739f4e5eb",
+        "GETTY IMAGES CONTRIBUTOR DOCS": "https://contributors.gettyimages.com/article/7822",
+        "NIGHTJAR (AI TRAINING-DATA GOVERNANCE EXPLAINER)": "https://nightjar.so/help-desk/how-can-i-ensure-the-training-data-for-my-ai-photography-tool-is-ethically-sourced",
+        "Easy Release Pro - Google Play listing\n\nINCUMBENT\n\nEasy Release Pro 5 (ApplicationGap LLC) already ships ReleaseQR: the subject scans the photographer's QR to start a release.": "https://play.google.com/store/apps/details?id=com.applicationgap.easyreleasepro&hl=en",
+        "Model Release App blog\n\nA third incumbent, \"Model Release App\" (modelrelease.app), already ships remote signing, group events, account-based cloud history, and a public integrity validator; it is pitc": "https://modelrelease.app/blog/articles/easy-release-vs-model-release-app/",
+        "HoneyBook\n\n, the biggest creative CRM, ships attorney-reviewed photography contract templates that explicitly include a model release block; plans run $29/mo Starter, $49/mo Essentials, $109/mo Premiu": "https://www.honeybook.com/photography-contract-templates",
+        "Dubsado\n\n, the other major creative CRM for photographers, provides e-signed contracts with countersigning, time-stamped records, and model release templates; priced $335/yr Starter and $525/yr Premie": "https://useflori.com/compare/honeybook-vs-dubsado",
+        "Adobe Acrobat\n\nAdobe Scan plus Adobe Acrobat Reader is the free DIY stack photographers actually use for releases when they do not want to pay: scan a paper form, fill and sign it in Acrobat Reader, e": "https://expertphotography.com/best-model-release-apps",
+        "500px\n\n, the pro-photographer portfolio and stock marketplace, has its own in-app model release create-export-attach workflow, meaning the biggest stock platforms are closing the gap directly inside t": "https://www.pixsy.com/photography/the-5-best-portfolio-websites-for-photographers",
+        "Model Release Form (YISM Studios)\n\nA low-end iOS app called \"Model Release Form\" by YISM Studios sells for $1.99 one-time with form builder, e-signatures, and offline PDF export, showing the hard pric": "https://apps.apple.com/pg/app/model-release-form/id6744301174",
+        "\u201cThis app is extremely buggy, if you're a professional and need to rely on acquiring a model release in an efficient and trustworthy system, avoid this app.\u201d\n\nEasy Release App Store review (Azz3879) \u00b7": "https://appgrooves.com/app/easy-release-model-release-app-by-applicationgap-llc",
+        "\u201cWhich leads me to a question is there a way you can develop inside of this app so that if this happens I can send the release form to the model to be signed?\u201d\n\nEasy Release App Store review (UserUser": "https://appgrooves.com/app/easy-release-model-release-app-by-applicationgap-llc",
+        "\u201cLove this app and been using it for several years. I would love to have the option to create one release for multiple models to sign, instead of creating one for each. This is useful for photographs": "https://apps.apple.com/gb/app/easy-release-model-releases/id360835268"
+      }
+    }
+  },
+  "overallScore": null,
+  "painScore": null,
+  "timingScore": null,
+  "layoutDetected": "new",
+  "siteView": {
+    "version": "v3",
+    "dateLabel": "DEC 19, 2026",
+    "title": "QR Release App that Collects and Files Model Releases in Seconds for Photographers",
+    "ibIndex": "5.8",
+    "tags": [
+      "SaaS",
+      "$1M-$2M ARR"
+    ],
+    "painSeverity": "6",
+    "hero": [
+      {
+        "label": "MONTHLY SEARCHES",
+        "lines": [
+          "~1,700/mo",
+          "-34% over the year"
+        ],
+        "prose": false
+      },
+      {
+        "label": "WHAT IT DEMANDS",
+        "lines": [
+          "Distribution",
+          "Domain depth",
+          "Sales",
+          "Build",
+          "Capital"
+        ],
+        "prose": false
+      },
+      {
+        "label": "THE REALITY",
+        "lines": [
+          "FIRST REVENUE",
+          "60-90 days",
+          "CAPITAL IN",
+          "$5K-$15K",
+          "DIFFICULTY",
+          "Moderate"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "FIRST REVENUE",
+            "value": "60-90 days"
+          },
+          {
+            "label": "CAPITAL IN",
+            "value": "$5K-$15K"
+          },
+          {
+            "label": "DIFFICULTY",
+            "value": "Moderate"
+          }
+        ]
+      },
+      {
+        "label": "UP AGAINST",
+        "lines": [
+          "Easy Release Pro - Google Play listing",
+          "Easy Release Pro 5 (ApplicationGap LLC) already ships ReleaseQR: the subject scans the photographer's QR to s\u2026",
+          "+ 6 more mapped"
+        ],
+        "prose": false,
+        "href": "https://play.google.com/store/apps/details?id=com.applicationgap.easyreleasepro&hl=en"
+      },
+      {
+        "label": "THE PITCH",
+        "lines": [
+          "A wedding photographer shoots 40 people at a venue, hands out paper releases, loses three, and one subject goes silent. A stock shooter uploads to Getty and gets rejected because their 2015 template has no biometric or AI clause. An Easy Release user in 2024 asks the developer to add 'send the release to the model to sign later' and in 2025 is still asking. The model release stopped being a filing problem in 2025 and started being a legal one: Getty rewrote its forms for 2026 with biometric and AI consent, 23 states passed or expanded biometric privacy laws, and the EU AI Act turned on for general-purpose model providers on August\u2026"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHO IT'S FOR",
+        "lines": [
+          "Freelance photographers, videographers, and event shooters who collect model releases on location (weddings, events, portraits, commercial shoots)."
+        ],
+        "prose": true
+      },
+      {
+        "label": "THE GAP",
+        "lines": [
+          "Two Getty-approved apps at $10-$40/year own it. The CRMs circle. No one owns the event job"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHY NOW",
+        "lines": [
+          "23 states, Getty's 2026 form, and the EU AI Act rewrote what a release must say"
+        ],
+        "prose": true
+      },
+      {
+        "label": "AT A GLANCE",
+        "lines": [
+          "Search demand",
+          "~1,700/mo",
+          "Pricing",
+          "Free to $99/year add-on",
+          "Year one",
+          "$30K-$80K",
+          "Ceiling",
+          "$1M-$2M ARR"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "Search demand",
+            "value": "~1,700/mo"
+          },
+          {
+            "label": "Pricing",
+            "value": "Free to $99/year add-on"
+          },
+          {
+            "label": "Year one",
+            "value": "$30K-$80K"
+          },
+          {
+            "label": "Ceiling",
+            "value": "$1M-$2M ARR"
+          }
+        ]
+      },
+      {
+        "label": "WHAT YOU SELL",
+        "lines": [
+          "Event Pack$49/year or $19/event"
+        ],
+        "prose": false,
+        "name": "Event Pack",
+        "price": "$49/year or $19/event"
+      },
+      {
+        "label": "BIGGEST RISK",
+        "lines": [
+          "Price ceiling is set by Easy Release at $9.99/year. If the Event Pack and Compliance Updates do not convert, the model is a $19/year solo app competing against\u2026"
+        ],
+        "prose": true
+      }
+    ],
+    "heroMore": null,
+    "sections": [
+      {
+        "id": "whyNow",
+        "kicker": "Why now",
+        "data": {
+          "headline": "23 states, Getty's 2026 form, and the EU AI Act rewrote what a release must say",
+          "paragraphs": [
+            "The model release used to be a one-page CYA. In 2025 and 2026 it became a live legal instrument, and the content on the page changed under photographers' feet. Getty Images now requires its 2026 forms or an approved digital app, and the Enhanced Model Release adds explicit biometric and AI consent language. Only two apps clear that bar: Easy Release and Model Release App. A photographer who shoots stock and uses a generic paper form is already out of compliance on their next submission.",
+            "The legal floor under the release moved at the same time. 23 US states passed or expanded biometric privacy laws by 2025. Colorado's biometric amendments took effect July 1, 2025. Maryland's Online Data Privacy Act took effect October 1, 2025. Delaware and New Jersey turned on comprehensive privacy laws in January 2025. New York and Michigan filed BIPA-style bills in 2025. On August 2, 2025, the EU AI Act's rules for general-purpose AI providers kicked in, including a training-data summary requirement that pushes documented consent up the stack. The UK High Court ruled in Getty v Stability AI on November 4, 2025. New York's AI Transparency in Advertising and Synthetic Performer Disclosure Law took effect June 9, 2026. The American Society of Media Photographers told members in a 2025 field guide to add an AI clause stating the subject does not consent to AI cloning without a separate rider. On r/WeddingPhotography, a photographer with a long-booked client who suddenly said 'no AI at all' admitted they had no contract to fall back on."
+          ],
+          "sources": [
+            {
+              "label": "Getty Images contributor docs",
+              "href": "https://contributors.gettyimages.com/article/7822"
+            },
+            {
+              "label": "Nightjar",
+              "href": "https://nightjar.so/help-desk/how-can-i-ensure-the-training-data-for-my-ai-photography-tool-is-ethically-sourced"
+            },
+            {
+              "label": "Chocianaite",
+              "href": "https://www.chocianaite.com/post/the-ai-lawsuit-that-every-jewellery-brand-using-model-photography-should-read"
+            },
+            {
+              "label": "stateofsurveillance.org",
+              "href": "https://stateofsurveillance.org/guides/basic/23-states-biometric-privacy-laws/"
+            }
+          ]
+        },
+        "more": {
+          "label": "See the full timing case",
+          "title": "The full timing case.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "/10"
+            },
+            {
+              "type": "h",
+              "text": "TIMING"
+            },
+            {
+              "type": "p",
+              "text": "2025-2026 legal shifts (Getty 2026 Enhanced Release, EU AI Act Aug 2025, 23 state BIPA laws, NY synthetic performer law June 2026, ASMP AI field guide) force release content to change; that is a real why-now the incumbents are only partially addressing."
+            },
+            {
+              "type": "h",
+              "text": "THE SIGNALS"
+            },
+            {
+              "type": "p",
+              "text": "Content, not speed, is the new pain. A release signed in 20 seconds on the wrong template is still the wrong release."
+            },
+            {
+              "type": "p",
+              "text": "The honest counter: none of these laws name 'model release app' as the required tool. A photographer can staple an AI addendum to a paper release and be compliant. The wedge has to be auditable, versioned, searchable records, not just a faster pen."
+            },
+            {
+              "type": "p",
+              "text": "The second counter: the two Getty-approved apps already sell the compliant templates for $10-$20/year. A new entrant must get platform approval or sell a different job (events, AI consent rider, image-to-release linking) to matter."
+            }
+          ]
+        }
+      },
+      {
+        "id": "marketSnapshot",
+        "kicker": "Market snapshot",
+        "data": {
+          "title": "The receipts.",
+          "painSeverity": "6",
+          "quotes": [
+            {
+              "quote": "\u201cphoto consent form\u201d",
+              "source": "390/mo",
+              "href": null,
+              "platform": null
+            },
+            {
+              "quote": "\u201cphotography model release form\u201d",
+              "source": "\u25b2 85%",
+              "href": null,
+              "platform": null
+            },
+            {
+              "quote": "\u201cvideographer release form\u201d",
+              "source": "\u25b2 23%",
+              "href": null,
+              "platform": null
+            },
+            {
+              "quote": "\u201cmodel release form template\u201d",
+              "source": "\u25bc 72%",
+              "href": null,
+              "platform": null
+            },
+            {
+              "quote": "\u201cNow when I started using model releases I did the whole paper thing and it was a pain in the butt. So now I use an app and there are several apps out there that work great.\u201d",
+              "source": "Reckless Pixels blog (photographer post) \u00b7 Reckless Pixels (photographer)",
+              "href": "https://recklesspixels.wordpress.com/tag/model-mayhem/",
+              "platform": null
+            },
+            {
+              "quote": "\u201cI provided a model release for her father to sign, but she informed me that he signed it and then lost it. I issued another release for her to sign, but I haven't received any communication from her since.\u201d",
+              "source": "JustAnswer (photographer question) \u00b7 Anonymous photographer",
+              "href": "https://www.justanswer.com/law/4my3g-hello-photographer-just-shot-photo-shoot-spread.html",
+              "platform": null
+            },
+            {
+              "quote": "\u201cI'm now taking photos that require social distancing. Even handing someone a stylus that's been hand-sanitized isn't safe during COVID-19. I'd like to be able to email the release to the model for them to sign and return via email. Is this possible?\u201d",
+              "source": "Easy Release App Store review (Tarasuetx) \u00b7 Tarasuetx (App Store review)",
+              "href": "https://modelreleasepro.com/apps/easyrelease/",
+              "platform": null
+            }
+          ],
+          "receiptsLabel": "All 8 receipts, and where these people gather"
+        },
+        "more": {
+          "label": "All receipts",
+          "title": "Where the pain lives.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "\u201cTo be clear these are events put on by the City, in which the client participates. So they are unable to have participants sign releases in advance in any kind of standardized way.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/photography thread \"Client insists on treating public events like a reality TV show\" \u00b7 OP, r/photography"
+            },
+            {
+              "type": "p",
+              "text": "\u201cI guess I need to add something about AI to my contract now.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/WeddingPhotography (reported in SnapSign blog)"
+            },
+            {
+              "type": "h",
+              "text": "WHERE THEY GATHER"
+            },
+            {
+              "type": "p",
+              "text": "On r/photography (5.7M members), model release threads recur: a 2-year-old \"Online model release signing options?\" thread has 20+ comments, and the 2025 \"Model release form for promotional material?\" thread has 5 comments; r/stockphotography users directly recommend Easy Release as the universal choice.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/photography (5.7M members) has multiple recurring threads on model release workflow pain: \"Online model release signing options?\", \"Model release for events?\" (40-person shoot), \"Client insists on treating public events like a reality TV show\", and the 2025 \"Model release form for promotional material?\"Visit"
+            },
+            {
+              "type": "p",
+              "text": "ModelMayhem forums carry photographer-to-photographer discussion of model release apps and legal grey areas (e.g. \"Model Release -- AFTER the fact?\" and \"Model Release App for Android? any experience?\").Visit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "whitespace",
+        "kicker": "Whitespace",
+        "data": {
+          "gap": "Two Getty-approved apps at $10-$40/year own it. The CRMs circle. No one owns the event job",
+          "wedge": [
+            "QR-to-phone signing with automatic filing beats paper (lost, slow, awkward) and beats apps like Easy Release that still require handing over the photographer's device to each subject."
+          ],
+          "incumbent": {
+            "name": "Easy Release Pro - Google Play listing",
+            "href": "https://play.google.com/store/apps/details?id=com.applicationgap.easyreleasepro&hl=en"
+          },
+          "other": []
+        },
+        "more": {
+          "label": "Understand the opening",
+          "title": "The opening.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The model-release category has two Getty-approved dedicated apps and a floor. Easy Release Pro 5 is the 15-year leader, Getty-approved, with ReleaseQR (QR-start signing), PAdES-signed PDFs, cloud save, and 34 languages, all for $9.99/year. The second Getty-approved app ships under two names from the same developer (SnapSign and Model Release App, same App Store listing) at $2.99/month or $19.99/year, with remote email-link signing and a free tier capped at 5 contracts. A YISM Studios app at $1.99 one-time marks the price floor. That is the dedicated category."
+            },
+            {
+              "type": "p",
+              "text": "Around the edges, the creative CRMs will eat into the job for any photographer who already pays for one. HoneyBook ($29-$109/mo) ships attorney-reviewed photo contracts with a model release block. Dubsado ($335-$525/yr) offers countersigned e-sign and model release templates. For wedding and portrait photographers already in a CRM, the release gets bundled with the booking and invoice, not bought separately."
+            },
+            {
+              "type": "p",
+              "text": "The DIY stack is the real competitor to any paid app. Adobe Scan plus Adobe Acrobat Reader is free. 500px, a major stock platform, now ships in-app release create-export-attach. The stock platforms are closing the gap directly."
+            },
+            {
+              "type": "p",
+              "text": "The gatekeepers are the hardest wall. Getty approves two apps for its Enhanced Model Release. Unsplash accepts only Easy Release, SignNow, or scanned Getty paper. A new entrant cannot sell stock contributors without platform approval, which is a sales cycle, not a feature."
+            },
+            {
+              "type": "p",
+              "text": "The gap is not QR. QR is already in Easy Release, and remote signing is already in Model Release App. The gap is the event job (one QR, one release, many signers, roster view, CSV export), paired with current AI and biometric clause language that stock, agency, and commercial shooters cannot afford to miss."
+            },
+            {
+              "type": "p",
+              "text": "Easy Release Pro 5: $9.99/year, Getty-approved, already ships ReleaseQR (subject scans QR to start a release), PAdES cryptographic PDFs, cloud save, 34 languages. The category incumbent since 2010."
+            },
+            {
+              "type": "p",
+              "text": "SnapSign / Model Release App (same developer, Aleh Hutnikau, same App Store listing ID 6479212302 that has been renamed from SnapSign to Model Release App): $2.99/mo or $19.99/yr Basic, $39.99/yr Premium (adds Group Events). Getty-approved per the official contributors page, remote signing via email/browser link, free tier with a 5-contract lifetime cap."
+            },
+            {
+              "type": "p",
+              "text": "Model Release Form (YISM): $1.99 one-time. Form builder, signatures, PDF export. The price floor."
+            },
+            {
+              "type": "p",
+              "text": "HoneyBook: $29-$109/mo. Creative CRM with attorney-reviewed photo contracts that include a model release block. Bundles release with booking and invoicing."
+            },
+            {
+              "type": "p",
+              "text": "Dubsado: $335-$525/yr. Creative CRM with countersigned e-sign and dedicated model release templates."
+            },
+            {
+              "type": "p",
+              "text": "Adobe Scan + Adobe Acrobat Reader: free. The DIY status quo most hobbyists and plenty of pros actually use."
+            },
+            {
+              "type": "p",
+              "text": "500px: in-app release create-export-attach. The stock platform itself is becoming the release tool."
+            },
+            {
+              "type": "p",
+              "text": "Unsplash gatekeeps: accepts only Easy Release, SignNow, or scanned Getty paper. A new app needs platform approval to be used for submissions."
+            },
+            {
+              "type": "p",
+              "text": "Your way in: QR-to-phone signing with automatic filing beats paper (lost, slow, awkward) and beats apps like Easy Release that still require handing over the photographer's device to each subject."
+            },
+            {
+              "type": "h",
+              "text": "WHO\u2019S ALREADY IN THE MARKET"
+            }
+          ]
+        }
+      },
+      {
+        "id": "proof",
+        "kicker": "Proof & signals",
+        "data": {
+          "items": [
+            {
+              "text": "Getty Images' official contributor guidance lists only TWO approved model release apps: SnapSign (iOS/Android) and Easy Release (iOS/Android), each requiring a subscription and the specific in-app enhanced template; any new entrant without Getty approval cannot serve the stock photo buyer at all.",
+              "source": "EXPERTPHOTOGRAPHY (CITING GETTY IMAGES CONTRIBUTOR GUIDANCE)",
+              "href": "https://expertphotography.com/best-model-release-apps"
+            },
+            {
+              "text": "Unsplash accepts only three types of model release for contributor submissions: Easy Release app, SignNow (its chosen digital e-sign tool), or hand-signed Getty Images paper releases; new apps need platform approval to be accepted at all.",
+              "source": "UNSPLASH",
+              "href": "https://unsplash.com/blog/p/b830828f-c74c-43cd-a80d-390739f4e5eb"
+            },
+            {
+              "text": "Getty Images requires its \"latest approved (2026) releases\" with an Enhanced Model Release that adds biometric/AI consent language; contributors must either print and ink-sign Getty's 2026 forms or use an approved digital app with the Enhanced template (only Easy Release and Model Release App qualify).",
+              "source": "GETTY IMAGES CONTRIBUTOR DOCS",
+              "href": "https://contributors.gettyimages.com/article/7822"
+            },
+            {
+              "text": "The EU AI Act's core provisions for general-purpose AI providers apply from August 2, 2025, including a requirement to publish a training-content summary; a Nightjar explainer flags this as the trigger for photographers and tool vendors to document source-data consent.",
+              "source": "NIGHTJAR (AI TRAINING-DATA GOVERNANCE EXPLAINER)",
+              "href": "https://nightjar.so/help-desk/how-can-i-ensure-the-training-data-for-my-ai-photography-tool-is-ethically-sourced"
+            }
+          ]
+        },
+        "more": {
+          "label": "Explore the evidence",
+          "title": "Proof & signals.",
+          "blocks": [
+            {
+              "type": "h",
+              "text": "THE HARD NUMBERS"
+            },
+            {
+              "type": "h",
+              "text": "WHAT THE RESEARCH SAYS"
+            },
+            {
+              "type": "p",
+              "text": "Search interest points to a photography-form workflow\u2014but not yet a paying market"
+            },
+            {
+              "type": "p",
+              "text": "Competitors already offer QR signing, events, and release storage"
+            },
+            {
+              "type": "p",
+              "text": "Existing low prices make willingness to pay the key unanswered test"
+            },
+            {
+              "type": "p",
+              "text": "The evidence supports a real, recurring workflow problem around collecting, organizing, and retrieving photo releases, and shows that customers can already buy dedicated release software. Photography-specific search terms are a useful directional signal; competitor products and pricing provide stronger evidence that the workflow has users. However, the supplied data contains no verified customer counts, paid pilots, repeat-use data, or willingness-to-pay results for this proposed product. Demand is most plausible among high-volume event and production teams, but QR signing itself is not a market gap."
+            }
+          ]
+        }
+      },
+      {
+        "id": "competitors",
+        "kicker": "Who you're up against",
+        "data": {
+          "count": 7,
+          "players": [
+            {
+              "name": "Easy Release Pro - Google Play listing",
+              "incumbent": true,
+              "description": "Easy Release Pro 5 (ApplicationGap LLC) already ships ReleaseQR: the subject scans the photographer's QR to start a release.",
+              "href": "https://play.google.com/store/apps/details?id=com.applicationgap.easyreleasepro&hl=en"
+            },
+            {
+              "name": "Model Release App blog",
+              "incumbent": false,
+              "description": "A third incumbent, \"Model Release App\" (modelrelease.app), already ships remote signing, group events, account-based cloud history, and a public integrity validator; it is pitched explicitly as the choice for photographers who need remote signing versus Easy Release's offline workflow.",
+              "href": "https://modelrelease.app/blog/articles/easy-release-vs-model-release-app/"
+            },
+            {
+              "name": "HoneyBook",
+              "incumbent": false,
+              "description": ", the biggest creative CRM, ships attorney-reviewed photography contract templates that explicitly include a model release block; plans run $29/mo Starter, $49/mo Essentials, $109/mo Premium (billed yearly).",
+              "href": "https://www.honeybook.com/photography-contract-templates"
+            },
+            {
+              "name": "Dubsado",
+              "incumbent": false,
+              "description": ", the other major creative CRM for photographers, provides e-signed contracts with countersigning, time-stamped records, and model release templates; priced $335/yr Starter and $525/yr Premier.",
+              "href": "https://useflori.com/compare/honeybook-vs-dubsado"
+            },
+            {
+              "name": "Adobe Acrobat",
+              "incumbent": false,
+              "description": "Adobe Scan plus Adobe Acrobat Reader is the free DIY stack photographers actually use for releases when they do not want to pay: scan a paper form, fill and sign it in Acrobat Reader, email the PDF.",
+              "href": "https://expertphotography.com/best-model-release-apps"
+            },
+            {
+              "name": "500px",
+              "incumbent": false,
+              "description": ", the pro-photographer portfolio and stock marketplace, has its own in-app model release create-export-attach workflow, meaning the biggest stock platforms are closing the gap directly inside their contributor apps.",
+              "href": "https://www.pixsy.com/photography/the-5-best-portfolio-websites-for-photographers"
+            },
+            {
+              "name": "Model Release Form (YISM Studios)",
+              "incumbent": false,
+              "description": "A low-end iOS app called \"Model Release Form\" by YISM Studios sells for $1.99 one-time with form builder, e-signatures, and offline PDF export, showing the hard price floor at the solo-photographer end of the market.",
+              "href": "https://apps.apple.com/pg/app/model-release-form/id6744301174"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asking",
+        "kicker": "People are asking for it",
+        "data": {
+          "quotes": [
+            {
+              "quote": "\u201cThis app is extremely buggy, if you're a professional and need to rely on acquiring a model release in an efficient and trustworthy system, avoid this app.\u201d",
+              "source": "Easy Release App Store review (Azz3879) \u00b7 Azz3879 (App Store review, 2022-04-11)",
+              "href": "https://appgrooves.com/app/easy-release-model-release-app-by-applicationgap-llc",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cWhich leads me to a question is there a way you can develop inside of this app so that if this happens I can send the release form to the model to be signed?\u201d",
+              "source": "Easy Release App Store review (UserUserNumbers) \u00b7 UserUserNumbers (App Store review, 2022-04-22)",
+              "href": "https://appgrooves.com/app/easy-release-model-release-app-by-applicationgap-llc",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cLove this app and been using it for several years. I would love to have the option to create one release for multiple models to sign, instead of creating one for each. This is useful for photographs that includes more than one person.\u201d",
+              "source": "Easy Release App Store review (quochuy) \u00b7 quochuy (App Store review, 2019-04-30)",
+              "href": "https://apps.apple.com/gb/app/easy-release-model-releases/id360835268",
+              "platform": "REDDIT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "verdict",
+        "kicker": "The verdict",
+        "data": {
+          "title": "Should you build this?",
+          "build": [
+            "Getty just rewrote the model release for 2026 with biometric and AI consent language, and photographers who shoot stock must use an approved app or paper; that forced upgrade cycle is a rare clean opening to enter.",
+            "Three apps already charge for this and have paying users, so demand is proven, pricing is known ($10-$40/year), and the buyer does not have to be educated that a model release matters.",
+            "The real underserved job is the event shoot: one QR, 40 signers, one roster, one export. Easy Release users have been asking for multi-signer for years and still do not have it, which is a clean wedge for a $49/year Event Pack.",
+            "A working photographer with Reddit presence and one lawyer contact can ship the compliant template library, answer the AI-panic threads honestly, and own the SEO on 'AI model release' before any incumbent reacts."
+          ],
+          "notBuild": [
+            "The QR-to-phone feature the founder thought was the wedge has shipped in all three incumbents already; leading with 'faster signing' walks into a crowded fight at a $10/year price ceiling.",
+            "Unsplash accepts only Easy Release, SignNow, or paper Getty releases, and Getty approves only two apps. Without that approval, the highest-value segment (stock contributors) cannot use the product at all, and approval is a slow trust process.",
+            "Solution-side search is dead: 'model release app' gets 30/mo, 'photo release QR code' gets zero. Every customer has to be hand-sourced from Reddit, ASMP, and cold DMs for the first year, which is a sales grind not a growth loop.",
+            "HoneyBook and Dubsado already bundle a release with booking and invoicing at $29-$109/mo, so any photographer growing past solo work will roll the release into a CRM rather than pay a standalone tool.",
+            "POTENTIAL PIVOT",
+            "Drop \"QR signing\" as the headline feature (it is table-stakes). Lead with the 2026 AI/biometric/state-BIPA compliant template library plus a true multi-signer Event Pack. Target event and commercial shooters first, not wedding solos. Price $19/yr Solo, $49/yr Event, $99/yr Compliance add-on. Distribute through Reddit, ASMP, and cold DMs to event shooters, not paid search."
+          ]
+        }
+      },
+      {
+        "id": "founderFit",
+        "kicker": "Founder fit",
+        "data": {
+          "title": "Not every good idea is good for you.",
+          "bestFor": [
+            "Solo product builders with SaaS skills and experience serving photographers",
+            "Teams pairing photography-industry knowledge with secure product engineering",
+            "Commercial or event photographers who understand release collection and can v...",
+            "Founders without access to photographers for fast customer validation",
+            "Teams lacking experience with privacy, e-signatures, or secure data handling"
+          ],
+          "persona": [
+            "A working photographer who shoots events or commercial, already knows the release pain firsthand, has a Reddit or ASMP presence, and has a lawyer friend who can co-sign the AI/biometric template library. Not a general SaaS founder. The wedge is credibility on the 2026 legal shifts and access to the event-shooter network, not the code."
+          ],
+          "demands": [
+            {
+              "label": "Distribution",
+              "score": 9.0
+            },
+            {
+              "label": "Domain depth",
+              "score": 8.0
+            },
+            {
+              "label": "Sales",
+              "score": 7.0
+            },
+            {
+              "label": "Build",
+              "score": 3.0
+            },
+            {
+              "label": "Capital",
+              "score": 2.0
+            }
+          ],
+          "reality": [
+            {
+              "label": "FIRST REVENUE",
+              "value": "60-90 days"
+            },
+            {
+              "label": "CAPITAL IN",
+              "value": "$5K-$15K"
+            },
+            {
+              "label": "DIFFICULTY",
+              "value": "Moderate"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valueLadder",
+        "kicker": "What you'd sell",
+        "data": {
+          "title": "The value ladder.",
+          "intro": [
+            "Frontend tool priced at the market rate ($19/year) so switching from Easy Release or SnapSign is a wash. Event pack as the real wedge: one QR, one release, many signers, roster view, CSV export of who signed. AI and biometric consent rider as the continuity: quarterly template updates tracking Getty, ASMP, state BIPA laws, and EU AI Act changes."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "tier": "LEAD MAGNET",
+              "name": "2026 AI-Ready Release PDF",
+              "price": "Free",
+              "description": "Lawyer-reviewed model release with Getty-aligned AI, biometric, and synthetic performer clauses. Fillable PDF, email gate."
+            },
+            {
+              "step": 2,
+              "tier": "FRONTEND",
+              "name": "Solo Plan",
+              "price": "$19/year",
+              "description": "QR-to-phone signing, cloud filing, Getty 2026 templates, cryptographic PDF, unlimited individual releases. Matches SnapSign and Model Release App pricing so switching costs nothing."
+            },
+            {
+              "step": 3,
+              "tier": "CORE",
+              "name": "Event Pack",
+              "price": "$49/year or $19/event",
+              "description": "One QR for a whole shoot, up to 200 signers on one release, roster view, CSV export, image-to-signer linking. The job no incumbent does well."
+            },
+            {
+              "step": 4,
+              "tier": "CONTINUITY",
+              "name": "Compliance Updates",
+              "price": "$99/year add-on",
+              "description": ""
+            }
+          ]
+        },
+        "more": {
+          "label": "View the full value ladder",
+          "title": "The full value ladder.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Quarterly template updates for Getty, ASMP, state BIPA laws, EU AI Act. Audit log of every signed release and which template version signed. Sold to commercial, stock, and agency shooters."
+            }
+          ]
+        }
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "data": {
+          "title": "If you started today.",
+          "subtitle": "First up.",
+          "paragraphs": [
+            "Solution-side search is dead. 'Model release app' gets 30 US searches a month. 'Model release software' gets zero. 'Photo release QR code' gets zero. Running ads against 'model release form' (720/mo) is possible but fights the incumbents on Google at $2-$5 CPC. Paid search is not the wedge."
+          ]
+        },
+        "more": {
+          "label": "See the detailed plan",
+          "title": null,
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Launch a browser-first SaaS that lets photographers create shoot-specific QR links, collect phone-signed releases, and automatically file searchable PDFs\u2014going beyond QR signing with accurate project tracking. First, validate the workflow through interviews and 5\u201310 shoot pilots; then build the MVP with secure storage, completion status, and export. Next, prove repeat use and paid demand before scaling into event credits and team subscriptions\u2014ready to make every release easy to find?"
+            },
+            {
+              "type": "h",
+              "text": "THE FIRST MOVES"
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, schedule 10 structured interviews with event photographers and production crews, including questions about actual release frequency and current spending."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, compare the current QR, event, storage, and pricing workflows of at least three direct competitors and record the specific gaps users confirm."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, create a one-page pilot offer and clickable QR-signing demo; recruit five photographers to test it on a real or simulated shoot."
+            },
+            {
+              "type": "h",
+              "text": "THE MVP"
+            },
+            {
+              "type": "p",
+              "text": "First validate the workflow with interviews and live or simulated shoot pilots; then build a browser-first SaaS MVP with project-specific QR and short links, phone signing, signer-copy delivery, completion status, secure PDFs, searchable project filing, and export. Instrument completion time, failure rate, duplicates, and filing accuracy, and defer native apps, complex integrations, image matching, and broad legal-template coverage until users demonstrate demand."
+            },
+            {
+              "type": "h",
+              "text": "WHERE THE FIRST USERS COME FROM"
+            },
+            {
+              "type": "p",
+              "text": "SEO and workflow content \u00b7 Photographers already seek practical guidance on forms, releases, and shoot workflows; audience-specific search content is more qualified than broad e-signature terms."
+            },
+            {
+              "type": "p",
+              "text": "Photography communities and educator partnerships \u00b7 Communities provide access to photographers for discovery and pilot recruitment, though discussion and engagement should not be mistaken for purchase intent."
+            },
+            {
+              "type": "p",
+              "text": "Founder-led outreach to event shooters and production teams \u00b7 Direct conversations and pilots with frequent users provide the fastest test of workflow fit, repeat use, and willingness to pay."
+            },
+            {
+              "type": "h",
+              "text": "TIMELINE"
+            },
+            {
+              "type": "p",
+              "text": "1-2 weeks"
+            },
+            {
+              "type": "h",
+              "text": "BUDGET"
+            },
+            {
+              "type": "p",
+              "text": "$0-10K"
+            },
+            {
+              "type": "h",
+              "text": "THE MILESTONE"
+            },
+            {
+              "type": "p",
+              "text": "Within 12 months, reach 100 paying accounts, including at least 20 repeat-use event or team customers, while maintaining high filing accuracy and measurable second-shoot retention."
+            }
+          ]
+        }
+      },
+      {
+        "id": "napkin",
+        "kicker": "Napkin math",
+        "data": {
+          "title": "Year one, on a napkin.",
+          "intro": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.",
+          "rows": [
+            {
+              "label": "PDF downloads from Reddit, SEO, ASMP posts (90 days)",
+              "value": "500"
+            },
+            {
+              "label": "Email capture rate (assumption, 40%)",
+              "value": "200 emails"
+            },
+            {
+              "label": "Solo Plan conversion (assumption, 8%)",
+              "value": "16 paid"
+            },
+            {
+              "label": "Solo Plan price",
+              "value": "$19/year"
+            },
+            {
+              "label": "Solo Plan revenue (90 days)",
+              "value": "$304"
+            },
+            {
+              "label": "Event Pack trials from cold outreach (assumption)",
+              "value": "30 shooters"
+            },
+            {
+              "label": "Event Pack conversion (assumption, 20%)",
+              "value": "6 paid"
+            },
+            {
+              "label": "Event Pack price",
+              "value": "$49/year"
+            },
+            {
+              "label": "Event Pack revenue (90 days)",
+              "value": "$294"
+            },
+            {
+              "label": "90-day total revenue",
+              "value": "~$600"
+            },
+            {
+              "label": "Year-one run rate if motion holds",
+              "value": "$30K-$80K"
+            }
+          ],
+          "summary": [
+            "Year-one realistic: a solo founder who works the communities hits $30K-$80K ARR. The Solo Plan alone cannot clear six figures at $19/year; the Event Pack and Compliance Updates have to work."
+          ],
+          "ceiling": "$1M-$2M ARR"
+        }
+      }
+    ],
+    "popups": [
+      {
+        "label": "THE CEILING IF IT COMPOUNDS $1M-$2M ARR",
+        "title": "Where the ceiling comes from.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "WHAT $1M ARR TAKES"
+          },
+          {
+            "type": "p",
+            "text": "US freelance/event photographers who collect releases (assumption)"
+          },
+          {
+            "type": "p",
+            "text": "~150,000"
+          },
+          {
+            "type": "p",
+            "text": "Realistic paid reach at year 3 (assumption, 3%)"
+          },
+          {
+            "type": "p",
+            "text": "4,500"
+          },
+          {
+            "type": "p",
+            "text": "Solo Plan ARPU blend"
+          },
+          {
+            "type": "p",
+            "text": "Solo Plan revenue at steady state"
+          },
+          {
+            "type": "p",
+            "text": "$85K"
+          },
+          {
+            "type": "p",
+            "text": "Event Pack attach rate (assumption, 25%)"
+          },
+          {
+            "type": "p",
+            "text": "1,125 buyers"
+          },
+          {
+            "type": "p",
+            "text": "Event Pack ARPU"
+          },
+          {
+            "type": "p",
+            "text": "Event Pack revenue"
+          },
+          {
+            "type": "p",
+            "text": "$55K"
+          },
+          {
+            "type": "p",
+            "text": "Compliance Updates attach (assumption, 8%)"
+          },
+          {
+            "type": "p",
+            "text": "360 buyers"
+          },
+          {
+            "type": "p",
+            "text": "Compliance ARPU"
+          },
+          {
+            "type": "p",
+            "text": "$99/year"
+          },
+          {
+            "type": "p",
+            "text": "Compliance revenue"
+          },
+          {
+            "type": "p",
+            "text": "$36K"
+          },
+          {
+            "type": "p",
+            "text": "Services: custom release drafting for agencies (assumption)"
+          },
+          {
+            "type": "p",
+            "text": "$40K"
+          },
+          {
+            "type": "p",
+            "text": "Affiliate: lawyer and insurance partners (assumption)"
+          },
+          {
+            "type": "p",
+            "text": "$15K"
+          },
+          {
+            "type": "p",
+            "text": "Total steady-state annual revenue"
+          },
+          {
+            "type": "p",
+            "text": "~$230K"
+          },
+          {
+            "type": "p",
+            "text": "This is not a venture outcome. The honest ceiling is a $1-2M lifestyle SaaS. The two paths past that are an acquisition by HoneyBook or Dubsado, or platform approval from Getty/Unsplash/Adobe Stock that unlocks the stock-contributor base (tens of thousands worldwide)."
+          },
+          {
+            "type": "h",
+            "text": "THE CEILING"
+          }
+        ]
+      }
+    ],
+    "inlineLinks": [
+      {
+        "text": "Easy Release Pro - Google Play listing",
+        "href": "https://play.google.com/store/apps/details?id=com.applicationgap.easyreleasepro&hl=en"
+      },
+      {
+        "text": "Getty Images contributor docs",
+        "href": "https://contributors.gettyimages.com/article/7822"
+      },
+      {
+        "text": "Nightjar",
+        "href": "https://nightjar.so/help-desk/how-can-i-ensure-the-training-data-for-my-ai-photography-tool-is-ethically-sourced"
+      },
+      {
+        "text": "Chocianaite",
+        "href": "https://www.chocianaite.com/post/the-ai-lawsuit-that-every-jewellery-brand-using-model-photography-should-read"
+      },
+      {
+        "text": "stateofsurveillance.org",
+        "href": "https://stateofsurveillance.org/guides/basic/23-states-biometric-privacy-laws/"
+      },
+      {
+        "text": "EXPERTPHOTOGRAPHY (CITING GETTY IMAGES CONTRIBUTOR GUIDANCE)",
+        "href": "https://expertphotography.com/best-model-release-apps"
+      },
+      {
+        "text": "UNSPLASH",
+        "href": "https://unsplash.com/blog/p/b830828f-c74c-43cd-a80d-390739f4e5eb"
+      },
+      {
+        "text": "GETTY IMAGES CONTRIBUTOR DOCS",
+        "href": "https://contributors.gettyimages.com/article/7822"
+      },
+      {
+        "text": "NIGHTJAR (AI TRAINING-DATA GOVERNANCE EXPLAINER)",
+        "href": "https://nightjar.so/help-desk/how-can-i-ensure-the-training-data-for-my-ai-photography-tool-is-ethically-sourced"
+      },
+      {
+        "text": "The Startup Ideas Podcast",
+        "href": "https://www.youtube.com/@GregIsenberg"
+      },
+      {
+        "text": "Visit",
+        "href": "https://www.reddit.com/r/photography/comments/19852og/online_model_release_signing_options/"
+      }
+    ],
+    "linkCount": 35,
+    "sourceUrl": "https://www.ideabrowser.com/hub/ideas/today"
+  },
+  "rawText": "Home\nBrowse\nAgents\nMy Stuff\nAbout me\nAccelerator\nProjects\nExample project\nConnect your AI\nTool deals\nAbout Ideabrowser\nHelp & training\n\u00a9 2026 Ideabrowser\n\u00b7\nLegal\nToggle Sidebar\nIdea of the Day\n1\nGo Pro\nS\n\nIDEA OF THE DAY\u00b7DEC 19, 2026\n\nPrevious\nBrowse all\nQR Release App that Collects and Files Model Releases in Seconds for Photographers\n\nIB Index 5.8\n\u00b7\nSaaS\n\u00b7\n$1M-$2M ARR\n\nCONCEPT MOCKUP\n\nMONTHLY SEARCHES\n\n~1,700/mo\n\n-34% over the year\n\nWHAT IT DEMANDS\n\nDistribution\nDomain depth\nSales\nBuild\nCapital\n\nTHE REALITY\n\nFIRST REVENUE\n60-90 days\nCAPITAL IN\n$5K-$15K\nDIFFICULTY\nModerate\n\nUP AGAINST\n\nEasy Release Pro - Google Play listing\n\nEasy Release Pro 5 (ApplicationGap LLC) already ships ReleaseQR: the subject scans the photographer's QR to s\u2026\n\n+ 6 more mapped\n\nTHE PITCH\n\nA wedding photographer shoots 40 people at a venue, hands out paper releases, loses three, and one subject goes silent. A stock shooter uploads to Getty and gets rejected because their 2015 template has no biometric or AI clause. An Easy Release user in 2024 asks the developer to add 'send the release to the model to sign later' and in 2025 is still asking. The model release stopped being a filing problem in 2025 and started being a legal one: Getty rewrote its forms for 2026 with biometric and AI consent, 23 states passed or expanded biometric privacy laws, and the EU AI Act turned on for general-purpose model providers on August\u2026\n\nWHO IT'S FOR\n\nFreelance photographers, videographers, and event shooters who collect model releases on location (weddings, events, portraits, commercial shoots).\n\nTHE GAP\n\nTwo Getty-approved apps at $10-$40/year own it. The CRMs circle. No one owns the event job\n\nWHY NOW\n\n23 states, Getty's 2026 form, and the EU AI Act rewrote what a release must say\n\nAT A GLANCE\n\nSearch demand\n~1,700/mo\nPricing\nFree to $99/year add-on\nYear one\n$30K-$80K\nCeiling\n$1M-$2M ARR\n\nWHAT YOU SELL\n\nEvent Pack$49/year or $19/event\n\nBIGGEST RISK\n\nPrice ceiling is set by Easy Release at $9.99/year. If the Event Pack and Compliance Updates do not convert, the model is a $19/year solo app competing against\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\n23 states, Getty's 2026 form, and the EU AI Act rewrote what a release must say\n\nThe model release used to be a one-page CYA. In 2025 and 2026 it became a live legal instrument, and the content on the page changed under photographers' feet. Getty Images now requires its 2026 forms or an approved digital app, and the Enhanced Model Release adds explicit biometric and AI consent language. Only two apps clear that bar: Easy Release and Model Release App. A photographer who shoots stock and uses a generic paper form is already out of compliance on their next submission.\n\nThe legal floor under the release moved at the same time. 23 US states passed or expanded biometric privacy laws by 2025. Colorado's biometric amendments took effect July 1, 2025. Maryland's Online Data Privacy Act took effect October 1, 2025. Delaware and New Jersey turned on comprehensive privacy laws in January 2025. New York and Michigan filed BIPA-style bills in 2025. On August 2, 2025, the EU AI Act's rules for general-purpose AI providers kicked in, including a training-data summary requirement that pushes documented consent up the stack. The UK High Court ruled in Getty v Stability AI on November 4, 2025. New York's AI Transparency in Advertising and Synthetic Performer Disclosure Law took effect June 9, 2026. The American Society of Media Photographers told members in a 2025 field guide to add an AI clause stating the subject does not consent to AI cloning without a separate rider. On r/WeddingPhotography, a photographer with a long-booked client who suddenly said 'no AI at all' admitted they had no contract to fall back on.\n\nSOURCES\nGetty Images contributor docs\nNightjar\nChocianaite\nstateofsurveillance.org\nSee the full timing case\n\nMARKET SNAPSHOT\n\nThe receipts.\n\nDEMAND\n\nSEARCH\n\n\u201cphoto consent form\u201d\n\n390/mo\n-34% YoY\n2026\n\nSEARCH VOLUME\n\nUS \u00b7 PER MO\n\n\u201cphotography model release form\u201d\n\n\u25b2 85%\n390/mo\n\n\u201cvideographer release form\u201d\n\n\u25b2 23%\n320/mo\n\n\u201cmodel release form template\u201d\n\n\u25bc 72%\n320/mo\n\nPAIN\n\n6/10 SEVERITY\n\n\u201cNow when I started using model releases I did the whole paper thing and it was a pain in the butt. So now I use an app and there are several apps out there that work great.\u201d\n\nReckless Pixels blog (photographer post) \u00b7 Reckless Pixels (photographer)\n\n\u201cI provided a model release for her father to sign, but she informed me that he signed it and then lost it. I issued another release for her to sign, but I haven't received any communication from her since.\u201d\n\nJustAnswer (photographer question) \u00b7 Anonymous photographer\n\n\u201cI'm now taking photos that require social distancing. Even handing someone a stylus that's been hand-sanitized isn't safe during COVID-19. I'd like to be able to email the release to the model for them to sign and return via email. Is this possible?\u201d\n\nEasy Release App Store review (Tarasuetx) \u00b7 Tarasuetx (App Store review)\n\nAll 8 receipts, and where these people gather\n\nWHITESPACE\n\nMARKET GAP\n\nTwo Getty-approved apps at $10-$40/year own it. The CRMs circle. No one owns the event job\n\nUnderstand the opening\n\nTHE WEDGE\n\nQR-to-phone signing with automatic filing beats paper (lost, slow, awkward) and beats apps like Easy Release that still require handing over the photographer's device to each subject.\n\nThe incumbent to beat: Easy Release Pro - Google Play listing\n\nPROOF & SIGNALS\n\nGetty Images' official contributor guidance lists only TWO approved model release apps: SnapSign (iOS/Android) and Easy Release (iOS/Android), each requiring a subscription and the specific in-app enhanced template; any new entrant without Getty approval cannot serve the stock photo buyer at all.\n\nEXPERTPHOTOGRAPHY (CITING GETTY IMAGES CONTRIBUTOR GUIDANCE)\n\nUnsplash accepts only three types of model release for contributor submissions: Easy Release app, SignNow (its chosen digital e-sign tool), or hand-signed Getty Images paper releases; new apps need platform approval to be accepted at all.\n\nUNSPLASH\n\nGetty Images requires its \"latest approved (2026) releases\" with an Enhanced Model Release that adds biometric/AI consent language; contributors must either print and ink-sign Getty's 2026 forms or use an approved digital app with the Enhanced template (only Easy Release and Model Release App qualify).\n\nGETTY IMAGES CONTRIBUTOR DOCS\n\nThe EU AI Act's core provisions for general-purpose AI providers apply from August 2, 2025, including a requirement to publish a training-content summary; a Nightjar explainer flags this as the trigger for photographers and tool vendors to document source-data consent.\n\nNIGHTJAR (AI TRAINING-DATA GOVERNANCE EXPLAINER)\nExplore the evidence\n\nWHO YOU'RE UP AGAINST\n\n7 PLAYERS\n\nEasy Release Pro - Google Play listing\n\nINCUMBENT\n\nEasy Release Pro 5 (ApplicationGap LLC) already ships ReleaseQR: the subject scans the photographer's QR to start a release.\n\nModel Release App blog\n\nA third incumbent, \"Model Release App\" (modelrelease.app), already ships remote signing, group events, account-based cloud history, and a public integrity validator; it is pitched explicitly as the choice for photographers who need remote signing versus Easy Release's offline workflow.\n\nHoneyBook\n\n, the biggest creative CRM, ships attorney-reviewed photography contract templates that explicitly include a model release block; plans run $29/mo Starter, $49/mo Essentials, $109/mo Premium (billed yearly).\n\nDubsado\n\n, the other major creative CRM for photographers, provides e-signed contracts with countersigning, time-stamped records, and model release templates; priced $335/yr Starter and $525/yr Premier.\n\nAdobe Acrobat\n\nAdobe Scan plus Adobe Acrobat Reader is the free DIY stack photographers actually use for releases when they do not want to pay: scan a paper form, fill and sign it in Acrobat Reader, email the PDF.\n\n500px\n\n, the pro-photographer portfolio and stock marketplace, has its own in-app model release create-export-attach workflow, meaning the biggest stock platforms are closing the gap directly inside their contributor apps.\n\nModel Release Form (YISM Studios)\n\nA low-end iOS app called \"Model Release Form\" by YISM Studios sells for $1.99 one-time with form builder, e-signatures, and offline PDF export, showing the hard price floor at the solo-photographer end of the market.\n\nPEOPLE ARE ASKING FOR IT\n\nREDDIT\n\n\u201cThis app is extremely buggy, if you're a professional and need to rely on acquiring a model release in an efficient and trustworthy system, avoid this app.\u201d\n\nEasy Release App Store review (Azz3879) \u00b7 Azz3879 (App Store review, 2022-04-11)\n\n\u201cWhich leads me to a question is there a way you can develop inside of this app so that if this happens I can send the release form to the model to be signed?\u201d\n\nEasy Release App Store review (UserUserNumbers) \u00b7 UserUserNumbers (App Store review, 2022-04-22)\n\n\u201cLove this app and been using it for several years. I would love to have the option to create one release for multiple models to sign, instead of creating one for each. This is useful for photographs that includes more than one person.\u201d\n\nEasy Release App Store review (quochuy) \u00b7 quochuy (App Store review, 2019-04-30)\n\nTHE VERDICT\n\nShould you build this?\n\nREASONS TO BUILD\n\nGetty just rewrote the model release for 2026 with biometric and AI consent language, and photographers who shoot stock must use an approved app or paper; that forced upgrade cycle is a rare clean opening to enter.\nThree apps already charge for this and have paying users, so demand is proven, pricing is known ($10-$40/year), and the buyer does not have to be educated that a model release matters.\nThe real underserved job is the event shoot: one QR, 40 signers, one roster, one export. Easy Release users have been asking for multi-signer for years and still do not have it, which is a clean wedge for a $49/year Event Pack.\nA working photographer with Reddit presence and one lawyer contact can ship the compliant template library, answer the AI-panic threads honestly, and own the SEO on 'AI model release' before any incumbent reacts.\n\nREASONS TO NOT BUILD\n\nThe QR-to-phone feature the founder thought was the wedge has shipped in all three incumbents already; leading with 'faster signing' walks into a crowded fight at a $10/year price ceiling.\nUnsplash accepts only Easy Release, SignNow, or paper Getty releases, and Getty approves only two apps. Without that approval, the highest-value segment (stock contributors) cannot use the product at all, and approval is a slow trust process.\nSolution-side search is dead: 'model release app' gets 30/mo, 'photo release QR code' gets zero. Every customer has to be hand-sourced from Reddit, ASMP, and cold DMs for the first year, which is a sales grind not a growth loop.\nHoneyBook and Dubsado already bundle a release with booking and invoicing at $29-$109/mo, so any photographer growing past solo work will roll the release into a CRM rather than pay a standalone tool.\nRoast it with your agent\n\nPOTENTIAL PIVOT\n\nDrop \"QR signing\" as the headline feature (it is table-stakes). Lead with the 2026 AI/biometric/state-BIPA compliant template library plus a true multi-signer Event Pack. Target event and commercial shooters first, not wedding solos. Price $19/yr Solo, $49/yr Event, $99/yr Compliance add-on. Distribute through Reddit, ASMP, and cold DMs to event shooters, not paid search.\n\nRun this angle with your agent\n\nFOUNDER FIT\n\nNot every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo product builders with SaaS skills and experience serving photographers\nTeams pairing photography-industry knowledge with secure product engineering\nCommercial or event photographers who understand release collection and can v...\nFounders without access to photographers for fast customer validation\nTeams lacking experience with privacy, e-signatures, or secure data handling\n\nA working photographer who shoots events or commercial, already knows the release pain firsthand, has a Reddit or ASMP presence, and has a lawyer friend who can co-sign the AI/biometric template library. Not a general SaaS founder. The wedge is credibility on the 2026 legal shifts and access to the event-shooter network, not the code.\n\nWHAT IT DEMANDS\n\nDistribution\n9\nDomain depth\n8\nSales\n7\nBuild\n3\nCapital\n2\n\nTHE REALITY\n\nFIRST REVENUE\n\n60-90 days\n\nCAPITAL IN\n\n$5K-$15K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card\n\nWHAT YOU'D SELL\n\nThe value ladder.\n\nFrontend tool priced at the market rate ($19/year) so switching from Easy Release or SnapSign is a wash. Event pack as the real wedge: one QR, one release, many signers, roster view, CSV export of who signed. AI and biometric consent rider as the continuity: quarterly template updates tracking Getty, ASMP, state BIPA laws, and EU AI Act changes.\n\n1\n\nLEAD MAGNET\n\n2026 AI-Ready Release PDF(Free)\n\nLawyer-reviewed model release with Getty-aligned AI, biometric, and synthetic performer clauses. Fillable PDF, email gate.\n\n2\n\nFRONTEND\n\nSolo Plan($19/year)\n\nQR-to-phone signing, cloud filing, Getty 2026 templates, cryptographic PDF, unlimited individual releases. Matches SnapSign and Model Release App pricing so switching costs nothing.\n\n3\n\nCORE\n\nEvent Pack($49/year or $19/event)\n\nOne QR for a whole shoot, up to 200 signers on one release, roster view, CSV export, image-to-signer linking. The job no incumbent does well.\n\n4\n\nCONTINUITY\n\nCompliance Updates($99/year add-on)\n\nView the full value ladder\n\nTHE PLAN\n\nIf you started today.\nFirst up.\n\nSolution-side search is dead. 'Model release app' gets 30 US searches a month. 'Model release software' gets zero. 'Photo release QR code' gets zero. Running ads against 'model release form' (720/mo) is possible but fights the incumbents on Google at $2-$5 CPC. Paid search is not the wedge.\n\nSee the detailed plan\nYear one, on a napkin.\nNAPKIN MATH\n\nWhat the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nPDF downloads from Reddit, SEO, ASMP posts (90 days)\n500\nEmail capture rate (assumption, 40%)\n200 emails\nSolo Plan conversion (assumption, 8%)\n16 paid\nSolo Plan price\n$19/year\nSolo Plan revenue (90 days)\n$304\nEvent Pack trials from cold outreach (assumption)\n30 shooters\nEvent Pack conversion (assumption, 20%)\n6 paid\nEvent Pack price\n$49/year\nEvent Pack revenue (90 days)\n$294\n90-day total revenue\n~$600\nYear-one run rate if motion holds\n$30K-$80K\n\nYear-one realistic: a solo founder who works the communities hits $30K-$80K ARR. The Solo Plan alone cannot clear six figures at $19/year; the Event Pack and Compliance Updates have to work.\n\nTHE CEILING IF IT COMPOUNDS\n$1M-$2M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\nJam on it with your agent.\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cTiming scored 7/10 for \"QR Release App that Collects and Files Model\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nWhat'd you think of this idea?\nChef's kiss\nPretty interesting\nYou didn't bring the heat\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nFeature request\nProblem\nI'd like a reply\nSend feedback\nHide this widget on this device\nFeedback\n2026",
+  "status": "not_started",
+  "notes": "",
+  "_source_url": "https://www.ideabrowser.com/hub/ideas/today",
+  "_scraped_at": "2026-12-19T12:51:36.117897+00:00",
+  "_crawl_had_errors": true
+}
