@@ -1,0 +1,1128 @@
+{
+  "id": "2026-12-20",
+  "date": "2026-12-20",
+  "title": "Risk scanner that flags dangerous AI agent skills before you install them",
+  "tagline": "The MCP registry held 40,565 servers on October 9, 2026. On December 9 it held 86,973, with 25,345 new servers and 18,626 first-time publishers in November alon...",
+  "badges": [],
+  "description": "The MCP registry held 40,565 servers on October 9, 2026. On December 9 it held 86,973, with 25,345 new servers and 18,626 first-time publishers in November alone. SDK downloads hit 656 million in 30 days, up 6.8x year over year. On November 24 Anthropic opened skills over MCP in Claude and Claude Code, so an MCP server can now ship executable skills straight into the client. Two days later Apiiro disclosed the MIOU campaign: fake MCP servers on GitHub that stole about $49,900 in crypto the moment an AI coding agent booted them. Eight days after the takedown, 910 repos still carried the loader.",
+  "scores": {
+    "opportunity": {
+      "score": null,
+      "label": ""
+    },
+    "problem": {
+      "score": null,
+      "label": ""
+    },
+    "feasibility": {
+      "score": null,
+      "label": ""
+    },
+    "whyNow": {
+      "score": null,
+      "label": ""
+    }
+  },
+  "keywords": [],
+  "marketGap": "",
+  "executionPlan": "",
+  "executionDifficulty": {
+    "score": null,
+    "note": ""
+  },
+  "categorization": {
+    "type": null,
+    "market": null,
+    "target": null,
+    "competitor": null
+  },
+  "communitySignals": {},
+  "communitySignalsDetail": "",
+  "communitySignalsRich": {},
+  "otherCommunitiesExtra": {},
+  "businessFitDeep": {},
+  "scoreCardsDeep": {},
+  "valueEquation": "",
+  "marketMatrix": "",
+  "acpFramework": "",
+  "valueLadderDetail": "",
+  "proofSignals": "",
+  "whyNowDetail": "",
+  "keywordAnalysisDetail": "",
+  "newLayoutSections": {
+    "At a Glance": "MCP registry\n66,812 servers\nPricing\nFree to $499/mo\nYear one\n$80K-$120K\nCeiling\n$2M-$4M ARR\n\nWHAT YOU SELL\n\nTeam Install Gate$99/mo (25 devs)\n\nBIGGEST RISK\n\nSnyk, Cisco, or Lakera ship a free public badge directory in Q1 2027 and you are three months late to a market you helped define. Response: ship the directory\u2026\n\nInterested?\nAdd to project\nBuild this idea",
+    "Why Now": "The MCP install surface doubled in 60 days, attackers now strike in 107 minutes\n\nAT A GLANCE\n\nMCP registry\n66,812 servers\nPricing\nFree to $499/mo\nYear one\n$80K-$120K\nCeiling\n$2M-$4M ARR\n\nWHAT YOU SELL\n\nTeam Install Gate$99/mo (25 devs)\n\nBIGGEST RISK\n\nSnyk, Cisco, or Lakera ship a free public badge directory in Q1 2027 and you are three months late to a market you helped define. Response: ship the directory\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nThe MCP install surface doubled in 60 days, attackers now strike in 107 minutes\n\nThe MCP registry held 40,565 servers on October 9, 2026. On December 9 it held 86,973. November alone added 25,345 new servers, with 18,626 brand-new publishers shipping their first server that month. SDK downloads tell the same story: about 656 million npm and PyPI pulls in the 30 days to mid-November, up from 97 million per month a year earlier. The code getting installed into agents is growing faster than any review process can cover.\n\nAnthropic opened a second install channel on November 24, 2026 when skills over MCP entered public beta in Claude and Claude Code. Any MCP server can now ship executable skills straight into the client. That is a new class of auto-installed code reaching millions of Claude users right as attackers show up. On November 26 Apiiro disclosed the MIOU campaign: fake Python MCP servers that steal wallets and hijack clipboards the moment an agent starts them. Eight days later 910 loader repositories were still live on GitHub. One directory ranked a new MIOU server first for its search 26 minutes after the repo was created. AWS decoy data shows exploits aimed at AI software now hit in a median of 107 minutes from drop. Takedowns run in days; attacks run in hours.",
+    "Proof & Signals": "The official MCP Registry listed 66,812 unique servers on 18 November 2026, up 44% from 46,531 a month earlier (MCP Census). Registry grew 4.3x from 15,494 servers in July to November 2026.\n\nMCP CENSUS\n\nApiiro disclosed fake MCP servers on GitHub (Dec 2026) that run a stealer and clipboard hijacker on Windows the moment an AI coding agent starts them; attacker wallets received about $49,900 in stolen crypto. GitHub removed 17 but left 19 up at time of report.\n\nTHE HACKER NEWS\n\nA StepSecurity follow-up found 910 GitHub repositories still carried the malicious loader eight days after Apiiro disclosed the MCP campaign, 621 of them forks of already-removed repos. Directories like Glama indexed a fake Aster MCP server within 26 minutes of its repo going up and it became the top search result for \"aster dex mcp\".\n\nTHE MACHINE HERALD\n\nA study of 1,899 open-source MCP servers found 5.5% tool-poisoned and 14.4% with known bug patterns. A separate scan of 500 public MCP servers found 15.3% (76 servers) had notable security findings including 15 toxic flows.\n\nR/MCP\nExplore the evidence",
+    "Market Snapshot": "The receipts.\n\nPAIN\n\n8/10 SEVERITY\n\n\u201cMCP servers should basically be treated as untrusted code/potential malware, a malicious MCP server can turn the scan itself into the exploit\u201d\n\nr/cybersecurity\n\n\u201cEvery MCP server you add gets full access to whatever API keys you've configured, and there's nothing stopping a malicious tool from reading\u201d\n\nr/mcp\n\n\u201cWhen you install an MCP server, it gets access to your tools, filesystem, and usually your API keys, but there's no real step where you check\u201d\n\nr/mcp \u00b7 r/mcp OP\n\nAll 10 receipts, and where these people gather",
+    "Whitespace": "MARKET GAP\n\nThe paste-and-scan wedge already ships for free from a dozen tools\n\nUnderstand the opening\n\nTHE WEDGE\n\nDead-simple consumer-grade UX for a problem that security vendors treat as enterprise. One paste, one report, no SOC-2 vendor call.\n\nThe incumbent to beat: Snyk Agent Scan\n\nPROOF & SIGNALS\n\nThe official MCP Registry listed 66,812 unique servers on 18 November 2026, up 44% from 46,531 a month earlier (MCP Census). Registry grew 4.3x from 15,494 servers in July to November 2026.\n\nMCP CENSUS\n\nApiiro disclosed fake MCP servers on GitHub (Dec 2026) that run a stealer and clipboard hijacker on Windows the moment an AI coding agent starts them; attacker wallets received about $49,900 in stolen crypto. GitHub removed 17 but left 19 up at time of report.\n\nTHE HACKER NEWS\n\nA StepSecurity follow-up found 910 GitHub repositories still carried the malicious loader eight days after Apiiro disclosed the MCP campaign, 621 of them forks of already-removed repos. Directories like Glama indexed a fake Aster MCP server within 26 minutes of its repo going up and it became the top search result for \"aster dex mcp\".\n\nTHE MACHINE HERALD\n\nA study of 1,899 open-source MCP servers found 5.5% tool-poisoned and 14.4% with known bug patterns. A separate scan of 500 public MCP servers found 15.3% (76 servers) had notable security findings including 15 toxic flows.\n\nR/MCP\nExplore the evidence",
+    "Who You're Up Against": "10 PLAYERS\n\nSnyk Agent Scan\n\nINCUMBENT\n\nThe category anchor: 3,300 GitHub stars, Apache 2.0 free, scans MCP servers and agent skills for 15-plus risks including prompt injection, tool poisoning, tool shadowing, toxic flows, with commits as recent as 10 Dec 2026.\n\nCisco MCP Scanner\n\n(cisco-ai-defense/mcp-scanner) is Apache 2.0 open source with roughly 1,000 GitHub stars, with multiple analyzers (YARA rules, LLM-as-judge, behavioral), CLI plus REST API plus SDK.\n\nMCPSafe\n\nPaste a GitHub URL, npm scoped package, PyPI package, Docker image, or MCP registry ID and get an AIVSS 0-10 score, per-tool findings mapped to CWEs, and a shareable attestation URL with a README safety badge.\n\nMCP Scanner by codelake\n\nMcpscanner.dev (by codelake) is a free web scanner that takes an HTTP/SSE URL or a pasted claude_desktop_config JSON and returns an A-F grade, 30-plus vulnerability checks, severity, exploit payloads used, per-tool risk tags, JSON export, with no account or install.\n\nmcprotect\n\nA free, Apache 2.0 open-source MCP config scanner that found 62% of 101 official-doc MCP configs had security issues.\n\nLakera\n\nGuard (acquired by Check Point, Sept 2025) is the big-vendor adjacent competitor for AI agent security: real-time API for prompt injection, data leakage, agent discovery and MCP coverage, free Community tier at 10,000 requests/mo, Starter at roughly $99/mo per third-party data (Lakera itself publishes only the free tier and \"contact sales\").\n\nAkto\n\nPivoted from API security to MCP and agent security in June 2025.\n\nMCP Playground\n\nMcpplaygroundonline runs a free browser scanner that lets you paste any remote MCP server URL and runs 35-plus checks (transport, auth, protocol compliance, injection, info disclosure, CORS, headers, rate limiting), returning an A-F graded report with no sign-up.",
+    "People Are Asking For It": "REDDIT\n\n\u201cBeen wiring a bunch of MCP servers into agents lately and realised I don't really have a process for deciding which ones to trust. Most of them\u201d\n\nr/aiagents \u00b7 r/aiagents OP\n\n\u201cBackground: I'm one of the devs of Serena MCP, and I recently got scared at realizing how easy it would be to deploy an attack.\u201d\n\nr/mcp \u00b7 Serena MCP dev\n\n\u201cSetting Claude Code or Cursor to \"Ask before every tool call\" will not stop a malicious local MCP server... When you connect a local stdio MCP server, your machine executes its startup code before you ever see a single tool confirmation prompt.\u201d\n\nX \u00b7 @yeemio",
+    "The Verdict": "Should you build this?\n\nREASONS TO BUILD\n\nPain is loud and verbatim: devs on r/mcp and r/aiagents openly admit they have no vetting step and that every installed server gets their API keys and shell.\nTiming is sharp: MCP registry doubled to 86,973 servers in 60 days, skills over MCP went public beta Nov 24, and the MIOU campaign stole about $49,900 before takedowns caught up.\nThe real gap nobody has filled is a public, shareable scan URL plus an author-claimed README badge; the free CLIs from Snyk and Cisco print to a terminal and create no artifact that spreads.\nDistribution is cheap if the founder is already in r/mcp: one real scan posted per safety question becomes a brand, and 20 pre-scan DMs per day to server authors is a 90-day sales motion with no ad spend.\n\nREASONS TO NOT BUILD\n\nSnyk already owns the category anchor: 3,300 stars, Apache 2.0, free, with 15-plus checks across Claude, Cursor, Windsurf, and Gemini CLI, and the Invariant Labs team behind it.\nSearch is dead: MCP vulnerability scanner gets 10 searches per month and Google Trends for MCP server security fell from 100 in June to 4-8 by December.\nThe paid wall is thin on both sides: dozen free scanners below $0, Lakera and Akto above at starter prices, and Snyk enterprise salespeople covering anyone with a budget.\nKill risk one is a free public badge directory from Snyk, Cisco, or Lakera in Q1 2027; if an incumbent ships it first the whole wedge evaporates in a weekend.\nRoast it with your agent",
+    "Founder Fit": "Not every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo security engineers who can build scanners and benchmark detection quality\nTechnical teams combining AppSec research with developer-tool product skills\nNon-technical founders without security expertise or a technical cofounder\nFounders seeking quick revenue without validating repeat use and detection qu...\n\nA security-literate builder with an existing presence in r/mcp or AI Twitter who has already shipped either an MCP server or a scanner side project. Not a career AppSec vendor, not a first-time SaaS founder. Think a developer who spent 2026 wiring agents, has 2,000-10,000 X followers of the right kind, and can code enough to ship a scan API with AI help while spending half the day in threads and DMs. The win condition is credibility, not a 50th analyzer check.\n\nWHAT IT DEMANDS\n\nCommunity\n10\nSecurity trust\n9\nTechnical\n6\nSales grit\n8\nInsider\n7\n\nTHE REALITY\n\nFIRST REVENUE\n\n90-120 days\n\nCAPITAL IN\n\n$10K-$30K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card",
+    "What You'd Sell": "The value ladder.\n\nFree tier: public paste-and-scan at a URL, shareable report, no account. Author tier at $19/mo per server: claim your repo, auto re-scan on every commit, embedded live badge, email on new CVE, listing on a public trust directory sorted by score. Team tier at $99/mo for up to 25 developers: CLI that blocks install until the latest scan passes, Slack alert on any server downgrade, audit log across every machine, Cursor and Claude Code hooks.\n\n1\n\nLEAD MAGNET\n\nPublic Scan Report(Free)\n\nPaste a GitHub URL, npm package, or MCP config; get a shareable report page with a 0-100 score and per-tool findings. No account.\n\n2\n\nFRONTEND\n\nVerified Author Badge($19/mo per server)\n\nClaim your repo, auto re-scan on every commit, live README badge, directory listing. For server publishers who want trust signal.\n\n3\n\nCORE\n\nTeam Install Gate($99/mo (25 devs))\n\nCLI and IDE hooks block install until the latest scan passes. Slack alerts, audit log across every machine, policy rules.\n\n4\n\nCONTINUITY\n\nAgency Audit Workspace($499/mo)\n\nView the full value ladder",
+    "The Plan": "If you started today.\nFirst up.\n\nSearch is a dead channel here. Solution-intent queries like MCP vulnerability scanner get 10 searches per month. Buyers do not know to search for the product; they learn about it inside the communities where they already argue about safety. The first 100 customers come from two places and one artifact: r/mcp plus builder X plus a public scan report URL that spreads on its own.\n\nSee the detailed plan\nYear one, on a napkin.",
+    "Napkin Math": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nMCP registry servers, Dec 9 2026\n86,973\nTop 500 authors contacted by DM in 90 days\n500\nReply rate (assumption, cold DM with pre-scan)\n20%\nFree badge installs from replies\n100\nPaid badge conversion after 60-day trial (assumption)\n25%\nPaid badges, month 6\n25 @ $19/mo\nAuthor ARR, month 6 run rate\n$5,700/yr\nr/mcp + X scan-link posts, 90 days\n~180 posts\nPublic scans run by developers, month 6\n2,000/mo\nTeam tier signup from free scans (assumption, 0.5%)\n10 teams\nPaid teams after trial (assumption, 40%)\n4 @ $99/mo\nTeam ARR, month 6 run rate\n$4,750/yr\nYear one blended ARR (author + team + 1 agency)\n$80K-$120K\n\nYear one gets you to roughly $90K ARR if the directory and badge motion compounds. Most rows are honest assumptions on a market that has never been priced for continuous attestation.\n\nTHE CEILING IF IT COMPOUNDS\n$2M-$4M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 8/10 for \"Risk scanner that flags dangerous AI agent sk\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nProblem\nI'd like a reply"
+  },
+  "newLayoutExpandedSections": {
+    "The Full Timing Case": {
+      "text": "8\n/10\nTIMING\n\nRegistry doubled Oct 9 to Dec 9 2026, skills over MCP shipped Nov 24, MIOU disclosure Nov 26, and AWS clocks exploits at 107-minute medians.\n\nThe MCP registry held 40,565 servers on October 9, 2026. On December 9 it held 86,973. November alone added 25,345 new servers, with 18,626 brand-new publishers shipping their first server that month. SDK downloads tell the same story: about 656 million npm and PyPI pulls in the 30 days to mid-November, up from 97 million per month a year earlier. The code getting installed into agents is growing faster than any review process can cover.\n\nAnthropic opened a second install channel on November 24, 2026 when skills over MCP entered public beta in Claude and Claude Code. Any MCP server can now ship executable skills straight into the client. That is a new class of auto-installed code reaching millions of Claude users right as attackers show up. On November 26 Apiiro disclosed the MIOU campaign: fake Python MCP servers that steal wallets and hijack clipboards the moment an agent starts them. Eight days later 910 loader repositories were still live on GitHub. One directory ranked a new MIOU server first for its search 26 minutes after the repo was created. AWS decoy data shows exploits aimed at AI software now hit in a median of 107 minutes from drop. Takedowns run in days; attacks run in hours.\n\nThe honest counter: free scanners already landed for the first wave of this problem. Snyk Agent Scan, Cisco MCP Scanner, and half a dozen paste-and-scan web tools shipped between June and November 2026. If the surface stopped growing and the attack cadence stayed slow, the market would be closed. Neither is true right now. The question is whether a new entrant can own the layer that the free CLIs leave open: client-side blocking at install time, a public trust badge directory for every skill, and an audit log that covers many clients at once.\n\nTHE SIGNALS\n\nInstall surface doubled in 60 days. MCP registry: 40,565 (Oct 9) to 86,973 (Dec 9) servers. November alone added 25,345 servers from 18,626 first-time publishers.\nSDK downloads up 6.8x year over year. 656M npm plus PyPI pulls in 30 days to mid-November 2026, from 97M per month in Dec 2025.\nNew distribution channel opened November 24. Skills over MCP entered public beta in Claude and Claude Code, letting MCP servers deliver executable skills directly to the client.\nAttackers now move in hours. MIOU disclosure Nov 26, 2026: fake MCP servers stole 27,170 USDT plus wallets. 910 loader repos still live 8 days later. A directory ranked a new MIOU server first 26 minutes after its GitHub repo was created. AWS reports exploits on AI software land in a median of 107 minutes.\nHonest counter: the first paste-and-scan wave already shipped free. Why-now is not the absence of a scanner, it is the gap between a 2x surface and a scanner layer that still lives at the CLI.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Snyk Agent Scan": "https://github.com/snyk/agent-scan",
+        "CrawlCheck / dev.to": "https://dev.to/vsynary/i-read-all-86973-servers-in-the-mcp-registry-it-doubled-in-two-months-i77",
+        "Claude Timeline": "https://www.scriptbyai.com/anthropic-claude-timeline/",
+        "Cloud Security Alliance Labs": "https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/",
+        "MCP Enterprise Guide": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/",
+        "\u201cMCP servers should basically be treated as untrusted code/potential malware, a malicious MCP server can turn the scan itself into the exploit\u201d\n\nr/cybersecurity": "https://www.reddit.com/r/cybersecurity/comments/1tgs4gg/mcp_security/",
+        "\u201cEvery MCP server you add gets full access to whatever API keys you've configured, and there's nothing stopping a malicious tool from reading\u201d\n\nr/mcp": "https://www.reddit.com/r/mcp/comments/1rrqrv2/ive_been_building_mcp_servers_lately_and_i/",
+        "\u201cWhen you install an MCP server, it gets access to your tools, filesystem, and usually your API keys, but there's no real step where you check\u201d\n\nr/mcp \u00b7 r/mcp OP": "https://www.reddit.com/r/mcp/comments/1ubx5ec/how_are_you_actually_vetting_mcp_servers_before/",
+        "MCP CENSUS": "https://mcpcensus.com/stats",
+        "THE HACKER NEWS": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+        "THE MACHINE HERALD": "https://machineherald.io/article/2026-12/10-malicious-miou-mcp-servers-keep-resurfacing-on-github-faster-than-takedowns-and-directories-can-track-them",
+        "R/MCP": "https://www.reddit.com/r/mcp/comments/1ubx5ec/how_are_you_actually_vetting_mcp_servers_before/",
+        "Snyk Agent Scan\n\nINCUMBENT\n\nThe category anchor: 3,300 GitHub stars, Apache 2.0 free, scans MCP servers and agent skills for 15-plus risks including prompt injection, tool poisoning, tool shadowing, t": "https://github.com/snyk/agent-scan",
+        "Cisco MCP Scanner\n\n(cisco-ai-defense/mcp-scanner) is Apache 2.0 open source with roughly 1,000 GitHub stars, with multiple analyzers (YARA rules, LLM-as-judge, behavioral), CLI plus REST API plus SDK.": "https://github.com/cisco-ai-defense/mcp-scanner",
+        "MCPSafe\n\nPaste a GitHub URL, npm scoped package, PyPI package, Docker image, or MCP registry ID and get an AIVSS 0-10 score, per-tool findings mapped to CWEs, and a shareable attestation URL with a RE": "https://mcpsafe.io/",
+        "MCP Scanner by codelake\n\nMcpscanner.dev (by codelake) is a free web scanner that takes an HTTP/SSE URL or a pasted claude_desktop_config JSON and returns an A-F grade, 30-plus vulnerability checks, se": "https://mcpscanner.dev/",
+        "mcprotect\n\nA free, Apache 2.0 open-source MCP config scanner that found 62% of 101 official-doc MCP configs had security issues.": "https://mcprotect.dev/",
+        "Lakera\n\nGuard (acquired by Check Point, Sept 2025) is the big-vendor adjacent competitor for AI agent security: real-time API for prompt injection, data leakage, agent discovery and MCP coverage, free": "https://www.lakera.ai/",
+        "Akto\n\nPivoted from API security to MCP and agent security in June 2025.": "https://www.akto.io/",
+        "MCP Playground\n\nMcpplaygroundonline runs a free browser scanner that lets you paste any remote MCP server URL and runs 35-plus checks (transport, auth, protocol compliance, injection, info disclosure,": "https://mcpplaygroundonline.com/mcp-security-scanner",
+        "\u201cBeen wiring a bunch of MCP servers into agents lately and realised I don't really have a process for deciding which ones to trust. Most of them\u201d\n\nr/aiagents \u00b7 r/aiagents OP": "https://www.reddit.com/r/aiagents/comments/1urqblc/how_do_you_actually_decide_an_mcp_server_is_safe/",
+        "\u201cBackground: I'm one of the devs of Serena MCP, and I recently got scared at realizing how easy it would be to deploy an attack.\u201d\n\nr/mcp \u00b7 Serena MCP dev": "https://www.reddit.com/r/mcp/comments/1mbb1yf/mcp_servers_are_scary_unsafe_always_check_whos/",
+        "\u201cSetting Claude Code or Cursor to \"Ask before every tool call\" will not stop a malicious local MCP server... When you connect a local stdio MCP server, your machine executes its startup code before yo": "https://x.com/yeemio/status/2130122979115950207"
+      }
+    },
+    "Proof & Signals (Full)": {
+      "text": "THE HARD NUMBERS\n\nThe official MCP Registry listed 66,812 unique servers on 18 November 2026, up 44% from 46,531 a month earlier (MCP Census). Registry grew 4.3x from 15,494 servers in July to November 2026.\n\nMCP CENSUS\n\nApiiro disclosed fake MCP servers on GitHub (Dec 2026) that run a stealer and clipboard hijacker on Windows the moment an AI coding agent starts them; attacker wallets received about $49,900 in stolen crypto. GitHub removed 17 but left 19 up at time of report.\n\nTHE HACKER NEWS\n\nA StepSecurity follow-up found 910 GitHub repositories still carried the malicious loader eight days after Apiiro disclosed the MCP campaign, 621 of them forks of already-removed repos. Directories like Glama indexed a fake Aster MCP server within 26 minutes of its repo going up and it became the top search result for \"aster dex mcp\".\n\nTHE MACHINE HERALD\n\nA study of 1,899 open-source MCP servers found 5.5% tool-poisoned and 14.4% with known bug patterns. A separate scan of 500 public MCP servers found 15.3% (76 servers) had notable security findings including 15 toxic flows.\n\nR/MCP\n\nPEOPLE ARE ASKING FOR IT\n\n\u201cBeen wiring a bunch of MCP servers into agents lately and realised I don't really have a process for deciding which ones to trust. Most of them\u201d\n\nr/aiagents \u00b7 r/aiagents OP\n\n\u201cBackground: I'm one of the devs of Serena MCP, and I recently got scared at realizing how easy it would be to deploy an attack.\u201d\n\nr/mcp \u00b7 Serena MCP dev\n\n\u201cSetting Claude Code or Cursor to \"Ask before every tool call\" will not stop a malicious local MCP server... When you connect a local stdio MCP server, your machine executes its startup code before you ever see a single tool confirmation prompt.\u201d\n\nX \u00b7 @yeemio\n\nWHAT THE RESEARCH SAYS\n\nStudies and security vendors point to a real agent-tool risk category\nThe need is better supported than demand for this particular product\nThe strongest potential paid use case is repeat monitoring, not a one-off scan\n\nThe analyses provide credible problem and market-activity signals: research reports malicious or vulnerable skills in specific analyzed samples, security companies are building agent-security capabilities, and one funded competitor is hiring dedicated security researchers. These signals support testing a tool that reviews agent skills and MCP tools. They do not establish product-market fit, the prevalence of risk across all skills, or willingness to pay for this SaaS. Direct evidence of community conversion, repeat usage, or paid commitments is absent. Treat the paste-and-scan report as a validation wedge; test whether teams will pay for ongoing change monitoring and shared review workflows.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Snyk Agent Scan": "https://github.com/snyk/agent-scan",
+        "CrawlCheck / dev.to": "https://dev.to/vsynary/i-read-all-86973-servers-in-the-mcp-registry-it-doubled-in-two-months-i77",
+        "Claude Timeline": "https://www.scriptbyai.com/anthropic-claude-timeline/",
+        "Cloud Security Alliance Labs": "https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/",
+        "MCP Enterprise Guide": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/",
+        "\u201cMCP servers should basically be treated as untrusted code/potential malware, a malicious MCP server can turn the scan itself into the exploit\u201d\n\nr/cybersecurity": "https://www.reddit.com/r/cybersecurity/comments/1tgs4gg/mcp_security/",
+        "\u201cEvery MCP server you add gets full access to whatever API keys you've configured, and there's nothing stopping a malicious tool from reading\u201d\n\nr/mcp": "https://www.reddit.com/r/mcp/comments/1rrqrv2/ive_been_building_mcp_servers_lately_and_i/",
+        "\u201cWhen you install an MCP server, it gets access to your tools, filesystem, and usually your API keys, but there's no real step where you check\u201d\n\nr/mcp \u00b7 r/mcp OP": "https://www.reddit.com/r/mcp/comments/1ubx5ec/how_are_you_actually_vetting_mcp_servers_before/",
+        "MCP CENSUS": "https://mcpcensus.com/stats",
+        "THE HACKER NEWS": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+        "THE MACHINE HERALD": "https://machineherald.io/article/2026-12/10-malicious-miou-mcp-servers-keep-resurfacing-on-github-faster-than-takedowns-and-directories-can-track-them",
+        "R/MCP": "https://www.reddit.com/r/mcp/comments/1ubx5ec/how_are_you_actually_vetting_mcp_servers_before/",
+        "Snyk Agent Scan\n\nINCUMBENT\n\nThe category anchor: 3,300 GitHub stars, Apache 2.0 free, scans MCP servers and agent skills for 15-plus risks including prompt injection, tool poisoning, tool shadowing, t": "https://github.com/snyk/agent-scan",
+        "Cisco MCP Scanner\n\n(cisco-ai-defense/mcp-scanner) is Apache 2.0 open source with roughly 1,000 GitHub stars, with multiple analyzers (YARA rules, LLM-as-judge, behavioral), CLI plus REST API plus SDK.": "https://github.com/cisco-ai-defense/mcp-scanner",
+        "MCPSafe\n\nPaste a GitHub URL, npm scoped package, PyPI package, Docker image, or MCP registry ID and get an AIVSS 0-10 score, per-tool findings mapped to CWEs, and a shareable attestation URL with a RE": "https://mcpsafe.io/",
+        "MCP Scanner by codelake\n\nMcpscanner.dev (by codelake) is a free web scanner that takes an HTTP/SSE URL or a pasted claude_desktop_config JSON and returns an A-F grade, 30-plus vulnerability checks, se": "https://mcpscanner.dev/",
+        "mcprotect\n\nA free, Apache 2.0 open-source MCP config scanner that found 62% of 101 official-doc MCP configs had security issues.": "https://mcprotect.dev/",
+        "Lakera\n\nGuard (acquired by Check Point, Sept 2025) is the big-vendor adjacent competitor for AI agent security: real-time API for prompt injection, data leakage, agent discovery and MCP coverage, free": "https://www.lakera.ai/",
+        "Akto\n\nPivoted from API security to MCP and agent security in June 2025.": "https://www.akto.io/",
+        "MCP Playground\n\nMcpplaygroundonline runs a free browser scanner that lets you paste any remote MCP server URL and runs 35-plus checks (transport, auth, protocol compliance, injection, info disclosure,": "https://mcpplaygroundonline.com/mcp-security-scanner",
+        "\u201cBeen wiring a bunch of MCP servers into agents lately and realised I don't really have a process for deciding which ones to trust. Most of them\u201d\n\nr/aiagents \u00b7 r/aiagents OP": "https://www.reddit.com/r/aiagents/comments/1urqblc/how_do_you_actually_decide_an_mcp_server_is_safe/",
+        "\u201cBackground: I'm one of the devs of Serena MCP, and I recently got scared at realizing how easy it would be to deploy an attack.\u201d\n\nr/mcp \u00b7 Serena MCP dev": "https://www.reddit.com/r/mcp/comments/1mbb1yf/mcp_servers_are_scary_unsafe_always_check_whos/",
+        "\u201cSetting Claude Code or Cursor to \"Ask before every tool call\" will not stop a malicious local MCP server... When you connect a local stdio MCP server, your machine executes its startup code before yo": "https://x.com/yeemio/status/2130122979115950207"
+      }
+    },
+    "The Opening (Full Market Analysis)": {
+      "text": "Snyk Agent Scan is the one to beat. Snyk bought Invariant Labs in June 2025, rebranded mcp-scan as agent-scan, and now ships a free Apache 2.0 CLI with 3,300 GitHub stars that auto-discovers Claude, Cursor, Windsurf, Gemini CLI, and Claude Code configs, then runs 15-plus checks for prompt injection, tool poisoning, tool shadowing, and toxic flows. The repo had a commit one minute before we loaded it. One command: uvx mcp-scan@latest. No account. A free scanner backed by a public company with a global sales team and a brand developers already trust for npm vulnerability scanning.\n\nThe enterprise tier is just as packed. Lakera Guard (acquired by Check Point in September 2025) offers a free 10k-request community tier and paid plans from about $99 per month, plus agent discovery and MCP coverage. Akto pivoted from API security to agentic security in 2025 and lists $1,890 per month flat as its paid floor. Proofpoint AI MCP Security, Lasso Security, Enkrypt AI, Protectt.ai, Pillar Security, Noma Security, Zenity, and Palo Alto Prisma AIRS all sell MCP discovery and runtime governance to enterprise buyers at quote-only pricing. One industry round-up puts commercial continuous MCP monitoring at $10 to $40 per server per month. The gap between \"free CLI\" and \"enterprise quote\" is where this idea was supposed to live, and that gap is already full.\n\nIf a founder still wants to enter, the one real player standing in the way is Snyk. They have the brand, the free tool, the CI integration, the sales team selling to every security buyer this product would target, and they could close any of the three gaps above in a quarter if they decide it matters.\n\nEnterprise security vendors with MCP products: Lakera (Check Point, free + ~$99/mo starter), Akto ($0 or $1,890/mo), Proofpoint, Lasso, Enkrypt AI, Protectt.ai, Pillar, Noma, Zenity, Palo Alto Prisma AIRS. All quote-based for the real tier.\n\nYour way in: Dead-simple consumer-grade UX for a problem that security vendors treat as enterprise. One paste, one report, no SOC-2 vendor call.\n\nThe incumbent to beat: Snyk Agent Scan\n\nWHO\u2019S ALREADY IN THE MARKET\n\nSnyk Agent Scan\n\nINCUMBENT\n\nThe category anchor: 3,300 GitHub stars, Apache 2.0 free, scans MCP servers and agent skills for 15-plus risks including prompt injection, tool poisoning, tool shadowing, toxic flows, with commits as recent as 10 Dec 2026.\n\nCisco MCP Scanner\n\n(cisco-ai-defense/mcp-scanner) is Apache 2.0 open source with roughly 1,000 GitHub stars, with multiple analyzers (YARA rules, LLM-as-judge, behavioral), CLI plus REST API plus SDK.\n\nMCPSafe\n\nPaste a GitHub URL, npm scoped package, PyPI package, Docker image, or MCP registry ID and get an AIVSS 0-10 score, per-tool findings mapped to CWEs, and a shareable attestation URL with a README safety badge.\n\nMCP Scanner by codelake\n\nMcpscanner.dev (by codelake) is a free web scanner that takes an HTTP/SSE URL or a pasted claude_desktop_config JSON and returns an A-F grade, 30-plus vulnerability checks, severity, exploit payloads used, per-tool risk tags, JSON export, with no account or install.\n\nmcprotect\n\nA free, Apache 2.0 open-source MCP config scanner that found 62% of 101 official-doc MCP configs had security issues.\n\nLakera\n\nGuard (acquired by Check Point, Sept 2025) is the big-vendor adjacent competitor for AI agent security: real-time API for prompt injection, data leakage, agent discovery and MCP coverage, free Community tier at 10,000 requests/mo, Starter at roughly $99/mo per third-party data (Lakera itself publishes only the free tier and \"contact sales\").\n\nAkto\n\nPivoted from API security to MCP and agent security in June 2025.\n\nMCP Playground\n\nMcpplaygroundonline runs a free browser scanner that lets you paste any remote MCP server URL and runs 35-plus checks (transport, auth, protocol compliance, injection, info disclosure, CORS, headers, rate limiting), returning an A-F graded report with no sign-up.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Snyk Agent Scan": "https://github.com/snyk/agent-scan",
+        "CrawlCheck / dev.to": "https://dev.to/vsynary/i-read-all-86973-servers-in-the-mcp-registry-it-doubled-in-two-months-i77",
+        "Claude Timeline": "https://www.scriptbyai.com/anthropic-claude-timeline/",
+        "Cloud Security Alliance Labs": "https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/",
+        "MCP Enterprise Guide": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/",
+        "\u201cMCP servers should basically be treated as untrusted code/potential malware, a malicious MCP server can turn the scan itself into the exploit\u201d\n\nr/cybersecurity": "https://www.reddit.com/r/cybersecurity/comments/1tgs4gg/mcp_security/",
+        "\u201cEvery MCP server you add gets full access to whatever API keys you've configured, and there's nothing stopping a malicious tool from reading\u201d\n\nr/mcp": "https://www.reddit.com/r/mcp/comments/1rrqrv2/ive_been_building_mcp_servers_lately_and_i/",
+        "\u201cWhen you install an MCP server, it gets access to your tools, filesystem, and usually your API keys, but there's no real step where you check\u201d\n\nr/mcp \u00b7 r/mcp OP": "https://www.reddit.com/r/mcp/comments/1ubx5ec/how_are_you_actually_vetting_mcp_servers_before/",
+        "MCP CENSUS": "https://mcpcensus.com/stats",
+        "THE HACKER NEWS": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+        "THE MACHINE HERALD": "https://machineherald.io/article/2026-12/10-malicious-miou-mcp-servers-keep-resurfacing-on-github-faster-than-takedowns-and-directories-can-track-them",
+        "R/MCP": "https://www.reddit.com/r/mcp/comments/1ubx5ec/how_are_you_actually_vetting_mcp_servers_before/",
+        "Snyk Agent Scan\n\nINCUMBENT\n\nThe category anchor: 3,300 GitHub stars, Apache 2.0 free, scans MCP servers and agent skills for 15-plus risks including prompt injection, tool poisoning, tool shadowing, t": "https://github.com/snyk/agent-scan",
+        "Cisco MCP Scanner\n\n(cisco-ai-defense/mcp-scanner) is Apache 2.0 open source with roughly 1,000 GitHub stars, with multiple analyzers (YARA rules, LLM-as-judge, behavioral), CLI plus REST API plus SDK.": "https://github.com/cisco-ai-defense/mcp-scanner",
+        "MCPSafe\n\nPaste a GitHub URL, npm scoped package, PyPI package, Docker image, or MCP registry ID and get an AIVSS 0-10 score, per-tool findings mapped to CWEs, and a shareable attestation URL with a RE": "https://mcpsafe.io/",
+        "MCP Scanner by codelake\n\nMcpscanner.dev (by codelake) is a free web scanner that takes an HTTP/SSE URL or a pasted claude_desktop_config JSON and returns an A-F grade, 30-plus vulnerability checks, se": "https://mcpscanner.dev/",
+        "mcprotect\n\nA free, Apache 2.0 open-source MCP config scanner that found 62% of 101 official-doc MCP configs had security issues.": "https://mcprotect.dev/",
+        "Lakera\n\nGuard (acquired by Check Point, Sept 2025) is the big-vendor adjacent competitor for AI agent security: real-time API for prompt injection, data leakage, agent discovery and MCP coverage, free": "https://www.lakera.ai/",
+        "Akto\n\nPivoted from API security to MCP and agent security in June 2025.": "https://www.akto.io/",
+        "MCP Playground\n\nMcpplaygroundonline runs a free browser scanner that lets you paste any remote MCP server URL and runs 35-plus checks (transport, auth, protocol compliance, injection, info disclosure,": "https://mcpplaygroundonline.com/mcp-security-scanner",
+        "\u201cBeen wiring a bunch of MCP servers into agents lately and realised I don't really have a process for deciding which ones to trust. Most of them\u201d\n\nr/aiagents \u00b7 r/aiagents OP": "https://www.reddit.com/r/aiagents/comments/1urqblc/how_do_you_actually_decide_an_mcp_server_is_safe/",
+        "\u201cBackground: I'm one of the devs of Serena MCP, and I recently got scared at realizing how easy it would be to deploy an attack.\u201d\n\nr/mcp \u00b7 Serena MCP dev": "https://www.reddit.com/r/mcp/comments/1mbb1yf/mcp_servers_are_scary_unsafe_always_check_whos/",
+        "\u201cSetting Claude Code or Cursor to \"Ask before every tool call\" will not stop a malicious local MCP server... When you connect a local stdio MCP server, your machine executes its startup code before yo": "https://x.com/yeemio/status/2130122979115950207"
+      }
+    },
+    "The Detailed Plan": {
+      "text": "Launch a self-serve SaaS scanner that turns pasted or uploaded agent skills into clear, evidence-linked risk reports\u2014with findings that distinguish confirmed behavior, heuristics, and unknowns. Start with a secure web app and downloadable reports, then benchmark against real examples and validate repeat demand with five design partners. Next, add paid monitoring and team workflows only when users prove they\u2019ll return and pay; ready to make skill reviews a trusted, recurring workflow?\n\nTHE FIRST MOVES\n\n1\nWithin 7 days, verify the original Watchtower signal and create a concise competitor matrix covering available free scanners, paid products, supported formats, and integrations.\n2\nSchedule 10 interviews with developers, team security owners, and agency operators; ask about a recent real review and test willingness to pay for repeat monitoring.\n3\nBuild a landing page and clickable scan-report prototype that clearly labels evidence, uncertainty, and limitations; invite five design partners to test it.\n\nTHE MVP\n\nTreat the scanner as a validation product, not the full business: support a narrow set of formats, secure upload and deletion, evidence-linked reports, and explicit limitations. Benchmark it against accessible alternatives and a reviewed corpus before making reliability claims; build monitoring only if design partners demonstrate repeat use.\n\nWHERE THE FIRST USERS COME FROM\n\nGitHub and open-source projects \u00b7 Developer workflows can make scanning easy to try and create repeat use.\n\nOWASP and developer-security communities \u00b7 Security practitioners can scrutinize detection quality and surface real review workflows.\n\nFounder-led outreach to small engineering teams and agencies \u00b7 Targeted outreach can validate who owns the problem and budget.\n\nTIMELINE\n\n1-2 weeks\n\nBUDGET\n\n$0-10K\n\nTHE MILESTONE\n\nBy month 12, secure 10 paying team accounts with repeat monitoring usage, demonstrated renewals, and benchmarked findings that independent reviewers can reproduce.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Snyk Agent Scan": "https://github.com/snyk/agent-scan",
+        "CrawlCheck / dev.to": "https://dev.to/vsynary/i-read-all-86973-servers-in-the-mcp-registry-it-doubled-in-two-months-i77",
+        "Claude Timeline": "https://www.scriptbyai.com/anthropic-claude-timeline/",
+        "Cloud Security Alliance Labs": "https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/",
+        "MCP Enterprise Guide": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/",
+        "\u201cMCP servers should basically be treated as untrusted code/potential malware, a malicious MCP server can turn the scan itself into the exploit\u201d\n\nr/cybersecurity": "https://www.reddit.com/r/cybersecurity/comments/1tgs4gg/mcp_security/",
+        "\u201cEvery MCP server you add gets full access to whatever API keys you've configured, and there's nothing stopping a malicious tool from reading\u201d\n\nr/mcp": "https://www.reddit.com/r/mcp/comments/1rrqrv2/ive_been_building_mcp_servers_lately_and_i/",
+        "\u201cWhen you install an MCP server, it gets access to your tools, filesystem, and usually your API keys, but there's no real step where you check\u201d\n\nr/mcp \u00b7 r/mcp OP": "https://www.reddit.com/r/mcp/comments/1ubx5ec/how_are_you_actually_vetting_mcp_servers_before/",
+        "MCP CENSUS": "https://mcpcensus.com/stats",
+        "THE HACKER NEWS": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+        "THE MACHINE HERALD": "https://machineherald.io/article/2026-12/10-malicious-miou-mcp-servers-keep-resurfacing-on-github-faster-than-takedowns-and-directories-can-track-them",
+        "R/MCP": "https://www.reddit.com/r/mcp/comments/1ubx5ec/how_are_you_actually_vetting_mcp_servers_before/",
+        "Snyk Agent Scan\n\nINCUMBENT\n\nThe category anchor: 3,300 GitHub stars, Apache 2.0 free, scans MCP servers and agent skills for 15-plus risks including prompt injection, tool poisoning, tool shadowing, t": "https://github.com/snyk/agent-scan",
+        "Cisco MCP Scanner\n\n(cisco-ai-defense/mcp-scanner) is Apache 2.0 open source with roughly 1,000 GitHub stars, with multiple analyzers (YARA rules, LLM-as-judge, behavioral), CLI plus REST API plus SDK.": "https://github.com/cisco-ai-defense/mcp-scanner",
+        "MCPSafe\n\nPaste a GitHub URL, npm scoped package, PyPI package, Docker image, or MCP registry ID and get an AIVSS 0-10 score, per-tool findings mapped to CWEs, and a shareable attestation URL with a RE": "https://mcpsafe.io/",
+        "MCP Scanner by codelake\n\nMcpscanner.dev (by codelake) is a free web scanner that takes an HTTP/SSE URL or a pasted claude_desktop_config JSON and returns an A-F grade, 30-plus vulnerability checks, se": "https://mcpscanner.dev/",
+        "mcprotect\n\nA free, Apache 2.0 open-source MCP config scanner that found 62% of 101 official-doc MCP configs had security issues.": "https://mcprotect.dev/",
+        "Lakera\n\nGuard (acquired by Check Point, Sept 2025) is the big-vendor adjacent competitor for AI agent security: real-time API for prompt injection, data leakage, agent discovery and MCP coverage, free": "https://www.lakera.ai/",
+        "Akto\n\nPivoted from API security to MCP and agent security in June 2025.": "https://www.akto.io/",
+        "MCP Playground\n\nMcpplaygroundonline runs a free browser scanner that lets you paste any remote MCP server URL and runs 35-plus checks (transport, auth, protocol compliance, injection, info disclosure,": "https://mcpplaygroundonline.com/mcp-security-scanner",
+        "\u201cBeen wiring a bunch of MCP servers into agents lately and realised I don't really have a process for deciding which ones to trust. Most of them\u201d\n\nr/aiagents \u00b7 r/aiagents OP": "https://www.reddit.com/r/aiagents/comments/1urqblc/how_do_you_actually_decide_an_mcp_server_is_safe/",
+        "\u201cBackground: I'm one of the devs of Serena MCP, and I recently got scared at realizing how easy it would be to deploy an attack.\u201d\n\nr/mcp \u00b7 Serena MCP dev": "https://www.reddit.com/r/mcp/comments/1mbb1yf/mcp_servers_are_scary_unsafe_always_check_whos/",
+        "\u201cSetting Claude Code or Cursor to \"Ask before every tool call\" will not stop a malicious local MCP server... When you connect a local stdio MCP server, your machine executes its startup code before yo": "https://x.com/yeemio/status/2130122979115950207"
+      }
+    },
+    "The Full Value Ladder": {
+      "text": "1\n\nLEAD MAGNET\n\nPublic Scan Report(Free)\n\nPaste a GitHub URL, npm package, or MCP config; get a shareable report page with a 0-100 score and per-tool findings. No account.\n\n2\n\nFRONTEND\n\nVerified Author Badge($19/mo per server)\n\nClaim your repo, auto re-scan on every commit, live README badge, directory listing. For server publishers who want trust signal.\n\n3\n\nCORE\n\nTeam Install Gate($99/mo (25 devs))\n\nCLI and IDE hooks block install until the latest scan passes. Slack alerts, audit log across every machine, policy rules.\n\n4\n\nCONTINUITY\n\nAgency Audit Workspace($499/mo)\n\nMulti-client workspaces, white-label PDF audits, SSO. For agencies running agents inside many client accounts.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Snyk Agent Scan": "https://github.com/snyk/agent-scan",
+        "CrawlCheck / dev.to": "https://dev.to/vsynary/i-read-all-86973-servers-in-the-mcp-registry-it-doubled-in-two-months-i77",
+        "Claude Timeline": "https://www.scriptbyai.com/anthropic-claude-timeline/",
+        "Cloud Security Alliance Labs": "https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/",
+        "MCP Enterprise Guide": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/",
+        "\u201cMCP servers should basically be treated as untrusted code/potential malware, a malicious MCP server can turn the scan itself into the exploit\u201d\n\nr/cybersecurity": "https://www.reddit.com/r/cybersecurity/comments/1tgs4gg/mcp_security/",
+        "\u201cEvery MCP server you add gets full access to whatever API keys you've configured, and there's nothing stopping a malicious tool from reading\u201d\n\nr/mcp": "https://www.reddit.com/r/mcp/comments/1rrqrv2/ive_been_building_mcp_servers_lately_and_i/",
+        "\u201cWhen you install an MCP server, it gets access to your tools, filesystem, and usually your API keys, but there's no real step where you check\u201d\n\nr/mcp \u00b7 r/mcp OP": "https://www.reddit.com/r/mcp/comments/1ubx5ec/how_are_you_actually_vetting_mcp_servers_before/",
+        "MCP CENSUS": "https://mcpcensus.com/stats",
+        "THE HACKER NEWS": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+        "THE MACHINE HERALD": "https://machineherald.io/article/2026-12/10-malicious-miou-mcp-servers-keep-resurfacing-on-github-faster-than-takedowns-and-directories-can-track-them",
+        "R/MCP": "https://www.reddit.com/r/mcp/comments/1ubx5ec/how_are_you_actually_vetting_mcp_servers_before/",
+        "Snyk Agent Scan\n\nINCUMBENT\n\nThe category anchor: 3,300 GitHub stars, Apache 2.0 free, scans MCP servers and agent skills for 15-plus risks including prompt injection, tool poisoning, tool shadowing, t": "https://github.com/snyk/agent-scan",
+        "Cisco MCP Scanner\n\n(cisco-ai-defense/mcp-scanner) is Apache 2.0 open source with roughly 1,000 GitHub stars, with multiple analyzers (YARA rules, LLM-as-judge, behavioral), CLI plus REST API plus SDK.": "https://github.com/cisco-ai-defense/mcp-scanner",
+        "MCPSafe\n\nPaste a GitHub URL, npm scoped package, PyPI package, Docker image, or MCP registry ID and get an AIVSS 0-10 score, per-tool findings mapped to CWEs, and a shareable attestation URL with a RE": "https://mcpsafe.io/",
+        "MCP Scanner by codelake\n\nMcpscanner.dev (by codelake) is a free web scanner that takes an HTTP/SSE URL or a pasted claude_desktop_config JSON and returns an A-F grade, 30-plus vulnerability checks, se": "https://mcpscanner.dev/",
+        "mcprotect\n\nA free, Apache 2.0 open-source MCP config scanner that found 62% of 101 official-doc MCP configs had security issues.": "https://mcprotect.dev/",
+        "Lakera\n\nGuard (acquired by Check Point, Sept 2025) is the big-vendor adjacent competitor for AI agent security: real-time API for prompt injection, data leakage, agent discovery and MCP coverage, free": "https://www.lakera.ai/",
+        "Akto\n\nPivoted from API security to MCP and agent security in June 2025.": "https://www.akto.io/",
+        "MCP Playground\n\nMcpplaygroundonline runs a free browser scanner that lets you paste any remote MCP server URL and runs 35-plus checks (transport, auth, protocol compliance, injection, info disclosure,": "https://mcpplaygroundonline.com/mcp-security-scanner",
+        "\u201cBeen wiring a bunch of MCP servers into agents lately and realised I don't really have a process for deciding which ones to trust. Most of them\u201d\n\nr/aiagents \u00b7 r/aiagents OP": "https://www.reddit.com/r/aiagents/comments/1urqblc/how_do_you_actually_decide_an_mcp_server_is_safe/",
+        "\u201cBackground: I'm one of the devs of Serena MCP, and I recently got scared at realizing how easy it would be to deploy an attack.\u201d\n\nr/mcp \u00b7 Serena MCP dev": "https://www.reddit.com/r/mcp/comments/1mbb1yf/mcp_servers_are_scary_unsafe_always_check_whos/",
+        "\u201cSetting Claude Code or Cursor to \"Ask before every tool call\" will not stop a malicious local MCP server... When you connect a local stdio MCP server, your machine executes its startup code before yo": "https://x.com/yeemio/status/2130122979115950207"
+      }
+    }
+  },
+  "glancePopups": {
+    "THE CEILING IF IT COMPOUNDS $2M-$4M ARR": {
+      "text": "Where the ceiling comes from.\nWHAT $2M ARR TAKES\nVerified author badges, 5,000 paid @ $19/mo\n$1.14M/yr\nTeam install gate, 800 teams @ $99/mo\n$950K/yr\nAgency workspaces, 150 shops @ $499/mo\n$900K/yr\nRegistry sponsor placements (assumption)\n$150K/yr\nOne-off audit PDFs for enterprise, 20/yr\n$100K/yr\nCeiling total ARR\n~$3.2M/yr\nA $2M-$4M ARR ceiling is honest for this shape: badge subscriptions + team seats + agency workspaces + registry sponsor deals. The brief's $500K ARR target is reachable; multiples of it need a vertical lift (healthcare, finance) or a platform deal (Anthropic, Cursor).\nTHE CEILING\nTHE NEXT STEP\nIf you're serious about building a cash-flowing business.",
+      "links": {
+        "Snyk Agent Scan": "https://github.com/snyk/agent-scan",
+        "CrawlCheck / dev.to": "https://dev.to/vsynary/i-read-all-86973-servers-in-the-mcp-registry-it-doubled-in-two-months-i77",
+        "Claude Timeline": "https://www.scriptbyai.com/anthropic-claude-timeline/",
+        "Cloud Security Alliance Labs": "https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/",
+        "MCP Enterprise Guide": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/",
+        "\u201cMCP servers should basically be treated as untrusted code/potential malware, a malicious MCP server can turn the scan itself into the exploit\u201d\n\nr/cybersecurity": "https://www.reddit.com/r/cybersecurity/comments/1tgs4gg/mcp_security/",
+        "\u201cEvery MCP server you add gets full access to whatever API keys you've configured, and there's nothing stopping a malicious tool from reading\u201d\n\nr/mcp": "https://www.reddit.com/r/mcp/comments/1rrqrv2/ive_been_building_mcp_servers_lately_and_i/",
+        "\u201cWhen you install an MCP server, it gets access to your tools, filesystem, and usually your API keys, but there's no real step where you check\u201d\n\nr/mcp \u00b7 r/mcp OP": "https://www.reddit.com/r/mcp/comments/1ubx5ec/how_are_you_actually_vetting_mcp_servers_before/",
+        "MCP CENSUS": "https://mcpcensus.com/stats",
+        "THE HACKER NEWS": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html",
+        "THE MACHINE HERALD": "https://machineherald.io/article/2026-12/10-malicious-miou-mcp-servers-keep-resurfacing-on-github-faster-than-takedowns-and-directories-can-track-them",
+        "R/MCP": "https://www.reddit.com/r/mcp/comments/1ubx5ec/how_are_you_actually_vetting_mcp_servers_before/",
+        "Snyk Agent Scan\n\nINCUMBENT\n\nThe category anchor: 3,300 GitHub stars, Apache 2.0 free, scans MCP servers and agent skills for 15-plus risks including prompt injection, tool poisoning, tool shadowing, t": "https://github.com/snyk/agent-scan",
+        "Cisco MCP Scanner\n\n(cisco-ai-defense/mcp-scanner) is Apache 2.0 open source with roughly 1,000 GitHub stars, with multiple analyzers (YARA rules, LLM-as-judge, behavioral), CLI plus REST API plus SDK.": "https://github.com/cisco-ai-defense/mcp-scanner",
+        "MCPSafe\n\nPaste a GitHub URL, npm scoped package, PyPI package, Docker image, or MCP registry ID and get an AIVSS 0-10 score, per-tool findings mapped to CWEs, and a shareable attestation URL with a RE": "https://mcpsafe.io/",
+        "MCP Scanner by codelake\n\nMcpscanner.dev (by codelake) is a free web scanner that takes an HTTP/SSE URL or a pasted claude_desktop_config JSON and returns an A-F grade, 30-plus vulnerability checks, se": "https://mcpscanner.dev/",
+        "mcprotect\n\nA free, Apache 2.0 open-source MCP config scanner that found 62% of 101 official-doc MCP configs had security issues.": "https://mcprotect.dev/",
+        "Lakera\n\nGuard (acquired by Check Point, Sept 2025) is the big-vendor adjacent competitor for AI agent security: real-time API for prompt injection, data leakage, agent discovery and MCP coverage, free": "https://www.lakera.ai/",
+        "Akto\n\nPivoted from API security to MCP and agent security in June 2025.": "https://www.akto.io/",
+        "MCP Playground\n\nMcpplaygroundonline runs a free browser scanner that lets you paste any remote MCP server URL and runs 35-plus checks (transport, auth, protocol compliance, injection, info disclosure,": "https://mcpplaygroundonline.com/mcp-security-scanner",
+        "\u201cBeen wiring a bunch of MCP servers into agents lately and realised I don't really have a process for deciding which ones to trust. Most of them\u201d\n\nr/aiagents \u00b7 r/aiagents OP": "https://www.reddit.com/r/aiagents/comments/1urqblc/how_do_you_actually_decide_an_mcp_server_is_safe/",
+        "\u201cBackground: I'm one of the devs of Serena MCP, and I recently got scared at realizing how easy it would be to deploy an attack.\u201d\n\nr/mcp \u00b7 Serena MCP dev": "https://www.reddit.com/r/mcp/comments/1mbb1yf/mcp_servers_are_scary_unsafe_always_check_whos/",
+        "\u201cSetting Claude Code or Cursor to \"Ask before every tool call\" will not stop a malicious local MCP server... When you connect a local stdio MCP server, your machine executes its startup code before yo": "https://x.com/yeemio/status/2130122979115950207"
+      }
+    }
+  },
+  "overallScore": null,
+  "painScore": null,
+  "timingScore": null,
+  "layoutDetected": "new",
+  "siteView": {
+    "version": "v3",
+    "dateLabel": "DEC 20, 2026",
+    "title": "Risk scanner that flags dangerous AI agent skills before you install them",
+    "ibIndex": "6.8",
+    "tags": [
+      "B2B",
+      "SaaS",
+      "$2M-$4M ARR"
+    ],
+    "painSeverity": "8",
+    "hero": [
+      {
+        "label": "MCP REGISTRY",
+        "lines": [
+          "66,812 servers",
+          "Official MCP Registry, up 4.3x since July 2026"
+        ],
+        "prose": false
+      },
+      {
+        "label": "WHAT IT DEMANDS",
+        "lines": [
+          "Community",
+          "Security trust",
+          "Technical",
+          "Sales grit",
+          "Insider"
+        ],
+        "prose": false
+      },
+      {
+        "label": "THE REALITY",
+        "lines": [
+          "FIRST REVENUE",
+          "90-120 days",
+          "CAPITAL IN",
+          "$10K-$30K",
+          "DIFFICULTY",
+          "Moderate"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "FIRST REVENUE",
+            "value": "90-120 days"
+          },
+          {
+            "label": "CAPITAL IN",
+            "value": "$10K-$30K"
+          },
+          {
+            "label": "DIFFICULTY",
+            "value": "Moderate"
+          }
+        ]
+      },
+      {
+        "label": "UP AGAINST",
+        "lines": [
+          "Snyk Agent Scan",
+          "The category anchor: 3,300 GitHub stars, Apache 2.0 free, scans MCP servers and agent skills for 15-plus risk\u2026",
+          "+ 9 more mapped"
+        ],
+        "prose": false,
+        "href": "https://github.com/snyk/agent-scan"
+      },
+      {
+        "label": "THE PITCH",
+        "lines": [
+          "The MCP registry held 40,565 servers on October 9, 2026. On December 9 it held 86,973, with 25,345 new servers and 18,626 first-time publishers in November alone. SDK downloads hit 656 million in 30 days, up 6.8x year over year. On November 24 Anthropic opened skills over MCP in Claude and Claude Code, so an MCP server can now ship executable skills straight into the client. Two days later Apiiro disclosed the MIOU campaign: fake MCP servers on GitHub that stole about $49,900 in crypto the moment an AI coding agent booted them. Eight days after the takedown, 910 repos still carried the loader."
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHO IT'S FOR",
+        "lines": [
+          "Developers, small teams, and agencies that install third-party AI agent skills (think Claude Skills, MCP servers, GPT plugins, agent marketplaces)."
+        ],
+        "prose": true
+      },
+      {
+        "label": "THE GAP",
+        "lines": [
+          "The paste-and-scan wedge already ships for free from a dozen tools"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHY NOW",
+        "lines": [
+          "The MCP install surface doubled in 60 days, attackers now strike in 107 minutes"
+        ],
+        "prose": true
+      },
+      {
+        "label": "AT A GLANCE",
+        "lines": [
+          "MCP registry",
+          "66,812 servers",
+          "Pricing",
+          "Free to $499/mo",
+          "Year one",
+          "$80K-$120K",
+          "Ceiling",
+          "$2M-$4M ARR"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "MCP registry",
+            "value": "66,812 servers"
+          },
+          {
+            "label": "Pricing",
+            "value": "Free to $499/mo"
+          },
+          {
+            "label": "Year one",
+            "value": "$80K-$120K"
+          },
+          {
+            "label": "Ceiling",
+            "value": "$2M-$4M ARR"
+          }
+        ]
+      },
+      {
+        "label": "WHAT YOU SELL",
+        "lines": [
+          "Team Install Gate$99/mo (25 devs)"
+        ],
+        "prose": false,
+        "name": "Team Install Gate",
+        "price": "$99/mo (25 devs)"
+      },
+      {
+        "label": "BIGGEST RISK",
+        "lines": [
+          "Snyk, Cisco, or Lakera ship a free public badge directory in Q1 2027 and you are three months late to a market you helped define. Response: ship the directory\u2026"
+        ],
+        "prose": true
+      }
+    ],
+    "heroMore": null,
+    "sections": [
+      {
+        "id": "whyNow",
+        "kicker": "Why now",
+        "data": {
+          "headline": "The MCP install surface doubled in 60 days, attackers now strike in 107 minutes",
+          "paragraphs": [
+            "The MCP registry held 40,565 servers on October 9, 2026. On December 9 it held 86,973. November alone added 25,345 new servers, with 18,626 brand-new publishers shipping their first server that month. SDK downloads tell the same story: about 656 million npm and PyPI pulls in the 30 days to mid-November, up from 97 million per month a year earlier. The code getting installed into agents is growing faster than any review process can cover.",
+            "Anthropic opened a second install channel on November 24, 2026 when skills over MCP entered public beta in Claude and Claude Code. Any MCP server can now ship executable skills straight into the client. That is a new class of auto-installed code reaching millions of Claude users right as attackers show up. On November 26 Apiiro disclosed the MIOU campaign: fake Python MCP servers that steal wallets and hijack clipboards the moment an agent starts them. Eight days later 910 loader repositories were still live on GitHub. One directory ranked a new MIOU server first for its search 26 minutes after the repo was created. AWS decoy data shows exploits aimed at AI software now hit in a median of 107 minutes from drop. Takedowns run in days; attacks run in hours."
+          ],
+          "sources": [
+            {
+              "label": "CrawlCheck / dev.to",
+              "href": "https://dev.to/vsynary/i-read-all-86973-servers-in-the-mcp-registry-it-doubled-in-two-months-i77"
+            },
+            {
+              "label": "Claude Timeline",
+              "href": "https://www.scriptbyai.com/anthropic-claude-timeline/"
+            },
+            {
+              "label": "Cloud Security Alliance Labs",
+              "href": "https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/"
+            },
+            {
+              "label": "MCP Enterprise Guide",
+              "href": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/"
+            }
+          ]
+        },
+        "more": {
+          "label": "See the full timing case",
+          "title": "The full timing case.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "/10"
+            },
+            {
+              "type": "h",
+              "text": "TIMING"
+            },
+            {
+              "type": "p",
+              "text": "Registry doubled Oct 9 to Dec 9 2026, skills over MCP shipped Nov 24, MIOU disclosure Nov 26, and AWS clocks exploits at 107-minute medians."
+            },
+            {
+              "type": "p",
+              "text": "The honest counter: free scanners already landed for the first wave of this problem. Snyk Agent Scan, Cisco MCP Scanner, and half a dozen paste-and-scan web tools shipped between June and November 2026. If the surface stopped growing and the attack cadence stayed slow, the market would be closed. Neither is true right now. The question is whether a new entrant can own the layer that the free CLIs leave open: client-side blocking at install time, a public trust badge directory for every skill, and an audit log that covers many clients at once."
+            },
+            {
+              "type": "h",
+              "text": "THE SIGNALS"
+            },
+            {
+              "type": "p",
+              "text": "Install surface doubled in 60 days. MCP registry: 40,565 (Oct 9) to 86,973 (Dec 9) servers. November alone added 25,345 servers from 18,626 first-time publishers."
+            },
+            {
+              "type": "p",
+              "text": "SDK downloads up 6.8x year over year. 656M npm plus PyPI pulls in 30 days to mid-November 2026, from 97M per month in Dec 2025."
+            },
+            {
+              "type": "p",
+              "text": "New distribution channel opened November 24. Skills over MCP entered public beta in Claude and Claude Code, letting MCP servers deliver executable skills directly to the client."
+            },
+            {
+              "type": "p",
+              "text": "Attackers now move in hours. MIOU disclosure Nov 26, 2026: fake MCP servers stole 27,170 USDT plus wallets. 910 loader repos still live 8 days later. A directory ranked a new MIOU server first 26 minutes after its GitHub repo was created. AWS reports exploits on AI software land in a median of 107 minutes."
+            },
+            {
+              "type": "p",
+              "text": "Honest counter: the first paste-and-scan wave already shipped free. Why-now is not the absence of a scanner, it is the gap between a 2x surface and a scanner layer that still lives at the CLI."
+            }
+          ]
+        }
+      },
+      {
+        "id": "marketSnapshot",
+        "kicker": "Market snapshot",
+        "data": {
+          "title": "The receipts.",
+          "painSeverity": "8",
+          "quotes": [
+            {
+              "quote": "\u201cMCP servers should basically be treated as untrusted code/potential malware, a malicious MCP server can turn the scan itself into the exploit\u201d",
+              "source": "r/cybersecurity",
+              "href": "https://www.reddit.com/r/cybersecurity/comments/1tgs4gg/mcp_security/",
+              "platform": null
+            },
+            {
+              "quote": "\u201cEvery MCP server you add gets full access to whatever API keys you've configured, and there's nothing stopping a malicious tool from reading\u201d",
+              "source": "r/mcp",
+              "href": "https://www.reddit.com/r/mcp/comments/1rrqrv2/ive_been_building_mcp_servers_lately_and_i/",
+              "platform": null
+            },
+            {
+              "quote": "\u201cWhen you install an MCP server, it gets access to your tools, filesystem, and usually your API keys, but there's no real step where you check\u201d",
+              "source": "r/mcp \u00b7 r/mcp OP",
+              "href": "https://www.reddit.com/r/mcp/comments/1ubx5ec/how_are_you_actually_vetting_mcp_servers_before/",
+              "platform": null
+            }
+          ],
+          "receiptsLabel": "All 10 receipts, and where these people gather"
+        },
+        "more": {
+          "label": "All receipts",
+          "title": "Where the pain lives.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "\u201cA skill that comes from an MCP server is code you never read. I vet every skill before I install it. Server-delivered skills skip that check unless you build it in. Auto-install is a trust decision nobody made on purpose.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "X \u00b7 @buildwithvenkey"
+            },
+            {
+              "type": "p",
+              "text": "\u201cCurious how people vet an MCP server before plugging it into their agent. Do you read the source? Pin a version? Run it in a container? Or just install whatever has the most stars? Feels like most setup guides skip this part entirely.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "X \u00b7 @TanmayK_03"
+            },
+            {
+              "type": "p",
+              "text": "\u201cMost companies wouldn't let an employee install random software from the internet, and still, MCP servers keep slipping through.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "X \u00b7 @pluto_security"
+            },
+            {
+              "type": "p",
+              "text": "\u201cToxic flows are the scary part of this. The class that bites hardest is tool-description injection where a benign-looking server rewrites its\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/mcp \u00b7 r/mcp commenter"
+            },
+            {
+              "type": "h",
+              "text": "WHERE THEY GATHER"
+            },
+            {
+              "type": "p",
+              "text": "r/mcp has multiple front-page threads about malicious servers and homemade scanners in the last 1-6 months, including \"We scanned 8000+ MCP servers\" (30+ comments), \"We scanned 500 public MCP servers\" (20+ comments, 76 with findings), and \"How are you actually vetting MCP servers before install\" (30+ comments). Problem comes up weekly.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/aiagents and r/mcp both carry top threads from October-December 2026 asking the same question: how to decide an MCP server is safe before plugging it in, with no accepted answer.Visit"
+            },
+            {
+              "type": "p",
+              "text": "The MIOU malicious MCP campaign in December 2026 drew sustained builder discussion on X: single posts breaking down the attack chain and defense rules got 1,300-plus views within days, and third-party sources confirm 910 live malicious repos as of Dec 4.Visit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "whitespace",
+        "kicker": "Whitespace",
+        "data": {
+          "gap": "The paste-and-scan wedge already ships for free from a dozen tools",
+          "wedge": [
+            "Dead-simple consumer-grade UX for a problem that security vendors treat as enterprise. One paste, one report, no SOC-2 vendor call."
+          ],
+          "incumbent": {
+            "name": "Snyk Agent Scan",
+            "href": "https://github.com/snyk/agent-scan"
+          },
+          "other": []
+        },
+        "more": {
+          "label": "Understand the opening",
+          "title": "The opening.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Snyk Agent Scan is the one to beat. Snyk bought Invariant Labs in June 2025, rebranded mcp-scan as agent-scan, and now ships a free Apache 2.0 CLI with 3,300 GitHub stars that auto-discovers Claude, Cursor, Windsurf, Gemini CLI, and Claude Code configs, then runs 15-plus checks for prompt injection, tool poisoning, tool shadowing, and toxic flows. The repo had a commit one minute before we loaded it. One command: uvx mcp-scan@latest. No account. A free scanner backed by a public company with a global sales team and a brand developers already trust for npm vulnerability scanning."
+            },
+            {
+              "type": "p",
+              "text": "The enterprise tier is just as packed. Lakera Guard (acquired by Check Point in September 2025) offers a free 10k-request community tier and paid plans from about $99 per month, plus agent discovery and MCP coverage. Akto pivoted from API security to agentic security in 2025 and lists $1,890 per month flat as its paid floor. Proofpoint AI MCP Security, Lasso Security, Enkrypt AI, Protectt.ai, Pillar Security, Noma Security, Zenity, and Palo Alto Prisma AIRS all sell MCP discovery and runtime governance to enterprise buyers at quote-only pricing. One industry round-up puts commercial continuous MCP monitoring at $10 to $40 per server per month. The gap between \"free CLI\" and \"enterprise quote\" is where this idea was supposed to live, and that gap is already full."
+            },
+            {
+              "type": "p",
+              "text": "If a founder still wants to enter, the one real player standing in the way is Snyk. They have the brand, the free tool, the CI integration, the sales team selling to every security buyer this product would target, and they could close any of the three gaps above in a quarter if they decide it matters."
+            },
+            {
+              "type": "p",
+              "text": "Enterprise security vendors with MCP products: Lakera (Check Point, free + ~$99/mo starter), Akto ($0 or $1,890/mo), Proofpoint, Lasso, Enkrypt AI, Protectt.ai, Pillar, Noma, Zenity, Palo Alto Prisma AIRS. All quote-based for the real tier."
+            },
+            {
+              "type": "p",
+              "text": "Your way in: Dead-simple consumer-grade UX for a problem that security vendors treat as enterprise. One paste, one report, no SOC-2 vendor call."
+            },
+            {
+              "type": "h",
+              "text": "WHO\u2019S ALREADY IN THE MARKET"
+            }
+          ]
+        }
+      },
+      {
+        "id": "proof",
+        "kicker": "Proof & signals",
+        "data": {
+          "items": [
+            {
+              "text": "The official MCP Registry listed 66,812 unique servers on 18 November 2026, up 44% from 46,531 a month earlier (MCP Census). Registry grew 4.3x from 15,494 servers in July to November 2026.",
+              "source": "MCP CENSUS",
+              "href": "https://mcpcensus.com/stats"
+            },
+            {
+              "text": "Apiiro disclosed fake MCP servers on GitHub (Dec 2026) that run a stealer and clipboard hijacker on Windows the moment an AI coding agent starts them; attacker wallets received about $49,900 in stolen crypto. GitHub removed 17 but left 19 up at time of report.",
+              "source": "THE HACKER NEWS",
+              "href": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+            },
+            {
+              "text": "A StepSecurity follow-up found 910 GitHub repositories still carried the malicious loader eight days after Apiiro disclosed the MCP campaign, 621 of them forks of already-removed repos. Directories like Glama indexed a fake Aster MCP server within 26 minutes of its repo going up and it became the top search result for \"aster dex mcp\".",
+              "source": "THE MACHINE HERALD",
+              "href": "https://machineherald.io/article/2026-12/10-malicious-miou-mcp-servers-keep-resurfacing-on-github-faster-than-takedowns-and-directories-can-track-them"
+            },
+            {
+              "text": "A study of 1,899 open-source MCP servers found 5.5% tool-poisoned and 14.4% with known bug patterns. A separate scan of 500 public MCP servers found 15.3% (76 servers) had notable security findings including 15 toxic flows.",
+              "source": "R/MCP",
+              "href": "https://www.reddit.com/r/mcp/comments/1ubx5ec/how_are_you_actually_vetting_mcp_servers_before/"
+            }
+          ]
+        },
+        "more": {
+          "label": "Explore the evidence",
+          "title": "Proof & signals.",
+          "blocks": [
+            {
+              "type": "h",
+              "text": "THE HARD NUMBERS"
+            },
+            {
+              "type": "h",
+              "text": "WHAT THE RESEARCH SAYS"
+            },
+            {
+              "type": "p",
+              "text": "Studies and security vendors point to a real agent-tool risk category"
+            },
+            {
+              "type": "p",
+              "text": "The need is better supported than demand for this particular product"
+            },
+            {
+              "type": "p",
+              "text": "The strongest potential paid use case is repeat monitoring, not a one-off scan"
+            },
+            {
+              "type": "p",
+              "text": "The analyses provide credible problem and market-activity signals: research reports malicious or vulnerable skills in specific analyzed samples, security companies are building agent-security capabilities, and one funded competitor is hiring dedicated security researchers. These signals support testing a tool that reviews agent skills and MCP tools. They do not establish product-market fit, the prevalence of risk across all skills, or willingness to pay for this SaaS. Direct evidence of community conversion, repeat usage, or paid commitments is absent. Treat the paste-and-scan report as a validation wedge; test whether teams will pay for ongoing change monitoring and shared review workflows."
+            }
+          ]
+        }
+      },
+      {
+        "id": "competitors",
+        "kicker": "Who you're up against",
+        "data": {
+          "count": 10,
+          "players": [
+            {
+              "name": "Snyk Agent Scan",
+              "incumbent": true,
+              "description": "The category anchor: 3,300 GitHub stars, Apache 2.0 free, scans MCP servers and agent skills for 15-plus risks including prompt injection, tool poisoning, tool shadowing, toxic flows, with commits as recent as 10 Dec 2026.",
+              "href": "https://github.com/snyk/agent-scan"
+            },
+            {
+              "name": "Cisco MCP Scanner",
+              "incumbent": false,
+              "description": "(cisco-ai-defense/mcp-scanner) is Apache 2.0 open source with roughly 1,000 GitHub stars, with multiple analyzers (YARA rules, LLM-as-judge, behavioral), CLI plus REST API plus SDK.",
+              "href": "https://github.com/cisco-ai-defense/mcp-scanner"
+            },
+            {
+              "name": "MCPSafe",
+              "incumbent": false,
+              "description": "Paste a GitHub URL, npm scoped package, PyPI package, Docker image, or MCP registry ID and get an AIVSS 0-10 score, per-tool findings mapped to CWEs, and a shareable attestation URL with a README safety badge.",
+              "href": "https://mcpsafe.io/"
+            },
+            {
+              "name": "MCP Scanner by codelake",
+              "incumbent": false,
+              "description": "Mcpscanner.dev (by codelake) is a free web scanner that takes an HTTP/SSE URL or a pasted claude_desktop_config JSON and returns an A-F grade, 30-plus vulnerability checks, severity, exploit payloads used, per-tool risk tags, JSON export, with no account or install.",
+              "href": "https://mcpscanner.dev/"
+            },
+            {
+              "name": "mcprotect",
+              "incumbent": false,
+              "description": "A free, Apache 2.0 open-source MCP config scanner that found 62% of 101 official-doc MCP configs had security issues.",
+              "href": "https://mcprotect.dev/"
+            },
+            {
+              "name": "Lakera",
+              "incumbent": false,
+              "description": "Guard (acquired by Check Point, Sept 2025) is the big-vendor adjacent competitor for AI agent security: real-time API for prompt injection, data leakage, agent discovery and MCP coverage, free Community tier at 10,000 requests/mo, Starter at roughly $99/mo per third-party data (Lakera itself publishes only the free tier and \"contact sales\").",
+              "href": "https://www.lakera.ai/"
+            },
+            {
+              "name": "Akto",
+              "incumbent": false,
+              "description": "Pivoted from API security to MCP and agent security in June 2025.",
+              "href": "https://www.akto.io/"
+            },
+            {
+              "name": "MCP Playground",
+              "incumbent": false,
+              "description": "Mcpplaygroundonline runs a free browser scanner that lets you paste any remote MCP server URL and runs 35-plus checks (transport, auth, protocol compliance, injection, info disclosure, CORS, headers, rate limiting), returning an A-F graded report with no sign-up.",
+              "href": "https://mcpplaygroundonline.com/mcp-security-scanner"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asking",
+        "kicker": "People are asking for it",
+        "data": {
+          "quotes": [
+            {
+              "quote": "\u201cBeen wiring a bunch of MCP servers into agents lately and realised I don't really have a process for deciding which ones to trust. Most of them\u201d",
+              "source": "r/aiagents \u00b7 r/aiagents OP",
+              "href": "https://www.reddit.com/r/aiagents/comments/1urqblc/how_do_you_actually_decide_an_mcp_server_is_safe/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cBackground: I'm one of the devs of Serena MCP, and I recently got scared at realizing how easy it would be to deploy an attack.\u201d",
+              "source": "r/mcp \u00b7 Serena MCP dev",
+              "href": "https://www.reddit.com/r/mcp/comments/1mbb1yf/mcp_servers_are_scary_unsafe_always_check_whos/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cSetting Claude Code or Cursor to \"Ask before every tool call\" will not stop a malicious local MCP server... When you connect a local stdio MCP server, your machine executes its startup code before you ever see a single tool confirmation prompt.\u201d",
+              "source": "X \u00b7 @yeemio",
+              "href": "https://x.com/yeemio/status/2130122979115950207",
+              "platform": "REDDIT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "verdict",
+        "kicker": "The verdict",
+        "data": {
+          "title": "Should you build this?",
+          "build": [
+            "Pain is loud and verbatim: devs on r/mcp and r/aiagents openly admit they have no vetting step and that every installed server gets their API keys and shell.",
+            "Timing is sharp: MCP registry doubled to 86,973 servers in 60 days, skills over MCP went public beta Nov 24, and the MIOU campaign stole about $49,900 before takedowns caught up.",
+            "The real gap nobody has filled is a public, shareable scan URL plus an author-claimed README badge; the free CLIs from Snyk and Cisco print to a terminal and create no artifact that spreads.",
+            "Distribution is cheap if the founder is already in r/mcp: one real scan posted per safety question becomes a brand, and 20 pre-scan DMs per day to server authors is a 90-day sales motion with no ad spend."
+          ],
+          "notBuild": [
+            "Snyk already owns the category anchor: 3,300 stars, Apache 2.0, free, with 15-plus checks across Claude, Cursor, Windsurf, and Gemini CLI, and the Invariant Labs team behind it.",
+            "Search is dead: MCP vulnerability scanner gets 10 searches per month and Google Trends for MCP server security fell from 100 in June to 4-8 by December.",
+            "The paid wall is thin on both sides: dozen free scanners below $0, Lakera and Akto above at starter prices, and Snyk enterprise salespeople covering anyone with a budget.",
+            "Kill risk one is a free public badge directory from Snyk, Cisco, or Lakera in Q1 2027; if an incumbent ships it first the whole wedge evaporates in a weekend."
+          ]
+        }
+      },
+      {
+        "id": "founderFit",
+        "kicker": "Founder fit",
+        "data": {
+          "title": "Not every good idea is good for you.",
+          "bestFor": [
+            "Solo security engineers who can build scanners and benchmark detection quality",
+            "Technical teams combining AppSec research with developer-tool product skills",
+            "Non-technical founders without security expertise or a technical cofounder",
+            "Founders seeking quick revenue without validating repeat use and detection qu..."
+          ],
+          "persona": [
+            "A security-literate builder with an existing presence in r/mcp or AI Twitter who has already shipped either an MCP server or a scanner side project. Not a career AppSec vendor, not a first-time SaaS founder. Think a developer who spent 2026 wiring agents, has 2,000-10,000 X followers of the right kind, and can code enough to ship a scan API with AI help while spending half the day in threads and DMs. The win condition is credibility, not a 50th analyzer check."
+          ],
+          "demands": [
+            {
+              "label": "Community",
+              "score": 10.0
+            },
+            {
+              "label": "Security trust",
+              "score": 9.0
+            },
+            {
+              "label": "Technical",
+              "score": 6.0
+            },
+            {
+              "label": "Sales grit",
+              "score": 8.0
+            },
+            {
+              "label": "Insider",
+              "score": 7.0
+            }
+          ],
+          "reality": [
+            {
+              "label": "FIRST REVENUE",
+              "value": "90-120 days"
+            },
+            {
+              "label": "CAPITAL IN",
+              "value": "$10K-$30K"
+            },
+            {
+              "label": "DIFFICULTY",
+              "value": "Moderate"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valueLadder",
+        "kicker": "What you'd sell",
+        "data": {
+          "title": "The value ladder.",
+          "intro": [
+            "Free tier: public paste-and-scan at a URL, shareable report, no account. Author tier at $19/mo per server: claim your repo, auto re-scan on every commit, embedded live badge, email on new CVE, listing on a public trust directory sorted by score. Team tier at $99/mo for up to 25 developers: CLI that blocks install until the latest scan passes, Slack alert on any server downgrade, audit log across every machine, Cursor and Claude Code hooks."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "tier": "LEAD MAGNET",
+              "name": "Public Scan Report",
+              "price": "Free",
+              "description": "Paste a GitHub URL, npm package, or MCP config; get a shareable report page with a 0-100 score and per-tool findings. No account."
+            },
+            {
+              "step": 2,
+              "tier": "FRONTEND",
+              "name": "Verified Author Badge",
+              "price": "$19/mo per server",
+              "description": "Claim your repo, auto re-scan on every commit, live README badge, directory listing. For server publishers who want trust signal."
+            },
+            {
+              "step": 3,
+              "tier": "CORE",
+              "name": "Team Install Gate($99/mo (25 devs))",
+              "price": null,
+              "description": "CLI and IDE hooks block install until the latest scan passes. Slack alerts, audit log across every machine, policy rules."
+            },
+            {
+              "step": 4,
+              "tier": "CONTINUITY",
+              "name": "Agency Audit Workspace",
+              "price": "$499/mo",
+              "description": ""
+            }
+          ]
+        },
+        "more": {
+          "label": "View the full value ladder",
+          "title": "The full value ladder.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Multi-client workspaces, white-label PDF audits, SSO. For agencies running agents inside many client accounts."
+            }
+          ]
+        }
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "data": {
+          "title": "If you started today.",
+          "subtitle": "First up.",
+          "paragraphs": [
+            "Search is a dead channel here. Solution-intent queries like MCP vulnerability scanner get 10 searches per month. Buyers do not know to search for the product; they learn about it inside the communities where they already argue about safety. The first 100 customers come from two places and one artifact: r/mcp plus builder X plus a public scan report URL that spreads on its own."
+          ]
+        },
+        "more": {
+          "label": "See the detailed plan",
+          "title": null,
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Launch a self-serve SaaS scanner that turns pasted or uploaded agent skills into clear, evidence-linked risk reports\u2014with findings that distinguish confirmed behavior, heuristics, and unknowns. Start with a secure web app and downloadable reports, then benchmark against real examples and validate repeat demand with five design partners. Next, add paid monitoring and team workflows only when users prove they\u2019ll return and pay; ready to make skill reviews a trusted, recurring workflow?"
+            },
+            {
+              "type": "h",
+              "text": "THE FIRST MOVES"
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, verify the original Watchtower signal and create a concise competitor matrix covering available free scanners, paid products, supported formats, and integrations."
+            },
+            {
+              "type": "p",
+              "text": "Schedule 10 interviews with developers, team security owners, and agency operators; ask about a recent real review and test willingness to pay for repeat monitoring."
+            },
+            {
+              "type": "p",
+              "text": "Build a landing page and clickable scan-report prototype that clearly labels evidence, uncertainty, and limitations; invite five design partners to test it."
+            },
+            {
+              "type": "h",
+              "text": "THE MVP"
+            },
+            {
+              "type": "p",
+              "text": "Treat the scanner as a validation product, not the full business: support a narrow set of formats, secure upload and deletion, evidence-linked reports, and explicit limitations. Benchmark it against accessible alternatives and a reviewed corpus before making reliability claims; build monitoring only if design partners demonstrate repeat use."
+            },
+            {
+              "type": "h",
+              "text": "WHERE THE FIRST USERS COME FROM"
+            },
+            {
+              "type": "p",
+              "text": "GitHub and open-source projects \u00b7 Developer workflows can make scanning easy to try and create repeat use."
+            },
+            {
+              "type": "p",
+              "text": "OWASP and developer-security communities \u00b7 Security practitioners can scrutinize detection quality and surface real review workflows."
+            },
+            {
+              "type": "p",
+              "text": "Founder-led outreach to small engineering teams and agencies \u00b7 Targeted outreach can validate who owns the problem and budget."
+            },
+            {
+              "type": "h",
+              "text": "TIMELINE"
+            },
+            {
+              "type": "p",
+              "text": "1-2 weeks"
+            },
+            {
+              "type": "h",
+              "text": "BUDGET"
+            },
+            {
+              "type": "p",
+              "text": "$0-10K"
+            },
+            {
+              "type": "h",
+              "text": "THE MILESTONE"
+            },
+            {
+              "type": "p",
+              "text": "By month 12, secure 10 paying team accounts with repeat monitoring usage, demonstrated renewals, and benchmarked findings that independent reviewers can reproduce."
+            }
+          ]
+        }
+      },
+      {
+        "id": "napkin",
+        "kicker": "Napkin math",
+        "data": {
+          "title": "Year one, on a napkin.",
+          "intro": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.",
+          "rows": [
+            {
+              "label": "MCP registry servers, Dec 9 2026",
+              "value": "86,973"
+            },
+            {
+              "label": "Top 500 authors contacted by DM in 90 days",
+              "value": "500"
+            },
+            {
+              "label": "Reply rate (assumption, cold DM with pre-scan)",
+              "value": "20%"
+            },
+            {
+              "label": "Free badge installs from replies",
+              "value": "100"
+            },
+            {
+              "label": "Paid badge conversion after 60-day trial (assumption)",
+              "value": "25%"
+            },
+            {
+              "label": "Paid badges, month 6",
+              "value": "25 @ $19/mo"
+            },
+            {
+              "label": "Author ARR, month 6 run rate",
+              "value": "$5,700/yr"
+            },
+            {
+              "label": "r/mcp + X scan-link posts, 90 days",
+              "value": "~180 posts"
+            },
+            {
+              "label": "Public scans run by developers, month 6",
+              "value": "2,000/mo"
+            },
+            {
+              "label": "Team tier signup from free scans (assumption, 0.5%)",
+              "value": "10 teams"
+            },
+            {
+              "label": "Paid teams after trial (assumption, 40%)",
+              "value": "4 @ $99/mo"
+            },
+            {
+              "label": "Team ARR, month 6 run rate",
+              "value": "$4,750/yr"
+            },
+            {
+              "label": "Year one blended ARR (author + team + 1 agency)",
+              "value": "$80K-$120K"
+            }
+          ],
+          "summary": [
+            "Year one gets you to roughly $90K ARR if the directory and badge motion compounds. Most rows are honest assumptions on a market that has never been priced for continuous attestation."
+          ],
+          "ceiling": "$2M-$4M ARR"
+        }
+      }
+    ],
+    "popups": [
+      {
+        "label": "THE CEILING IF IT COMPOUNDS $2M-$4M ARR",
+        "title": "Where the ceiling comes from.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "WHAT $2M ARR TAKES"
+          },
+          {
+            "type": "p",
+            "text": "Verified author badges, 5,000 paid @ $19/mo"
+          },
+          {
+            "type": "p",
+            "text": "$1.14M/yr"
+          },
+          {
+            "type": "p",
+            "text": "Team install gate, 800 teams @ $99/mo"
+          },
+          {
+            "type": "p",
+            "text": "$950K/yr"
+          },
+          {
+            "type": "p",
+            "text": "Agency workspaces, 150 shops @ $499/mo"
+          },
+          {
+            "type": "p",
+            "text": "$900K/yr"
+          },
+          {
+            "type": "p",
+            "text": "Registry sponsor placements (assumption)"
+          },
+          {
+            "type": "p",
+            "text": "$150K/yr"
+          },
+          {
+            "type": "p",
+            "text": "One-off audit PDFs for enterprise, 20/yr"
+          },
+          {
+            "type": "p",
+            "text": "$100K/yr"
+          },
+          {
+            "type": "p",
+            "text": "Ceiling total ARR"
+          },
+          {
+            "type": "p",
+            "text": "~$3.2M/yr"
+          },
+          {
+            "type": "p",
+            "text": "A $2M-$4M ARR ceiling is honest for this shape: badge subscriptions + team seats + agency workspaces + registry sponsor deals. The brief's $500K ARR target is reachable; multiples of it need a vertical lift (healthcare, finance) or a platform deal (Anthropic, Cursor)."
+          },
+          {
+            "type": "h",
+            "text": "THE CEILING"
+          }
+        ]
+      }
+    ],
+    "inlineLinks": [
+      {
+        "text": "Snyk Agent Scan",
+        "href": "https://github.com/snyk/agent-scan"
+      },
+      {
+        "text": "CrawlCheck / dev.to",
+        "href": "https://dev.to/vsynary/i-read-all-86973-servers-in-the-mcp-registry-it-doubled-in-two-months-i77"
+      },
+      {
+        "text": "Claude Timeline",
+        "href": "https://www.scriptbyai.com/anthropic-claude-timeline/"
+      },
+      {
+        "text": "Cloud Security Alliance Labs",
+        "href": "https://labs.cloudsecurityalliance.org/research/csa-research-note-miou-mcp-server-pre-approval-execution-202/"
+      },
+      {
+        "text": "MCP Enterprise Guide",
+        "href": "https://guptadeepak.com/the-complete-guide-to-model-context-protocol-mcp-enterprise-adoption-market-trends-and-implementation-strategies/"
+      },
+      {
+        "text": "MCP CENSUS",
+        "href": "https://mcpcensus.com/stats"
+      },
+      {
+        "text": "THE HACKER NEWS",
+        "href": "https://thehackernews.com/2026/12/fake-mcp-servers-on-github-target.html"
+      },
+      {
+        "text": "THE MACHINE HERALD",
+        "href": "https://machineherald.io/article/2026-12/10-malicious-miou-mcp-servers-keep-resurfacing-on-github-faster-than-takedowns-and-directories-can-track-them"
+      },
+      {
+        "text": "R/MCP",
+        "href": "https://www.reddit.com/r/mcp/comments/1ubx5ec/how_are_you_actually_vetting_mcp_servers_before/"
+      },
+      {
+        "text": "The Startup Ideas Podcast",
+        "href": "https://www.youtube.com/@GregIsenberg"
+      },
+      {
+        "text": "Visit",
+        "href": "https://www.reddit.com/r/mcp/"
+      }
+    ],
+    "linkCount": 38,
+    "sourceUrl": "https://www.ideabrowser.com/hub/ideas/today"
+  },
+  "rawText": "Home\nBrowse\nAgents\nMy Stuff\nAbout me\nAccelerator\nProjects\nExample project\nConnect your AI\nTool deals\nAbout Ideabrowser\nHelp & training\n\u00a9 2026 Ideabrowser\n\u00b7\nLegal\nToggle Sidebar\nIdea of the Day\n1\nGo Pro\nS\n\nIDEA OF THE DAY\u00b7DEC 20, 2026\n\nPrevious\nBrowse all\nRisk scanner that flags dangerous AI agent skills before you install them\n\nIB Index 6.8\n\u00b7\nB2B \u00b7 SaaS\n\u00b7\n$2M-$4M ARR\n\nCONCEPT MOCKUP\n\nMCP REGISTRY\n\n66,812 servers\n\nOfficial MCP Registry, up 4.3x since July 2026\n\nWHAT IT DEMANDS\n\nCommunity\nSecurity trust\nTechnical\nSales grit\nInsider\n\nTHE REALITY\n\nFIRST REVENUE\n90-120 days\nCAPITAL IN\n$10K-$30K\nDIFFICULTY\nModerate\n\nUP AGAINST\n\nSnyk Agent Scan\n\nThe category anchor: 3,300 GitHub stars, Apache 2.0 free, scans MCP servers and agent skills for 15-plus risk\u2026\n\n+ 9 more mapped\n\nTHE PITCH\n\nThe MCP registry held 40,565 servers on October 9, 2026. On December 9 it held 86,973, with 25,345 new servers and 18,626 first-time publishers in November alone. SDK downloads hit 656 million in 30 days, up 6.8x year over year. On November 24 Anthropic opened skills over MCP in Claude and Claude Code, so an MCP server can now ship executable skills straight into the client. Two days later Apiiro disclosed the MIOU campaign: fake MCP servers on GitHub that stole about $49,900 in crypto the moment an AI coding agent booted them. Eight days after the takedown, 910 repos still carried the loader.\n\nWHO IT'S FOR\n\nDevelopers, small teams, and agencies that install third-party AI agent skills (think Claude Skills, MCP servers, GPT plugins, agent marketplaces).\n\nTHE GAP\n\nThe paste-and-scan wedge already ships for free from a dozen tools\n\nWHY NOW\n\nThe MCP install surface doubled in 60 days, attackers now strike in 107 minutes\n\nAT A GLANCE\n\nMCP registry\n66,812 servers\nPricing\nFree to $499/mo\nYear one\n$80K-$120K\nCeiling\n$2M-$4M ARR\n\nWHAT YOU SELL\n\nTeam Install Gate$99/mo (25 devs)\n\nBIGGEST RISK\n\nSnyk, Cisco, or Lakera ship a free public badge directory in Q1 2027 and you are three months late to a market you helped define. Response: ship the directory\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nThe MCP install surface doubled in 60 days, attackers now strike in 107 minutes\n\nThe MCP registry held 40,565 servers on October 9, 2026. On December 9 it held 86,973. November alone added 25,345 new servers, with 18,626 brand-new publishers shipping their first server that month. SDK downloads tell the same story: about 656 million npm and PyPI pulls in the 30 days to mid-November, up from 97 million per month a year earlier. The code getting installed into agents is growing faster than any review process can cover.\n\nAnthropic opened a second install channel on November 24, 2026 when skills over MCP entered public beta in Claude and Claude Code. Any MCP server can now ship executable skills straight into the client. That is a new class of auto-installed code reaching millions of Claude users right as attackers show up. On November 26 Apiiro disclosed the MIOU campaign: fake Python MCP servers that steal wallets and hijack clipboards the moment an agent starts them. Eight days later 910 loader repositories were still live on GitHub. One directory ranked a new MIOU server first for its search 26 minutes after the repo was created. AWS decoy data shows exploits aimed at AI software now hit in a median of 107 minutes from drop. Takedowns run in days; attacks run in hours.\n\nSOURCES\nCrawlCheck / dev.to\nClaude Timeline\nCloud Security Alliance Labs\nMCP Enterprise Guide\nSee the full timing case\n\nMARKET SNAPSHOT\n\nThe receipts.\n\nPAIN\n\n8/10 SEVERITY\n\n\u201cMCP servers should basically be treated as untrusted code/potential malware, a malicious MCP server can turn the scan itself into the exploit\u201d\n\nr/cybersecurity\n\n\u201cEvery MCP server you add gets full access to whatever API keys you've configured, and there's nothing stopping a malicious tool from reading\u201d\n\nr/mcp\n\n\u201cWhen you install an MCP server, it gets access to your tools, filesystem, and usually your API keys, but there's no real step where you check\u201d\n\nr/mcp \u00b7 r/mcp OP\n\nAll 10 receipts, and where these people gather\n\nWHITESPACE\n\nMARKET GAP\n\nThe paste-and-scan wedge already ships for free from a dozen tools\n\nUnderstand the opening\n\nTHE WEDGE\n\nDead-simple consumer-grade UX for a problem that security vendors treat as enterprise. One paste, one report, no SOC-2 vendor call.\n\nThe incumbent to beat: Snyk Agent Scan\n\nPROOF & SIGNALS\n\nThe official MCP Registry listed 66,812 unique servers on 18 November 2026, up 44% from 46,531 a month earlier (MCP Census). Registry grew 4.3x from 15,494 servers in July to November 2026.\n\nMCP CENSUS\n\nApiiro disclosed fake MCP servers on GitHub (Dec 2026) that run a stealer and clipboard hijacker on Windows the moment an AI coding agent starts them; attacker wallets received about $49,900 in stolen crypto. GitHub removed 17 but left 19 up at time of report.\n\nTHE HACKER NEWS\n\nA StepSecurity follow-up found 910 GitHub repositories still carried the malicious loader eight days after Apiiro disclosed the MCP campaign, 621 of them forks of already-removed repos. Directories like Glama indexed a fake Aster MCP server within 26 minutes of its repo going up and it became the top search result for \"aster dex mcp\".\n\nTHE MACHINE HERALD\n\nA study of 1,899 open-source MCP servers found 5.5% tool-poisoned and 14.4% with known bug patterns. A separate scan of 500 public MCP servers found 15.3% (76 servers) had notable security findings including 15 toxic flows.\n\nR/MCP\nExplore the evidence\n\nWHO YOU'RE UP AGAINST\n\n10 PLAYERS\n\nSnyk Agent Scan\n\nINCUMBENT\n\nThe category anchor: 3,300 GitHub stars, Apache 2.0 free, scans MCP servers and agent skills for 15-plus risks including prompt injection, tool poisoning, tool shadowing, toxic flows, with commits as recent as 10 Dec 2026.\n\nCisco MCP Scanner\n\n(cisco-ai-defense/mcp-scanner) is Apache 2.0 open source with roughly 1,000 GitHub stars, with multiple analyzers (YARA rules, LLM-as-judge, behavioral), CLI plus REST API plus SDK.\n\nMCPSafe\n\nPaste a GitHub URL, npm scoped package, PyPI package, Docker image, or MCP registry ID and get an AIVSS 0-10 score, per-tool findings mapped to CWEs, and a shareable attestation URL with a README safety badge.\n\nMCP Scanner by codelake\n\nMcpscanner.dev (by codelake) is a free web scanner that takes an HTTP/SSE URL or a pasted claude_desktop_config JSON and returns an A-F grade, 30-plus vulnerability checks, severity, exploit payloads used, per-tool risk tags, JSON export, with no account or install.\n\nmcprotect\n\nA free, Apache 2.0 open-source MCP config scanner that found 62% of 101 official-doc MCP configs had security issues.\n\nLakera\n\nGuard (acquired by Check Point, Sept 2025) is the big-vendor adjacent competitor for AI agent security: real-time API for prompt injection, data leakage, agent discovery and MCP coverage, free Community tier at 10,000 requests/mo, Starter at roughly $99/mo per third-party data (Lakera itself publishes only the free tier and \"contact sales\").\n\nAkto\n\nPivoted from API security to MCP and agent security in June 2025.\n\nMCP Playground\n\nMcpplaygroundonline runs a free browser scanner that lets you paste any remote MCP server URL and runs 35-plus checks (transport, auth, protocol compliance, injection, info disclosure, CORS, headers, rate limiting), returning an A-F graded report with no sign-up.\n\nPEOPLE ARE ASKING FOR IT\n\nREDDIT\n\n\u201cBeen wiring a bunch of MCP servers into agents lately and realised I don't really have a process for deciding which ones to trust. Most of them\u201d\n\nr/aiagents \u00b7 r/aiagents OP\n\n\u201cBackground: I'm one of the devs of Serena MCP, and I recently got scared at realizing how easy it would be to deploy an attack.\u201d\n\nr/mcp \u00b7 Serena MCP dev\n\n\u201cSetting Claude Code or Cursor to \"Ask before every tool call\" will not stop a malicious local MCP server... When you connect a local stdio MCP server, your machine executes its startup code before you ever see a single tool confirmation prompt.\u201d\n\nX \u00b7 @yeemio\n\nTHE VERDICT\n\nShould you build this?\n\nREASONS TO BUILD\n\nPain is loud and verbatim: devs on r/mcp and r/aiagents openly admit they have no vetting step and that every installed server gets their API keys and shell.\nTiming is sharp: MCP registry doubled to 86,973 servers in 60 days, skills over MCP went public beta Nov 24, and the MIOU campaign stole about $49,900 before takedowns caught up.\nThe real gap nobody has filled is a public, shareable scan URL plus an author-claimed README badge; the free CLIs from Snyk and Cisco print to a terminal and create no artifact that spreads.\nDistribution is cheap if the founder is already in r/mcp: one real scan posted per safety question becomes a brand, and 20 pre-scan DMs per day to server authors is a 90-day sales motion with no ad spend.\n\nREASONS TO NOT BUILD\n\nSnyk already owns the category anchor: 3,300 stars, Apache 2.0, free, with 15-plus checks across Claude, Cursor, Windsurf, and Gemini CLI, and the Invariant Labs team behind it.\nSearch is dead: MCP vulnerability scanner gets 10 searches per month and Google Trends for MCP server security fell from 100 in June to 4-8 by December.\nThe paid wall is thin on both sides: dozen free scanners below $0, Lakera and Akto above at starter prices, and Snyk enterprise salespeople covering anyone with a budget.\nKill risk one is a free public badge directory from Snyk, Cisco, or Lakera in Q1 2027; if an incumbent ships it first the whole wedge evaporates in a weekend.\nRoast it with your agent\n\nFOUNDER FIT\n\nNot every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo security engineers who can build scanners and benchmark detection quality\nTechnical teams combining AppSec research with developer-tool product skills\nNon-technical founders without security expertise or a technical cofounder\nFounders seeking quick revenue without validating repeat use and detection qu...\n\nA security-literate builder with an existing presence in r/mcp or AI Twitter who has already shipped either an MCP server or a scanner side project. Not a career AppSec vendor, not a first-time SaaS founder. Think a developer who spent 2026 wiring agents, has 2,000-10,000 X followers of the right kind, and can code enough to ship a scan API with AI help while spending half the day in threads and DMs. The win condition is credibility, not a 50th analyzer check.\n\nWHAT IT DEMANDS\n\nCommunity\n10\nSecurity trust\n9\nTechnical\n6\nSales grit\n8\nInsider\n7\n\nTHE REALITY\n\nFIRST REVENUE\n\n90-120 days\n\nCAPITAL IN\n\n$10K-$30K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card\n\nWHAT YOU'D SELL\n\nThe value ladder.\n\nFree tier: public paste-and-scan at a URL, shareable report, no account. Author tier at $19/mo per server: claim your repo, auto re-scan on every commit, embedded live badge, email on new CVE, listing on a public trust directory sorted by score. Team tier at $99/mo for up to 25 developers: CLI that blocks install until the latest scan passes, Slack alert on any server downgrade, audit log across every machine, Cursor and Claude Code hooks.\n\n1\n\nLEAD MAGNET\n\nPublic Scan Report(Free)\n\nPaste a GitHub URL, npm package, or MCP config; get a shareable report page with a 0-100 score and per-tool findings. No account.\n\n2\n\nFRONTEND\n\nVerified Author Badge($19/mo per server)\n\nClaim your repo, auto re-scan on every commit, live README badge, directory listing. For server publishers who want trust signal.\n\n3\n\nCORE\n\nTeam Install Gate($99/mo (25 devs))\n\nCLI and IDE hooks block install until the latest scan passes. Slack alerts, audit log across every machine, policy rules.\n\n4\n\nCONTINUITY\n\nAgency Audit Workspace($499/mo)\n\nView the full value ladder\n\nTHE PLAN\n\nIf you started today.\nFirst up.\n\nSearch is a dead channel here. Solution-intent queries like MCP vulnerability scanner get 10 searches per month. Buyers do not know to search for the product; they learn about it inside the communities where they already argue about safety. The first 100 customers come from two places and one artifact: r/mcp plus builder X plus a public scan report URL that spreads on its own.\n\nSee the detailed plan\nYear one, on a napkin.\nNAPKIN MATH\n\nWhat the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nMCP registry servers, Dec 9 2026\n86,973\nTop 500 authors contacted by DM in 90 days\n500\nReply rate (assumption, cold DM with pre-scan)\n20%\nFree badge installs from replies\n100\nPaid badge conversion after 60-day trial (assumption)\n25%\nPaid badges, month 6\n25 @ $19/mo\nAuthor ARR, month 6 run rate\n$5,700/yr\nr/mcp + X scan-link posts, 90 days\n~180 posts\nPublic scans run by developers, month 6\n2,000/mo\nTeam tier signup from free scans (assumption, 0.5%)\n10 teams\nPaid teams after trial (assumption, 40%)\n4 @ $99/mo\nTeam ARR, month 6 run rate\n$4,750/yr\nYear one blended ARR (author + team + 1 agency)\n$80K-$120K\n\nYear one gets you to roughly $90K ARR if the directory and badge motion compounds. Most rows are honest assumptions on a market that has never been priced for continuous attestation.\n\nTHE CEILING IF IT COMPOUNDS\n$2M-$4M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\nJam on it with your agent.\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 8/10 for \"Risk scanner that flags dangerous AI agent sk\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nWhat'd you think of this idea?\nChef's kiss\nPretty interesting\nYou didn't bring the heat\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nFeature request\nProblem\nI'd like a reply\nSend feedback\nHide this widget on this device\nFeedback",
+  "status": "not_started",
+  "notes": "",
+  "_source_url": "https://www.ideabrowser.com/hub/ideas/today",
+  "_scraped_at": "2026-12-20T12:56:41.296782+00:00",
+  "_crawl_had_errors": true
+}

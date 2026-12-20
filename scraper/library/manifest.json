@@ -1,6 +1,12 @@
 {
   "ideas": [
     {
+      "id": "2026-12-20",
+      "title": "Risk scanner that flags dangerous AI agent skills before you install them",
+      "path": "library/2026/2026-12-20.json",
+      "had_errors": true
+    },
+    {
       "id": "2026-12-19",
       "title": "QR Release App that Collects and Files Model Releases in Seconds for Photographers",
       "path": "library/2026/2026-12-19.json",
