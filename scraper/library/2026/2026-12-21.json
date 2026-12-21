@@ -1,0 +1,1150 @@
+{
+  "id": "2026-12-21",
+  "date": "2026-12-21",
+  "title": "Software that handles consent, deposits, and aftercare follow-up for tattoo and piercing studios",
+  "tagline": "A working tattoo artist in December is booked almost every day. One posted this week that after sessions her brain is mush and she cannot answer client question...",
+  "badges": [],
+  "description": "A working tattoo artist in December is booked almost every day. One posted this week that after sessions her brain is mush and she cannot answer client questions. Another admits ghosting clients for hours while tattooing. A third says hundreds of DMs never turn into paid work. The shop still runs paper consent forms, chases deposits by hand, and answers the same aftercare questions over Instagram DM. In February 2025, AT&T, T-Mobile, and Verizon stopped delivering unregistered business SMS, so the artist cannot even set up a Twilio number and auto-text aftercare on their own anymore.",
+  "scores": {
+    "opportunity": {
+      "score": null,
+      "label": ""
+    },
+    "problem": {
+      "score": null,
+      "label": ""
+    },
+    "feasibility": {
+      "score": null,
+      "label": ""
+    },
+    "whyNow": {
+      "score": null,
+      "label": ""
+    }
+  },
+  "keywords": [],
+  "marketGap": "",
+  "executionPlan": "",
+  "executionDifficulty": {
+    "score": null,
+    "note": ""
+  },
+  "categorization": {
+    "type": null,
+    "market": null,
+    "target": null,
+    "competitor": null
+  },
+  "communitySignals": {},
+  "communitySignalsDetail": "",
+  "communitySignalsRich": {},
+  "otherCommunitiesExtra": {},
+  "businessFitDeep": {},
+  "scoreCardsDeep": {},
+  "valueEquation": "",
+  "marketMatrix": "",
+  "acpFramework": "",
+  "valueLadderDetail": "",
+  "proofSignals": "",
+  "whyNowDetail": "",
+  "keywordAnalysisDetail": "",
+  "newLayoutSections": {
+    "At a Glance": "Solution searches\n20/mo\nPricing\nFree to $149/mo\nYear one\n$30K-$60K\nCeiling\n$1.5M-$3M ARR\n\nWHAT YOU SELL\n\nStudio Compliance SaaS$79/mo per shop\n\nBIGGEST RISK\n\nTattoo Studio Pro ships every feature at $29/mo, including consent, deposits, and unlimited SMS. If they add a 10DLC-registered aftercare template, the wedge c\u2026\n\nInterested?\nAdd to project\nBuild this idea",
+    "Why Now": "Carriers blocked unregistered appointment texts in Feb 2025\n\nAT A GLANCE\n\nSolution searches\n20/mo\nPricing\nFree to $149/mo\nYear one\n$30K-$60K\nCeiling\n$1.5M-$3M ARR\n\nWHAT YOU SELL\n\nStudio Compliance SaaS$79/mo per shop\n\nBIGGEST RISK\n\nTattoo Studio Pro ships every feature at $29/mo, including consent, deposits, and unlimited SMS. If they add a 10DLC-registered aftercare template, the wedge c\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nCarriers blocked unregistered appointment texts in Feb 2025\n\nFebruary 2025 changed the SMS rules for every US small business. AT&T, T-Mobile, and Verizon stopped delivering any A2P business SMS that was not registered through The Campaign Registry, with no grace period in 2026. Appointment reminders, booking confirmations, and aftercare follow-ups all count. A solo artist can no longer just set up a Twilio number and auto-text aftercare instructions. They need a registered brand, a registered campaign, documented opt-in at booking, and the right disclosure language on every message. That is paperwork most working artists will never do alone, which is the exact opening for a product that bakes 10DLC compliance into a hosted link.\n\nAt the same time the paper side of the job is getting heavier. Every US state except Nevada regulates tattoo and piercing as a licensed activity, with state-specific rules for consent forms, aftercare instructions, age verification, and bloodborne pathogen disclosure. Record retention is tightening to three to seven years in strict states, and California, Florida, and New York inspectors want the paperwork on paper or on a screen on demand. Shops that still run paper waivers in a binder are one inspection away from a fine, and the shops that already switched are using generic tools like Jotform that do not store records by state rule.",
+    "Proof & Signals": "YouTube returns dozens of tattoo aftercare guide videos from brand channels (Sorry Mom, Mad Rabbit) and artist channels, confirming consumers Google and video-search aftercare instead of reading what the shop gave them.\n\nYOUTUBE\n\nThe real status-quo competitor is the DIY stack: paper waivers, Google Calendar, Jotform/Google Forms, Instagram DMs, and whatever card processor the artist already has. Artist threads show shops jumping from paper to generic forms (not to tattoo-built SaaS).\n\nR/TATTOOARTISTS + R/SMALLBUSINESS SYNTHESIS\n\nAs of February 2025, every major US carrier (AT&T, T-Mobile, Verizon) stopped delivering unregistered A2P business SMS, including appointment reminders, with no grace period in 2026. Any small business sending automated texts from a US local number now needs A2P 10DLC brand + campaign registration.\n\nMESSAGEIQ A2P 10DLC GUIDE\n\nTwilio and all A2P SMS senders must register separate 10DLC campaigns for each use case, and salons, studios, and local service businesses sending appointment reminders are explicitly covered. Volume does not exempt small businesses.\n\nTUCO A2P 10DLC GUIDE\nExplore the evidence",
+    "Market Snapshot": "The receipts.\n\nDEMAND\n\nSEARCH\n\n\u201ctattoo aftercare instructions\u201d\n\n8.1K/mo\n-55% YoY\n2026\n\nSEARCH VOLUME\n\nUS \u00b7 PER MO\n\n\u201cpiercing aftercare\u201d\n\n\u25b2 22%\n5.4K/mo\n\n\u201ctattoo consent form\u201d\n\n\u25bc 12%\n1K/mo\n\n\u201ctattoo booking software\u201d\n\n\u25bc 46%\n90/mo\n\nPAIN\n\n7/10 SEVERITY\n\n\u201cNot to mention the hundreds of messages that never actually lead to paid work and just waste time. Which we really don't have. I also think people don't realise how hard tattooing is mentally. When I got home I am so drained.\u201d\n\nX \u00b7 @WillyGTattoo\n\n\u201cFr December is my busiest time tattooing, full sessions almost every day. And at the end of these your brain literally turns to mush. I just have enough energy to just post a pic but not the mental capacity to answer questions and such.\u201d\n\nX \u00b7 @SilentKW\n\n\u201cPpl don't understand how much time tattooing takes, I will ghost u unintentionally for hours. And definitely not stopping to respond to a text, my client comes first sorry.\u201d\n\nX \u00b7 @khennster\n\nAll 8 receipts, and where these people gather",
+    "Whitespace": "MARKET GAP\n\nBoth halves of the wedge are already named products at the brief's price\n\nUnderstand the opening\n\nTHE WEDGE\n\nOne link for consent and deposit, then automatic aftercare texts. No full booking calendar, no POS, no CRM bloat.\n\nThe incumbent to beat: Tattoo Studio Pro\n\nPROOF & SIGNALS\n\nYouTube returns dozens of tattoo aftercare guide videos from brand channels (Sorry Mom, Mad Rabbit) and artist channels, confirming consumers Google and video-search aftercare instead of reading what the shop gave them.\n\nYOUTUBE\n\nThe real status-quo competitor is the DIY stack: paper waivers, Google Calendar, Jotform/Google Forms, Instagram DMs, and whatever card processor the artist already has. Artist threads show shops jumping from paper to generic forms (not to tattoo-built SaaS).\n\nR/TATTOOARTISTS + R/SMALLBUSINESS SYNTHESIS\n\nAs of February 2025, every major US carrier (AT&T, T-Mobile, Verizon) stopped delivering unregistered A2P business SMS, including appointment reminders, with no grace period in 2026. Any small business sending automated texts from a US local number now needs A2P 10DLC brand + campaign registration.\n\nMESSAGEIQ A2P 10DLC GUIDE\n\nTwilio and all A2P SMS senders must register separate 10DLC campaigns for each use case, and salons, studios, and local service businesses sending appointment reminders are explicitly covered. Volume does not exempt small businesses.\n\nTUCO A2P 10DLC GUIDE\nExplore the evidence",
+    "Who You're Up Against": "10 PLAYERS\n\nWaivepad\n\nAlready sells a tattoo-template digital consent form with tablet mode, free to try, promoted directly inside r/TattooArtists by the maker (5 months ago).\n\nBooksy\n\nCharges $29.99/mo for the first user plus $20/mo per additional staff member (up to 9), jumping to $119.99/mo for unlimited staff; it is a general beauty/wellness platform with a consumer marketplace, no tattoo-specific workflows.\n\nPorter\n\nA tattoo-built all-in-one with three paid plans: Artist Essentials $35/mo (calendar, deposits, reminders, no consent forms), Artist Pro $65/mo (adds automated consent/waivers + 100 SMS, 250 marketing emails), Studio Pro $250/mo (unlimited artists + commission splits).\n\nTattoo Studio Pro\n\nINCUMBENT\n\nA tattoo-built all-in-one starting at $29/mo Solo with every feature included on every plan: consent forms signed before sit-down, deposits via your own Stripe, unlimited SMS reminders with no per-text charge, Crew at $69/mo (5 staff), unlimited staff plan at $119.99/mo.\n\nwaivers.tattoo\n\nA hyper-focused standalone: $50/year or $5/month per shop, unlimited waivers, unlimited artists, searchable storage, custom subdomain, English + Spanish.\n\nApprentice\n\nA tattoo-first app with a free plan that includes booking, deposits, consent, and a flash gallery for up to 50 clients; Pro at $24.99/mo and Studio Pro at $59.99/mo for three artists.\n\nSquare Appointments\n\nThe generic DIY stack most tattoo artists fall back to: deposits and prepayments on every plan, generic e-signature contracts at booking (not tattoo consent forms), commission tracking only on paid plans.\n\nVagaro\n\nA salon/beauty all-in-one used by tattoo shops: deposits and prepayments with custom percentages, custom intake and consent forms, in-person processing at 2.2% + $0.19.",
+    "People Are Asking For It": "REDDIT\n\n\u201cHi all! I do admin at a local tattoo shop and we started using jotforms as a digital version of our consent forms/ liability waivers.\u201d\n\nr/smallbusiness \u00b7 r/smallbusiness post author\n\n\u201cI've been tattooing for a few years and always used paper waivers. But with more clients booking online and coming in from IG, I wanted something smoother.\u201d\n\nr/tattooscratchers \u00b7 r/tattooscratchers post author\n\n\u201cWhat are you all using for online consent forms? & does it give the option for the clients ID to be attached? I like the idea of going paperless but...\u201d\n\nr/bodypiercers \u00b7 r/bodypiercers post author",
+    "The Verdict": "Should you build this?\n\nREASONS TO BUILD\n\nArtists are posting the exact pain this week on X with real engagement, and the Reddit threads on deposits, waivers, and aftercare each pull 40 to 80 plus comments, so the pain is loud and current, not inferred.\nCarriers turned off unregistered business SMS in Feb 2025 with no grace period, which means every shop sending aftercare texts from a personal Twilio setup is now broken and does not know it, a real wedge the generic tools have not priced for.\nThe piercer side of the market is underserved and tighter on compliance, with r/bodypiercers actively asking for online consent form tools, and Multi-State Guest Artist piercers can pay $149 a month without blinking.\nA working piercer or ex-shop manager with a Reddit handle can ship the app in 8 weeks with coding agents and own the first 100 shops from conventions and subreddit comments, which is a genuine moat a generalist SaaS founder cannot buy.\n\nREASONS TO NOT BUILD\n\nTattoo Studio Pro ships every feature on every plan from $29 a month and could add a 10DLC aftercare template next quarter, which closes the wedge overnight.\nSearch is dead: the exact wedge phrases each return 0 US searches a month, so there is no paid acquisition channel and the first 100 shops is a year of unpaid Reddit and convention work.\nA2P 10DLC brand registration per shop is a per-customer operational drag on a $79/mo SaaS, and any delivery failure burns trust at a shop that already distrusts software.\nConsent forms must hold up at a state health inspection, so one rejected form in California or New York becomes a Reddit thread that kills the brand, and a lawyer per strict state is overhead the price cannot carry alone.\nRoast it with your agent",
+    "Founder Fit": "Not every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo builders with tattoo or piercing industry experience and SaaS skills\nTeams combining studio-community sales with secure forms and messaging expertise\nFounders without access to artists or small-studio buyers\nTeams lacking privacy, consent, or customer-discovery expertise\n\nA working piercer or ex-shop manager with a Reddit presence and a van. Not a generalist SaaS founder.\n\nWHAT IT DEMANDS\n\nCommunity\n10\nDomain depth\n9\nSales grit\n8\nBuild\n3\nCapital\n5\n\nTHE REALITY\n\nFIRST REVENUE\n\n90-120 days\n\nCAPITAL IN\n\n$15K-$40K\n\nDIFFICULTY\n\nHigh\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card",
+    "What You'd Sell": "The value ladder.\n\nFrontend buy-in is the state-specific consent template pack. Core is a monthly SaaS that handles consent, deposit link, and the 10DLC-registered aftercare SMS the shop legally cannot run itself after Feb 2025. Continuity is per-state compliance updates and signed-waiver archival for the 3-7 year retention window strict states now require.\n\n1\n\nLEAD MAGNET\n\nState Consent Pack(Free)\n\nPDF of a compliant consent form for one state, gated by shop email. Pulls the health-inspector-ready angle into the inbox.\n\n2\n\nFRONTEND\n\nCompliance Starter($149 one-time)\n\nState-specific consent template, deposit link, and setup of the 10DLC SMS brand registration. One-time fee gets the shop legal.\n\n3\n\nCORE\n\nStudio Compliance SaaS($79/mo per shop)\n\nHosted consent + deposit link, aftercare SMS on a registered A2P number, 7-year archival. Priced above Tattoo Studio Pro because the aftercare texts actually deliver.\n\n4\n\nCONTINUITY\n\nMulti-State Guest Artist($149/mo)\n\nView the full value ladder",
+    "The Plan": "If you started today.\nFirst up.\n\nSearch is dead for this product. The exact wedge phrases (\"tattoo deposit booking\", \"tattoo client waiver online\", \"tattoo no show deposit\", \"aftercare text reminders\", \"digital consent form tattoo\") each return 0 US searches a month. The best solution term, \"tattoo booking software\", gets 90 a month at a $93 CPC. Running Google Ads will cost more per click than the monthly subscription. The first 100 customers come from the places where artists actually ask each other what tool to use.\n\nSee the detailed plan\nYear one, on a napkin.",
+    "Napkin Math": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nReddit comments + state PDFs: email leads/mo\n250\nEmail to Compliance Starter $149 (assumption, 4%)\n10/mo\nFrontend revenue / month\n$1,490\nStarter to Core SaaS $79/mo (assumption, 30%)\n3 shops/mo\nNet new paying shops / month (90% keep)\n~2.7\nPaying shops end of year 1\n~32\nYear 1 SaaS MRR exit\n$2,528\nYear 1 total revenue (frontend + SaaS)\n~$32K\n\nIf the founder lives in the subs for a year and books two conventions, 70 paying shops at $79 is plausible. Most rows below are assumptions; only the price points and shop count are sourced.\n\nTHE CEILING IF IT COMPOUNDS\n$1.5M-$3M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 7/10 for \"Software that handles consent, deposits, and\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nProblem\nI'd like a reply\n2026"
+  },
+  "newLayoutExpandedSections": {
+    "The Full Timing Case": {
+      "text": "7\n/10\nTIMING\n\nFeb 2025 carrier shutdown of unregistered A2P SMS plus 3-7 year state retention rules create a compliance wedge the current tattoo tools have not fully priced for.\n\nFebruary 2025 changed the SMS rules for every US small business. AT&T, T-Mobile, and Verizon stopped delivering any A2P business SMS that was not registered through The Campaign Registry, with no grace period in 2026. Appointment reminders, booking confirmations, and aftercare follow-ups all count. A solo artist can no longer just set up a Twilio number and auto-text aftercare instructions. They need a registered brand, a registered campaign, documented opt-in at booking, and the right disclosure language on every message. That is paperwork most working artists will never do alone, which is the exact opening for a product that bakes 10DLC compliance into a hosted link.\n\nAt the same time the paper side of the job is getting heavier. Every US state except Nevada regulates tattoo and piercing as a licensed activity, with state-specific rules for consent forms, aftercare instructions, age verification, and bloodborne pathogen disclosure. Record retention is tightening to three to seven years in strict states, and California, Florida, and New York inspectors want the paperwork on paper or on a screen on demand. Shops that still run paper waivers in a binder are one inspection away from a fine, and the shops that already switched are using generic tools like Jotform that do not store records by state rule.\n\nThe demand side is also moving. The US tattoo studio industry is $1.4 billion in 2026 and grew to 21,573 shops, up 1.2% on the year, with revenue per shop climbing while the shop count stays flat. Instagram drives 60%+ of new bookings for many artists, and the follower-to-inquiry ratio has gotten worse every year since 2022, which forces bookings deeper into DM conversation where the consent link and deposit link have to travel. The named incumbents noticed: Porter, Tattoo Studio Pro, Apprentice, waivers.tattoo, and a Dec 9, 2026 indie launch are all pushing the same consent + deposit + SMS bundle right now.\n\nTHE SIGNALS\n\nFeb 2025: US carriers stopped delivering unregistered A2P appointment-reminder texts, no grace period. Any automated aftercare SMS now needs 10DLC brand + campaign registration.\nEvery US state except Nevada regulates tattoo and piercing, and record retention for consent forms is tightening to 3-7 years in strict states.\n$1.4 billion US tattoo market in 2026, 21,573 shops (+1.2% YoY), revenue per shop rising, employment up 4.5% CAGR since 2021.\nInstagram drives 60%+ of new bookings and the follower-to-inquiry ratio has fallen every year since 2022, pushing more of the job into DM.\nIncumbents and indie builders shipped tattoo-specific consent + deposit + SMS products inside the last 12 months, including a Dec 9, 2026 indie launch.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Tattoo Studio Pro": "https://tattoostudiopro.com/pricing/",
+        "MessageIQ A2P 10DLC guide": "https://messageiq.io/blogs/10dlc-registration-sms-compliance/",
+        "Tuco A2P 10DLC guide": "https://tuco.ai/a2p-10dlc",
+        "blog.a11yfix.dev": "https://blog.a11yfix.dev/guide/tattoo-piercing-studios/",
+        "Apprentice state licensing guide": "https://useapprentice.com/blog/tattoo-studio-requirements-by-state-a-licensing-guide",
+        "\u201cNot to mention the hundreds of messages that never actually lead to paid work and just waste time. Which we really don't have. I also think people don't realise how hard tattooing is mentally. When I": "https://x.com/WillyGTattoo/status/2131044575686860919",
+        "\u201cFr December is my busiest time tattooing, full sessions almost every day. And at the end of these your brain literally turns to mush. I just have enough energy to just post a pic but not the mental c": "https://x.com/SilentKW/status/2131158526819213322",
+        "\u201cPpl don't understand how much time tattooing takes, I will ghost u unintentionally for hours. And definitely not stopping to respond to a text, my client comes first sorry.\u201d\n\nX \u00b7 @khennster": "https://x.com/khennster/status/2131290832263426088",
+        "YOUTUBE": "https://www.youtube.com/results?search_query=tattoo+aftercare+instructions+guide",
+        "R/TATTOOARTISTS + R/SMALLBUSINESS SYNTHESIS": "https://www.reddit.com/r/TattooArtists/comments/1njig5s/what_tattoo_software_do_most_of_you_use/",
+        "MESSAGEIQ A2P 10DLC GUIDE": "https://messageiq.io/blogs/10dlc-registration-sms-compliance/",
+        "TUCO A2P 10DLC GUIDE": "https://tuco.ai/a2p-10dlc",
+        "Waivepad\n\nAlready sells a tattoo-template digital consent form with tablet mode, free to try, promoted directly inside r/TattooArtists by the maker (5 months ago).": "https://www.reddit.com/r/TattooArtists/comments/1u9gsn6/digital_consent_forms/",
+        "Booksy\n\nCharges $29.99/mo for the first user plus $20/mo per additional staff member (up to 9), jumping to $119.99/mo for unlimited staff; it is a general beauty/wellness platform with a consumer mark": "https://biz.booksy.com/en-us/pricing",
+        "Porter\n\nA tattoo-built all-in-one with three paid plans: Artist Essentials $35/mo (calendar, deposits, reminders, no consent forms), Artist Pro $65/mo (adds automated consent/waivers + 100 SMS, 250 ma": "https://www.getporter.io/pricing",
+        "Tattoo Studio Pro\n\nINCUMBENT\n\nA tattoo-built all-in-one starting at $29/mo Solo with every feature included on every plan: consent forms signed before sit-down, deposits via your own Stripe, unlimited": "https://tattoostudiopro.com/pricing/",
+        "waivers.tattoo\n\nA hyper-focused standalone: $50/year or $5/month per shop, unlimited waivers, unlimited artists, searchable storage, custom subdomain, English + Spanish.": "https://www.waivers.tattoo/",
+        "Apprentice\n\nA tattoo-first app with a free plan that includes booking, deposits, consent, and a flash gallery for up to 50 clients; Pro at $24.99/mo and Studio Pro at $59.99/mo for three artists.": "https://useapprentice.com/",
+        "Square Appointments\n\nThe generic DIY stack most tattoo artists fall back to: deposits and prepayments on every plan, generic e-signature contracts at booking (not tattoo consent forms), commission tra": "https://squareup.com/us/en/appointments",
+        "Vagaro\n\nA salon/beauty all-in-one used by tattoo shops: deposits and prepayments with custom percentages, custom intake and consent forms, in-person processing at 2.2% + $0.19.": "https://www.vagaro.com/learn/best-tattoo-studio-software",
+        "\u201cHi all! I do admin at a local tattoo shop and we started using jotforms as a digital version of our consent forms/ liability waivers.\u201d\n\nr/smallbusiness \u00b7 r/smallbusiness post author": "https://www.reddit.com/r/smallbusiness/comments/1s1sw8u/digital_consent_forms/",
+        "\u201cI've been tattooing for a few years and always used paper waivers. But with more clients booking online and coming in from IG, I wanted something smoother.\u201d\n\nr/tattooscratchers \u00b7 r/tattooscratchers p": "https://www.reddit.com/r/tattooscratchers/comments/1m9undf/how_are_you_all_handling_waivers_and_consent/",
+        "\u201cWhat are you all using for online consent forms? & does it give the option for the clients ID to be attached? I like the idea of going paperless but...\u201d\n\nr/bodypiercers \u00b7 r/bodypiercers post author": "https://www.reddit.com/r/bodypiercers/comments/1hpeper/online_consent_forms/"
+      }
+    },
+    "Proof & Signals (Full)": {
+      "text": "THE HARD NUMBERS\n\nYouTube returns dozens of tattoo aftercare guide videos from brand channels (Sorry Mom, Mad Rabbit) and artist channels, confirming consumers Google and video-search aftercare instead of reading what the shop gave them.\n\nYOUTUBE\n\nThe real status-quo competitor is the DIY stack: paper waivers, Google Calendar, Jotform/Google Forms, Instagram DMs, and whatever card processor the artist already has. Artist threads show shops jumping from paper to generic forms (not to tattoo-built SaaS).\n\nR/TATTOOARTISTS + R/SMALLBUSINESS SYNTHESIS\n\nAs of February 2025, every major US carrier (AT&T, T-Mobile, Verizon) stopped delivering unregistered A2P business SMS, including appointment reminders, with no grace period in 2026. Any small business sending automated texts from a US local number now needs A2P 10DLC brand + campaign registration.\n\nMESSAGEIQ A2P 10DLC GUIDE\n\nTwilio and all A2P SMS senders must register separate 10DLC campaigns for each use case, and salons, studios, and local service businesses sending appointment reminders are explicitly covered. Volume does not exempt small businesses.\n\nTUCO A2P 10DLC GUIDE\n\nPEOPLE ARE ASKING FOR IT\n\n\u201cHi all! I do admin at a local tattoo shop and we started using jotforms as a digital version of our consent forms/ liability waivers.\u201d\n\nr/smallbusiness \u00b7 r/smallbusiness post author\n\n\u201cI've been tattooing for a few years and always used paper waivers. But with more clients booking online and coming in from IG, I wanted something smoother.\u201d\n\nr/tattooscratchers \u00b7 r/tattooscratchers post author\n\n\u201cWhat are you all using for online consent forms? & does it give the option for the clients ID to be attached? I like the idea of going paperless but...\u201d\n\nr/bodypiercers \u00b7 r/bodypiercers post author\n\nWHAT THE RESEARCH SAYS\n\nAdjacent demand is credible; demand for this exact product is not yet proven\nThe feature bundle already has substantial competition\nNo supplied evidence of paid pilots, pre-orders, or product-specific conversion\n\nThe analyses point to a real workflow category: businesses already use and pay for booking, deposits, digital forms, reminders, and client-management tools, while consumers actively seek tattoo aftercare information. But those are adjacent signals, not proof that independent artists will adopt another tool or pay for this particular combination. Existing products already overlap heavily, and the supplied data includes no customer interviews, paid pilots, or wallet-test results. Treat this as a research and paid-pilot opportunity, not validated product demand.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Tattoo Studio Pro": "https://tattoostudiopro.com/pricing/",
+        "MessageIQ A2P 10DLC guide": "https://messageiq.io/blogs/10dlc-registration-sms-compliance/",
+        "Tuco A2P 10DLC guide": "https://tuco.ai/a2p-10dlc",
+        "blog.a11yfix.dev": "https://blog.a11yfix.dev/guide/tattoo-piercing-studios/",
+        "Apprentice state licensing guide": "https://useapprentice.com/blog/tattoo-studio-requirements-by-state-a-licensing-guide",
+        "\u201cNot to mention the hundreds of messages that never actually lead to paid work and just waste time. Which we really don't have. I also think people don't realise how hard tattooing is mentally. When I": "https://x.com/WillyGTattoo/status/2131044575686860919",
+        "\u201cFr December is my busiest time tattooing, full sessions almost every day. And at the end of these your brain literally turns to mush. I just have enough energy to just post a pic but not the mental c": "https://x.com/SilentKW/status/2131158526819213322",
+        "\u201cPpl don't understand how much time tattooing takes, I will ghost u unintentionally for hours. And definitely not stopping to respond to a text, my client comes first sorry.\u201d\n\nX \u00b7 @khennster": "https://x.com/khennster/status/2131290832263426088",
+        "YOUTUBE": "https://www.youtube.com/results?search_query=tattoo+aftercare+instructions+guide",
+        "R/TATTOOARTISTS + R/SMALLBUSINESS SYNTHESIS": "https://www.reddit.com/r/TattooArtists/comments/1njig5s/what_tattoo_software_do_most_of_you_use/",
+        "MESSAGEIQ A2P 10DLC GUIDE": "https://messageiq.io/blogs/10dlc-registration-sms-compliance/",
+        "TUCO A2P 10DLC GUIDE": "https://tuco.ai/a2p-10dlc",
+        "Waivepad\n\nAlready sells a tattoo-template digital consent form with tablet mode, free to try, promoted directly inside r/TattooArtists by the maker (5 months ago).": "https://www.reddit.com/r/TattooArtists/comments/1u9gsn6/digital_consent_forms/",
+        "Booksy\n\nCharges $29.99/mo for the first user plus $20/mo per additional staff member (up to 9), jumping to $119.99/mo for unlimited staff; it is a general beauty/wellness platform with a consumer mark": "https://biz.booksy.com/en-us/pricing",
+        "Porter\n\nA tattoo-built all-in-one with three paid plans: Artist Essentials $35/mo (calendar, deposits, reminders, no consent forms), Artist Pro $65/mo (adds automated consent/waivers + 100 SMS, 250 ma": "https://www.getporter.io/pricing",
+        "Tattoo Studio Pro\n\nINCUMBENT\n\nA tattoo-built all-in-one starting at $29/mo Solo with every feature included on every plan: consent forms signed before sit-down, deposits via your own Stripe, unlimited": "https://tattoostudiopro.com/pricing/",
+        "waivers.tattoo\n\nA hyper-focused standalone: $50/year or $5/month per shop, unlimited waivers, unlimited artists, searchable storage, custom subdomain, English + Spanish.": "https://www.waivers.tattoo/",
+        "Apprentice\n\nA tattoo-first app with a free plan that includes booking, deposits, consent, and a flash gallery for up to 50 clients; Pro at $24.99/mo and Studio Pro at $59.99/mo for three artists.": "https://useapprentice.com/",
+        "Square Appointments\n\nThe generic DIY stack most tattoo artists fall back to: deposits and prepayments on every plan, generic e-signature contracts at booking (not tattoo consent forms), commission tra": "https://squareup.com/us/en/appointments",
+        "Vagaro\n\nA salon/beauty all-in-one used by tattoo shops: deposits and prepayments with custom percentages, custom intake and consent forms, in-person processing at 2.2% + $0.19.": "https://www.vagaro.com/learn/best-tattoo-studio-software",
+        "\u201cHi all! I do admin at a local tattoo shop and we started using jotforms as a digital version of our consent forms/ liability waivers.\u201d\n\nr/smallbusiness \u00b7 r/smallbusiness post author": "https://www.reddit.com/r/smallbusiness/comments/1s1sw8u/digital_consent_forms/",
+        "\u201cI've been tattooing for a few years and always used paper waivers. But with more clients booking online and coming in from IG, I wanted something smoother.\u201d\n\nr/tattooscratchers \u00b7 r/tattooscratchers p": "https://www.reddit.com/r/tattooscratchers/comments/1m9undf/how_are_you_all_handling_waivers_and_consent/",
+        "\u201cWhat are you all using for online consent forms? & does it give the option for the clients ID to be attached? I like the idea of going paperless but...\u201d\n\nr/bodypiercers \u00b7 r/bodypiercers post author": "https://www.reddit.com/r/bodypiercers/comments/1hpeper/online_consent_forms/"
+      }
+    },
+    "The Opening (Full Market Analysis)": {
+      "text": "The real status-quo competitor is still the DIY stack: paper waivers, Google Calendar, Jotform for the form, Instagram DMs for the aftercare questions, and whatever card reader the artist already has. Reddit threads show shops actively moving off paper to Jotform or Google Forms, not to a tattoo-specific tool. The product has to beat $0 on the counter and $8 on Stripe, not beat Porter.\n\nStandalone waiver tools: waivers.tattoo at $100/year, eWaiverPro from $35/mo, Smartwaiver/WaiverForever/WaiverSign from $19/mo, Wavrr, WaiverFile from $19/mo for 150 waivers.\n\nSalon all-in-ones used by tattoo shops: Booksy from $29.99/mo + $20/seat, Vagaro from $29.99/mo, Square Appointments (generic contracts, free tier), Fresha, GlossGenius.\n\nThe real status quo: paper waivers, Google Calendar, Jotform, Instagram DMs, and whatever card processor is already on the counter.\n\nRecent entrant proving the wedge is hot: indie builder on X shipped a free + $8/mo deposit-booking-consent tracker on December 9, 2026.\n\nYour way in: One link for consent and deposit, then automatic aftercare texts. No full booking calendar, no POS, no CRM bloat.\n\nThe incumbent to beat: Tattoo Studio Pro\n\nWHO\u2019S ALREADY IN THE MARKET\n\nWaivepad\n\nAlready sells a tattoo-template digital consent form with tablet mode, free to try, promoted directly inside r/TattooArtists by the maker (5 months ago).\n\nBooksy\n\nCharges $29.99/mo for the first user plus $20/mo per additional staff member (up to 9), jumping to $119.99/mo for unlimited staff; it is a general beauty/wellness platform with a consumer marketplace, no tattoo-specific workflows.\n\nPorter\n\nA tattoo-built all-in-one with three paid plans: Artist Essentials $35/mo (calendar, deposits, reminders, no consent forms), Artist Pro $65/mo (adds automated consent/waivers + 100 SMS, 250 marketing emails), Studio Pro $250/mo (unlimited artists + commission splits).\n\nTattoo Studio Pro\n\nINCUMBENT\n\nA tattoo-built all-in-one starting at $29/mo Solo with every feature included on every plan: consent forms signed before sit-down, deposits via your own Stripe, unlimited SMS reminders with no per-text charge, Crew at $69/mo (5 staff), unlimited staff plan at $119.99/mo.\n\nwaivers.tattoo\n\nA hyper-focused standalone: $50/year or $5/month per shop, unlimited waivers, unlimited artists, searchable storage, custom subdomain, English + Spanish.\n\nApprentice\n\nA tattoo-first app with a free plan that includes booking, deposits, consent, and a flash gallery for up to 50 clients; Pro at $24.99/mo and Studio Pro at $59.99/mo for three artists.\n\nSquare Appointments\n\nThe generic DIY stack most tattoo artists fall back to: deposits and prepayments on every plan, generic e-signature contracts at booking (not tattoo consent forms), commission tracking only on paid plans.\n\nVagaro\n\nA salon/beauty all-in-one used by tattoo shops: deposits and prepayments with custom percentages, custom intake and consent forms, in-person processing at 2.2% + $0.19.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Tattoo Studio Pro": "https://tattoostudiopro.com/pricing/",
+        "MessageIQ A2P 10DLC guide": "https://messageiq.io/blogs/10dlc-registration-sms-compliance/",
+        "Tuco A2P 10DLC guide": "https://tuco.ai/a2p-10dlc",
+        "blog.a11yfix.dev": "https://blog.a11yfix.dev/guide/tattoo-piercing-studios/",
+        "Apprentice state licensing guide": "https://useapprentice.com/blog/tattoo-studio-requirements-by-state-a-licensing-guide",
+        "\u201cNot to mention the hundreds of messages that never actually lead to paid work and just waste time. Which we really don't have. I also think people don't realise how hard tattooing is mentally. When I": "https://x.com/WillyGTattoo/status/2131044575686860919",
+        "\u201cFr December is my busiest time tattooing, full sessions almost every day. And at the end of these your brain literally turns to mush. I just have enough energy to just post a pic but not the mental c": "https://x.com/SilentKW/status/2131158526819213322",
+        "\u201cPpl don't understand how much time tattooing takes, I will ghost u unintentionally for hours. And definitely not stopping to respond to a text, my client comes first sorry.\u201d\n\nX \u00b7 @khennster": "https://x.com/khennster/status/2131290832263426088",
+        "YOUTUBE": "https://www.youtube.com/results?search_query=tattoo+aftercare+instructions+guide",
+        "R/TATTOOARTISTS + R/SMALLBUSINESS SYNTHESIS": "https://www.reddit.com/r/TattooArtists/comments/1njig5s/what_tattoo_software_do_most_of_you_use/",
+        "MESSAGEIQ A2P 10DLC GUIDE": "https://messageiq.io/blogs/10dlc-registration-sms-compliance/",
+        "TUCO A2P 10DLC GUIDE": "https://tuco.ai/a2p-10dlc",
+        "Waivepad\n\nAlready sells a tattoo-template digital consent form with tablet mode, free to try, promoted directly inside r/TattooArtists by the maker (5 months ago).": "https://www.reddit.com/r/TattooArtists/comments/1u9gsn6/digital_consent_forms/",
+        "Booksy\n\nCharges $29.99/mo for the first user plus $20/mo per additional staff member (up to 9), jumping to $119.99/mo for unlimited staff; it is a general beauty/wellness platform with a consumer mark": "https://biz.booksy.com/en-us/pricing",
+        "Porter\n\nA tattoo-built all-in-one with three paid plans: Artist Essentials $35/mo (calendar, deposits, reminders, no consent forms), Artist Pro $65/mo (adds automated consent/waivers + 100 SMS, 250 ma": "https://www.getporter.io/pricing",
+        "Tattoo Studio Pro\n\nINCUMBENT\n\nA tattoo-built all-in-one starting at $29/mo Solo with every feature included on every plan: consent forms signed before sit-down, deposits via your own Stripe, unlimited": "https://tattoostudiopro.com/pricing/",
+        "waivers.tattoo\n\nA hyper-focused standalone: $50/year or $5/month per shop, unlimited waivers, unlimited artists, searchable storage, custom subdomain, English + Spanish.": "https://www.waivers.tattoo/",
+        "Apprentice\n\nA tattoo-first app with a free plan that includes booking, deposits, consent, and a flash gallery for up to 50 clients; Pro at $24.99/mo and Studio Pro at $59.99/mo for three artists.": "https://useapprentice.com/",
+        "Square Appointments\n\nThe generic DIY stack most tattoo artists fall back to: deposits and prepayments on every plan, generic e-signature contracts at booking (not tattoo consent forms), commission tra": "https://squareup.com/us/en/appointments",
+        "Vagaro\n\nA salon/beauty all-in-one used by tattoo shops: deposits and prepayments with custom percentages, custom intake and consent forms, in-person processing at 2.2% + $0.19.": "https://www.vagaro.com/learn/best-tattoo-studio-software",
+        "\u201cHi all! I do admin at a local tattoo shop and we started using jotforms as a digital version of our consent forms/ liability waivers.\u201d\n\nr/smallbusiness \u00b7 r/smallbusiness post author": "https://www.reddit.com/r/smallbusiness/comments/1s1sw8u/digital_consent_forms/",
+        "\u201cI've been tattooing for a few years and always used paper waivers. But with more clients booking online and coming in from IG, I wanted something smoother.\u201d\n\nr/tattooscratchers \u00b7 r/tattooscratchers p": "https://www.reddit.com/r/tattooscratchers/comments/1m9undf/how_are_you_all_handling_waivers_and_consent/",
+        "\u201cWhat are you all using for online consent forms? & does it give the option for the clients ID to be attached? I like the idea of going paperless but...\u201d\n\nr/bodypiercers \u00b7 r/bodypiercers post author": "https://www.reddit.com/r/bodypiercers/comments/1hpeper/online_consent_forms/"
+      }
+    },
+    "The Detailed Plan": {
+      "text": "Launch a mobile-first SaaS that gives tattoo and piercing studios one client link for consent, deposit status, and scheduled aftercare\u2014without replacing their booking tools. Start with manual appointment setup, hosted checkout, and SMS/email integrations, then validate demand through 5\u201310 paid pilots. Next, add the integrations and multi-staff plans customers request most; can this reach 100 paying studios by month 12?\n\nTHE FIRST MOVES\n\n1\nWithin 2 days, create an interview script and contact 20 independent artists or studio owners about their last appointment-preparation workflow.\n2\nWithin 5 days, map and compare at least five relevant competitors\u2019 forms, deposit handling, aftercare features, integrations, and subscription prices.\n3\nWithin 7 days, create a clickable client-link prototype and landing page; ask qualified studios to commit to a paid pilot before building the full SaaS.\n\nTHE MVP\n\nBuild a mobile-first SaaS workflow with a shareable client link, appointment-linked consent and version history, hosted deposit link or payment-status tracking, and scheduled studio-approved SMS/email. Start with manual appointment setup and exportable records; defer deep integrations until paid pilots show which ones matter.\n\nWHERE THE FIRST USERS COME FROM\n\nFounder-led outreach to local artists and studios \u00b7 Direct conversations reveal real workflow failures and reach the actual SaaS buyer\n\nArtist forums and social communities \u00b7 Artist communities provide access to practitioners and practical feedback\n\nInstagram and YouTube \u00b7 Practical demonstrations can show the full client journey more clearly than feature lists\n\nTIMELINE\n\n1-2 weeks\n\nBUDGET\n\n$0-10K\n\nTHE MILESTONE\n\nBy month 12, reach 100 paying studios with repeat use across multiple appointment cycles, measurable reductions in manual follow-up, and monthly churn below 8%.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Tattoo Studio Pro": "https://tattoostudiopro.com/pricing/",
+        "MessageIQ A2P 10DLC guide": "https://messageiq.io/blogs/10dlc-registration-sms-compliance/",
+        "Tuco A2P 10DLC guide": "https://tuco.ai/a2p-10dlc",
+        "blog.a11yfix.dev": "https://blog.a11yfix.dev/guide/tattoo-piercing-studios/",
+        "Apprentice state licensing guide": "https://useapprentice.com/blog/tattoo-studio-requirements-by-state-a-licensing-guide",
+        "\u201cNot to mention the hundreds of messages that never actually lead to paid work and just waste time. Which we really don't have. I also think people don't realise how hard tattooing is mentally. When I": "https://x.com/WillyGTattoo/status/2131044575686860919",
+        "\u201cFr December is my busiest time tattooing, full sessions almost every day. And at the end of these your brain literally turns to mush. I just have enough energy to just post a pic but not the mental c": "https://x.com/SilentKW/status/2131158526819213322",
+        "\u201cPpl don't understand how much time tattooing takes, I will ghost u unintentionally for hours. And definitely not stopping to respond to a text, my client comes first sorry.\u201d\n\nX \u00b7 @khennster": "https://x.com/khennster/status/2131290832263426088",
+        "YOUTUBE": "https://www.youtube.com/results?search_query=tattoo+aftercare+instructions+guide",
+        "R/TATTOOARTISTS + R/SMALLBUSINESS SYNTHESIS": "https://www.reddit.com/r/TattooArtists/comments/1njig5s/what_tattoo_software_do_most_of_you_use/",
+        "MESSAGEIQ A2P 10DLC GUIDE": "https://messageiq.io/blogs/10dlc-registration-sms-compliance/",
+        "TUCO A2P 10DLC GUIDE": "https://tuco.ai/a2p-10dlc",
+        "Waivepad\n\nAlready sells a tattoo-template digital consent form with tablet mode, free to try, promoted directly inside r/TattooArtists by the maker (5 months ago).": "https://www.reddit.com/r/TattooArtists/comments/1u9gsn6/digital_consent_forms/",
+        "Booksy\n\nCharges $29.99/mo for the first user plus $20/mo per additional staff member (up to 9), jumping to $119.99/mo for unlimited staff; it is a general beauty/wellness platform with a consumer mark": "https://biz.booksy.com/en-us/pricing",
+        "Porter\n\nA tattoo-built all-in-one with three paid plans: Artist Essentials $35/mo (calendar, deposits, reminders, no consent forms), Artist Pro $65/mo (adds automated consent/waivers + 100 SMS, 250 ma": "https://www.getporter.io/pricing",
+        "Tattoo Studio Pro\n\nINCUMBENT\n\nA tattoo-built all-in-one starting at $29/mo Solo with every feature included on every plan: consent forms signed before sit-down, deposits via your own Stripe, unlimited": "https://tattoostudiopro.com/pricing/",
+        "waivers.tattoo\n\nA hyper-focused standalone: $50/year or $5/month per shop, unlimited waivers, unlimited artists, searchable storage, custom subdomain, English + Spanish.": "https://www.waivers.tattoo/",
+        "Apprentice\n\nA tattoo-first app with a free plan that includes booking, deposits, consent, and a flash gallery for up to 50 clients; Pro at $24.99/mo and Studio Pro at $59.99/mo for three artists.": "https://useapprentice.com/",
+        "Square Appointments\n\nThe generic DIY stack most tattoo artists fall back to: deposits and prepayments on every plan, generic e-signature contracts at booking (not tattoo consent forms), commission tra": "https://squareup.com/us/en/appointments",
+        "Vagaro\n\nA salon/beauty all-in-one used by tattoo shops: deposits and prepayments with custom percentages, custom intake and consent forms, in-person processing at 2.2% + $0.19.": "https://www.vagaro.com/learn/best-tattoo-studio-software",
+        "\u201cHi all! I do admin at a local tattoo shop and we started using jotforms as a digital version of our consent forms/ liability waivers.\u201d\n\nr/smallbusiness \u00b7 r/smallbusiness post author": "https://www.reddit.com/r/smallbusiness/comments/1s1sw8u/digital_consent_forms/",
+        "\u201cI've been tattooing for a few years and always used paper waivers. But with more clients booking online and coming in from IG, I wanted something smoother.\u201d\n\nr/tattooscratchers \u00b7 r/tattooscratchers p": "https://www.reddit.com/r/tattooscratchers/comments/1m9undf/how_are_you_all_handling_waivers_and_consent/",
+        "\u201cWhat are you all using for online consent forms? & does it give the option for the clients ID to be attached? I like the idea of going paperless but...\u201d\n\nr/bodypiercers \u00b7 r/bodypiercers post author": "https://www.reddit.com/r/bodypiercers/comments/1hpeper/online_consent_forms/"
+      }
+    },
+    "The Full Value Ladder": {
+      "text": "1\n\nLEAD MAGNET\n\nState Consent Pack(Free)\n\nPDF of a compliant consent form for one state, gated by shop email. Pulls the health-inspector-ready angle into the inbox.\n\n2\n\nFRONTEND\n\nCompliance Starter($149 one-time)\n\nState-specific consent template, deposit link, and setup of the 10DLC SMS brand registration. One-time fee gets the shop legal.\n\n3\n\nCORE\n\nStudio Compliance SaaS($79/mo per shop)\n\nHosted consent + deposit link, aftercare SMS on a registered A2P number, 7-year archival. Priced above Tattoo Studio Pro because the aftercare texts actually deliver.\n\n4\n\nCONTINUITY\n\nMulti-State Guest Artist($149/mo)\n\nFor travelers and piercers working 3+ states a year: consent that auto-swaps per state, per-state record retention, priority SMS throughput.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Tattoo Studio Pro": "https://tattoostudiopro.com/pricing/",
+        "MessageIQ A2P 10DLC guide": "https://messageiq.io/blogs/10dlc-registration-sms-compliance/",
+        "Tuco A2P 10DLC guide": "https://tuco.ai/a2p-10dlc",
+        "blog.a11yfix.dev": "https://blog.a11yfix.dev/guide/tattoo-piercing-studios/",
+        "Apprentice state licensing guide": "https://useapprentice.com/blog/tattoo-studio-requirements-by-state-a-licensing-guide",
+        "\u201cNot to mention the hundreds of messages that never actually lead to paid work and just waste time. Which we really don't have. I also think people don't realise how hard tattooing is mentally. When I": "https://x.com/WillyGTattoo/status/2131044575686860919",
+        "\u201cFr December is my busiest time tattooing, full sessions almost every day. And at the end of these your brain literally turns to mush. I just have enough energy to just post a pic but not the mental c": "https://x.com/SilentKW/status/2131158526819213322",
+        "\u201cPpl don't understand how much time tattooing takes, I will ghost u unintentionally for hours. And definitely not stopping to respond to a text, my client comes first sorry.\u201d\n\nX \u00b7 @khennster": "https://x.com/khennster/status/2131290832263426088",
+        "YOUTUBE": "https://www.youtube.com/results?search_query=tattoo+aftercare+instructions+guide",
+        "R/TATTOOARTISTS + R/SMALLBUSINESS SYNTHESIS": "https://www.reddit.com/r/TattooArtists/comments/1njig5s/what_tattoo_software_do_most_of_you_use/",
+        "MESSAGEIQ A2P 10DLC GUIDE": "https://messageiq.io/blogs/10dlc-registration-sms-compliance/",
+        "TUCO A2P 10DLC GUIDE": "https://tuco.ai/a2p-10dlc",
+        "Waivepad\n\nAlready sells a tattoo-template digital consent form with tablet mode, free to try, promoted directly inside r/TattooArtists by the maker (5 months ago).": "https://www.reddit.com/r/TattooArtists/comments/1u9gsn6/digital_consent_forms/",
+        "Booksy\n\nCharges $29.99/mo for the first user plus $20/mo per additional staff member (up to 9), jumping to $119.99/mo for unlimited staff; it is a general beauty/wellness platform with a consumer mark": "https://biz.booksy.com/en-us/pricing",
+        "Porter\n\nA tattoo-built all-in-one with three paid plans: Artist Essentials $35/mo (calendar, deposits, reminders, no consent forms), Artist Pro $65/mo (adds automated consent/waivers + 100 SMS, 250 ma": "https://www.getporter.io/pricing",
+        "Tattoo Studio Pro\n\nINCUMBENT\n\nA tattoo-built all-in-one starting at $29/mo Solo with every feature included on every plan: consent forms signed before sit-down, deposits via your own Stripe, unlimited": "https://tattoostudiopro.com/pricing/",
+        "waivers.tattoo\n\nA hyper-focused standalone: $50/year or $5/month per shop, unlimited waivers, unlimited artists, searchable storage, custom subdomain, English + Spanish.": "https://www.waivers.tattoo/",
+        "Apprentice\n\nA tattoo-first app with a free plan that includes booking, deposits, consent, and a flash gallery for up to 50 clients; Pro at $24.99/mo and Studio Pro at $59.99/mo for three artists.": "https://useapprentice.com/",
+        "Square Appointments\n\nThe generic DIY stack most tattoo artists fall back to: deposits and prepayments on every plan, generic e-signature contracts at booking (not tattoo consent forms), commission tra": "https://squareup.com/us/en/appointments",
+        "Vagaro\n\nA salon/beauty all-in-one used by tattoo shops: deposits and prepayments with custom percentages, custom intake and consent forms, in-person processing at 2.2% + $0.19.": "https://www.vagaro.com/learn/best-tattoo-studio-software",
+        "\u201cHi all! I do admin at a local tattoo shop and we started using jotforms as a digital version of our consent forms/ liability waivers.\u201d\n\nr/smallbusiness \u00b7 r/smallbusiness post author": "https://www.reddit.com/r/smallbusiness/comments/1s1sw8u/digital_consent_forms/",
+        "\u201cI've been tattooing for a few years and always used paper waivers. But with more clients booking online and coming in from IG, I wanted something smoother.\u201d\n\nr/tattooscratchers \u00b7 r/tattooscratchers p": "https://www.reddit.com/r/tattooscratchers/comments/1m9undf/how_are_you_all_handling_waivers_and_consent/",
+        "\u201cWhat are you all using for online consent forms? & does it give the option for the clients ID to be attached? I like the idea of going paperless but...\u201d\n\nr/bodypiercers \u00b7 r/bodypiercers post author": "https://www.reddit.com/r/bodypiercers/comments/1hpeper/online_consent_forms/"
+      }
+    }
+  },
+  "glancePopups": {
+    "THE CEILING IF IT COMPOUNDS $1.5M-$3M ARR": {
+      "text": "Where the ceiling comes from.\nWHAT $1.5M ARR TAKES\nUS tattoo shops (IBISWorld 2026)\n21,573\nPiercing studios + guest artists (assumption, +25%)\n~27,000\nRealistic 5-year share at $79/mo (assumption, 3%)\n810 shops\nCore SaaS ARR at 810 shops\n$768K\nMulti-state tier upsell (assumption, 15% at $149/mo)\n$217K\nCompliance Starter $149 one-time (assumption, 1,500/yr)\n$223K\nState consent PDF packs direct (assumption, 3,000/yr $29)\n$87K\nThe honest ceiling with multi-state guest artists and a piercer book is $1.5M to $3M ARR. The brief's $300K target is year 2-3, not year 1.\nTHE CEILING\nTHE NEXT STEP\nIf you're serious about building a cash-flowing business.",
+      "links": {
+        "Tattoo Studio Pro": "https://tattoostudiopro.com/pricing/",
+        "MessageIQ A2P 10DLC guide": "https://messageiq.io/blogs/10dlc-registration-sms-compliance/",
+        "Tuco A2P 10DLC guide": "https://tuco.ai/a2p-10dlc",
+        "blog.a11yfix.dev": "https://blog.a11yfix.dev/guide/tattoo-piercing-studios/",
+        "Apprentice state licensing guide": "https://useapprentice.com/blog/tattoo-studio-requirements-by-state-a-licensing-guide",
+        "\u201cNot to mention the hundreds of messages that never actually lead to paid work and just waste time. Which we really don't have. I also think people don't realise how hard tattooing is mentally. When I": "https://x.com/WillyGTattoo/status/2131044575686860919",
+        "\u201cFr December is my busiest time tattooing, full sessions almost every day. And at the end of these your brain literally turns to mush. I just have enough energy to just post a pic but not the mental c": "https://x.com/SilentKW/status/2131158526819213322",
+        "\u201cPpl don't understand how much time tattooing takes, I will ghost u unintentionally for hours. And definitely not stopping to respond to a text, my client comes first sorry.\u201d\n\nX \u00b7 @khennster": "https://x.com/khennster/status/2131290832263426088",
+        "YOUTUBE": "https://www.youtube.com/results?search_query=tattoo+aftercare+instructions+guide",
+        "R/TATTOOARTISTS + R/SMALLBUSINESS SYNTHESIS": "https://www.reddit.com/r/TattooArtists/comments/1njig5s/what_tattoo_software_do_most_of_you_use/",
+        "MESSAGEIQ A2P 10DLC GUIDE": "https://messageiq.io/blogs/10dlc-registration-sms-compliance/",
+        "TUCO A2P 10DLC GUIDE": "https://tuco.ai/a2p-10dlc",
+        "Waivepad\n\nAlready sells a tattoo-template digital consent form with tablet mode, free to try, promoted directly inside r/TattooArtists by the maker (5 months ago).": "https://www.reddit.com/r/TattooArtists/comments/1u9gsn6/digital_consent_forms/",
+        "Booksy\n\nCharges $29.99/mo for the first user plus $20/mo per additional staff member (up to 9), jumping to $119.99/mo for unlimited staff; it is a general beauty/wellness platform with a consumer mark": "https://biz.booksy.com/en-us/pricing",
+        "Porter\n\nA tattoo-built all-in-one with three paid plans: Artist Essentials $35/mo (calendar, deposits, reminders, no consent forms), Artist Pro $65/mo (adds automated consent/waivers + 100 SMS, 250 ma": "https://www.getporter.io/pricing",
+        "Tattoo Studio Pro\n\nINCUMBENT\n\nA tattoo-built all-in-one starting at $29/mo Solo with every feature included on every plan: consent forms signed before sit-down, deposits via your own Stripe, unlimited": "https://tattoostudiopro.com/pricing/",
+        "waivers.tattoo\n\nA hyper-focused standalone: $50/year or $5/month per shop, unlimited waivers, unlimited artists, searchable storage, custom subdomain, English + Spanish.": "https://www.waivers.tattoo/",
+        "Apprentice\n\nA tattoo-first app with a free plan that includes booking, deposits, consent, and a flash gallery for up to 50 clients; Pro at $24.99/mo and Studio Pro at $59.99/mo for three artists.": "https://useapprentice.com/",
+        "Square Appointments\n\nThe generic DIY stack most tattoo artists fall back to: deposits and prepayments on every plan, generic e-signature contracts at booking (not tattoo consent forms), commission tra": "https://squareup.com/us/en/appointments",
+        "Vagaro\n\nA salon/beauty all-in-one used by tattoo shops: deposits and prepayments with custom percentages, custom intake and consent forms, in-person processing at 2.2% + $0.19.": "https://www.vagaro.com/learn/best-tattoo-studio-software",
+        "\u201cHi all! I do admin at a local tattoo shop and we started using jotforms as a digital version of our consent forms/ liability waivers.\u201d\n\nr/smallbusiness \u00b7 r/smallbusiness post author": "https://www.reddit.com/r/smallbusiness/comments/1s1sw8u/digital_consent_forms/",
+        "\u201cI've been tattooing for a few years and always used paper waivers. But with more clients booking online and coming in from IG, I wanted something smoother.\u201d\n\nr/tattooscratchers \u00b7 r/tattooscratchers p": "https://www.reddit.com/r/tattooscratchers/comments/1m9undf/how_are_you_all_handling_waivers_and_consent/",
+        "\u201cWhat are you all using for online consent forms? & does it give the option for the clients ID to be attached? I like the idea of going paperless but...\u201d\n\nr/bodypiercers \u00b7 r/bodypiercers post author": "https://www.reddit.com/r/bodypiercers/comments/1hpeper/online_consent_forms/"
+      }
+    }
+  },
+  "overallScore": null,
+  "painScore": null,
+  "timingScore": null,
+  "layoutDetected": "new",
+  "siteView": {
+    "version": "v3",
+    "dateLabel": "DEC 21, 2026",
+    "title": "Software that handles consent, deposits, and aftercare follow-up for tattoo and piercing studios",
+    "ibIndex": "6.0",
+    "tags": [
+      "SaaS",
+      "$1.5M-$3M ARR"
+    ],
+    "painSeverity": "7",
+    "hero": [
+      {
+        "label": "MONTHLY SEARCHES",
+        "lines": [
+          "20/mo",
+          "-55% over the year"
+        ],
+        "prose": false
+      },
+      {
+        "label": "WHAT IT DEMANDS",
+        "lines": [
+          "Community",
+          "Domain depth",
+          "Sales grit",
+          "Build",
+          "Capital"
+        ],
+        "prose": false
+      },
+      {
+        "label": "THE REALITY",
+        "lines": [
+          "FIRST REVENUE",
+          "90-120 days",
+          "CAPITAL IN",
+          "$15K-$40K",
+          "DIFFICULTY",
+          "High"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "FIRST REVENUE",
+            "value": "90-120 days"
+          },
+          {
+            "label": "CAPITAL IN",
+            "value": "$15K-$40K"
+          },
+          {
+            "label": "DIFFICULTY",
+            "value": "High"
+          }
+        ]
+      },
+      {
+        "label": "UP AGAINST",
+        "lines": [
+          "Tattoo Studio Pro",
+          "A tattoo-built all-in-one starting at $29/mo Solo with every feature included on every plan: consent forms si\u2026",
+          "+ 9 more mapped"
+        ],
+        "prose": false,
+        "href": "https://tattoostudiopro.com/pricing/"
+      },
+      {
+        "label": "THE PITCH",
+        "lines": [
+          "A working tattoo artist in December is booked almost every day. One posted this week that after sessions her brain is mush and she cannot answer client questions. Another admits ghosting clients for hours while tattooing. A third says hundreds of DMs never turn into paid work. The shop still runs paper consent forms, chases deposits by hand, and answers the same aftercare questions over Instagram DM. In February 2025, AT&T, T-Mobile, and Verizon stopped delivering unregistered business SMS, so the artist cannot even set up a Twilio number and auto-text aftercare on their own anymore."
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHO IT'S FOR",
+        "lines": [
+          "Independent tattoo artists and small piercing studios (1 to 5 chairs) in the US."
+        ],
+        "prose": true
+      },
+      {
+        "label": "THE GAP",
+        "lines": [
+          "Both halves of the wedge are already named products at the brief's price"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHY NOW",
+        "lines": [
+          "Carriers blocked unregistered appointment texts in Feb 2025"
+        ],
+        "prose": true
+      },
+      {
+        "label": "AT A GLANCE",
+        "lines": [
+          "Solution searches",
+          "20/mo",
+          "Pricing",
+          "Free to $149/mo",
+          "Year one",
+          "$30K-$60K",
+          "Ceiling",
+          "$1.5M-$3M ARR"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "Solution searches",
+            "value": "20/mo"
+          },
+          {
+            "label": "Pricing",
+            "value": "Free to $149/mo"
+          },
+          {
+            "label": "Year one",
+            "value": "$30K-$60K"
+          },
+          {
+            "label": "Ceiling",
+            "value": "$1.5M-$3M ARR"
+          }
+        ]
+      },
+      {
+        "label": "WHAT YOU SELL",
+        "lines": [
+          "Studio Compliance SaaS$79/mo per shop"
+        ],
+        "prose": false,
+        "name": "Studio Compliance SaaS",
+        "price": "$79/mo per shop"
+      },
+      {
+        "label": "BIGGEST RISK",
+        "lines": [
+          "Tattoo Studio Pro ships every feature at $29/mo, including consent, deposits, and unlimited SMS. If they add a 10DLC-registered aftercare template, the wedge c\u2026"
+        ],
+        "prose": true
+      }
+    ],
+    "heroMore": null,
+    "sections": [
+      {
+        "id": "whyNow",
+        "kicker": "Why now",
+        "data": {
+          "headline": "Carriers blocked unregistered appointment texts in Feb 2025",
+          "paragraphs": [
+            "February 2025 changed the SMS rules for every US small business. AT&T, T-Mobile, and Verizon stopped delivering any A2P business SMS that was not registered through The Campaign Registry, with no grace period in 2026. Appointment reminders, booking confirmations, and aftercare follow-ups all count. A solo artist can no longer just set up a Twilio number and auto-text aftercare instructions. They need a registered brand, a registered campaign, documented opt-in at booking, and the right disclosure language on every message. That is paperwork most working artists will never do alone, which is the exact opening for a product that bakes 10DLC compliance into a hosted link.",
+            "At the same time the paper side of the job is getting heavier. Every US state except Nevada regulates tattoo and piercing as a licensed activity, with state-specific rules for consent forms, aftercare instructions, age verification, and bloodborne pathogen disclosure. Record retention is tightening to three to seven years in strict states, and California, Florida, and New York inspectors want the paperwork on paper or on a screen on demand. Shops that still run paper waivers in a binder are one inspection away from a fine, and the shops that already switched are using generic tools like Jotform that do not store records by state rule."
+          ],
+          "sources": [
+            {
+              "label": "MessageIQ A2P 10DLC guide",
+              "href": "https://messageiq.io/blogs/10dlc-registration-sms-compliance/"
+            },
+            {
+              "label": "Tuco A2P 10DLC guide",
+              "href": "https://tuco.ai/a2p-10dlc"
+            },
+            {
+              "label": "blog.a11yfix.dev",
+              "href": "https://blog.a11yfix.dev/guide/tattoo-piercing-studios/"
+            },
+            {
+              "label": "Apprentice state licensing guide",
+              "href": "https://useapprentice.com/blog/tattoo-studio-requirements-by-state-a-licensing-guide"
+            }
+          ]
+        },
+        "more": {
+          "label": "See the full timing case",
+          "title": "The full timing case.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "7"
+            },
+            {
+              "type": "p",
+              "text": "/10"
+            },
+            {
+              "type": "h",
+              "text": "TIMING"
+            },
+            {
+              "type": "p",
+              "text": "Feb 2025 carrier shutdown of unregistered A2P SMS plus 3-7 year state retention rules create a compliance wedge the current tattoo tools have not fully priced for."
+            },
+            {
+              "type": "p",
+              "text": "The demand side is also moving. The US tattoo studio industry is $1.4 billion in 2026 and grew to 21,573 shops, up 1.2% on the year, with revenue per shop climbing while the shop count stays flat. Instagram drives 60%+ of new bookings for many artists, and the follower-to-inquiry ratio has gotten worse every year since 2022, which forces bookings deeper into DM conversation where the consent link and deposit link have to travel. The named incumbents noticed: Porter, Tattoo Studio Pro, Apprentice, waivers.tattoo, and a Dec 9, 2026 indie launch are all pushing the same consent + deposit + SMS bundle right now."
+            },
+            {
+              "type": "h",
+              "text": "THE SIGNALS"
+            },
+            {
+              "type": "p",
+              "text": "Feb 2025: US carriers stopped delivering unregistered A2P appointment-reminder texts, no grace period. Any automated aftercare SMS now needs 10DLC brand + campaign registration."
+            },
+            {
+              "type": "p",
+              "text": "Every US state except Nevada regulates tattoo and piercing, and record retention for consent forms is tightening to 3-7 years in strict states."
+            },
+            {
+              "type": "p",
+              "text": "$1.4 billion US tattoo market in 2026, 21,573 shops (+1.2% YoY), revenue per shop rising, employment up 4.5% CAGR since 2021."
+            },
+            {
+              "type": "p",
+              "text": "Instagram drives 60%+ of new bookings and the follower-to-inquiry ratio has fallen every year since 2022, pushing more of the job into DM."
+            },
+            {
+              "type": "p",
+              "text": "Incumbents and indie builders shipped tattoo-specific consent + deposit + SMS products inside the last 12 months, including a Dec 9, 2026 indie launch."
+            }
+          ]
+        }
+      },
+      {
+        "id": "marketSnapshot",
+        "kicker": "Market snapshot",
+        "data": {
+          "title": "The receipts.",
+          "painSeverity": "7",
+          "quotes": [
+            {
+              "quote": "\u201ctattoo aftercare instructions\u201d",
+              "source": "8.1K/mo",
+              "href": null,
+              "platform": null
+            },
+            {
+              "quote": "\u201cpiercing aftercare\u201d",
+              "source": "\u25b2 22%",
+              "href": null,
+              "platform": null
+            },
+            {
+              "quote": "\u201ctattoo consent form\u201d",
+              "source": "\u25bc 12%",
+              "href": null,
+              "platform": null
+            },
+            {
+              "quote": "\u201ctattoo booking software\u201d",
+              "source": "\u25bc 46%",
+              "href": null,
+              "platform": null
+            },
+            {
+              "quote": "\u201cNot to mention the hundreds of messages that never actually lead to paid work and just waste time. Which we really don't have. I also think people don't realise how hard tattooing is mentally. When I got home I am so drained.\u201d",
+              "source": "X \u00b7 @WillyGTattoo",
+              "href": "https://x.com/WillyGTattoo/status/2131044575686860919",
+              "platform": null
+            },
+            {
+              "quote": "\u201cFr December is my busiest time tattooing, full sessions almost every day. And at the end of these your brain literally turns to mush. I just have enough energy to just post a pic but not the mental capacity to answer questions and such.\u201d",
+              "source": "X \u00b7 @SilentKW",
+              "href": "https://x.com/SilentKW/status/2131158526819213322",
+              "platform": null
+            },
+            {
+              "quote": "\u201cPpl don't understand how much time tattooing takes, I will ghost u unintentionally for hours. And definitely not stopping to respond to a text, my client comes first sorry.\u201d",
+              "source": "X \u00b7 @khennster",
+              "href": "https://x.com/khennster/status/2131290832263426088",
+              "platform": null
+            }
+          ],
+          "receiptsLabel": "All 8 receipts, and where these people gather"
+        },
+        "more": {
+          "label": "All receipts",
+          "title": "Where the pain lives.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "\u201cMy advice is two-fold: first, I would charge a higher deposit. I found that anything too low means some people will decide $50 or whatever is...\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/TattooArtists \u00b7 r/TattooArtists commenter"
+            },
+            {
+              "type": "p",
+              "text": "\u201cYou aren't being compensated to monitor his aftercare; touch up isn't free, and at the end of the day you can't force them to protect their skin...\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/TattooArtists \u00b7 r/TattooArtists commenter"
+            },
+            {
+              "type": "h",
+              "text": "WHERE THEY GATHER"
+            },
+            {
+              "type": "p",
+              "text": "r/TattooArtists thread \"Digital consent forms\" (5 months old, 10+ comments) shows artists actively asking peers what to use, with an indie tool called Waivepad already pitching a \"tattoo consent template and tablet mode\" for free.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/TattooArtists thread \"What tattoo software do most of you use?\" (1 year old, 60+ comments) from a shop owner still running on Google Calendar and Sheets, asking peers what to switch to. High-engagement proof that shops are actively shopping for better tooling.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/TattooArtists thread \"Digital Release Forms?\" (2 years old, 30+ comments) shows the question of which digital waiver app to use has been a recurring artist question for years, with artists specifically worried about storage.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/TattooArtists thread \"What's your process for clients who DM you on Instagram?\" (11 months old, 40+ comments) shows artists openly sharing auto-FAQ workarounds for the DM-overload problem the brief targets.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/TattooArtists thread \"Clients not doing aftercare\" (3 years old, 50+ comments) proves aftercare non-compliance is a widely felt artist pain, matching the brief's \"same aftercare questions on DM every day\" hook.Visit"
+            },
+            {
+              "type": "p",
+              "text": "At least six r/tattoo and r/tattooadvice threads (one as recent as this year) actively argue about tattoo deposit no-shows, refunds, and chargebacks, confirming the deposit-dispute pain the brief targets is live and recurring.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/bodypiercers is an active practitioner subreddit where piercers ask peers for paperless consent form tools, a direct community for the brief's piercing-studio customer.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/tattooscratchers is a secondary tattoo-artist subreddit where solo artists and home tattooers discuss waiver tools and booking flow, a second distribution channel beyond r/TattooArtists.Visit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "whitespace",
+        "kicker": "Whitespace",
+        "data": {
+          "gap": "Both halves of the wedge are already named products at the brief's price",
+          "wedge": [
+            "One link for consent and deposit, then automatic aftercare texts. No full booking calendar, no POS, no CRM bloat."
+          ],
+          "incumbent": {
+            "name": "Tattoo Studio Pro",
+            "href": "https://tattoostudiopro.com/pricing/"
+          },
+          "other": []
+        },
+        "more": {
+          "label": "Understand the opening",
+          "title": "The opening.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The real status-quo competitor is still the DIY stack: paper waivers, Google Calendar, Jotform for the form, Instagram DMs for the aftercare questions, and whatever card reader the artist already has. Reddit threads show shops actively moving off paper to Jotform or Google Forms, not to a tattoo-specific tool. The product has to beat $0 on the counter and $8 on Stripe, not beat Porter."
+            },
+            {
+              "type": "p",
+              "text": "Standalone waiver tools: waivers.tattoo at $100/year, eWaiverPro from $35/mo, Smartwaiver/WaiverForever/WaiverSign from $19/mo, Wavrr, WaiverFile from $19/mo for 150 waivers."
+            },
+            {
+              "type": "p",
+              "text": "Salon all-in-ones used by tattoo shops: Booksy from $29.99/mo + $20/seat, Vagaro from $29.99/mo, Square Appointments (generic contracts, free tier), Fresha, GlossGenius."
+            },
+            {
+              "type": "p",
+              "text": "The real status quo: paper waivers, Google Calendar, Jotform, Instagram DMs, and whatever card processor is already on the counter."
+            },
+            {
+              "type": "p",
+              "text": "Recent entrant proving the wedge is hot: indie builder on X shipped a free + $8/mo deposit-booking-consent tracker on December 9, 2026."
+            },
+            {
+              "type": "p",
+              "text": "Your way in: One link for consent and deposit, then automatic aftercare texts. No full booking calendar, no POS, no CRM bloat."
+            },
+            {
+              "type": "h",
+              "text": "WHO\u2019S ALREADY IN THE MARKET"
+            }
+          ]
+        }
+      },
+      {
+        "id": "proof",
+        "kicker": "Proof & signals",
+        "data": {
+          "items": [
+            {
+              "text": "YouTube returns dozens of tattoo aftercare guide videos from brand channels (Sorry Mom, Mad Rabbit) and artist channels, confirming consumers Google and video-search aftercare instead of reading what the shop gave them.",
+              "source": "YOUTUBE",
+              "href": "https://www.youtube.com/results?search_query=tattoo+aftercare+instructions+guide"
+            },
+            {
+              "text": "The real status-quo competitor is the DIY stack: paper waivers, Google Calendar, Jotform/Google Forms, Instagram DMs, and whatever card processor the artist already has. Artist threads show shops jumping from paper to generic forms (not to tattoo-built SaaS).",
+              "source": "R/TATTOOARTISTS + R/SMALLBUSINESS SYNTHESIS",
+              "href": "https://www.reddit.com/r/TattooArtists/comments/1njig5s/what_tattoo_software_do_most_of_you_use/"
+            },
+            {
+              "text": "As of February 2025, every major US carrier (AT&T, T-Mobile, Verizon) stopped delivering unregistered A2P business SMS, including appointment reminders, with no grace period in 2026. Any small business sending automated texts from a US local number now needs A2P 10DLC brand + campaign registration.",
+              "source": "MESSAGEIQ A2P 10DLC GUIDE",
+              "href": "https://messageiq.io/blogs/10dlc-registration-sms-compliance/"
+            },
+            {
+              "text": "Twilio and all A2P SMS senders must register separate 10DLC campaigns for each use case, and salons, studios, and local service businesses sending appointment reminders are explicitly covered. Volume does not exempt small businesses.",
+              "source": "TUCO A2P 10DLC GUIDE",
+              "href": "https://tuco.ai/a2p-10dlc"
+            }
+          ]
+        },
+        "more": {
+          "label": "Explore the evidence",
+          "title": "Proof & signals.",
+          "blocks": [
+            {
+              "type": "h",
+              "text": "THE HARD NUMBERS"
+            },
+            {
+              "type": "h",
+              "text": "WHAT THE RESEARCH SAYS"
+            },
+            {
+              "type": "p",
+              "text": "Adjacent demand is credible; demand for this exact product is not yet proven"
+            },
+            {
+              "type": "p",
+              "text": "The feature bundle already has substantial competition"
+            },
+            {
+              "type": "p",
+              "text": "No supplied evidence of paid pilots, pre-orders, or product-specific conversion"
+            },
+            {
+              "type": "p",
+              "text": "The analyses point to a real workflow category: businesses already use and pay for booking, deposits, digital forms, reminders, and client-management tools, while consumers actively seek tattoo aftercare information. But those are adjacent signals, not proof that independent artists will adopt another tool or pay for this particular combination. Existing products already overlap heavily, and the supplied data includes no customer interviews, paid pilots, or wallet-test results. Treat this as a research and paid-pilot opportunity, not validated product demand."
+            }
+          ]
+        }
+      },
+      {
+        "id": "competitors",
+        "kicker": "Who you're up against",
+        "data": {
+          "count": 10,
+          "players": [
+            {
+              "name": "Waivepad",
+              "incumbent": false,
+              "description": "Already sells a tattoo-template digital consent form with tablet mode, free to try, promoted directly inside r/TattooArtists by the maker (5 months ago).",
+              "href": "https://www.reddit.com/r/TattooArtists/comments/1u9gsn6/digital_consent_forms/"
+            },
+            {
+              "name": "Booksy",
+              "incumbent": false,
+              "description": "Charges $29.99/mo for the first user plus $20/mo per additional staff member (up to 9), jumping to $119.99/mo for unlimited staff; it is a general beauty/wellness platform with a consumer marketplace, no tattoo-specific workflows.",
+              "href": "https://biz.booksy.com/en-us/pricing"
+            },
+            {
+              "name": "Porter",
+              "incumbent": false,
+              "description": "A tattoo-built all-in-one with three paid plans: Artist Essentials $35/mo (calendar, deposits, reminders, no consent forms), Artist Pro $65/mo (adds automated consent/waivers + 100 SMS, 250 marketing emails), Studio Pro $250/mo (unlimited artists + commission splits).",
+              "href": "https://www.getporter.io/pricing"
+            },
+            {
+              "name": "Tattoo Studio Pro",
+              "incumbent": true,
+              "description": "A tattoo-built all-in-one starting at $29/mo Solo with every feature included on every plan: consent forms signed before sit-down, deposits via your own Stripe, unlimited SMS reminders with no per-text charge, Crew at $69/mo (5 staff), unlimited staff plan at $119.99/mo.",
+              "href": "https://tattoostudiopro.com/pricing/"
+            },
+            {
+              "name": "waivers.tattoo",
+              "incumbent": false,
+              "description": "A hyper-focused standalone: $50/year or $5/month per shop, unlimited waivers, unlimited artists, searchable storage, custom subdomain, English + Spanish.",
+              "href": "https://www.waivers.tattoo/"
+            },
+            {
+              "name": "Apprentice",
+              "incumbent": false,
+              "description": "A tattoo-first app with a free plan that includes booking, deposits, consent, and a flash gallery for up to 50 clients; Pro at $24.99/mo and Studio Pro at $59.99/mo for three artists.",
+              "href": "https://useapprentice.com/"
+            },
+            {
+              "name": "Square Appointments",
+              "incumbent": false,
+              "description": "The generic DIY stack most tattoo artists fall back to: deposits and prepayments on every plan, generic e-signature contracts at booking (not tattoo consent forms), commission tracking only on paid plans.",
+              "href": "https://squareup.com/us/en/appointments"
+            },
+            {
+              "name": "Vagaro",
+              "incumbent": false,
+              "description": "A salon/beauty all-in-one used by tattoo shops: deposits and prepayments with custom percentages, custom intake and consent forms, in-person processing at 2.2% + $0.19.",
+              "href": "https://www.vagaro.com/learn/best-tattoo-studio-software"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asking",
+        "kicker": "People are asking for it",
+        "data": {
+          "quotes": [
+            {
+              "quote": "\u201cHi all! I do admin at a local tattoo shop and we started using jotforms as a digital version of our consent forms/ liability waivers.\u201d",
+              "source": "r/smallbusiness \u00b7 r/smallbusiness post author",
+              "href": "https://www.reddit.com/r/smallbusiness/comments/1s1sw8u/digital_consent_forms/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cI've been tattooing for a few years and always used paper waivers. But with more clients booking online and coming in from IG, I wanted something smoother.\u201d",
+              "source": "r/tattooscratchers \u00b7 r/tattooscratchers post author",
+              "href": "https://www.reddit.com/r/tattooscratchers/comments/1m9undf/how_are_you_all_handling_waivers_and_consent/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cWhat are you all using for online consent forms? & does it give the option for the clients ID to be attached? I like the idea of going paperless but...\u201d",
+              "source": "r/bodypiercers \u00b7 r/bodypiercers post author",
+              "href": "https://www.reddit.com/r/bodypiercers/comments/1hpeper/online_consent_forms/",
+              "platform": "REDDIT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "verdict",
+        "kicker": "The verdict",
+        "data": {
+          "title": "Should you build this?",
+          "build": [
+            "Artists are posting the exact pain this week on X with real engagement, and the Reddit threads on deposits, waivers, and aftercare each pull 40 to 80 plus comments, so the pain is loud and current, not inferred.",
+            "Carriers turned off unregistered business SMS in Feb 2025 with no grace period, which means every shop sending aftercare texts from a personal Twilio setup is now broken and does not know it, a real wedge the generic tools have not priced for.",
+            "The piercer side of the market is underserved and tighter on compliance, with r/bodypiercers actively asking for online consent form tools, and Multi-State Guest Artist piercers can pay $149 a month without blinking.",
+            "A working piercer or ex-shop manager with a Reddit handle can ship the app in 8 weeks with coding agents and own the first 100 shops from conventions and subreddit comments, which is a genuine moat a generalist SaaS founder cannot buy."
+          ],
+          "notBuild": [
+            "Tattoo Studio Pro ships every feature on every plan from $29 a month and could add a 10DLC aftercare template next quarter, which closes the wedge overnight.",
+            "Search is dead: the exact wedge phrases each return 0 US searches a month, so there is no paid acquisition channel and the first 100 shops is a year of unpaid Reddit and convention work.",
+            "A2P 10DLC brand registration per shop is a per-customer operational drag on a $79/mo SaaS, and any delivery failure burns trust at a shop that already distrusts software.",
+            "Consent forms must hold up at a state health inspection, so one rejected form in California or New York becomes a Reddit thread that kills the brand, and a lawyer per strict state is overhead the price cannot carry alone."
+          ]
+        }
+      },
+      {
+        "id": "founderFit",
+        "kicker": "Founder fit",
+        "data": {
+          "title": "Not every good idea is good for you.",
+          "bestFor": [
+            "Solo builders with tattoo or piercing industry experience and SaaS skills",
+            "Teams combining studio-community sales with secure forms and messaging expertise",
+            "Founders without access to artists or small-studio buyers",
+            "Teams lacking privacy, consent, or customer-discovery expertise",
+            "A working piercer or ex-shop manager with a Reddit presence and a van. Not a generalist SaaS founder."
+          ],
+          "persona": [],
+          "demands": [
+            {
+              "label": "Community",
+              "score": 10.0
+            },
+            {
+              "label": "Domain depth",
+              "score": 9.0
+            },
+            {
+              "label": "Sales grit",
+              "score": 8.0
+            },
+            {
+              "label": "Build",
+              "score": 3.0
+            },
+            {
+              "label": "Capital",
+              "score": 5.0
+            }
+          ],
+          "reality": [
+            {
+              "label": "FIRST REVENUE",
+              "value": "90-120 days"
+            },
+            {
+              "label": "CAPITAL IN",
+              "value": "$15K-$40K"
+            },
+            {
+              "label": "DIFFICULTY",
+              "value": "High"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valueLadder",
+        "kicker": "What you'd sell",
+        "data": {
+          "title": "The value ladder.",
+          "intro": [
+            "Frontend buy-in is the state-specific consent template pack. Core is a monthly SaaS that handles consent, deposit link, and the 10DLC-registered aftercare SMS the shop legally cannot run itself after Feb 2025. Continuity is per-state compliance updates and signed-waiver archival for the 3-7 year retention window strict states now require."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "tier": "LEAD MAGNET",
+              "name": "State Consent Pack",
+              "price": "Free",
+              "description": "PDF of a compliant consent form for one state, gated by shop email. Pulls the health-inspector-ready angle into the inbox."
+            },
+            {
+              "step": 2,
+              "tier": "FRONTEND",
+              "name": "Compliance Starter",
+              "price": "$149 one-time",
+              "description": "State-specific consent template, deposit link, and setup of the 10DLC SMS brand registration. One-time fee gets the shop legal."
+            },
+            {
+              "step": 3,
+              "tier": "CORE",
+              "name": "Studio Compliance SaaS",
+              "price": "$79/mo per shop",
+              "description": "Hosted consent + deposit link, aftercare SMS on a registered A2P number, 7-year archival. Priced above Tattoo Studio Pro because the aftercare texts actually deliver."
+            },
+            {
+              "step": 4,
+              "tier": "CONTINUITY",
+              "name": "Multi-State Guest Artist",
+              "price": "$149/mo",
+              "description": ""
+            }
+          ]
+        },
+        "more": {
+          "label": "View the full value ladder",
+          "title": "The full value ladder.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "For travelers and piercers working 3+ states a year: consent that auto-swaps per state, per-state record retention, priority SMS throughput."
+            }
+          ]
+        }
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "data": {
+          "title": "If you started today.",
+          "subtitle": "First up.",
+          "paragraphs": [
+            "Search is dead for this product. The exact wedge phrases (\"tattoo deposit booking\", \"tattoo client waiver online\", \"tattoo no show deposit\", \"aftercare text reminders\", \"digital consent form tattoo\") each return 0 US searches a month. The best solution term, \"tattoo booking software\", gets 90 a month at a $93 CPC. Running Google Ads will cost more per click than the monthly subscription. The first 100 customers come from the places where artists actually ask each other what tool to use."
+          ]
+        },
+        "more": {
+          "label": "See the detailed plan",
+          "title": null,
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Launch a mobile-first SaaS that gives tattoo and piercing studios one client link for consent, deposit status, and scheduled aftercare\u2014without replacing their booking tools. Start with manual appointment setup, hosted checkout, and SMS/email integrations, then validate demand through 5\u201310 paid pilots. Next, add the integrations and multi-staff plans customers request most; can this reach 100 paying studios by month 12?"
+            },
+            {
+              "type": "h",
+              "text": "THE FIRST MOVES"
+            },
+            {
+              "type": "p",
+              "text": "Within 2 days, create an interview script and contact 20 independent artists or studio owners about their last appointment-preparation workflow."
+            },
+            {
+              "type": "p",
+              "text": "Within 5 days, map and compare at least five relevant competitors\u2019 forms, deposit handling, aftercare features, integrations, and subscription prices."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, create a clickable client-link prototype and landing page; ask qualified studios to commit to a paid pilot before building the full SaaS."
+            },
+            {
+              "type": "h",
+              "text": "THE MVP"
+            },
+            {
+              "type": "p",
+              "text": "Build a mobile-first SaaS workflow with a shareable client link, appointment-linked consent and version history, hosted deposit link or payment-status tracking, and scheduled studio-approved SMS/email. Start with manual appointment setup and exportable records; defer deep integrations until paid pilots show which ones matter."
+            },
+            {
+              "type": "h",
+              "text": "WHERE THE FIRST USERS COME FROM"
+            },
+            {
+              "type": "p",
+              "text": "Founder-led outreach to local artists and studios \u00b7 Direct conversations reveal real workflow failures and reach the actual SaaS buyer"
+            },
+            {
+              "type": "p",
+              "text": "Artist forums and social communities \u00b7 Artist communities provide access to practitioners and practical feedback"
+            },
+            {
+              "type": "p",
+              "text": "Instagram and YouTube \u00b7 Practical demonstrations can show the full client journey more clearly than feature lists"
+            },
+            {
+              "type": "h",
+              "text": "TIMELINE"
+            },
+            {
+              "type": "p",
+              "text": "1-2 weeks"
+            },
+            {
+              "type": "h",
+              "text": "BUDGET"
+            },
+            {
+              "type": "p",
+              "text": "$0-10K"
+            },
+            {
+              "type": "h",
+              "text": "THE MILESTONE"
+            },
+            {
+              "type": "p",
+              "text": "By month 12, reach 100 paying studios with repeat use across multiple appointment cycles, measurable reductions in manual follow-up, and monthly churn below 8%."
+            }
+          ]
+        }
+      },
+      {
+        "id": "napkin",
+        "kicker": "Napkin math",
+        "data": {
+          "title": "Year one, on a napkin.",
+          "intro": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.",
+          "rows": [
+            {
+              "label": "Reddit comments + state PDFs: email leads/mo",
+              "value": "250"
+            },
+            {
+              "label": "Email to Compliance Starter $149 (assumption, 4%)",
+              "value": "10/mo"
+            },
+            {
+              "label": "Frontend revenue / month",
+              "value": "$1,490"
+            },
+            {
+              "label": "Starter to Core SaaS $79/mo (assumption, 30%)",
+              "value": "3 shops/mo"
+            },
+            {
+              "label": "Net new paying shops / month (90% keep)",
+              "value": "~2.7"
+            },
+            {
+              "label": "Paying shops end of year 1",
+              "value": "~32"
+            },
+            {
+              "label": "Year 1 SaaS MRR exit",
+              "value": "$2,528"
+            },
+            {
+              "label": "Year 1 total revenue (frontend + SaaS)",
+              "value": "~$32K"
+            }
+          ],
+          "summary": [
+            "If the founder lives in the subs for a year and books two conventions, 70 paying shops at $79 is plausible. Most rows below are assumptions; only the price points and shop count are sourced."
+          ],
+          "ceiling": "$1.5M-$3M ARR"
+        }
+      }
+    ],
+    "popups": [
+      {
+        "label": "THE CEILING IF IT COMPOUNDS $1.5M-$3M ARR",
+        "title": "Where the ceiling comes from.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "WHAT $1.5M ARR TAKES"
+          },
+          {
+            "type": "p",
+            "text": "US tattoo shops (IBISWorld 2026)"
+          },
+          {
+            "type": "p",
+            "text": "21,573"
+          },
+          {
+            "type": "p",
+            "text": "Piercing studios + guest artists (assumption, +25%)"
+          },
+          {
+            "type": "p",
+            "text": "~27,000"
+          },
+          {
+            "type": "p",
+            "text": "Realistic 5-year share at $79/mo (assumption, 3%)"
+          },
+          {
+            "type": "p",
+            "text": "810 shops"
+          },
+          {
+            "type": "p",
+            "text": "Core SaaS ARR at 810 shops"
+          },
+          {
+            "type": "p",
+            "text": "$768K"
+          },
+          {
+            "type": "p",
+            "text": "Multi-state tier upsell (assumption, 15% at $149/mo)"
+          },
+          {
+            "type": "p",
+            "text": "$217K"
+          },
+          {
+            "type": "p",
+            "text": "Compliance Starter $149 one-time (assumption, 1,500/yr)"
+          },
+          {
+            "type": "p",
+            "text": "$223K"
+          },
+          {
+            "type": "p",
+            "text": "State consent PDF packs direct (assumption, 3,000/yr $29)"
+          },
+          {
+            "type": "p",
+            "text": "$87K"
+          },
+          {
+            "type": "p",
+            "text": "The honest ceiling with multi-state guest artists and a piercer book is $1.5M to $3M ARR. The brief's $300K target is year 2-3, not year 1."
+          },
+          {
+            "type": "h",
+            "text": "THE CEILING"
+          }
+        ]
+      }
+    ],
+    "inlineLinks": [
+      {
+        "text": "Tattoo Studio Pro",
+        "href": "https://tattoostudiopro.com/pricing/"
+      },
+      {
+        "text": "MessageIQ A2P 10DLC guide",
+        "href": "https://messageiq.io/blogs/10dlc-registration-sms-compliance/"
+      },
+      {
+        "text": "Tuco A2P 10DLC guide",
+        "href": "https://tuco.ai/a2p-10dlc"
+      },
+      {
+        "text": "blog.a11yfix.dev",
+        "href": "https://blog.a11yfix.dev/guide/tattoo-piercing-studios/"
+      },
+      {
+        "text": "Apprentice state licensing guide",
+        "href": "https://useapprentice.com/blog/tattoo-studio-requirements-by-state-a-licensing-guide"
+      },
+      {
+        "text": "YOUTUBE",
+        "href": "https://www.youtube.com/results?search_query=tattoo+aftercare+instructions+guide"
+      },
+      {
+        "text": "R/TATTOOARTISTS + R/SMALLBUSINESS SYNTHESIS",
+        "href": "https://www.reddit.com/r/TattooArtists/comments/1njig5s/what_tattoo_software_do_most_of_you_use/"
+      },
+      {
+        "text": "MESSAGEIQ A2P 10DLC GUIDE",
+        "href": "https://messageiq.io/blogs/10dlc-registration-sms-compliance/"
+      },
+      {
+        "text": "TUCO A2P 10DLC GUIDE",
+        "href": "https://tuco.ai/a2p-10dlc"
+      },
+      {
+        "text": "The Startup Ideas Podcast",
+        "href": "https://www.youtube.com/@GregIsenberg"
+      },
+      {
+        "text": "Visit",
+        "href": "https://www.reddit.com/r/TattooArtists/comments/1u9gsn6/digital_consent_forms/"
+      }
+    ],
+    "linkCount": 41,
+    "sourceUrl": "https://www.ideabrowser.com/hub/ideas/today"
+  },
+  "rawText": "Home\nBrowse\nAgents\nMy Stuff\nAbout me\nAccelerator\nProjects\nExample project\nConnect your AI\nTool deals\nAbout Ideabrowser\nHelp & training\n\u00a9 2026 Ideabrowser\n\u00b7\nLegal\nToggle Sidebar\nIdea of the Day\n1\nGo Pro\nS\n\nIDEA OF THE DAY\u00b7DEC 21, 2026\n\nPrevious\nBrowse all\nSoftware that handles consent, deposits, and aftercare follow-up for tattoo and piercing studios\n\nIB Index 6.0\n\u00b7\nSaaS\n\u00b7\n$1.5M-$3M ARR\n\nCONCEPT MOCKUP\n\nMONTHLY SEARCHES\n\n20/mo\n\n-55% over the year\n\nWHAT IT DEMANDS\n\nCommunity\nDomain depth\nSales grit\nBuild\nCapital\n\nTHE REALITY\n\nFIRST REVENUE\n90-120 days\nCAPITAL IN\n$15K-$40K\nDIFFICULTY\nHigh\n\nUP AGAINST\n\nTattoo Studio Pro\n\nA tattoo-built all-in-one starting at $29/mo Solo with every feature included on every plan: consent forms si\u2026\n\n+ 9 more mapped\n\nTHE PITCH\n\nA working tattoo artist in December is booked almost every day. One posted this week that after sessions her brain is mush and she cannot answer client questions. Another admits ghosting clients for hours while tattooing. A third says hundreds of DMs never turn into paid work. The shop still runs paper consent forms, chases deposits by hand, and answers the same aftercare questions over Instagram DM. In February 2025, AT&T, T-Mobile, and Verizon stopped delivering unregistered business SMS, so the artist cannot even set up a Twilio number and auto-text aftercare on their own anymore.\n\nWHO IT'S FOR\n\nIndependent tattoo artists and small piercing studios (1 to 5 chairs) in the US.\n\nTHE GAP\n\nBoth halves of the wedge are already named products at the brief's price\n\nWHY NOW\n\nCarriers blocked unregistered appointment texts in Feb 2025\n\nAT A GLANCE\n\nSolution searches\n20/mo\nPricing\nFree to $149/mo\nYear one\n$30K-$60K\nCeiling\n$1.5M-$3M ARR\n\nWHAT YOU SELL\n\nStudio Compliance SaaS$79/mo per shop\n\nBIGGEST RISK\n\nTattoo Studio Pro ships every feature at $29/mo, including consent, deposits, and unlimited SMS. If they add a 10DLC-registered aftercare template, the wedge c\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nCarriers blocked unregistered appointment texts in Feb 2025\n\nFebruary 2025 changed the SMS rules for every US small business. AT&T, T-Mobile, and Verizon stopped delivering any A2P business SMS that was not registered through The Campaign Registry, with no grace period in 2026. Appointment reminders, booking confirmations, and aftercare follow-ups all count. A solo artist can no longer just set up a Twilio number and auto-text aftercare instructions. They need a registered brand, a registered campaign, documented opt-in at booking, and the right disclosure language on every message. That is paperwork most working artists will never do alone, which is the exact opening for a product that bakes 10DLC compliance into a hosted link.\n\nAt the same time the paper side of the job is getting heavier. Every US state except Nevada regulates tattoo and piercing as a licensed activity, with state-specific rules for consent forms, aftercare instructions, age verification, and bloodborne pathogen disclosure. Record retention is tightening to three to seven years in strict states, and California, Florida, and New York inspectors want the paperwork on paper or on a screen on demand. Shops that still run paper waivers in a binder are one inspection away from a fine, and the shops that already switched are using generic tools like Jotform that do not store records by state rule.\n\nSOURCES\nMessageIQ A2P 10DLC guide\nTuco A2P 10DLC guide\nblog.a11yfix.dev\nApprentice state licensing guide\nSee the full timing case\n\nMARKET SNAPSHOT\n\nThe receipts.\n\nDEMAND\n\nSEARCH\n\n\u201ctattoo aftercare instructions\u201d\n\n8.1K/mo\n-55% YoY\n2026\n\nSEARCH VOLUME\n\nUS \u00b7 PER MO\n\n\u201cpiercing aftercare\u201d\n\n\u25b2 22%\n5.4K/mo\n\n\u201ctattoo consent form\u201d\n\n\u25bc 12%\n1K/mo\n\n\u201ctattoo booking software\u201d\n\n\u25bc 46%\n90/mo\n\nPAIN\n\n7/10 SEVERITY\n\n\u201cNot to mention the hundreds of messages that never actually lead to paid work and just waste time. Which we really don't have. I also think people don't realise how hard tattooing is mentally. When I got home I am so drained.\u201d\n\nX \u00b7 @WillyGTattoo\n\n\u201cFr December is my busiest time tattooing, full sessions almost every day. And at the end of these your brain literally turns to mush. I just have enough energy to just post a pic but not the mental capacity to answer questions and such.\u201d\n\nX \u00b7 @SilentKW\n\n\u201cPpl don't understand how much time tattooing takes, I will ghost u unintentionally for hours. And definitely not stopping to respond to a text, my client comes first sorry.\u201d\n\nX \u00b7 @khennster\n\nAll 8 receipts, and where these people gather\n\nWHITESPACE\n\nMARKET GAP\n\nBoth halves of the wedge are already named products at the brief's price\n\nUnderstand the opening\n\nTHE WEDGE\n\nOne link for consent and deposit, then automatic aftercare texts. No full booking calendar, no POS, no CRM bloat.\n\nThe incumbent to beat: Tattoo Studio Pro\n\nPROOF & SIGNALS\n\nYouTube returns dozens of tattoo aftercare guide videos from brand channels (Sorry Mom, Mad Rabbit) and artist channels, confirming consumers Google and video-search aftercare instead of reading what the shop gave them.\n\nYOUTUBE\n\nThe real status-quo competitor is the DIY stack: paper waivers, Google Calendar, Jotform/Google Forms, Instagram DMs, and whatever card processor the artist already has. Artist threads show shops jumping from paper to generic forms (not to tattoo-built SaaS).\n\nR/TATTOOARTISTS + R/SMALLBUSINESS SYNTHESIS\n\nAs of February 2025, every major US carrier (AT&T, T-Mobile, Verizon) stopped delivering unregistered A2P business SMS, including appointment reminders, with no grace period in 2026. Any small business sending automated texts from a US local number now needs A2P 10DLC brand + campaign registration.\n\nMESSAGEIQ A2P 10DLC GUIDE\n\nTwilio and all A2P SMS senders must register separate 10DLC campaigns for each use case, and salons, studios, and local service businesses sending appointment reminders are explicitly covered. Volume does not exempt small businesses.\n\nTUCO A2P 10DLC GUIDE\nExplore the evidence\n\nWHO YOU'RE UP AGAINST\n\n10 PLAYERS\n\nWaivepad\n\nAlready sells a tattoo-template digital consent form with tablet mode, free to try, promoted directly inside r/TattooArtists by the maker (5 months ago).\n\nBooksy\n\nCharges $29.99/mo for the first user plus $20/mo per additional staff member (up to 9), jumping to $119.99/mo for unlimited staff; it is a general beauty/wellness platform with a consumer marketplace, no tattoo-specific workflows.\n\nPorter\n\nA tattoo-built all-in-one with three paid plans: Artist Essentials $35/mo (calendar, deposits, reminders, no consent forms), Artist Pro $65/mo (adds automated consent/waivers + 100 SMS, 250 marketing emails), Studio Pro $250/mo (unlimited artists + commission splits).\n\nTattoo Studio Pro\n\nINCUMBENT\n\nA tattoo-built all-in-one starting at $29/mo Solo with every feature included on every plan: consent forms signed before sit-down, deposits via your own Stripe, unlimited SMS reminders with no per-text charge, Crew at $69/mo (5 staff), unlimited staff plan at $119.99/mo.\n\nwaivers.tattoo\n\nA hyper-focused standalone: $50/year or $5/month per shop, unlimited waivers, unlimited artists, searchable storage, custom subdomain, English + Spanish.\n\nApprentice\n\nA tattoo-first app with a free plan that includes booking, deposits, consent, and a flash gallery for up to 50 clients; Pro at $24.99/mo and Studio Pro at $59.99/mo for three artists.\n\nSquare Appointments\n\nThe generic DIY stack most tattoo artists fall back to: deposits and prepayments on every plan, generic e-signature contracts at booking (not tattoo consent forms), commission tracking only on paid plans.\n\nVagaro\n\nA salon/beauty all-in-one used by tattoo shops: deposits and prepayments with custom percentages, custom intake and consent forms, in-person processing at 2.2% + $0.19.\n\nPEOPLE ARE ASKING FOR IT\n\nREDDIT\n\n\u201cHi all! I do admin at a local tattoo shop and we started using jotforms as a digital version of our consent forms/ liability waivers.\u201d\n\nr/smallbusiness \u00b7 r/smallbusiness post author\n\n\u201cI've been tattooing for a few years and always used paper waivers. But with more clients booking online and coming in from IG, I wanted something smoother.\u201d\n\nr/tattooscratchers \u00b7 r/tattooscratchers post author\n\n\u201cWhat are you all using for online consent forms? & does it give the option for the clients ID to be attached? I like the idea of going paperless but...\u201d\n\nr/bodypiercers \u00b7 r/bodypiercers post author\n\nTHE VERDICT\n\nShould you build this?\n\nREASONS TO BUILD\n\nArtists are posting the exact pain this week on X with real engagement, and the Reddit threads on deposits, waivers, and aftercare each pull 40 to 80 plus comments, so the pain is loud and current, not inferred.\nCarriers turned off unregistered business SMS in Feb 2025 with no grace period, which means every shop sending aftercare texts from a personal Twilio setup is now broken and does not know it, a real wedge the generic tools have not priced for.\nThe piercer side of the market is underserved and tighter on compliance, with r/bodypiercers actively asking for online consent form tools, and Multi-State Guest Artist piercers can pay $149 a month without blinking.\nA working piercer or ex-shop manager with a Reddit handle can ship the app in 8 weeks with coding agents and own the first 100 shops from conventions and subreddit comments, which is a genuine moat a generalist SaaS founder cannot buy.\n\nREASONS TO NOT BUILD\n\nTattoo Studio Pro ships every feature on every plan from $29 a month and could add a 10DLC aftercare template next quarter, which closes the wedge overnight.\nSearch is dead: the exact wedge phrases each return 0 US searches a month, so there is no paid acquisition channel and the first 100 shops is a year of unpaid Reddit and convention work.\nA2P 10DLC brand registration per shop is a per-customer operational drag on a $79/mo SaaS, and any delivery failure burns trust at a shop that already distrusts software.\nConsent forms must hold up at a state health inspection, so one rejected form in California or New York becomes a Reddit thread that kills the brand, and a lawyer per strict state is overhead the price cannot carry alone.\nRoast it with your agent\n\nFOUNDER FIT\n\nNot every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo builders with tattoo or piercing industry experience and SaaS skills\nTeams combining studio-community sales with secure forms and messaging expertise\nFounders without access to artists or small-studio buyers\nTeams lacking privacy, consent, or customer-discovery expertise\n\nA working piercer or ex-shop manager with a Reddit presence and a van. Not a generalist SaaS founder.\n\nWHAT IT DEMANDS\n\nCommunity\n10\nDomain depth\n9\nSales grit\n8\nBuild\n3\nCapital\n5\n\nTHE REALITY\n\nFIRST REVENUE\n\n90-120 days\n\nCAPITAL IN\n\n$15K-$40K\n\nDIFFICULTY\n\nHigh\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card\n\nWHAT YOU'D SELL\n\nThe value ladder.\n\nFrontend buy-in is the state-specific consent template pack. Core is a monthly SaaS that handles consent, deposit link, and the 10DLC-registered aftercare SMS the shop legally cannot run itself after Feb 2025. Continuity is per-state compliance updates and signed-waiver archival for the 3-7 year retention window strict states now require.\n\n1\n\nLEAD MAGNET\n\nState Consent Pack(Free)\n\nPDF of a compliant consent form for one state, gated by shop email. Pulls the health-inspector-ready angle into the inbox.\n\n2\n\nFRONTEND\n\nCompliance Starter($149 one-time)\n\nState-specific consent template, deposit link, and setup of the 10DLC SMS brand registration. One-time fee gets the shop legal.\n\n3\n\nCORE\n\nStudio Compliance SaaS($79/mo per shop)\n\nHosted consent + deposit link, aftercare SMS on a registered A2P number, 7-year archival. Priced above Tattoo Studio Pro because the aftercare texts actually deliver.\n\n4\n\nCONTINUITY\n\nMulti-State Guest Artist($149/mo)\n\nView the full value ladder\n\nTHE PLAN\n\nIf you started today.\nFirst up.\n\nSearch is dead for this product. The exact wedge phrases (\"tattoo deposit booking\", \"tattoo client waiver online\", \"tattoo no show deposit\", \"aftercare text reminders\", \"digital consent form tattoo\") each return 0 US searches a month. The best solution term, \"tattoo booking software\", gets 90 a month at a $93 CPC. Running Google Ads will cost more per click than the monthly subscription. The first 100 customers come from the places where artists actually ask each other what tool to use.\n\nSee the detailed plan\nYear one, on a napkin.\nNAPKIN MATH\n\nWhat the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nReddit comments + state PDFs: email leads/mo\n250\nEmail to Compliance Starter $149 (assumption, 4%)\n10/mo\nFrontend revenue / month\n$1,490\nStarter to Core SaaS $79/mo (assumption, 30%)\n3 shops/mo\nNet new paying shops / month (90% keep)\n~2.7\nPaying shops end of year 1\n~32\nYear 1 SaaS MRR exit\n$2,528\nYear 1 total revenue (frontend + SaaS)\n~$32K\n\nIf the founder lives in the subs for a year and books two conventions, 70 paying shops at $79 is plausible. Most rows below are assumptions; only the price points and shop count are sourced.\n\nTHE CEILING IF IT COMPOUNDS\n$1.5M-$3M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\nJam on it with your agent.\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 7/10 for \"Software that handles consent, deposits, and\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nWhat'd you think of this idea?\nChef's kiss\nPretty interesting\nYou didn't bring the heat\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nFeature request\nProblem\nI'd like a reply\nSend feedback\nHide this widget on this device\nFeedback\n2026",
+  "status": "not_started",
+  "notes": "",
+  "_source_url": "https://www.ideabrowser.com/hub/ideas/today",
+  "_scraped_at": "2026-12-21T16:24:07.693223+00:00",
+  "_crawl_had_errors": true
+}

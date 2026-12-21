@@ -1,6 +1,12 @@
 {
   "ideas": [
     {
+      "id": "2026-12-21",
+      "title": "Software that handles consent, deposits, and aftercare follow-up for tattoo and piercing studios",
+      "path": "library/2026/2026-12-21.json",
+      "had_errors": true
+    },
+    {
       "id": "2026-12-20",
       "title": "Risk scanner that flags dangerous AI agent skills before you install them",
       "path": "library/2026/2026-12-20.json",
