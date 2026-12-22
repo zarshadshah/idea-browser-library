@@ -1,0 +1,1119 @@
+{
+  "id": "2026-12-22",
+  "date": "2026-12-22",
+  "title": "Classroom AI Safety Lookup Platform for K\u201312 Educators",
+  "tagline": "Ohio made it the law on July 1, 2026. Every public district, community school, and STEM school in the state (600+ of them) must now adopt a board-approved AI po...",
+  "badges": [],
+  "description": "Ohio made it the law on July 1, 2026. Every public district, community school, and STEM school in the state (600+ of them) must now adopt a board-approved AI policy. Maryland's deadline is December 1, 2026. Twenty-seven states have active AI-in-education bills. Meanwhile 62% of US K-12 teachers used AI in class this year, 71% of them have no formal AI training, and district IT gets a new teacher tool request every week with no time to read each vendor's privacy policy. One K-12 sysadmin called blocking unapproved AI infinite whack-a-mole.",
+  "scores": {
+    "opportunity": {
+      "score": null,
+      "label": ""
+    },
+    "problem": {
+      "score": null,
+      "label": ""
+    },
+    "feasibility": {
+      "score": null,
+      "label": ""
+    },
+    "whyNow": {
+      "score": null,
+      "label": ""
+    }
+  },
+  "keywords": [],
+  "marketGap": "",
+  "executionPlan": "",
+  "executionDifficulty": {
+    "score": null,
+    "note": ""
+  },
+  "categorization": {
+    "type": null,
+    "market": null,
+    "target": null,
+    "competitor": null
+  },
+  "communitySignals": {},
+  "communitySignalsDetail": "",
+  "communitySignalsRich": {},
+  "otherCommunitiesExtra": {},
+  "businessFitDeep": {},
+  "scoreCardsDeep": {},
+  "valueEquation": "",
+  "marketMatrix": "",
+  "acpFramework": "",
+  "valueLadderDetail": "",
+  "proofSignals": "",
+  "whyNowDetail": "",
+  "keywordAnalysisDetail": "",
+  "newLayoutSections": {
+    "At a Glance": "States with AI mandates\n33-35\nPricing\nFree to $50/mo or bundled\nYear one\n$60K-$120K\nCeiling\n$2M-$3M ARR\n\nWHAT YOU SELL\n\nDistrict DPA Tracker$2,000-$8,000/yr flat\n\nBIGGEST RISK\n\nK12SafeList moves first into the paid DPA workflow for sub-5K districts. They already have the verdict directory, the paid cohort, and a head start on trust; a\u2026\n\nInterested?\nAdd to project\nBuild this idea",
+    "Why Now": "Ohio's first-ever state AI policy deadline passed July 1, 2026; 600+ districts affected\n\nAT A GLANCE\n\nStates with AI mandates\n33-35\nPricing\nFree to $50/mo or bundled\nYear one\n$60K-$120K\nCeiling\n$2M-$3M ARR\n\nWHAT YOU SELL\n\nDistrict DPA Tracker$2,000-$8,000/yr flat\n\nBIGGEST RISK\n\nK12SafeList moves first into the paid DPA workflow for sub-5K districts. They already have the verdict directory, the paid cohort, and a head start on trust; a\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nOhio's first-ever state AI policy deadline passed July 1, 2026; 600+ districts affected\n\nThe policy clock turned on this year, not next. Ohio HB 96 took effect July 1, 2026 and required every public district, community school, and STEM school in the state (600+ districts) to adopt a formal, board-approved AI policy. It is the first state statute in the country to convert AI guidance into a legal duty. Tennessee follows. Maryland's Artificial Intelligence Ready Schools Act was signed May 26, 2026 and sets a December 1, 2026 state-model deadline. Idaho (SB 1227), Georgia (SB 179), and Oklahoma's educator supervision mandate are in force. Illinois Public Act 104-0399 required statewide guidance by July 1, 2026. Twenty-seven states had active AI-in-education bills moving in 2026.\n\nTeacher usage is now deep, not new. 62% of US K-12 teachers used AI in their classrooms this school year, up from 34% in 2023. RAND found math-teaching AI use jumped from 45% to 74% in a single year. 71% of those teachers still lack formal AI training, and 85% feel unprepared to manage generative AI in class. Every district now has AI already in use, often entered through back doors the district never approved, with no policy to point at.",
+    "Proof & Signals": "Roughly 33 to 35 US states plus Puerto Rico had issued official K-12 AI guidance by 2026, up from about 28 in early 2025, with around 100 AI-in-education bills moving through state legislatures in the 2026 session.\n\nMYTELO.AI STATE GUIDANCE TRACKER\n\nOhio required every traditional public district, community school and STEM school to adopt a formal AI policy by July 1, 2026 under HB 96. Idaho (SB 1227), Maryland (SB 720/634), Oklahoma (SB 1734), Virginia (SB 394/HB 1186) and Tennessee passed similar district mandates in 2026, with Oklahoma requiring annual parent disclosure of which AI tools are used.\n\nBRIGHTERLY STATE POLICY GUIDE (K-12 DIVE, JULY 2026)\n\nAs of May 2024, 79% of US K-12 teachers reported being at least somewhat familiar with ChatGPT, and the share of K-12 teachers using ChatGPT at least weekly rose from 40% to 49% between February 2023 and mid-2024. A 2025 survey cited by Common Sense found about one third of teachers use AI weekly.\n\nCOMMON SENSE MEDIA WHITE PAPER ON GENERATIVE AI IN K-12\n\nThe hero demand signal for this idea is the mandate wave: roughly 33-35 US states had issued K-12 AI guidance by 2026, and at least six states (Ohio, Tennessee, Idaho, Maryland, Oklahoma, Virginia) now legally require districts to adopt AI policies. This is the real buying trigger, not search volume, because the buyer is forced into a procurement process.\n\nMYTELO.AI STATE GUIDANCE TRACKER\nExplore the evidence",
+    "Market Snapshot": "The receipts.\n\nPAIN\n\n7/10 SEVERITY\n\n\u201cMore teacher requests. More privacy laws. More parent questions. More documentation. More pressure to say yes quickly, while still protecting students and the district. Now AI has added a new layer to an already difficult job.\u201d\n\nedprivacy.com \u00b7 edprivacy.com (K-12 privacy practitioner)\n\n\u201cTeachers submit new AI tool requests every week. I don't have time to review each vendor's privacy policy from scratch.\u201d\n\nK12SafeList \u00b7 K12SafeList (quoting a district IT director persona)\n\n\u201ceducate users, allow one approved solution, and block the rest \"as best you can,\" calling unapproved AI blocking \"infinite whack-a-mole.\"\u201d\n\nr/sysadmin \u00b7 commenter on r/sysadmin (cited in careerclutch summary)\n\nAll 7 receipts, and where these people gather",
+    "Whitespace": "MARKET GAP\n\nThe AI-verdict directory already exists for free; the paid lane is district workflow software\n\nUnderstand the opening\n\nTHE WEDGE\n\nA plain verdict per tool (not a long rubric or legal doc) plus a monthly update email that keeps the answer current as vendor terms change.\n\nThe incumbent to beat: K12SafeList\n\nPROOF & SIGNALS\n\nRoughly 33 to 35 US states plus Puerto Rico had issued official K-12 AI guidance by 2026, up from about 28 in early 2025, with around 100 AI-in-education bills moving through state legislatures in the 2026 session.\n\nMYTELO.AI STATE GUIDANCE TRACKER\n\nOhio required every traditional public district, community school and STEM school to adopt a formal AI policy by July 1, 2026 under HB 96. Idaho (SB 1227), Maryland (SB 720/634), Oklahoma (SB 1734), Virginia (SB 394/HB 1186) and Tennessee passed similar district mandates in 2026, with Oklahoma requiring annual parent disclosure of which AI tools are used.\n\nBRIGHTERLY STATE POLICY GUIDE (K-12 DIVE, JULY 2026)\n\nAs of May 2024, 79% of US K-12 teachers reported being at least somewhat familiar with ChatGPT, and the share of K-12 teachers using ChatGPT at least weekly rose from 40% to 49% between February 2023 and mid-2024. A 2025 survey cited by Common Sense found about one third of teachers use AI weekly.\n\nCOMMON SENSE MEDIA WHITE PAPER ON GENERATIVE AI IN K-12\n\nThe hero demand signal for this idea is the mandate wave: roughly 33-35 US states had issued K-12 AI guidance by 2026, and at least six states (Ohio, Tennessee, Idaho, Maryland, Oklahoma, Virginia) now legally require districts to adopt AI policies. This is the real buying trigger, not search volume, because the buyer is forced into a procurement process.\n\nMYTELO.AI STATE GUIDANCE TRACKER\nExplore the evidence",
+    "Who You're Up Against": "11 PLAYERS\n\nCommon Sense Media\n\nPublishes free, nutrition-label-style AI risk assessments for popular AI tools in K-12 settings (ChatGPT, Gemini, MagicSchool, Khanmigo, Character.AI, etc.), rating tools as Minimal/Moderate/High/Unacceptable risk and publishing detailed PDF teacher assessments.\n\nK12SafeList\n\nINCUMBENT\n\nAlready ships almost exactly this idea: an independent per-tool privacy assessment directory for K-12 AI tools with verdicts like Suitable or Conditional, covering FERPA readiness, COPPA compliance, DPA availability, and data-training practices across 15+ tools including ChatGPT for Teachers, MagicSchool, SchoolAI, Khanmigo, Brisk, and Canva for Education.\n\nK12SafeList\n\nDirectly ships this idea: independent per-tool AI privacy assessments for K-12 districts with verdicts (Suitable, Conditional, Caution, Not Appropriate), covering FERPA readiness, COPPA compliance, SDPC status, DPA availability, data training practices, and admin controls.\n\nEdPrivacy\n\n(by Education Framework) is the dominant paid K-12 privacy vetting platform.\n\nCommon Sense Media\n\nThe free category incumbent: a nonprofit (founded 2003) that publishes nutrition-label AI risk assessments (Social AI Companions = Very High Risk, Perplexity = High Risk, etc.) plus a free district AI Toolkit; its ratings reach 100M+ households and 1M+ teachers use its curriculum, and all edtech reviews are free to educators.\n\nStudent Data Privacy Consortium\n\nThe Student Data Privacy Consortium (SDPC) Resource Registry is the de facto free national index: 233,924 signed Data Privacy Agreements, 15,900 edtech resources, and 34M+ students supported.\n\nLearnPlatform by Instructure\n\nLearnPlatform (owned by Instructure, makers of Canvas LMS) is the enterprise K-12 edtech inventory, approval, and privacy-review platform: a district library with per-tool approval and privacy statuses, a Chrome extension that detects shadow edtech, and a Privacy Hub aggregating third-party watchdogs (Common Sense, Future of Privacy Forum, 1EdTech).\n\n1EdTech TrustEd Apps\n\nThe member-driven standards body for K-12 app vetting: 11,000+ edtech products rated against an open privacy rubric, plus a Generative AI Data Rubric (5-question supplier self-assessment) launched May 2024, used in 810+ districts and 3 state-wide partnerships.",
+    "People Are Asking For It": "REDDIT\n\n\u201cMost teachers avoid AI because they're terrified of accidentally exposing student data or getting in trouble with administrators. The horror stories are everywhere, teachers accidentally sharing student names with ChatGPT, districts banning AI tools after\u2026\u201d\n\nMiriam Bogler (teacher coach, Substack) \u00b7 Miriam Bogler\n\n\u201cConsumer ChatGPT, Claude, and Gemini aren't FERPA-compliant for student data. Most US teachers using them daily are technically in violation of...\u201d\n\nr/openclaw (self-hosted AI for educators thread) \u00b7 r/openclaw thread OP\n\n\u201cThe one rule that survives every scenario: the safety is in the tier and the agreement, not in the tool's name. Decide which ChatGPT you're actually in before you decide what you're allowed to type into it.\u201d\n\nGrowthlane (K-12 AI writer) \u00b7 Growthlane",
+    "The Verdict": "Should you build this?\n\nREASONS TO BUILD\n\nThe mandate wave is real and dated: Ohio's statute took effect July 1, 2026 affecting 600+ districts, Maryland's deadline is December 1, 2026, and 27 states have active AI bills, which gives a founder named cold-outreach lists with a clock on them.\nDistrict IT pain is loud and documented: teachers submit new AI tool requests every week, 71% of teachers lack AI training, and K-12 sysadmins openly call blocking unapproved tools 'infinite whack-a-mole' on Reddit.\nThe pricing gap is wide enough to walk through: LearnPlatform's floor is $100K and EdPrivacy's minimum is $3,000, so a flat $2K-$8K product for sub-5K districts sits in a real pricing hole that enterprise vendors cannot reach down into without cannibalizing.\nAI agents collapse the build: a solo founder can ship the directory, the DPA tracker, and the state policy packs in weeks, so the entire bet reduces to whether the founder can run district sales, which is a known game.\n\nREASONS TO NOT BUILD\n\nK12SafeList already shipped the identical free verdict directory in 2026 with a paid DPA cohort attached, so a late entrant races against a brand that owns the exact URL and the exact words a buyer would use.\nThe free layer is stacked four deep: Common Sense Media (1M+ teachers), 1EdTech TrustEd Apps (11,000+ products rated), SDPC Resource Registry (211,719 signed DPAs, 11,420 districts), and K12SafeList all give away what the brief wanted to sell.\nNobody searches for this: Google Ads shows zero volume for 'approved AI tools for schools,' 'COPPA AI tools,' and 'Common Sense Media AI ratings,' and the one solution-intent term with real CPC ('FERPA compliant AI') sits at 40 searches a month, so every customer is a cold conversation.\nDistricts under mandate still may not pay: Ohio passed the July 2026 deadline with many districts non-compliant and no enforcement teeth, which means a superintendent can keep running on a Google Sheet rather than open a budget line, especially sub-5K.\nRoast it with your agent\n\nPOTENTIAL PIVOT\n\nMove from a teacher-facing AI-verdict SaaS to a district-facing DPA tracking and AI policy workflow for sub-5K-student districts in mandate states. Keep the verdict directory free as the top-of-funnel. Sell a flat $2K-$8K annual subscription to IT directors and data privacy coordinators in Ohio, Maryland, Tennessee, Idaho, Oklahoma, and Virginia, bundled with a state-specific board-ready policy pack and a monthly AI-change brief.\n\nRun this angle with your agent",
+    "Founder Fit": "Not every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo founders with K\u201312 technology or instructional experience and strong res...\nTeams combining education sales, product engineering, and privacy or procurem...\nTechnical founders without access to educators or district decision-makers\nFounders seeking fast sales without ongoing research, trust-building, or proc...\n\nA former district IT director, data privacy officer, or edtech coordinator who has sat on the buyer side and already knows a dozen superintendents by name. The product is table-stakes to build with AI agents; the hard part is getting a tech director to take the call. Outsider founders will spend six months learning what an insider knows in one.\n\nWHAT IT DEMANDS\n\nDistribution\n9\nDomain depth\n9\nSales\n8\nContent\n6\nEngineering\n3\n\nTHE REALITY\n\nFIRST REVENUE\n\n90-120 days\n\nCAPITAL IN\n\n$10K-$30K\n\nDIFFICULTY\n\nHigh\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card",
+    "What You'd Sell": "The value ladder.\n\nFlat annual pricing, not per-student. The verdict directory stays free and public. Core product is the teacher-request workflow plus the DPA tracker.\n\n1\n\nLEAD MAGNET\n\nClassroom AI Verdict Directory(Free)\n\nPublic searchable lookup: per-tool plain verdict (Safe, Conditional, Avoid), age limit, data practice. The SEO engine; ungated.\n\n2\n\nFRONTEND\n\nAI Policy Pack($500 one-time)\n\nState-specific board-ready AI policy template (Ohio HB 96, Maryland SB 720, Tennessee, Idaho, Oklahoma, Virginia) plus teacher acceptable-use addendum.\n\n3\n\nCORE\n\nDistrict DPA Tracker($2,000-$8,000/yr flat)\n\nTeacher request intake, approved-tool list, DPA status per vendor, state-law compliance view. Flat by enrollment band; no per-student math.\n\n4\n\nCONTINUITY\n\nMonthly AI Change Brief($50/mo or bundled)\n\nView the full value ladder",
+    "The Plan": "If you started today.\nFirst up.\n\nNobody searches for this yet. Google Ads shows zero volume for every solution-intent query (approved AI tools for schools, Common Sense Media AI ratings, COPPA AI tools, FERPA compliant AI at 40 searches a month). SEO is a 12-month game at best, and Common Sense Media already owns the top of it. The first 100 customers come from direct conversation with district IT staff, one at a time.\n\nSee the detailed plan\nYear one, on a napkin.",
+    "Napkin Math": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nOhio districts with July 2026 AI policy mandate\n600+\nAdd Maryland districts (Dec 1, 2026 deadline)\n~1,400 total\nNamed cold-outreach list after filtering sub-5K students\n~900\nReply rate on mandate-timed cold email (assumption)\n8%\nReplies into discovery calls\n~72\nDiscovery-to-close rate (assumption)\n40%\nPaying districts year one\n~29\nBlended ACV across $2K/$4K/$8K tiers\n$4,000\nYear-one subscription revenue\n~$116,000\nAI Policy Pack add-ons at $500 (50% attach assumption)\n~$7,250\n\nYear one lands at roughly $120K ARR from 29 small districts, assuming an 8% reply rate and 40% close on a timed mandate list. The reply rate and close rate are both assumptions; everything else (district count, mandate dates, pricing anchors) traces to findings. If reply rate halves to 4%, the number falls to $60K.\n\nTHE CEILING IF IT COMPOUNDS\n$2M-$3M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cTiming scored 8/10 for \"Classroom AI Safety Lookup Platform for K\u201312\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nProblem\nI'd like a reply"
+  },
+  "newLayoutExpandedSections": {
+    "The Full Timing Case": {
+      "text": "8\n/10\nTIMING\n\nOhio's July 1, 2026 mandate already hit, Maryland's December 1, 2026 deadline is this month, and 27 states have active bills, so the buying window is open now.\n\nThe policy clock turned on this year, not next. Ohio HB 96 took effect July 1, 2026 and required every public district, community school, and STEM school in the state (600+ districts) to adopt a formal, board-approved AI policy. It is the first state statute in the country to convert AI guidance into a legal duty. Tennessee follows. Maryland's Artificial Intelligence Ready Schools Act was signed May 26, 2026 and sets a December 1, 2026 state-model deadline. Idaho (SB 1227), Georgia (SB 179), and Oklahoma's educator supervision mandate are in force. Illinois Public Act 104-0399 required statewide guidance by July 1, 2026. Twenty-seven states had active AI-in-education bills moving in 2026.\n\nTeacher usage is now deep, not new. 62% of US K-12 teachers used AI in their classrooms this school year, up from 34% in 2023. RAND found math-teaching AI use jumped from 45% to 74% in a single year. 71% of those teachers still lack formal AI training, and 85% feel unprepared to manage generative AI in class. Every district now has AI already in use, often entered through back doors the district never approved, with no policy to point at.\n\nThe tool answer keeps moving under them. OpenAI launched ChatGPT for Teachers in November 2025 and expanded it on August 26, 2026 to 300,000 educators across 55 school systems, with a 16-state shared privacy agreement and a free window through June 2028. On August 18, 2026 OpenAI auto-enrolled every detected minor into ChatGPT for Teens. On October 30, 2026 it added automated chat-ending for violent content. On December 9, 2026 it published new teen safety rules and permanent-deactivation penalties. A class action filed October 13, 2026 argues OpenAI's Terms of Use are void for minors in California because the company never obtained parental consent. Four material changes in five months, from one vendor. A district policy written in January 2026 is already stale.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "K12SafeList": "https://k12safelist.com/directory",
+        "Ohio Department of Education and Workforce": "https://education.ohio.gov/Topics/AI-in-Ohio-s-Education/Model-Policy",
+        "novoinnovativepathways.com": "https://novoinnovativepathways.com/state-legislation",
+        "Brighterly state policy guide": "https://brighterly.com/blog/ai-in-schools-policy-guide/",
+        "mytelo.ai state guidance tracker": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/",
+        "\u201cMore teacher requests. More privacy laws. More parent questions. More documentation. More pressure to say yes quickly, while still protecting students and the district. Now AI has added a new layer t": "https://edprivacy.com/blogs/the-ai-privacy-gap-in-k-12-vendor-vetting",
+        "\u201cTeachers submit new AI tool requests every week. I don't have time to review each vendor's privacy policy from scratch.\u201d\n\nK12SafeList \u00b7 K12SafeList (quoting a district IT director persona)": "https://k12safelist.com/",
+        "\u201ceducate users, allow one approved solution, and block the rest \"as best you can,\" calling unapproved AI blocking \"infinite whack-a-mole.\"\u201d\n\nr/sysadmin \u00b7 commenter on r/sysadmin (cited in careerclutch": "https://careerclutch.ai/blog/ferpa-compliant-ai-tools-k-12-vetting-guide.html",
+        "MYTELO.AI STATE GUIDANCE TRACKER": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/",
+        "BRIGHTERLY STATE POLICY GUIDE (K-12 DIVE, JULY 2026)": "https://brighterly.com/blog/ai-in-schools-policy-guide/",
+        "COMMON SENSE MEDIA WHITE PAPER ON GENERATIVE AI IN K-12": "https://www.commonsensemedia.org/sites/default/files/research/report/generative-ai-in-k-12-education-white-paper-updated-aug-2024-final-2.pdf",
+        "Common Sense Media\n\nPublishes free, nutrition-label-style AI risk assessments for popular AI tools in K-12 settings (ChatGPT, Gemini, MagicSchool, Khanmigo, Character.AI, etc.), rating tools as Minima": "https://www.commonsensemedia.org/ai-ratings",
+        "K12SafeList\n\nINCUMBENT\n\nAlready ships almost exactly this idea: an independent per-tool privacy assessment directory for K-12 AI tools with verdicts like Suitable or Conditional, covering FERPA readin": "https://k12safelist.com/directory",
+        "K12SafeList\n\nDirectly ships this idea: independent per-tool AI privacy assessments for K-12 districts with verdicts (Suitable, Conditional, Caution, Not Appropriate), covering FERPA readiness, COPPA c": "https://k12safelist.com/",
+        "EdPrivacy\n\n(by Education Framework) is the dominant paid K-12 privacy vetting platform.": "https://educationframework.com/services/edprivacy",
+        "Common Sense Media\n\nThe free category incumbent: a nonprofit (founded 2003) that publishes nutrition-label AI risk assessments (Social AI Companions = Very High Risk, Perplexity = High Risk, etc.) plu": "https://www.commonsensemedia.org/ai-ratings",
+        "Student Data Privacy Consortium\n\nThe Student Data Privacy Consortium (SDPC) Resource Registry is the de facto free national index: 233,924 signed Data Privacy Agreements, 15,900 edtech resources, and": "https://sdpc.a4l.org/",
+        "LearnPlatform by Instructure\n\nLearnPlatform (owned by Instructure, makers of Canvas LMS) is the enterprise K-12 edtech inventory, approval, and privacy-review platform: a district library with per-too": "https://learnplatform.com/",
+        "1EdTech TrustEd Apps\n\nThe member-driven standards body for K-12 app vetting: 11,000+ edtech products rated against an open privacy rubric, plus a Generative AI Data Rubric (5-question supplier self-as": "https://www.1edtech.org/program/trustedapps",
+        "\u201cMost teachers avoid AI because they're terrified of accidentally exposing student data or getting in trouble with administrators. The horror stories are everywhere, teachers accidentally sharing stud": "https://miriambogler.substack.com/p/safe-ai-account-setup-the-missing",
+        "\u201cConsumer ChatGPT, Claude, and Gemini aren't FERPA-compliant for student data. Most US teachers using them daily are technically in violation of...\u201d\n\nr/openclaw (self-hosted AI for educators thread) \u00b7": "https://www.reddit.com/r/openclaw/comments/1suysdx/selfhosted_ai_for_educators_a_beelink_openclaw/",
+        "\u201cThe one rule that survives every scenario: the safety is in the tier and the agreement, not in the tool's name. Decide which ChatGPT you're actually in before you decide what you're allowed to type i": "https://growthlane.blog/chatgpt-student-data-safe/"
+      }
+    },
+    "Proof & Signals (Full)": {
+      "text": "THE HARD NUMBERS\n\nRoughly 33 to 35 US states plus Puerto Rico had issued official K-12 AI guidance by 2026, up from about 28 in early 2025, with around 100 AI-in-education bills moving through state legislatures in the 2026 session.\n\nMYTELO.AI STATE GUIDANCE TRACKER\n\nOhio required every traditional public district, community school and STEM school to adopt a formal AI policy by July 1, 2026 under HB 96. Idaho (SB 1227), Maryland (SB 720/634), Oklahoma (SB 1734), Virginia (SB 394/HB 1186) and Tennessee passed similar district mandates in 2026, with Oklahoma requiring annual parent disclosure of which AI tools are used.\n\nBRIGHTERLY STATE POLICY GUIDE (K-12 DIVE, JULY 2026)\n\nAs of May 2024, 79% of US K-12 teachers reported being at least somewhat familiar with ChatGPT, and the share of K-12 teachers using ChatGPT at least weekly rose from 40% to 49% between February 2023 and mid-2024. A 2025 survey cited by Common Sense found about one third of teachers use AI weekly.\n\nCOMMON SENSE MEDIA WHITE PAPER ON GENERATIVE AI IN K-12\n\nThe hero demand signal for this idea is the mandate wave: roughly 33-35 US states had issued K-12 AI guidance by 2026, and at least six states (Ohio, Tennessee, Idaho, Maryland, Oklahoma, Virginia) now legally require districts to adopt AI policies. This is the real buying trigger, not search volume, because the buyer is forced into a procurement process.\n\nMYTELO.AI STATE GUIDANCE TRACKER\n\nPEOPLE ARE ASKING FOR IT\n\n\u201cMost teachers avoid AI because they're terrified of accidentally exposing student data or getting in trouble with administrators. The horror stories are everywhere, teachers accidentally sharing student names with ChatGPT, districts banning AI tools after\u2026\u201d\n\nMiriam Bogler (teacher coach, Substack) \u00b7 Miriam Bogler\n\n\u201cConsumer ChatGPT, Claude, and Gemini aren't FERPA-compliant for student data. Most US teachers using them daily are technically in violation of...\u201d\n\nr/openclaw (self-hosted AI for educators thread) \u00b7 r/openclaw thread OP\n\n\u201cThe one rule that survives every scenario: the safety is in the tier and the agreement, not in the tool's name. Decide which ChatGPT you're actually in before you decide what you're allowed to type into it.\u201d\n\nGrowthlane (K-12 AI writer) \u00b7 Growthlane\n\nWHAT THE RESEARCH SAYS\n\nAI use is widespread, while school guidance remains uneven\nStudent-data privacy is a concrete concern\u2014not just a product feature\nDemand for guidance is better supported than demand for a paid lookup\n\nThe strongest evidence validates the underlying problem: AI use in schools is substantial, school guidance is inconsistent, and privacy and local-approval questions matter. Search interest and educator discussion indicate adjacent attention, but they do not establish demand for this specific lookup, repeat use, or willingness to pay. The product remains pre-validation; its best commercial test is whether district or school teams pay for maintained evidence, monitoring, and local review workflows.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "K12SafeList": "https://k12safelist.com/directory",
+        "Ohio Department of Education and Workforce": "https://education.ohio.gov/Topics/AI-in-Ohio-s-Education/Model-Policy",
+        "novoinnovativepathways.com": "https://novoinnovativepathways.com/state-legislation",
+        "Brighterly state policy guide": "https://brighterly.com/blog/ai-in-schools-policy-guide/",
+        "mytelo.ai state guidance tracker": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/",
+        "\u201cMore teacher requests. More privacy laws. More parent questions. More documentation. More pressure to say yes quickly, while still protecting students and the district. Now AI has added a new layer t": "https://edprivacy.com/blogs/the-ai-privacy-gap-in-k-12-vendor-vetting",
+        "\u201cTeachers submit new AI tool requests every week. I don't have time to review each vendor's privacy policy from scratch.\u201d\n\nK12SafeList \u00b7 K12SafeList (quoting a district IT director persona)": "https://k12safelist.com/",
+        "\u201ceducate users, allow one approved solution, and block the rest \"as best you can,\" calling unapproved AI blocking \"infinite whack-a-mole.\"\u201d\n\nr/sysadmin \u00b7 commenter on r/sysadmin (cited in careerclutch": "https://careerclutch.ai/blog/ferpa-compliant-ai-tools-k-12-vetting-guide.html",
+        "MYTELO.AI STATE GUIDANCE TRACKER": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/",
+        "BRIGHTERLY STATE POLICY GUIDE (K-12 DIVE, JULY 2026)": "https://brighterly.com/blog/ai-in-schools-policy-guide/",
+        "COMMON SENSE MEDIA WHITE PAPER ON GENERATIVE AI IN K-12": "https://www.commonsensemedia.org/sites/default/files/research/report/generative-ai-in-k-12-education-white-paper-updated-aug-2024-final-2.pdf",
+        "Common Sense Media\n\nPublishes free, nutrition-label-style AI risk assessments for popular AI tools in K-12 settings (ChatGPT, Gemini, MagicSchool, Khanmigo, Character.AI, etc.), rating tools as Minima": "https://www.commonsensemedia.org/ai-ratings",
+        "K12SafeList\n\nINCUMBENT\n\nAlready ships almost exactly this idea: an independent per-tool privacy assessment directory for K-12 AI tools with verdicts like Suitable or Conditional, covering FERPA readin": "https://k12safelist.com/directory",
+        "K12SafeList\n\nDirectly ships this idea: independent per-tool AI privacy assessments for K-12 districts with verdicts (Suitable, Conditional, Caution, Not Appropriate), covering FERPA readiness, COPPA c": "https://k12safelist.com/",
+        "EdPrivacy\n\n(by Education Framework) is the dominant paid K-12 privacy vetting platform.": "https://educationframework.com/services/edprivacy",
+        "Common Sense Media\n\nThe free category incumbent: a nonprofit (founded 2003) that publishes nutrition-label AI risk assessments (Social AI Companions = Very High Risk, Perplexity = High Risk, etc.) plu": "https://www.commonsensemedia.org/ai-ratings",
+        "Student Data Privacy Consortium\n\nThe Student Data Privacy Consortium (SDPC) Resource Registry is the de facto free national index: 233,924 signed Data Privacy Agreements, 15,900 edtech resources, and": "https://sdpc.a4l.org/",
+        "LearnPlatform by Instructure\n\nLearnPlatform (owned by Instructure, makers of Canvas LMS) is the enterprise K-12 edtech inventory, approval, and privacy-review platform: a district library with per-too": "https://learnplatform.com/",
+        "1EdTech TrustEd Apps\n\nThe member-driven standards body for K-12 app vetting: 11,000+ edtech products rated against an open privacy rubric, plus a Generative AI Data Rubric (5-question supplier self-as": "https://www.1edtech.org/program/trustedapps",
+        "\u201cMost teachers avoid AI because they're terrified of accidentally exposing student data or getting in trouble with administrators. The horror stories are everywhere, teachers accidentally sharing stud": "https://miriambogler.substack.com/p/safe-ai-account-setup-the-missing",
+        "\u201cConsumer ChatGPT, Claude, and Gemini aren't FERPA-compliant for student data. Most US teachers using them daily are technically in violation of...\u201d\n\nr/openclaw (self-hosted AI for educators thread) \u00b7": "https://www.reddit.com/r/openclaw/comments/1suysdx/selfhosted_ai_for_educators_a_beelink_openclaw/",
+        "\u201cThe one rule that survives every scenario: the safety is in the tier and the agreement, not in the tool's name. Decide which ChatGPT you're actually in before you decide what you're allowed to type i": "https://growthlane.blog/chatgpt-student-data-safe/"
+      }
+    },
+    "The Opening (Full Market Analysis)": {
+      "text": "Four layers already serve this market, and each one takes a slice of the proposed product.\n\nLayer 2, the standards and legal paper of record. 1EdTech TrustEd Apps lists 11,000+ edtech products rated against an open privacy rubric plus a Generative AI Data Rubric, backed by 810+ member organizations. The SDPC Resource Registry holds 211,719 signed Data Privacy Agreements across 16,699 resources and 11,420 participating districts in 36 states. These are the sources districts quote in board packets; a new entrant that does not plug into SDPC does not reach the room where the decision is made.\n\nLayer 3, the paid district workflow platforms. LearnPlatform (now owned by Instructure, which also owns Canvas LMS) sells inventory, approvals, teacher-request intake, and privacy status at $2.84 per student per year for Essentials and $4.32 per student per year for Effectiveness, with a $100K+ floor at the 100K-1M student tier, per their Omnia Partners master contract. EdPrivacy charges $2.99 per student per year with a $3,000 district minimum and ships ML-driven privacy scoring, AI risk, accessibility, and DPA tracking. These two own the buyer. iKeepSafe sells FERPA, COPPA, and CSPC certification badges to the vendors themselves, so the paid trust signal flows from the vendor side.\n\nLayer 4, the adjacent attack. ManagedMethods scans OAuth tokens inside Google Workspace and Microsoft 365 to find every AI tool teachers have already connected, with or without approval. It sells a different story (shadow-AI discovery) but it eats the same budget line and is already in thousands of districts.\n\nThe gap, if there is one, sits under $100K ARR per district and above a Google Sheet. K12SafeList is already aimed there. The verdict directory is table stakes; the only paid wedge left is the workflow around it (teacher-request intake, DPA tracking, state-policy compliance view) for districts under 5,000 students that LearnPlatform will not price down to.\n\nK12SafeList: free AI verdict directory, 16 tools published as of December 2026, paid district cohort with DPA framework. The direct clone, shipped in 2026.\n\nCommon Sense Media: free nutrition-label AI risk ratings, 1M+ teachers, 100M+ households. The brand incumbent.\n\n1EdTech TrustEd Apps: 11,000+ products vetted, Generative AI Data Rubric, 810+ organizations. The standards body.\n\nSDPC Resource Registry: 211,719 signed Data Privacy Agreements, 16,699 edtech resources, 11,420 participating districts across 36 states. The legal paper of record.\n\nLearnPlatform by Instructure: enterprise inventory + privacy workflow, $2.84 to $4.32 per student per year, $100K+ at big-district scale.\n\nEdPrivacy: $2.99 per student per year with $3,000 minimum; ML-based privacy scoring across thousands of apps.\n\niKeepSafe: vendor-paid FERPA, COPPA, CSPC certification badges. Trust flows from the vendor side.\n\nManagedMethods: per-user OAuth scanner that finds shadow AI already running inside Google Workspace and Microsoft 365.\n\nYour way in: A plain verdict per tool (not a long rubric or legal doc) plus a monthly update email that keeps the answer current as vendor terms change.\n\nThe incumbent to beat: K12SafeList\n\nWHO\u2019S ALREADY IN THE MARKET\n\nCommon Sense Media\n\nPublishes free, nutrition-label-style AI risk assessments for popular AI tools in K-12 settings (ChatGPT, Gemini, MagicSchool, Khanmigo, Character.AI, etc.), rating tools as Minimal/Moderate/High/Unacceptable risk and publishing detailed PDF teacher assessments.\n\nK12SafeList\n\nINCUMBENT\n\nAlready ships almost exactly this idea: an independent per-tool privacy assessment directory for K-12 AI tools with verdicts like Suitable or Conditional, covering FERPA readiness, COPPA compliance, DPA availability, and data-training practices across 15+ tools including ChatGPT for Teachers, MagicSchool, SchoolAI, Khanmigo, Brisk, and Canva for Education.\n\nK12SafeList\n\nDirectly ships this idea: independent per-tool AI privacy assessments for K-12 districts with verdicts (Suitable, Conditional, Caution, Not Appropriate), covering FERPA readiness, COPPA compliance, SDPC status, DPA availability, data training practices, and admin controls.\n\nEdPrivacy\n\n(by Education Framework) is the dominant paid K-12 privacy vetting platform.\n\nCommon Sense Media\n\nThe free category incumbent: a nonprofit (founded 2003) that publishes nutrition-label AI risk assessments (Social AI Companions = Very High Risk, Perplexity = High Risk, etc.) plus a free district AI Toolkit; its ratings reach 100M+ households and 1M+ teachers use its curriculum, and all edtech reviews are free to educators.\n\nStudent Data Privacy Consortium\n\nThe Student Data Privacy Consortium (SDPC) Resource Registry is the de facto free national index: 233,924 signed Data Privacy Agreements, 15,900 edtech resources, and 34M+ students supported.\n\nLearnPlatform by Instructure\n\nLearnPlatform (owned by Instructure, makers of Canvas LMS) is the enterprise K-12 edtech inventory, approval, and privacy-review platform: a district library with per-tool approval and privacy statuses, a Chrome extension that detects shadow edtech, and a Privacy Hub aggregating third-party watchdogs (Common Sense, Future of Privacy Forum, 1EdTech).\n\n1EdTech TrustEd Apps\n\nThe member-driven standards body for K-12 app vetting: 11,000+ edtech products rated against an open privacy rubric, plus a Generative AI Data Rubric (5-question supplier self-assessment) launched May 2024, used in 810+ districts and 3 state-wide partnerships.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "K12SafeList": "https://k12safelist.com/directory",
+        "Ohio Department of Education and Workforce": "https://education.ohio.gov/Topics/AI-in-Ohio-s-Education/Model-Policy",
+        "novoinnovativepathways.com": "https://novoinnovativepathways.com/state-legislation",
+        "Brighterly state policy guide": "https://brighterly.com/blog/ai-in-schools-policy-guide/",
+        "mytelo.ai state guidance tracker": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/",
+        "\u201cMore teacher requests. More privacy laws. More parent questions. More documentation. More pressure to say yes quickly, while still protecting students and the district. Now AI has added a new layer t": "https://edprivacy.com/blogs/the-ai-privacy-gap-in-k-12-vendor-vetting",
+        "\u201cTeachers submit new AI tool requests every week. I don't have time to review each vendor's privacy policy from scratch.\u201d\n\nK12SafeList \u00b7 K12SafeList (quoting a district IT director persona)": "https://k12safelist.com/",
+        "\u201ceducate users, allow one approved solution, and block the rest \"as best you can,\" calling unapproved AI blocking \"infinite whack-a-mole.\"\u201d\n\nr/sysadmin \u00b7 commenter on r/sysadmin (cited in careerclutch": "https://careerclutch.ai/blog/ferpa-compliant-ai-tools-k-12-vetting-guide.html",
+        "MYTELO.AI STATE GUIDANCE TRACKER": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/",
+        "BRIGHTERLY STATE POLICY GUIDE (K-12 DIVE, JULY 2026)": "https://brighterly.com/blog/ai-in-schools-policy-guide/",
+        "COMMON SENSE MEDIA WHITE PAPER ON GENERATIVE AI IN K-12": "https://www.commonsensemedia.org/sites/default/files/research/report/generative-ai-in-k-12-education-white-paper-updated-aug-2024-final-2.pdf",
+        "Common Sense Media\n\nPublishes free, nutrition-label-style AI risk assessments for popular AI tools in K-12 settings (ChatGPT, Gemini, MagicSchool, Khanmigo, Character.AI, etc.), rating tools as Minima": "https://www.commonsensemedia.org/ai-ratings",
+        "K12SafeList\n\nINCUMBENT\n\nAlready ships almost exactly this idea: an independent per-tool privacy assessment directory for K-12 AI tools with verdicts like Suitable or Conditional, covering FERPA readin": "https://k12safelist.com/directory",
+        "K12SafeList\n\nDirectly ships this idea: independent per-tool AI privacy assessments for K-12 districts with verdicts (Suitable, Conditional, Caution, Not Appropriate), covering FERPA readiness, COPPA c": "https://k12safelist.com/",
+        "EdPrivacy\n\n(by Education Framework) is the dominant paid K-12 privacy vetting platform.": "https://educationframework.com/services/edprivacy",
+        "Common Sense Media\n\nThe free category incumbent: a nonprofit (founded 2003) that publishes nutrition-label AI risk assessments (Social AI Companions = Very High Risk, Perplexity = High Risk, etc.) plu": "https://www.commonsensemedia.org/ai-ratings",
+        "Student Data Privacy Consortium\n\nThe Student Data Privacy Consortium (SDPC) Resource Registry is the de facto free national index: 233,924 signed Data Privacy Agreements, 15,900 edtech resources, and": "https://sdpc.a4l.org/",
+        "LearnPlatform by Instructure\n\nLearnPlatform (owned by Instructure, makers of Canvas LMS) is the enterprise K-12 edtech inventory, approval, and privacy-review platform: a district library with per-too": "https://learnplatform.com/",
+        "1EdTech TrustEd Apps\n\nThe member-driven standards body for K-12 app vetting: 11,000+ edtech products rated against an open privacy rubric, plus a Generative AI Data Rubric (5-question supplier self-as": "https://www.1edtech.org/program/trustedapps",
+        "\u201cMost teachers avoid AI because they're terrified of accidentally exposing student data or getting in trouble with administrators. The horror stories are everywhere, teachers accidentally sharing stud": "https://miriambogler.substack.com/p/safe-ai-account-setup-the-missing",
+        "\u201cConsumer ChatGPT, Claude, and Gemini aren't FERPA-compliant for student data. Most US teachers using them daily are technically in violation of...\u201d\n\nr/openclaw (self-hosted AI for educators thread) \u00b7": "https://www.reddit.com/r/openclaw/comments/1suysdx/selfhosted_ai_for_educators_a_beelink_openclaw/",
+        "\u201cThe one rule that survives every scenario: the safety is in the tier and the agreement, not in the tool's name. Decide which ChatGPT you're actually in before you decide what you're allowed to type i": "https://growthlane.blog/chatgpt-student-data-safe/"
+      }
+    },
+    "The Detailed Plan": {
+      "text": "Launch a self-serve classroom AI safety SaaS with 15\u201325 evidence-linked tool profiles, clear uncertainty labels, and a firm distinction between general guidance and district approval. Build fast with searchable web profiles and AI-assisted research backed by human verification; then validate repeat use and paid demand through educator interviews and district pilots. Next, add verified change alerts and shared approval workflows\u2014can three paid pilots prove it\u2019s ready to scale?\n\nTHE FIRST MOVES\n\n1\nWithin 7 days, schedule 10 educator and 10 district-buyer interviews focused on current vetting behavior, alternatives, authority, and budget.\n2\nWithin 7 days, audit Common Sense, nonprofit, vendor, and district resources; choose 15\u201325 frequently used tools and draft the evidence rubric.\n3\nWithin 7 days, publish a simple SaaS landing page and clickable lookup prototype with three sourced profiles, a clear limitations statement, and an interview/pilot signup form.\n\nTHE MVP\n\nBuild a self-serve SaaS lookup with 15\u201325 manually reviewed tool profiles, source citations, last-checked dates, uncertainty labels, and a clear separation between general assessment and district approval. Add accounts, saved tools, and basic alerts only after interviews confirm repeated use; use AI to assist extraction, with human verification for consequential claims.\n\nWHERE THE FIRST USERS COME FROM\n\nSEO and tool-specific landing pages \u00b7 Tool-specific searches can reach educators at the moment they need a decision; broad AI-in-schools interest is adjacent, not proof of product demand.\n\nTeacher and instructional-technology communities, newsletters, and webinars \u00b7 Educator communities can reveal real workflows and recruit users, while transparent participation can build trust.\n\nFounder-led outreach and pilots through district networks and education-service agencies \u00b7 District technology, privacy, and procurement leaders are more plausible economic buyers than individual teachers.\n\nTIMELINE\n\n1\u20132 weeks\n\nBUDGET\n\n$0-10K\n\nTHE MILESTONE\n\nWithin 12 months, secure 3 paid school or district pilots and demonstrate repeat administrator use, timely verified updates, and a credible path to renewal.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "K12SafeList": "https://k12safelist.com/directory",
+        "Ohio Department of Education and Workforce": "https://education.ohio.gov/Topics/AI-in-Ohio-s-Education/Model-Policy",
+        "novoinnovativepathways.com": "https://novoinnovativepathways.com/state-legislation",
+        "Brighterly state policy guide": "https://brighterly.com/blog/ai-in-schools-policy-guide/",
+        "mytelo.ai state guidance tracker": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/",
+        "\u201cMore teacher requests. More privacy laws. More parent questions. More documentation. More pressure to say yes quickly, while still protecting students and the district. Now AI has added a new layer t": "https://edprivacy.com/blogs/the-ai-privacy-gap-in-k-12-vendor-vetting",
+        "\u201cTeachers submit new AI tool requests every week. I don't have time to review each vendor's privacy policy from scratch.\u201d\n\nK12SafeList \u00b7 K12SafeList (quoting a district IT director persona)": "https://k12safelist.com/",
+        "\u201ceducate users, allow one approved solution, and block the rest \"as best you can,\" calling unapproved AI blocking \"infinite whack-a-mole.\"\u201d\n\nr/sysadmin \u00b7 commenter on r/sysadmin (cited in careerclutch": "https://careerclutch.ai/blog/ferpa-compliant-ai-tools-k-12-vetting-guide.html",
+        "MYTELO.AI STATE GUIDANCE TRACKER": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/",
+        "BRIGHTERLY STATE POLICY GUIDE (K-12 DIVE, JULY 2026)": "https://brighterly.com/blog/ai-in-schools-policy-guide/",
+        "COMMON SENSE MEDIA WHITE PAPER ON GENERATIVE AI IN K-12": "https://www.commonsensemedia.org/sites/default/files/research/report/generative-ai-in-k-12-education-white-paper-updated-aug-2024-final-2.pdf",
+        "Common Sense Media\n\nPublishes free, nutrition-label-style AI risk assessments for popular AI tools in K-12 settings (ChatGPT, Gemini, MagicSchool, Khanmigo, Character.AI, etc.), rating tools as Minima": "https://www.commonsensemedia.org/ai-ratings",
+        "K12SafeList\n\nINCUMBENT\n\nAlready ships almost exactly this idea: an independent per-tool privacy assessment directory for K-12 AI tools with verdicts like Suitable or Conditional, covering FERPA readin": "https://k12safelist.com/directory",
+        "K12SafeList\n\nDirectly ships this idea: independent per-tool AI privacy assessments for K-12 districts with verdicts (Suitable, Conditional, Caution, Not Appropriate), covering FERPA readiness, COPPA c": "https://k12safelist.com/",
+        "EdPrivacy\n\n(by Education Framework) is the dominant paid K-12 privacy vetting platform.": "https://educationframework.com/services/edprivacy",
+        "Common Sense Media\n\nThe free category incumbent: a nonprofit (founded 2003) that publishes nutrition-label AI risk assessments (Social AI Companions = Very High Risk, Perplexity = High Risk, etc.) plu": "https://www.commonsensemedia.org/ai-ratings",
+        "Student Data Privacy Consortium\n\nThe Student Data Privacy Consortium (SDPC) Resource Registry is the de facto free national index: 233,924 signed Data Privacy Agreements, 15,900 edtech resources, and": "https://sdpc.a4l.org/",
+        "LearnPlatform by Instructure\n\nLearnPlatform (owned by Instructure, makers of Canvas LMS) is the enterprise K-12 edtech inventory, approval, and privacy-review platform: a district library with per-too": "https://learnplatform.com/",
+        "1EdTech TrustEd Apps\n\nThe member-driven standards body for K-12 app vetting: 11,000+ edtech products rated against an open privacy rubric, plus a Generative AI Data Rubric (5-question supplier self-as": "https://www.1edtech.org/program/trustedapps",
+        "\u201cMost teachers avoid AI because they're terrified of accidentally exposing student data or getting in trouble with administrators. The horror stories are everywhere, teachers accidentally sharing stud": "https://miriambogler.substack.com/p/safe-ai-account-setup-the-missing",
+        "\u201cConsumer ChatGPT, Claude, and Gemini aren't FERPA-compliant for student data. Most US teachers using them daily are technically in violation of...\u201d\n\nr/openclaw (self-hosted AI for educators thread) \u00b7": "https://www.reddit.com/r/openclaw/comments/1suysdx/selfhosted_ai_for_educators_a_beelink_openclaw/",
+        "\u201cThe one rule that survives every scenario: the safety is in the tier and the agreement, not in the tool's name. Decide which ChatGPT you're actually in before you decide what you're allowed to type i": "https://growthlane.blog/chatgpt-student-data-safe/"
+      }
+    },
+    "The Full Value Ladder": {
+      "text": "1\n\nLEAD MAGNET\n\nClassroom AI Verdict Directory(Free)\n\nPublic searchable lookup: per-tool plain verdict (Safe, Conditional, Avoid), age limit, data practice. The SEO engine; ungated.\n\n2\n\nFRONTEND\n\nAI Policy Pack($500 one-time)\n\nState-specific board-ready AI policy template (Ohio HB 96, Maryland SB 720, Tennessee, Idaho, Oklahoma, Virginia) plus teacher acceptable-use addendum.\n\n3\n\nCORE\n\nDistrict DPA Tracker($2,000-$8,000/yr flat)\n\nTeacher request intake, approved-tool list, DPA status per vendor, state-law compliance view. Flat by enrollment band; no per-student math.\n\n4\n\nCONTINUITY\n\nMonthly AI Change Brief($50/mo or bundled)\n\nMonthly email tracking OpenAI, Google, Anthropic, and top-40 edtech AI changes (age limits, data settings, terms) with re-approval flags.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "K12SafeList": "https://k12safelist.com/directory",
+        "Ohio Department of Education and Workforce": "https://education.ohio.gov/Topics/AI-in-Ohio-s-Education/Model-Policy",
+        "novoinnovativepathways.com": "https://novoinnovativepathways.com/state-legislation",
+        "Brighterly state policy guide": "https://brighterly.com/blog/ai-in-schools-policy-guide/",
+        "mytelo.ai state guidance tracker": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/",
+        "\u201cMore teacher requests. More privacy laws. More parent questions. More documentation. More pressure to say yes quickly, while still protecting students and the district. Now AI has added a new layer t": "https://edprivacy.com/blogs/the-ai-privacy-gap-in-k-12-vendor-vetting",
+        "\u201cTeachers submit new AI tool requests every week. I don't have time to review each vendor's privacy policy from scratch.\u201d\n\nK12SafeList \u00b7 K12SafeList (quoting a district IT director persona)": "https://k12safelist.com/",
+        "\u201ceducate users, allow one approved solution, and block the rest \"as best you can,\" calling unapproved AI blocking \"infinite whack-a-mole.\"\u201d\n\nr/sysadmin \u00b7 commenter on r/sysadmin (cited in careerclutch": "https://careerclutch.ai/blog/ferpa-compliant-ai-tools-k-12-vetting-guide.html",
+        "MYTELO.AI STATE GUIDANCE TRACKER": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/",
+        "BRIGHTERLY STATE POLICY GUIDE (K-12 DIVE, JULY 2026)": "https://brighterly.com/blog/ai-in-schools-policy-guide/",
+        "COMMON SENSE MEDIA WHITE PAPER ON GENERATIVE AI IN K-12": "https://www.commonsensemedia.org/sites/default/files/research/report/generative-ai-in-k-12-education-white-paper-updated-aug-2024-final-2.pdf",
+        "Common Sense Media\n\nPublishes free, nutrition-label-style AI risk assessments for popular AI tools in K-12 settings (ChatGPT, Gemini, MagicSchool, Khanmigo, Character.AI, etc.), rating tools as Minima": "https://www.commonsensemedia.org/ai-ratings",
+        "K12SafeList\n\nINCUMBENT\n\nAlready ships almost exactly this idea: an independent per-tool privacy assessment directory for K-12 AI tools with verdicts like Suitable or Conditional, covering FERPA readin": "https://k12safelist.com/directory",
+        "K12SafeList\n\nDirectly ships this idea: independent per-tool AI privacy assessments for K-12 districts with verdicts (Suitable, Conditional, Caution, Not Appropriate), covering FERPA readiness, COPPA c": "https://k12safelist.com/",
+        "EdPrivacy\n\n(by Education Framework) is the dominant paid K-12 privacy vetting platform.": "https://educationframework.com/services/edprivacy",
+        "Common Sense Media\n\nThe free category incumbent: a nonprofit (founded 2003) that publishes nutrition-label AI risk assessments (Social AI Companions = Very High Risk, Perplexity = High Risk, etc.) plu": "https://www.commonsensemedia.org/ai-ratings",
+        "Student Data Privacy Consortium\n\nThe Student Data Privacy Consortium (SDPC) Resource Registry is the de facto free national index: 233,924 signed Data Privacy Agreements, 15,900 edtech resources, and": "https://sdpc.a4l.org/",
+        "LearnPlatform by Instructure\n\nLearnPlatform (owned by Instructure, makers of Canvas LMS) is the enterprise K-12 edtech inventory, approval, and privacy-review platform: a district library with per-too": "https://learnplatform.com/",
+        "1EdTech TrustEd Apps\n\nThe member-driven standards body for K-12 app vetting: 11,000+ edtech products rated against an open privacy rubric, plus a Generative AI Data Rubric (5-question supplier self-as": "https://www.1edtech.org/program/trustedapps",
+        "\u201cMost teachers avoid AI because they're terrified of accidentally exposing student data or getting in trouble with administrators. The horror stories are everywhere, teachers accidentally sharing stud": "https://miriambogler.substack.com/p/safe-ai-account-setup-the-missing",
+        "\u201cConsumer ChatGPT, Claude, and Gemini aren't FERPA-compliant for student data. Most US teachers using them daily are technically in violation of...\u201d\n\nr/openclaw (self-hosted AI for educators thread) \u00b7": "https://www.reddit.com/r/openclaw/comments/1suysdx/selfhosted_ai_for_educators_a_beelink_openclaw/",
+        "\u201cThe one rule that survives every scenario: the safety is in the tier and the agreement, not in the tool's name. Decide which ChatGPT you're actually in before you decide what you're allowed to type i": "https://growthlane.blog/chatgpt-student-data-safe/"
+      }
+    }
+  },
+  "glancePopups": {
+    "THE CEILING IF IT COMPOUNDS $2M-$3M ARR": {
+      "text": "Where the ceiling comes from.\nWHAT $2M ARR TAKES\nUS public districts under 5,000 students (SAM)\n~10,000\nAdd US private schools and charter networks\n~3,000\nServiceable target at 5-year maturity\n~13,000\nRealistic penetration at maturity\n10%\nPaying districts\n~1,300\nBlended ACV (core subscription)\n$4,500\nCore ARR\n~$5.85M\nChange Brief add-on ($600/yr, 40% attach)\n~$310K\nRealistic ceiling after churn and discount\n~$2M-$3M\nCore ceiling sits at $2M to $3M ARR after churn, discounts, and realistic penetration. Beating this means moving up-market against LearnPlatform at $100K+ contracts, where the sales cycle changes and the founder needs an enterprise motion.\nTHE CEILING\nTHE NEXT STEP\nIf you're serious about building a cash-flowing business.",
+      "links": {
+        "K12SafeList": "https://k12safelist.com/directory",
+        "Ohio Department of Education and Workforce": "https://education.ohio.gov/Topics/AI-in-Ohio-s-Education/Model-Policy",
+        "novoinnovativepathways.com": "https://novoinnovativepathways.com/state-legislation",
+        "Brighterly state policy guide": "https://brighterly.com/blog/ai-in-schools-policy-guide/",
+        "mytelo.ai state guidance tracker": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/",
+        "\u201cMore teacher requests. More privacy laws. More parent questions. More documentation. More pressure to say yes quickly, while still protecting students and the district. Now AI has added a new layer t": "https://edprivacy.com/blogs/the-ai-privacy-gap-in-k-12-vendor-vetting",
+        "\u201cTeachers submit new AI tool requests every week. I don't have time to review each vendor's privacy policy from scratch.\u201d\n\nK12SafeList \u00b7 K12SafeList (quoting a district IT director persona)": "https://k12safelist.com/",
+        "\u201ceducate users, allow one approved solution, and block the rest \"as best you can,\" calling unapproved AI blocking \"infinite whack-a-mole.\"\u201d\n\nr/sysadmin \u00b7 commenter on r/sysadmin (cited in careerclutch": "https://careerclutch.ai/blog/ferpa-compliant-ai-tools-k-12-vetting-guide.html",
+        "MYTELO.AI STATE GUIDANCE TRACKER": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/",
+        "BRIGHTERLY STATE POLICY GUIDE (K-12 DIVE, JULY 2026)": "https://brighterly.com/blog/ai-in-schools-policy-guide/",
+        "COMMON SENSE MEDIA WHITE PAPER ON GENERATIVE AI IN K-12": "https://www.commonsensemedia.org/sites/default/files/research/report/generative-ai-in-k-12-education-white-paper-updated-aug-2024-final-2.pdf",
+        "Common Sense Media\n\nPublishes free, nutrition-label-style AI risk assessments for popular AI tools in K-12 settings (ChatGPT, Gemini, MagicSchool, Khanmigo, Character.AI, etc.), rating tools as Minima": "https://www.commonsensemedia.org/ai-ratings",
+        "K12SafeList\n\nINCUMBENT\n\nAlready ships almost exactly this idea: an independent per-tool privacy assessment directory for K-12 AI tools with verdicts like Suitable or Conditional, covering FERPA readin": "https://k12safelist.com/directory",
+        "K12SafeList\n\nDirectly ships this idea: independent per-tool AI privacy assessments for K-12 districts with verdicts (Suitable, Conditional, Caution, Not Appropriate), covering FERPA readiness, COPPA c": "https://k12safelist.com/",
+        "EdPrivacy\n\n(by Education Framework) is the dominant paid K-12 privacy vetting platform.": "https://educationframework.com/services/edprivacy",
+        "Common Sense Media\n\nThe free category incumbent: a nonprofit (founded 2003) that publishes nutrition-label AI risk assessments (Social AI Companions = Very High Risk, Perplexity = High Risk, etc.) plu": "https://www.commonsensemedia.org/ai-ratings",
+        "Student Data Privacy Consortium\n\nThe Student Data Privacy Consortium (SDPC) Resource Registry is the de facto free national index: 233,924 signed Data Privacy Agreements, 15,900 edtech resources, and": "https://sdpc.a4l.org/",
+        "LearnPlatform by Instructure\n\nLearnPlatform (owned by Instructure, makers of Canvas LMS) is the enterprise K-12 edtech inventory, approval, and privacy-review platform: a district library with per-too": "https://learnplatform.com/",
+        "1EdTech TrustEd Apps\n\nThe member-driven standards body for K-12 app vetting: 11,000+ edtech products rated against an open privacy rubric, plus a Generative AI Data Rubric (5-question supplier self-as": "https://www.1edtech.org/program/trustedapps",
+        "\u201cMost teachers avoid AI because they're terrified of accidentally exposing student data or getting in trouble with administrators. The horror stories are everywhere, teachers accidentally sharing stud": "https://miriambogler.substack.com/p/safe-ai-account-setup-the-missing",
+        "\u201cConsumer ChatGPT, Claude, and Gemini aren't FERPA-compliant for student data. Most US teachers using them daily are technically in violation of...\u201d\n\nr/openclaw (self-hosted AI for educators thread) \u00b7": "https://www.reddit.com/r/openclaw/comments/1suysdx/selfhosted_ai_for_educators_a_beelink_openclaw/",
+        "\u201cThe one rule that survives every scenario: the safety is in the tier and the agreement, not in the tool's name. Decide which ChatGPT you're actually in before you decide what you're allowed to type i": "https://growthlane.blog/chatgpt-student-data-safe/"
+      }
+    }
+  },
+  "overallScore": null,
+  "painScore": null,
+  "timingScore": null,
+  "layoutDetected": "new",
+  "siteView": {
+    "version": "v3",
+    "dateLabel": "DEC 22, 2026",
+    "title": "Classroom AI Safety Lookup Platform for K\u201312 Educators",
+    "ibIndex": "6.3",
+    "tags": [
+      "SaaS",
+      "$2M-$3M ARR"
+    ],
+    "painSeverity": "7",
+    "hero": [
+      {
+        "label": "STATES WITH AI MANDATES",
+        "lines": [
+          "33-35",
+          "6+ states legally force district AI policies in 2026"
+        ],
+        "prose": false
+      },
+      {
+        "label": "WHAT IT DEMANDS",
+        "lines": [
+          "Distribution",
+          "Domain depth",
+          "Sales",
+          "Content",
+          "Engineering"
+        ],
+        "prose": false
+      },
+      {
+        "label": "THE REALITY",
+        "lines": [
+          "FIRST REVENUE",
+          "90-120 days",
+          "CAPITAL IN",
+          "$10K-$30K",
+          "DIFFICULTY",
+          "High"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "FIRST REVENUE",
+            "value": "90-120 days"
+          },
+          {
+            "label": "CAPITAL IN",
+            "value": "$10K-$30K"
+          },
+          {
+            "label": "DIFFICULTY",
+            "value": "High"
+          }
+        ]
+      },
+      {
+        "label": "UP AGAINST",
+        "lines": [
+          "K12SafeList",
+          "Already ships almost exactly this idea: an independent per-tool privacy assessment directory for K-12 AI tool\u2026",
+          "+ 10 more mapped"
+        ],
+        "prose": false,
+        "href": "https://k12safelist.com/directory"
+      },
+      {
+        "label": "THE PITCH",
+        "lines": [
+          "Ohio made it the law on July 1, 2026. Every public district, community school, and STEM school in the state (600+ of them) must now adopt a board-approved AI policy. Maryland's deadline is December 1, 2026. Twenty-seven states have active AI-in-education bills. Meanwhile 62% of US K-12 teachers used AI in class this year, 71% of them have no formal AI training, and district IT gets a new teacher tool request every week with no time to read each vendor's privacy policy. One K-12 sysadmin called blocking unapproved AI infinite whack-a-mole."
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHO IT'S FOR",
+        "lines": [
+          "K-12 teachers and school administrators who must decide which AI tools students can use. Teachers are the daily user; schools and districts are the likely payer."
+        ],
+        "prose": true
+      },
+      {
+        "label": "THE GAP",
+        "lines": [
+          "The AI-verdict directory already exists for free; the paid lane is district workflow software"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHY NOW",
+        "lines": [
+          "Ohio's first-ever state AI policy deadline passed July 1, 2026; 600+ districts affected"
+        ],
+        "prose": true
+      },
+      {
+        "label": "AT A GLANCE",
+        "lines": [
+          "States with AI mandates",
+          "33-35",
+          "Pricing",
+          "Free to $50/mo or bundled",
+          "Year one",
+          "$60K-$120K",
+          "Ceiling",
+          "$2M-$3M ARR"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "States with AI mandates",
+            "value": "33-35"
+          },
+          {
+            "label": "Pricing",
+            "value": "Free to $50/mo or bundled"
+          },
+          {
+            "label": "Year one",
+            "value": "$60K-$120K"
+          },
+          {
+            "label": "Ceiling",
+            "value": "$2M-$3M ARR"
+          }
+        ]
+      },
+      {
+        "label": "WHAT YOU SELL",
+        "lines": [
+          "District DPA Tracker$2,000-$8,000/yr flat"
+        ],
+        "prose": false,
+        "name": "District DPA Tracker",
+        "price": "$2,000-$8,000/yr flat"
+      },
+      {
+        "label": "BIGGEST RISK",
+        "lines": [
+          "K12SafeList moves first into the paid DPA workflow for sub-5K districts. They already have the verdict directory, the paid cohort, and a head start on trust; a\u2026"
+        ],
+        "prose": true
+      }
+    ],
+    "heroMore": null,
+    "sections": [
+      {
+        "id": "whyNow",
+        "kicker": "Why now",
+        "data": {
+          "headline": "Ohio's first-ever state AI policy deadline passed July 1, 2026; 600+ districts affected",
+          "paragraphs": [
+            "The policy clock turned on this year, not next. Ohio HB 96 took effect July 1, 2026 and required every public district, community school, and STEM school in the state (600+ districts) to adopt a formal, board-approved AI policy. It is the first state statute in the country to convert AI guidance into a legal duty. Tennessee follows. Maryland's Artificial Intelligence Ready Schools Act was signed May 26, 2026 and sets a December 1, 2026 state-model deadline. Idaho (SB 1227), Georgia (SB 179), and Oklahoma's educator supervision mandate are in force. Illinois Public Act 104-0399 required statewide guidance by July 1, 2026. Twenty-seven states had active AI-in-education bills moving in 2026.",
+            "Teacher usage is now deep, not new. 62% of US K-12 teachers used AI in their classrooms this school year, up from 34% in 2023. RAND found math-teaching AI use jumped from 45% to 74% in a single year. 71% of those teachers still lack formal AI training, and 85% feel unprepared to manage generative AI in class. Every district now has AI already in use, often entered through back doors the district never approved, with no policy to point at."
+          ],
+          "sources": [
+            {
+              "label": "Ohio Department of Education and Workforce",
+              "href": "https://education.ohio.gov/Topics/AI-in-Ohio-s-Education/Model-Policy"
+            },
+            {
+              "label": "novoinnovativepathways.com",
+              "href": "https://novoinnovativepathways.com/state-legislation"
+            },
+            {
+              "label": "Brighterly state policy guide",
+              "href": "https://brighterly.com/blog/ai-in-schools-policy-guide/"
+            },
+            {
+              "label": "mytelo.ai state guidance tracker",
+              "href": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/"
+            }
+          ]
+        },
+        "more": {
+          "label": "See the full timing case",
+          "title": "The full timing case.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "/10"
+            },
+            {
+              "type": "h",
+              "text": "TIMING"
+            },
+            {
+              "type": "p",
+              "text": "Ohio's July 1, 2026 mandate already hit, Maryland's December 1, 2026 deadline is this month, and 27 states have active bills, so the buying window is open now."
+            },
+            {
+              "type": "p",
+              "text": "The tool answer keeps moving under them. OpenAI launched ChatGPT for Teachers in November 2025 and expanded it on August 26, 2026 to 300,000 educators across 55 school systems, with a 16-state shared privacy agreement and a free window through June 2028. On August 18, 2026 OpenAI auto-enrolled every detected minor into ChatGPT for Teens. On October 30, 2026 it added automated chat-ending for violent content. On December 9, 2026 it published new teen safety rules and permanent-deactivation penalties. A class action filed October 13, 2026 argues OpenAI's Terms of Use are void for minors in California because the company never obtained parental consent. Four material changes in five months, from one vendor. A district policy written in January 2026 is already stale."
+            }
+          ]
+        }
+      },
+      {
+        "id": "marketSnapshot",
+        "kicker": "Market snapshot",
+        "data": {
+          "title": "The receipts.",
+          "painSeverity": "7",
+          "quotes": [
+            {
+              "quote": "\u201cMore teacher requests. More privacy laws. More parent questions. More documentation. More pressure to say yes quickly, while still protecting students and the district. Now AI has added a new layer to an already difficult job.\u201d",
+              "source": "edprivacy.com \u00b7 edprivacy.com (K-12 privacy practitioner)",
+              "href": "https://edprivacy.com/blogs/the-ai-privacy-gap-in-k-12-vendor-vetting",
+              "platform": null
+            },
+            {
+              "quote": "\u201cTeachers submit new AI tool requests every week. I don't have time to review each vendor's privacy policy from scratch.\u201d",
+              "source": "K12SafeList \u00b7 K12SafeList (quoting a district IT director persona)",
+              "href": "https://k12safelist.com/",
+              "platform": null
+            },
+            {
+              "quote": "\u201ceducate users, allow one approved solution, and block the rest \"as best you can,\" calling unapproved AI blocking \"infinite whack-a-mole.\"\u201d",
+              "source": "r/sysadmin \u00b7 commenter on r/sysadmin (cited in careerclutch summary)",
+              "href": "https://careerclutch.ai/blog/ferpa-compliant-ai-tools-k-12-vetting-guide.html",
+              "platform": null
+            }
+          ],
+          "receiptsLabel": "All 7 receipts, and where these people gather"
+        },
+        "more": {
+          "label": "All receipts",
+          "title": "Where the pain lives.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "\u201cThey know AI-powered tools are entering classrooms through new products, existing products, browser-based tools, teacher recommendations, and vendor feature updates. They also know that once a tool reaches students, the district may be responsible for\u2026\u201d"
+            },
+            {
+              "type": "p",
+              "text": "edprivacy.com \u00b7 edprivacy.com"
+            },
+            {
+              "type": "h",
+              "text": "WHERE THEY GATHER"
+            },
+            {
+              "type": "p",
+              "text": "Teacher and K-12 IT discussion of AI safety happens, but it is about student misuse and COPPA/FERPA compliance for IT vetting, not teachers shopping for a verdict service. r/Teachers thread \"teacher AI use is already out of control\" drew 450+ comments; r/k12sysadmin has active threads on district AI policies and vetting teacher-requested tools. Most recent Reddit activity is on IT and policy subs, not teacher subs looking for a lookup tool.Visit"
+            },
+            {
+              "type": "p",
+              "text": "A Facebook group called \"ChatGPT for Teachers\" had more than 350,000 members as of 2023, where teachers ask each other practical questions about using AI tools in class, including whether tools can handle state-mandated reports or quizzes.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/k12sysadmin is the central subreddit where district IT staff openly debate AI policy, vendor vetting, and whether to block ChatGPT; threads include \"District AI Policies,\" \"What has your role been in creating AI policy,\" \"Is it now time to block ChatGPT in schools,\" and others with 10-20+ comments.Visit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "whitespace",
+        "kicker": "Whitespace",
+        "data": {
+          "gap": "The AI-verdict directory already exists for free; the paid lane is district workflow software",
+          "wedge": [
+            "A plain verdict per tool (not a long rubric or legal doc) plus a monthly update email that keeps the answer current as vendor terms change."
+          ],
+          "incumbent": {
+            "name": "K12SafeList",
+            "href": "https://k12safelist.com/directory"
+          },
+          "other": []
+        },
+        "more": {
+          "label": "Understand the opening",
+          "title": "The opening.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Four layers already serve this market, and each one takes a slice of the proposed product."
+            },
+            {
+              "type": "p",
+              "text": "Layer 2, the standards and legal paper of record. 1EdTech TrustEd Apps lists 11,000+ edtech products rated against an open privacy rubric plus a Generative AI Data Rubric, backed by 810+ member organizations. The SDPC Resource Registry holds 211,719 signed Data Privacy Agreements across 16,699 resources and 11,420 participating districts in 36 states. These are the sources districts quote in board packets; a new entrant that does not plug into SDPC does not reach the room where the decision is made."
+            },
+            {
+              "type": "p",
+              "text": "Layer 3, the paid district workflow platforms. LearnPlatform (now owned by Instructure, which also owns Canvas LMS) sells inventory, approvals, teacher-request intake, and privacy status at $2.84 per student per year for Essentials and $4.32 per student per year for Effectiveness, with a $100K+ floor at the 100K-1M student tier, per their Omnia Partners master contract. EdPrivacy charges $2.99 per student per year with a $3,000 district minimum and ships ML-driven privacy scoring, AI risk, accessibility, and DPA tracking. These two own the buyer. iKeepSafe sells FERPA, COPPA, and CSPC certification badges to the vendors themselves, so the paid trust signal flows from the vendor side."
+            },
+            {
+              "type": "p",
+              "text": "Layer 4, the adjacent attack. ManagedMethods scans OAuth tokens inside Google Workspace and Microsoft 365 to find every AI tool teachers have already connected, with or without approval. It sells a different story (shadow-AI discovery) but it eats the same budget line and is already in thousands of districts."
+            },
+            {
+              "type": "p",
+              "text": "The gap, if there is one, sits under $100K ARR per district and above a Google Sheet. K12SafeList is already aimed there. The verdict directory is table stakes; the only paid wedge left is the workflow around it (teacher-request intake, DPA tracking, state-policy compliance view) for districts under 5,000 students that LearnPlatform will not price down to."
+            },
+            {
+              "type": "p",
+              "text": "K12SafeList: free AI verdict directory, 16 tools published as of December 2026, paid district cohort with DPA framework. The direct clone, shipped in 2026."
+            },
+            {
+              "type": "p",
+              "text": "Common Sense Media: free nutrition-label AI risk ratings, 1M+ teachers, 100M+ households. The brand incumbent."
+            },
+            {
+              "type": "p",
+              "text": "1EdTech TrustEd Apps: 11,000+ products vetted, Generative AI Data Rubric, 810+ organizations. The standards body."
+            },
+            {
+              "type": "p",
+              "text": "SDPC Resource Registry: 211,719 signed Data Privacy Agreements, 16,699 edtech resources, 11,420 participating districts across 36 states. The legal paper of record."
+            },
+            {
+              "type": "p",
+              "text": "LearnPlatform by Instructure: enterprise inventory + privacy workflow, $2.84 to $4.32 per student per year, $100K+ at big-district scale."
+            },
+            {
+              "type": "p",
+              "text": "EdPrivacy: $2.99 per student per year with $3,000 minimum; ML-based privacy scoring across thousands of apps."
+            },
+            {
+              "type": "p",
+              "text": "iKeepSafe: vendor-paid FERPA, COPPA, CSPC certification badges. Trust flows from the vendor side."
+            },
+            {
+              "type": "p",
+              "text": "ManagedMethods: per-user OAuth scanner that finds shadow AI already running inside Google Workspace and Microsoft 365."
+            },
+            {
+              "type": "p",
+              "text": "Your way in: A plain verdict per tool (not a long rubric or legal doc) plus a monthly update email that keeps the answer current as vendor terms change."
+            },
+            {
+              "type": "h",
+              "text": "WHO\u2019S ALREADY IN THE MARKET"
+            }
+          ]
+        }
+      },
+      {
+        "id": "proof",
+        "kicker": "Proof & signals",
+        "data": {
+          "items": [
+            {
+              "text": "Roughly 33 to 35 US states plus Puerto Rico had issued official K-12 AI guidance by 2026, up from about 28 in early 2025, with around 100 AI-in-education bills moving through state legislatures in the 2026 session.",
+              "source": "MYTELO.AI STATE GUIDANCE TRACKER",
+              "href": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/"
+            },
+            {
+              "text": "Ohio required every traditional public district, community school and STEM school to adopt a formal AI policy by July 1, 2026 under HB 96. Idaho (SB 1227), Maryland (SB 720/634), Oklahoma (SB 1734), Virginia (SB 394/HB 1186) and Tennessee passed similar district mandates in 2026, with Oklahoma requiring annual parent disclosure of which AI tools are used.",
+              "source": "BRIGHTERLY STATE POLICY GUIDE (K-12 DIVE, JULY 2026)",
+              "href": "https://brighterly.com/blog/ai-in-schools-policy-guide/"
+            },
+            {
+              "text": "As of May 2024, 79% of US K-12 teachers reported being at least somewhat familiar with ChatGPT, and the share of K-12 teachers using ChatGPT at least weekly rose from 40% to 49% between February 2023 and mid-2024. A 2025 survey cited by Common Sense found about one third of teachers use AI weekly.",
+              "source": "COMMON SENSE MEDIA WHITE PAPER ON GENERATIVE AI IN K-12",
+              "href": "https://www.commonsensemedia.org/sites/default/files/research/report/generative-ai-in-k-12-education-white-paper-updated-aug-2024-final-2.pdf"
+            },
+            {
+              "text": "The hero demand signal for this idea is the mandate wave: roughly 33-35 US states had issued K-12 AI guidance by 2026, and at least six states (Ohio, Tennessee, Idaho, Maryland, Oklahoma, Virginia) now legally require districts to adopt AI policies. This is the real buying trigger, not search volume, because the buyer is forced into a procurement process.",
+              "source": "MYTELO.AI STATE GUIDANCE TRACKER",
+              "href": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/"
+            }
+          ]
+        },
+        "more": {
+          "label": "Explore the evidence",
+          "title": "Proof & signals.",
+          "blocks": [
+            {
+              "type": "h",
+              "text": "THE HARD NUMBERS"
+            },
+            {
+              "type": "h",
+              "text": "WHAT THE RESEARCH SAYS"
+            },
+            {
+              "type": "p",
+              "text": "AI use is widespread, while school guidance remains uneven"
+            },
+            {
+              "type": "p",
+              "text": "Student-data privacy is a concrete concern\u2014not just a product feature"
+            },
+            {
+              "type": "p",
+              "text": "Demand for guidance is better supported than demand for a paid lookup"
+            },
+            {
+              "type": "p",
+              "text": "The strongest evidence validates the underlying problem: AI use in schools is substantial, school guidance is inconsistent, and privacy and local-approval questions matter. Search interest and educator discussion indicate adjacent attention, but they do not establish demand for this specific lookup, repeat use, or willingness to pay. The product remains pre-validation; its best commercial test is whether district or school teams pay for maintained evidence, monitoring, and local review workflows."
+            }
+          ]
+        }
+      },
+      {
+        "id": "competitors",
+        "kicker": "Who you're up against",
+        "data": {
+          "count": 11,
+          "players": [
+            {
+              "name": "Common Sense Media",
+              "incumbent": false,
+              "description": "Publishes free, nutrition-label-style AI risk assessments for popular AI tools in K-12 settings (ChatGPT, Gemini, MagicSchool, Khanmigo, Character.AI, etc.), rating tools as Minimal/Moderate/High/Unacceptable risk and publishing detailed PDF teacher assessments.",
+              "href": "https://www.commonsensemedia.org/ai-ratings"
+            },
+            {
+              "name": "K12SafeList",
+              "incumbent": true,
+              "description": "Already ships almost exactly this idea: an independent per-tool privacy assessment directory for K-12 AI tools with verdicts like Suitable or Conditional, covering FERPA readiness, COPPA compliance, DPA availability, and data-training practices across 15+ tools including ChatGPT for Teachers, MagicSchool, SchoolAI, Khanmigo, Brisk, and Canva for Education.",
+              "href": "https://k12safelist.com/directory"
+            },
+            {
+              "name": "K12SafeList",
+              "incumbent": false,
+              "description": "Directly ships this idea: independent per-tool AI privacy assessments for K-12 districts with verdicts (Suitable, Conditional, Caution, Not Appropriate), covering FERPA readiness, COPPA compliance, SDPC status, DPA availability, data training practices, and admin controls.",
+              "href": "https://k12safelist.com/directory"
+            },
+            {
+              "name": "EdPrivacy",
+              "incumbent": false,
+              "description": "(by Education Framework) is the dominant paid K-12 privacy vetting platform.",
+              "href": "https://educationframework.com/services/edprivacy"
+            },
+            {
+              "name": "Common Sense Media",
+              "incumbent": false,
+              "description": "The free category incumbent: a nonprofit (founded 2003) that publishes nutrition-label AI risk assessments (Social AI Companions = Very High Risk, Perplexity = High Risk, etc.) plus a free district AI Toolkit; its ratings reach 100M+ households and 1M+ teachers use its curriculum, and all edtech reviews are free to educators.",
+              "href": "https://www.commonsensemedia.org/ai-ratings"
+            },
+            {
+              "name": "Student Data Privacy Consortium",
+              "incumbent": false,
+              "description": "The Student Data Privacy Consortium (SDPC) Resource Registry is the de facto free national index: 233,924 signed Data Privacy Agreements, 15,900 edtech resources, and 34M+ students supported.",
+              "href": "https://sdpc.a4l.org/"
+            },
+            {
+              "name": "LearnPlatform by Instructure",
+              "incumbent": false,
+              "description": "LearnPlatform (owned by Instructure, makers of Canvas LMS) is the enterprise K-12 edtech inventory, approval, and privacy-review platform: a district library with per-tool approval and privacy statuses, a Chrome extension that detects shadow edtech, and a Privacy Hub aggregating third-party watchdogs (Common Sense, Future of Privacy Forum, 1EdTech).",
+              "href": "https://learnplatform.com/"
+            },
+            {
+              "name": "1EdTech TrustEd Apps",
+              "incumbent": false,
+              "description": "The member-driven standards body for K-12 app vetting: 11,000+ edtech products rated against an open privacy rubric, plus a Generative AI Data Rubric (5-question supplier self-assessment) launched May 2024, used in 810+ districts and 3 state-wide partnerships.",
+              "href": "https://www.1edtech.org/program/trustedapps"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asking",
+        "kicker": "People are asking for it",
+        "data": {
+          "quotes": [
+            {
+              "quote": "\u201cMost teachers avoid AI because they're terrified of accidentally exposing student data or getting in trouble with administrators. The horror stories are everywhere, teachers accidentally sharing student names with ChatGPT, districts banning AI tools after\u2026\u201d",
+              "source": "Miriam Bogler (teacher coach, Substack) \u00b7 Miriam Bogler",
+              "href": "https://miriambogler.substack.com/p/safe-ai-account-setup-the-missing",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cConsumer ChatGPT, Claude, and Gemini aren't FERPA-compliant for student data. Most US teachers using them daily are technically in violation of...\u201d",
+              "source": "r/openclaw (self-hosted AI for educators thread) \u00b7 r/openclaw thread OP",
+              "href": "https://www.reddit.com/r/openclaw/comments/1suysdx/selfhosted_ai_for_educators_a_beelink_openclaw/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cThe one rule that survives every scenario: the safety is in the tier and the agreement, not in the tool's name. Decide which ChatGPT you're actually in before you decide what you're allowed to type into it.\u201d",
+              "source": "Growthlane (K-12 AI writer) \u00b7 Growthlane",
+              "href": "https://growthlane.blog/chatgpt-student-data-safe/",
+              "platform": "REDDIT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "verdict",
+        "kicker": "The verdict",
+        "data": {
+          "title": "Should you build this?",
+          "build": [
+            "The mandate wave is real and dated: Ohio's statute took effect July 1, 2026 affecting 600+ districts, Maryland's deadline is December 1, 2026, and 27 states have active AI bills, which gives a founder named cold-outreach lists with a clock on them.",
+            "District IT pain is loud and documented: teachers submit new AI tool requests every week, 71% of teachers lack AI training, and K-12 sysadmins openly call blocking unapproved tools 'infinite whack-a-mole' on Reddit.",
+            "The pricing gap is wide enough to walk through: LearnPlatform's floor is $100K and EdPrivacy's minimum is $3,000, so a flat $2K-$8K product for sub-5K districts sits in a real pricing hole that enterprise vendors cannot reach down into without cannibalizing.",
+            "AI agents collapse the build: a solo founder can ship the directory, the DPA tracker, and the state policy packs in weeks, so the entire bet reduces to whether the founder can run district sales, which is a known game."
+          ],
+          "notBuild": [
+            "K12SafeList already shipped the identical free verdict directory in 2026 with a paid DPA cohort attached, so a late entrant races against a brand that owns the exact URL and the exact words a buyer would use.",
+            "The free layer is stacked four deep: Common Sense Media (1M+ teachers), 1EdTech TrustEd Apps (11,000+ products rated), SDPC Resource Registry (211,719 signed DPAs, 11,420 districts), and K12SafeList all give away what the brief wanted to sell.",
+            "Nobody searches for this: Google Ads shows zero volume for 'approved AI tools for schools,' 'COPPA AI tools,' and 'Common Sense Media AI ratings,' and the one solution-intent term with real CPC ('FERPA compliant AI') sits at 40 searches a month, so every customer is a cold conversation.",
+            "Districts under mandate still may not pay: Ohio passed the July 2026 deadline with many districts non-compliant and no enforcement teeth, which means a superintendent can keep running on a Google Sheet rather than open a budget line, especially sub-5K.",
+            "POTENTIAL PIVOT",
+            "Move from a teacher-facing AI-verdict SaaS to a district-facing DPA tracking and AI policy workflow for sub-5K-student districts in mandate states. Keep the verdict directory free as the top-of-funnel. Sell a flat $2K-$8K annual subscription to IT directors and data privacy coordinators in Ohio, Maryland, Tennessee, Idaho, Oklahoma, and Virginia, bundled with a state-specific board-ready policy pack and a monthly AI-change brief."
+          ]
+        }
+      },
+      {
+        "id": "founderFit",
+        "kicker": "Founder fit",
+        "data": {
+          "title": "Not every good idea is good for you.",
+          "bestFor": [
+            "Solo founders with K\u201312 technology or instructional experience and strong res...",
+            "Teams combining education sales, product engineering, and privacy or procurem...",
+            "Technical founders without access to educators or district decision-makers",
+            "Founders seeking fast sales without ongoing research, trust-building, or proc..."
+          ],
+          "persona": [
+            "A former district IT director, data privacy officer, or edtech coordinator who has sat on the buyer side and already knows a dozen superintendents by name. The product is table-stakes to build with AI agents; the hard part is getting a tech director to take the call. Outsider founders will spend six months learning what an insider knows in one."
+          ],
+          "demands": [
+            {
+              "label": "Distribution",
+              "score": 9.0
+            },
+            {
+              "label": "Domain depth",
+              "score": 9.0
+            },
+            {
+              "label": "Sales",
+              "score": 8.0
+            },
+            {
+              "label": "Content",
+              "score": 6.0
+            },
+            {
+              "label": "Engineering",
+              "score": 3.0
+            }
+          ],
+          "reality": [
+            {
+              "label": "FIRST REVENUE",
+              "value": "90-120 days"
+            },
+            {
+              "label": "CAPITAL IN",
+              "value": "$10K-$30K"
+            },
+            {
+              "label": "DIFFICULTY",
+              "value": "High"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valueLadder",
+        "kicker": "What you'd sell",
+        "data": {
+          "title": "The value ladder.",
+          "intro": [
+            "Flat annual pricing, not per-student. The verdict directory stays free and public. Core product is the teacher-request workflow plus the DPA tracker."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "tier": "LEAD MAGNET",
+              "name": "Classroom AI Verdict Directory",
+              "price": "Free",
+              "description": "Public searchable lookup: per-tool plain verdict (Safe, Conditional, Avoid), age limit, data practice. The SEO engine; ungated."
+            },
+            {
+              "step": 2,
+              "tier": "FRONTEND",
+              "name": "AI Policy Pack",
+              "price": "$500 one-time",
+              "description": "State-specific board-ready AI policy template (Ohio HB 96, Maryland SB 720, Tennessee, Idaho, Oklahoma, Virginia) plus teacher acceptable-use addendum."
+            },
+            {
+              "step": 3,
+              "tier": "CORE",
+              "name": "District DPA Tracker",
+              "price": "$2,000-$8,000/yr flat",
+              "description": "Teacher request intake, approved-tool list, DPA status per vendor, state-law compliance view. Flat by enrollment band; no per-student math."
+            },
+            {
+              "step": 4,
+              "tier": "CONTINUITY",
+              "name": "Monthly AI Change Brief",
+              "price": "$50/mo or bundled",
+              "description": ""
+            }
+          ]
+        },
+        "more": {
+          "label": "View the full value ladder",
+          "title": "The full value ladder.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Monthly email tracking OpenAI, Google, Anthropic, and top-40 edtech AI changes (age limits, data settings, terms) with re-approval flags."
+            }
+          ]
+        }
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "data": {
+          "title": "If you started today.",
+          "subtitle": "First up.",
+          "paragraphs": [
+            "Nobody searches for this yet. Google Ads shows zero volume for every solution-intent query (approved AI tools for schools, Common Sense Media AI ratings, COPPA AI tools, FERPA compliant AI at 40 searches a month). SEO is a 12-month game at best, and Common Sense Media already owns the top of it. The first 100 customers come from direct conversation with district IT staff, one at a time."
+          ]
+        },
+        "more": {
+          "label": "See the detailed plan",
+          "title": null,
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Launch a self-serve classroom AI safety SaaS with 15\u201325 evidence-linked tool profiles, clear uncertainty labels, and a firm distinction between general guidance and district approval. Build fast with searchable web profiles and AI-assisted research backed by human verification; then validate repeat use and paid demand through educator interviews and district pilots. Next, add verified change alerts and shared approval workflows\u2014can three paid pilots prove it\u2019s ready to scale?"
+            },
+            {
+              "type": "h",
+              "text": "THE FIRST MOVES"
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, schedule 10 educator and 10 district-buyer interviews focused on current vetting behavior, alternatives, authority, and budget."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, audit Common Sense, nonprofit, vendor, and district resources; choose 15\u201325 frequently used tools and draft the evidence rubric."
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, publish a simple SaaS landing page and clickable lookup prototype with three sourced profiles, a clear limitations statement, and an interview/pilot signup form."
+            },
+            {
+              "type": "h",
+              "text": "THE MVP"
+            },
+            {
+              "type": "p",
+              "text": "Build a self-serve SaaS lookup with 15\u201325 manually reviewed tool profiles, source citations, last-checked dates, uncertainty labels, and a clear separation between general assessment and district approval. Add accounts, saved tools, and basic alerts only after interviews confirm repeated use; use AI to assist extraction, with human verification for consequential claims."
+            },
+            {
+              "type": "h",
+              "text": "WHERE THE FIRST USERS COME FROM"
+            },
+            {
+              "type": "p",
+              "text": "SEO and tool-specific landing pages \u00b7 Tool-specific searches can reach educators at the moment they need a decision; broad AI-in-schools interest is adjacent, not proof of product demand."
+            },
+            {
+              "type": "p",
+              "text": "Teacher and instructional-technology communities, newsletters, and webinars \u00b7 Educator communities can reveal real workflows and recruit users, while transparent participation can build trust."
+            },
+            {
+              "type": "p",
+              "text": "Founder-led outreach and pilots through district networks and education-service agencies \u00b7 District technology, privacy, and procurement leaders are more plausible economic buyers than individual teachers."
+            },
+            {
+              "type": "h",
+              "text": "TIMELINE"
+            },
+            {
+              "type": "p",
+              "text": "1\u20132 weeks"
+            },
+            {
+              "type": "h",
+              "text": "BUDGET"
+            },
+            {
+              "type": "p",
+              "text": "$0-10K"
+            },
+            {
+              "type": "h",
+              "text": "THE MILESTONE"
+            },
+            {
+              "type": "p",
+              "text": "Within 12 months, secure 3 paid school or district pilots and demonstrate repeat administrator use, timely verified updates, and a credible path to renewal."
+            }
+          ]
+        }
+      },
+      {
+        "id": "napkin",
+        "kicker": "Napkin math",
+        "data": {
+          "title": "Year one, on a napkin.",
+          "intro": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.",
+          "rows": [
+            {
+              "label": "Ohio districts with July 2026 AI policy mandate",
+              "value": "600+"
+            },
+            {
+              "label": "Add Maryland districts (Dec 1, 2026 deadline)",
+              "value": "~1,400 total"
+            },
+            {
+              "label": "Named cold-outreach list after filtering sub-5K students",
+              "value": "~900"
+            },
+            {
+              "label": "Reply rate on mandate-timed cold email (assumption)",
+              "value": "8%"
+            },
+            {
+              "label": "Replies into discovery calls",
+              "value": "~72"
+            },
+            {
+              "label": "Discovery-to-close rate (assumption)",
+              "value": "40%"
+            },
+            {
+              "label": "Paying districts year one",
+              "value": "~29"
+            },
+            {
+              "label": "Blended ACV across $2K/$4K/$8K tiers",
+              "value": "$4,000"
+            },
+            {
+              "label": "Year-one subscription revenue",
+              "value": "~$116,000"
+            },
+            {
+              "label": "AI Policy Pack add-ons at $500 (50% attach assumption)",
+              "value": "~$7,250"
+            }
+          ],
+          "summary": [
+            "Year one lands at roughly $120K ARR from 29 small districts, assuming an 8% reply rate and 40% close on a timed mandate list. The reply rate and close rate are both assumptions; everything else (district count, mandate dates, pricing anchors) traces to findings. If reply rate halves to 4%, the number falls to $60K."
+          ],
+          "ceiling": "$2M-$3M ARR"
+        }
+      }
+    ],
+    "popups": [
+      {
+        "label": "THE CEILING IF IT COMPOUNDS $2M-$3M ARR",
+        "title": "Where the ceiling comes from.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "WHAT $2M ARR TAKES"
+          },
+          {
+            "type": "p",
+            "text": "US public districts under 5,000 students (SAM)"
+          },
+          {
+            "type": "p",
+            "text": "~10,000"
+          },
+          {
+            "type": "p",
+            "text": "Add US private schools and charter networks"
+          },
+          {
+            "type": "p",
+            "text": "~3,000"
+          },
+          {
+            "type": "p",
+            "text": "Serviceable target at 5-year maturity"
+          },
+          {
+            "type": "p",
+            "text": "~13,000"
+          },
+          {
+            "type": "p",
+            "text": "Realistic penetration at maturity"
+          },
+          {
+            "type": "p",
+            "text": "10%"
+          },
+          {
+            "type": "p",
+            "text": "Paying districts"
+          },
+          {
+            "type": "p",
+            "text": "~1,300"
+          },
+          {
+            "type": "p",
+            "text": "Blended ACV (core subscription)"
+          },
+          {
+            "type": "p",
+            "text": "$4,500"
+          },
+          {
+            "type": "p",
+            "text": "Core ARR"
+          },
+          {
+            "type": "p",
+            "text": "~$5.85M"
+          },
+          {
+            "type": "p",
+            "text": "Change Brief add-on ($600/yr, 40% attach)"
+          },
+          {
+            "type": "p",
+            "text": "~$310K"
+          },
+          {
+            "type": "p",
+            "text": "Realistic ceiling after churn and discount"
+          },
+          {
+            "type": "h",
+            "text": "~$2M-$3M"
+          },
+          {
+            "type": "p",
+            "text": "Core ceiling sits at $2M to $3M ARR after churn, discounts, and realistic penetration. Beating this means moving up-market against LearnPlatform at $100K+ contracts, where the sales cycle changes and the founder needs an enterprise motion."
+          },
+          {
+            "type": "h",
+            "text": "THE CEILING"
+          }
+        ]
+      }
+    ],
+    "inlineLinks": [
+      {
+        "text": "K12SafeList",
+        "href": "https://k12safelist.com/directory"
+      },
+      {
+        "text": "Ohio Department of Education and Workforce",
+        "href": "https://education.ohio.gov/Topics/AI-in-Ohio-s-Education/Model-Policy"
+      },
+      {
+        "text": "novoinnovativepathways.com",
+        "href": "https://novoinnovativepathways.com/state-legislation"
+      },
+      {
+        "text": "Brighterly state policy guide",
+        "href": "https://brighterly.com/blog/ai-in-schools-policy-guide/"
+      },
+      {
+        "text": "mytelo.ai state guidance tracker",
+        "href": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/"
+      },
+      {
+        "text": "MYTELO.AI STATE GUIDANCE TRACKER",
+        "href": "https://mytelo.ai/ai-in-education/state-ai-guidance-for-schools/"
+      },
+      {
+        "text": "BRIGHTERLY STATE POLICY GUIDE (K-12 DIVE, JULY 2026)",
+        "href": "https://brighterly.com/blog/ai-in-schools-policy-guide/"
+      },
+      {
+        "text": "COMMON SENSE MEDIA WHITE PAPER ON GENERATIVE AI IN K-12",
+        "href": "https://www.commonsensemedia.org/sites/default/files/research/report/generative-ai-in-k-12-education-white-paper-updated-aug-2024-final-2.pdf"
+      },
+      {
+        "text": "The Startup Ideas Podcast",
+        "href": "https://www.youtube.com/@GregIsenberg"
+      },
+      {
+        "text": "Visit",
+        "href": "https://www.reddit.com/r/k12sysadmin/comments/1quu9jg/district_ai_policies/"
+      }
+    ],
+    "linkCount": 34,
+    "sourceUrl": "https://www.ideabrowser.com/hub/ideas/today"
+  },
+  "rawText": "Home\nBrowse\nAgents\nMy Stuff\nAbout me\nAccelerator\nProjects\nExample project\nConnect your AI\nTool deals\nAbout Ideabrowser\nHelp & training\n\u00a9 2026 Ideabrowser\n\u00b7\nLegal\nToggle Sidebar\nIdea of the Day\n1\nGo Pro\nS\n\nIDEA OF THE DAY\u00b7DEC 22, 2026\n\nPrevious\nBrowse all\nClassroom AI Safety Lookup Platform for K\u201312 Educators\n\nIB Index 6.3\n\u00b7\nSaaS\n\u00b7\n$2M-$3M ARR\n\nCONCEPT MOCKUP\n\nSTATES WITH AI MANDATES\n\n33-35\n\n6+ states legally force district AI policies in 2026\n\nWHAT IT DEMANDS\n\nDistribution\nDomain depth\nSales\nContent\nEngineering\n\nTHE REALITY\n\nFIRST REVENUE\n90-120 days\nCAPITAL IN\n$10K-$30K\nDIFFICULTY\nHigh\n\nUP AGAINST\n\nK12SafeList\n\nAlready ships almost exactly this idea: an independent per-tool privacy assessment directory for K-12 AI tool\u2026\n\n+ 10 more mapped\n\nTHE PITCH\n\nOhio made it the law on July 1, 2026. Every public district, community school, and STEM school in the state (600+ of them) must now adopt a board-approved AI policy. Maryland's deadline is December 1, 2026. Twenty-seven states have active AI-in-education bills. Meanwhile 62% of US K-12 teachers used AI in class this year, 71% of them have no formal AI training, and district IT gets a new teacher tool request every week with no time to read each vendor's privacy policy. One K-12 sysadmin called blocking unapproved AI infinite whack-a-mole.\n\nWHO IT'S FOR\n\nK-12 teachers and school administrators who must decide which AI tools students can use. Teachers are the daily user; schools and districts are the likely payer.\n\nTHE GAP\n\nThe AI-verdict directory already exists for free; the paid lane is district workflow software\n\nWHY NOW\n\nOhio's first-ever state AI policy deadline passed July 1, 2026; 600+ districts affected\n\nAT A GLANCE\n\nStates with AI mandates\n33-35\nPricing\nFree to $50/mo or bundled\nYear one\n$60K-$120K\nCeiling\n$2M-$3M ARR\n\nWHAT YOU SELL\n\nDistrict DPA Tracker$2,000-$8,000/yr flat\n\nBIGGEST RISK\n\nK12SafeList moves first into the paid DPA workflow for sub-5K districts. They already have the verdict directory, the paid cohort, and a head start on trust; a\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nOhio's first-ever state AI policy deadline passed July 1, 2026; 600+ districts affected\n\nThe policy clock turned on this year, not next. Ohio HB 96 took effect July 1, 2026 and required every public district, community school, and STEM school in the state (600+ districts) to adopt a formal, board-approved AI policy. It is the first state statute in the country to convert AI guidance into a legal duty. Tennessee follows. Maryland's Artificial Intelligence Ready Schools Act was signed May 26, 2026 and sets a December 1, 2026 state-model deadline. Idaho (SB 1227), Georgia (SB 179), and Oklahoma's educator supervision mandate are in force. Illinois Public Act 104-0399 required statewide guidance by July 1, 2026. Twenty-seven states had active AI-in-education bills moving in 2026.\n\nTeacher usage is now deep, not new. 62% of US K-12 teachers used AI in their classrooms this school year, up from 34% in 2023. RAND found math-teaching AI use jumped from 45% to 74% in a single year. 71% of those teachers still lack formal AI training, and 85% feel unprepared to manage generative AI in class. Every district now has AI already in use, often entered through back doors the district never approved, with no policy to point at.\n\nSOURCES\nOhio Department of Education and Workforce\nnovoinnovativepathways.com\nBrighterly state policy guide\nmytelo.ai state guidance tracker\nSee the full timing case\n\nMARKET SNAPSHOT\n\nThe receipts.\n\nPAIN\n\n7/10 SEVERITY\n\n\u201cMore teacher requests. More privacy laws. More parent questions. More documentation. More pressure to say yes quickly, while still protecting students and the district. Now AI has added a new layer to an already difficult job.\u201d\n\nedprivacy.com \u00b7 edprivacy.com (K-12 privacy practitioner)\n\n\u201cTeachers submit new AI tool requests every week. I don't have time to review each vendor's privacy policy from scratch.\u201d\n\nK12SafeList \u00b7 K12SafeList (quoting a district IT director persona)\n\n\u201ceducate users, allow one approved solution, and block the rest \"as best you can,\" calling unapproved AI blocking \"infinite whack-a-mole.\"\u201d\n\nr/sysadmin \u00b7 commenter on r/sysadmin (cited in careerclutch summary)\n\nAll 7 receipts, and where these people gather\n\nWHITESPACE\n\nMARKET GAP\n\nThe AI-verdict directory already exists for free; the paid lane is district workflow software\n\nUnderstand the opening\n\nTHE WEDGE\n\nA plain verdict per tool (not a long rubric or legal doc) plus a monthly update email that keeps the answer current as vendor terms change.\n\nThe incumbent to beat: K12SafeList\n\nPROOF & SIGNALS\n\nRoughly 33 to 35 US states plus Puerto Rico had issued official K-12 AI guidance by 2026, up from about 28 in early 2025, with around 100 AI-in-education bills moving through state legislatures in the 2026 session.\n\nMYTELO.AI STATE GUIDANCE TRACKER\n\nOhio required every traditional public district, community school and STEM school to adopt a formal AI policy by July 1, 2026 under HB 96. Idaho (SB 1227), Maryland (SB 720/634), Oklahoma (SB 1734), Virginia (SB 394/HB 1186) and Tennessee passed similar district mandates in 2026, with Oklahoma requiring annual parent disclosure of which AI tools are used.\n\nBRIGHTERLY STATE POLICY GUIDE (K-12 DIVE, JULY 2026)\n\nAs of May 2024, 79% of US K-12 teachers reported being at least somewhat familiar with ChatGPT, and the share of K-12 teachers using ChatGPT at least weekly rose from 40% to 49% between February 2023 and mid-2024. A 2025 survey cited by Common Sense found about one third of teachers use AI weekly.\n\nCOMMON SENSE MEDIA WHITE PAPER ON GENERATIVE AI IN K-12\n\nThe hero demand signal for this idea is the mandate wave: roughly 33-35 US states had issued K-12 AI guidance by 2026, and at least six states (Ohio, Tennessee, Idaho, Maryland, Oklahoma, Virginia) now legally require districts to adopt AI policies. This is the real buying trigger, not search volume, because the buyer is forced into a procurement process.\n\nMYTELO.AI STATE GUIDANCE TRACKER\nExplore the evidence\n\nWHO YOU'RE UP AGAINST\n\n11 PLAYERS\n\nCommon Sense Media\n\nPublishes free, nutrition-label-style AI risk assessments for popular AI tools in K-12 settings (ChatGPT, Gemini, MagicSchool, Khanmigo, Character.AI, etc.), rating tools as Minimal/Moderate/High/Unacceptable risk and publishing detailed PDF teacher assessments.\n\nK12SafeList\n\nINCUMBENT\n\nAlready ships almost exactly this idea: an independent per-tool privacy assessment directory for K-12 AI tools with verdicts like Suitable or Conditional, covering FERPA readiness, COPPA compliance, DPA availability, and data-training practices across 15+ tools including ChatGPT for Teachers, MagicSchool, SchoolAI, Khanmigo, Brisk, and Canva for Education.\n\nK12SafeList\n\nDirectly ships this idea: independent per-tool AI privacy assessments for K-12 districts with verdicts (Suitable, Conditional, Caution, Not Appropriate), covering FERPA readiness, COPPA compliance, SDPC status, DPA availability, data training practices, and admin controls.\n\nEdPrivacy\n\n(by Education Framework) is the dominant paid K-12 privacy vetting platform.\n\nCommon Sense Media\n\nThe free category incumbent: a nonprofit (founded 2003) that publishes nutrition-label AI risk assessments (Social AI Companions = Very High Risk, Perplexity = High Risk, etc.) plus a free district AI Toolkit; its ratings reach 100M+ households and 1M+ teachers use its curriculum, and all edtech reviews are free to educators.\n\nStudent Data Privacy Consortium\n\nThe Student Data Privacy Consortium (SDPC) Resource Registry is the de facto free national index: 233,924 signed Data Privacy Agreements, 15,900 edtech resources, and 34M+ students supported.\n\nLearnPlatform by Instructure\n\nLearnPlatform (owned by Instructure, makers of Canvas LMS) is the enterprise K-12 edtech inventory, approval, and privacy-review platform: a district library with per-tool approval and privacy statuses, a Chrome extension that detects shadow edtech, and a Privacy Hub aggregating third-party watchdogs (Common Sense, Future of Privacy Forum, 1EdTech).\n\n1EdTech TrustEd Apps\n\nThe member-driven standards body for K-12 app vetting: 11,000+ edtech products rated against an open privacy rubric, plus a Generative AI Data Rubric (5-question supplier self-assessment) launched May 2024, used in 810+ districts and 3 state-wide partnerships.\n\nPEOPLE ARE ASKING FOR IT\n\nREDDIT\n\n\u201cMost teachers avoid AI because they're terrified of accidentally exposing student data or getting in trouble with administrators. The horror stories are everywhere, teachers accidentally sharing student names with ChatGPT, districts banning AI tools after\u2026\u201d\n\nMiriam Bogler (teacher coach, Substack) \u00b7 Miriam Bogler\n\n\u201cConsumer ChatGPT, Claude, and Gemini aren't FERPA-compliant for student data. Most US teachers using them daily are technically in violation of...\u201d\n\nr/openclaw (self-hosted AI for educators thread) \u00b7 r/openclaw thread OP\n\n\u201cThe one rule that survives every scenario: the safety is in the tier and the agreement, not in the tool's name. Decide which ChatGPT you're actually in before you decide what you're allowed to type into it.\u201d\n\nGrowthlane (K-12 AI writer) \u00b7 Growthlane\n\nTHE VERDICT\n\nShould you build this?\n\nREASONS TO BUILD\n\nThe mandate wave is real and dated: Ohio's statute took effect July 1, 2026 affecting 600+ districts, Maryland's deadline is December 1, 2026, and 27 states have active AI bills, which gives a founder named cold-outreach lists with a clock on them.\nDistrict IT pain is loud and documented: teachers submit new AI tool requests every week, 71% of teachers lack AI training, and K-12 sysadmins openly call blocking unapproved tools 'infinite whack-a-mole' on Reddit.\nThe pricing gap is wide enough to walk through: LearnPlatform's floor is $100K and EdPrivacy's minimum is $3,000, so a flat $2K-$8K product for sub-5K districts sits in a real pricing hole that enterprise vendors cannot reach down into without cannibalizing.\nAI agents collapse the build: a solo founder can ship the directory, the DPA tracker, and the state policy packs in weeks, so the entire bet reduces to whether the founder can run district sales, which is a known game.\n\nREASONS TO NOT BUILD\n\nK12SafeList already shipped the identical free verdict directory in 2026 with a paid DPA cohort attached, so a late entrant races against a brand that owns the exact URL and the exact words a buyer would use.\nThe free layer is stacked four deep: Common Sense Media (1M+ teachers), 1EdTech TrustEd Apps (11,000+ products rated), SDPC Resource Registry (211,719 signed DPAs, 11,420 districts), and K12SafeList all give away what the brief wanted to sell.\nNobody searches for this: Google Ads shows zero volume for 'approved AI tools for schools,' 'COPPA AI tools,' and 'Common Sense Media AI ratings,' and the one solution-intent term with real CPC ('FERPA compliant AI') sits at 40 searches a month, so every customer is a cold conversation.\nDistricts under mandate still may not pay: Ohio passed the July 2026 deadline with many districts non-compliant and no enforcement teeth, which means a superintendent can keep running on a Google Sheet rather than open a budget line, especially sub-5K.\nRoast it with your agent\n\nPOTENTIAL PIVOT\n\nMove from a teacher-facing AI-verdict SaaS to a district-facing DPA tracking and AI policy workflow for sub-5K-student districts in mandate states. Keep the verdict directory free as the top-of-funnel. Sell a flat $2K-$8K annual subscription to IT directors and data privacy coordinators in Ohio, Maryland, Tennessee, Idaho, Oklahoma, and Virginia, bundled with a state-specific board-ready policy pack and a monthly AI-change brief.\n\nRun this angle with your agent\n\nFOUNDER FIT\n\nNot every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo founders with K\u201312 technology or instructional experience and strong res...\nTeams combining education sales, product engineering, and privacy or procurem...\nTechnical founders without access to educators or district decision-makers\nFounders seeking fast sales without ongoing research, trust-building, or proc...\n\nA former district IT director, data privacy officer, or edtech coordinator who has sat on the buyer side and already knows a dozen superintendents by name. The product is table-stakes to build with AI agents; the hard part is getting a tech director to take the call. Outsider founders will spend six months learning what an insider knows in one.\n\nWHAT IT DEMANDS\n\nDistribution\n9\nDomain depth\n9\nSales\n8\nContent\n6\nEngineering\n3\n\nTHE REALITY\n\nFIRST REVENUE\n\n90-120 days\n\nCAPITAL IN\n\n$10K-$30K\n\nDIFFICULTY\n\nHigh\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card\n\nWHAT YOU'D SELL\n\nThe value ladder.\n\nFlat annual pricing, not per-student. The verdict directory stays free and public. Core product is the teacher-request workflow plus the DPA tracker.\n\n1\n\nLEAD MAGNET\n\nClassroom AI Verdict Directory(Free)\n\nPublic searchable lookup: per-tool plain verdict (Safe, Conditional, Avoid), age limit, data practice. The SEO engine; ungated.\n\n2\n\nFRONTEND\n\nAI Policy Pack($500 one-time)\n\nState-specific board-ready AI policy template (Ohio HB 96, Maryland SB 720, Tennessee, Idaho, Oklahoma, Virginia) plus teacher acceptable-use addendum.\n\n3\n\nCORE\n\nDistrict DPA Tracker($2,000-$8,000/yr flat)\n\nTeacher request intake, approved-tool list, DPA status per vendor, state-law compliance view. Flat by enrollment band; no per-student math.\n\n4\n\nCONTINUITY\n\nMonthly AI Change Brief($50/mo or bundled)\n\nView the full value ladder\n\nTHE PLAN\n\nIf you started today.\nFirst up.\n\nNobody searches for this yet. Google Ads shows zero volume for every solution-intent query (approved AI tools for schools, Common Sense Media AI ratings, COPPA AI tools, FERPA compliant AI at 40 searches a month). SEO is a 12-month game at best, and Common Sense Media already owns the top of it. The first 100 customers come from direct conversation with district IT staff, one at a time.\n\nSee the detailed plan\nYear one, on a napkin.\nNAPKIN MATH\n\nWhat the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nOhio districts with July 2026 AI policy mandate\n600+\nAdd Maryland districts (Dec 1, 2026 deadline)\n~1,400 total\nNamed cold-outreach list after filtering sub-5K students\n~900\nReply rate on mandate-timed cold email (assumption)\n8%\nReplies into discovery calls\n~72\nDiscovery-to-close rate (assumption)\n40%\nPaying districts year one\n~29\nBlended ACV across $2K/$4K/$8K tiers\n$4,000\nYear-one subscription revenue\n~$116,000\nAI Policy Pack add-ons at $500 (50% attach assumption)\n~$7,250\n\nYear one lands at roughly $120K ARR from 29 small districts, assuming an 8% reply rate and 40% close on a timed mandate list. The reply rate and close rate are both assumptions; everything else (district count, mandate dates, pricing anchors) traces to findings. If reply rate halves to 4%, the number falls to $60K.\n\nTHE CEILING IF IT COMPOUNDS\n$2M-$3M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\nJam on it with your agent.\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cTiming scored 8/10 for \"Classroom AI Safety Lookup Platform for K\u201312\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nWhat'd you think of this idea?\nChef's kiss\nPretty interesting\nYou didn't bring the heat\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nFeature request\nProblem\nI'd like a reply\nSend feedback\nHide this widget on this device\nFeedback",
+  "status": "not_started",
+  "notes": "",
+  "_source_url": "https://www.ideabrowser.com/hub/ideas/today",
+  "_scraped_at": "2026-12-22T14:41:36.272038+00:00",
+  "_crawl_had_errors": true
+}
