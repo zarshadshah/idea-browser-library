@@ -1,0 +1,1139 @@
+{
+  "id": "2026-12-25",
+  "date": "2026-12-25",
+  "title": "Take-Home Assessment Builder That Turns Job Descriptions Into AI-Era Work Samples",
+  "tagline": "A hiring manager at a 50-person startup opens the fifth take-home of the week. It is clean, it is correct, and it reads exactly like the other four. Fabric look...",
+  "badges": [],
+  "description": "A hiring manager at a 50-person startup opens the fifth take-home of the week. It is clean, it is correct, and it reads exactly like the other four. Fabric looked at 19,368 interviews between July 2025 and January 2026 and flagged 38.5% of candidates for AI-assisted cheating. CodeSignal saw technical cheating jump from 16% to 35% in a single year. 77% of employers who caught AI misuse are redesigning their assessments right now. The old take-home is dead and the manager has to pick a new path this quarter.",
+  "scores": {
+    "opportunity": {
+      "score": null,
+      "label": ""
+    },
+    "problem": {
+      "score": null,
+      "label": ""
+    },
+    "feasibility": {
+      "score": null,
+      "label": ""
+    },
+    "whyNow": {
+      "score": null,
+      "label": ""
+    }
+  },
+  "keywords": [],
+  "marketGap": "",
+  "executionPlan": "",
+  "executionDifficulty": {
+    "score": null,
+    "note": ""
+  },
+  "categorization": {
+    "type": null,
+    "market": null,
+    "target": null,
+    "competitor": null
+  },
+  "communitySignals": {},
+  "communitySignalsDetail": "",
+  "communitySignalsRich": {},
+  "otherCommunitiesExtra": {},
+  "businessFitDeep": {},
+  "scoreCardsDeep": {},
+  "valueEquation": "",
+  "marketMatrix": "",
+  "acpFramework": "",
+  "valueLadderDetail": "",
+  "proofSignals": "",
+  "whyNowDetail": "",
+  "keywordAnalysisDetail": "",
+  "newLayoutSections": {
+    "At a Glance": "Hiring managers suspect\u2026\n59%\nPricing\nFree to $49/mo\nYear one\n$40K-$80K\nCeiling\n$1.5M-$3M ARR\n\nWHAT YOU SELL\n\nTeam Plan$199/mo\n\nBIGGEST RISK\n\nTestlify or TestGorilla ship a $29 per-role SKU on top of their existing user bases and sales teams. The wedge window is 12 to 18 months.\n\nInterested?\nAdd to project\nBuild this idea",
+    "Why Now": "Fabric flagged 38.5% of 19,368 interviews for AI cheating in just six months\n\nAT A GLANCE\n\nHiring managers suspect\u2026\n59%\nPricing\nFree to $49/mo\nYear one\n$40K-$80K\nCeiling\n$1.5M-$3M ARR\n\nWHAT YOU SELL\n\nTeam Plan$199/mo\n\nBIGGEST RISK\n\nTestlify or TestGorilla ship a $29 per-role SKU on top of their existing user bases and sales teams. The wedge window is 12 to 18 months.\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nFabric flagged 38.5% of 19,368 interviews for AI cheating in just six months\n\nThe take-home broke this year. Fabric analyzed 19,368 live interviews between July 2025 and January 2026 and flagged 38.5% of candidates for AI-assisted cheating. The rate was near half for software engineering and tripled in a single three-month stretch. By February 2026, CodeSignal data showed technical assessment cheating jumped from 16% to 35% of candidates in one year. Karat's survey of 400 engineering leaders said take-home signal is the format degrading fastest. Hiring managers now open a submission and cannot tell what the candidate did and what the model did. The format lost its job.\n\nThe employer response forked in 2026, and both forks need new tools. One path is to go back in person: a Gartner survey found 72.4% of recruiting leaders now run interviews in person to combat fraud, and Google, Cisco and McKinsey publicly reverted some rounds. The other path keeps the take-home but redesigns it: let the candidate use AI, then score a walkthrough of their trade-offs. The ISE 2026 survey found 77% of employers who saw AI misuse are now redesigning assessments. Practitioner guides tell managers to ask for a 15-minute walkthrough of judgment, not output. That is the window the generator sells into: the teams that cannot fly candidates in but still need a work sample that proves something.",
+    "Proof & Signals": "A 2026 Fabric report cited by SHRM found 59% of hiring managers now suspect candidates of using AI tools during live assessments; across 19,368 live interviews, 38.5% of candidates were flagged for cheating behavior, 48% in technical roles.\n\nSHRM\n\nPer the ISE Student Recruitment Survey 2026 (reported by HR Review), 77% of employers who saw unauthorised AI use in interviews and online assessments are now reviewing or redesigning their assessment process; this is the buyer base actively shopping for a new approach.\n\nRECRUITABLE HR (CITING HR REVIEW / ISE 2026)\n\nCodeSignal February 2026 data shows technical assessment cheating jumped from 16% to 35% of candidates year over year, and only 19% of hiring managers are extremely confident their current process would catch a fake.\n\nREFOLK (CITING CODESIGNAL + CHECKR 2025)\n\nGreenhouse's 2026 research found recruiters observed candidates using AI during interviews in 35% of cases, and 91% of recruiters and hiring managers have spotted or suspected candidate deception (AI-generated resume at 63%, fake references 48%, live AI use in interviews 35%).\n\nHIRE HUB (CITING GREENHOUSE 2026)\nExplore the evidence",
+    "Market Snapshot": "The receipts.\n\nPAIN\n\n8/10 SEVERITY\n\n\u201cThe real issue isn't AI \"cheating\" but that your current process doesn't reveal job performance indicators. Try giving them a buggy AI-generated...\u201d\n\nr/ExperiencedDevs\n\n\u201cI have been using 3 questions in the past to test candidate knowledge: Take home: given a set of requirements how you improve existing code\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs\n\n\u201cI'm a senior Java dev, tasked to evaluate Python takehome assignments for intern in a big/famous company\u2026 but dude didn't write a single line, it's all AI\u201d\n\nr/cscareerquestions \u00b7 OP, r/cscareerquestions\n\nAll 10 receipts, and where these people gather",
+    "Whitespace": "MARKET GAP\n\nThe market split in two: free generators and $200/mo platforms, nothing priced for one role\n\nUnderstand the opening\n\nTHE WEDGE\n\nBeats a raw ChatGPT prompt with better task design and a walkthrough rubric that scores judgment, not output; beats Fabric and Testlify by being lightweight, per-role, and zero-setup for teams that do not want a full assessment platform.\n\nThe incumbent to beat: Testlify\n\nPROOF & SIGNALS\n\nA 2026 Fabric report cited by SHRM found 59% of hiring managers now suspect candidates of using AI tools during live assessments; across 19,368 live interviews, 38.5% of candidates were flagged for cheating behavior, 48% in technical roles.\n\nSHRM\n\nPer the ISE Student Recruitment Survey 2026 (reported by HR Review), 77% of employers who saw unauthorised AI use in interviews and online assessments are now reviewing or redesigning their assessment process; this is the buyer base actively shopping for a new approach.\n\nRECRUITABLE HR (CITING HR REVIEW / ISE 2026)\n\nCodeSignal February 2026 data shows technical assessment cheating jumped from 16% to 35% of candidates year over year, and only 19% of hiring managers are extremely confident their current process would catch a fake.\n\nREFOLK (CITING CODESIGNAL + CHECKR 2025)\n\nGreenhouse's 2026 research found recruiters observed candidates using AI during interviews in 35% of cases, and 91% of recruiters and hiring managers have spotted or suspected candidate deception (AI-generated resume at 63%, fake references 48%, live AI use in interviews 35%).\n\nHIRE HUB (CITING GREENHOUSE 2026)\nExplore the evidence",
+    "Who You're Up Against": "10 PLAYERS\n\nTestlify\n\nINCUMBENT\n\nA mid-market skills assessment platform with 3,500+ role tests; its published Standard plan is $139/mo ($1,668/yr) for 100 candidate credits (about $16.68 per candidate), extra seats at $15/mo, ATS integrations $2,388/yr add-on.\n\nTestGorilla\n\nSells a 350+ test library on a credit model; Core is $215/mo ($2,580/yr) for 750 credits, Plus is $520/mo ($6,240/yr), with 1 credit per skill test and 2 credits for AI interviews or job simulations.\n\nFabric\n\nA 2024-founded Bengaluru startup (about $110K raised) that runs AI-conducted first-round interviews including coding, roleplays, case studies and phone screens; published pricing runs $199 to $499/mo on a credit model (100 credits per 20-minute interview on Scale's 10,000-credit plan), with cheating-review flagging.\n\nKarat\n\nA human-led interview-as-a-service; it does not publish pricing but per-interview rates sit between $200 and $450 depending on volume and seniority.\n\nCodeSubmit\n\nA take-home-first developer assessment platform with 800+ pre-built challenges; its Scaleup plan is $299/mo ($239/mo annual) for 30 credits and unlimited team members, with one credit covering take-home + CodePair + phone screen for the same candidate.\n\nCoderPad\n\nA technical interview IDE that also does take-homes; Starter is $80/mo billed annually with AI Assist included on every plan, with Team adding take-homes and auto-scored screens.\n\niScalePro\n\nAssignments is a direct competitor: paste the role, get an AI-generated take-home with scenario, requirements, deliverables, rubric, and candidates submit documents, GitHub repos or ZIPs that get read and scored automatically.\n\nMetamindz\n\nTuring is a free browser tool: paste a job description and get a take-home task plus marking rubric, AI rules, and follow-up questions that test whether the candidate understood what they handed in.",
+    "People Are Asking For It": "REDDIT\n\n\u201cSo my company wants me to grade a take home assignment and I need to make sure that it isn't AI generated.\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs\n\n\u201cSharing a rubric upfront so candidates know exactly how we'll evaluate. Explicitly stating our stance on AI usage (encouraged, but you own the\u2026\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs\n\n\u201cIt's always AI slop with the person. It's a focus on the subset of problems that is the most likely to be solved by AI.\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs",
+    "The Verdict": "Should you build this?\n\nREASONS TO BUILD\n\nThe pain is measured, not vibes: Fabric flagged 38.5% of 19,368 interviews for AI cheating in six months and 77% of employers who caught misuse are redesigning assessments this quarter, so hiring managers are actively shopping for a new pattern.\nThe exact pattern you would sell (rubric plus walkthrough script, AI allowed) is already the top-voted answer on every r/ExperiencedDevs take-home thread, so you are productizing advice managers are already giving each other for free in Google Docs.\nThe market has an obvious pricing hole: $0 free generators like Metamindz on one side, $139-$299/mo platforms like Testlify, TestGorilla and CodeSubmit on the other, nothing priced at $49 per role for the manager who hires three people a year.\nBuild cost is near zero with coding agents; the business is really a distribution and taste play, and both are learnable by a founder who has graded 50 take-homes and will post in Reddit threads every week.\n\nREASONS TO NOT BUILD\n\nWillingness to pay $49 per role is explicitly unproven, and a free Metamindz Turing tool plus a $20 ChatGPT Plus prompt library is good enough for the price-sensitive half of the market.\nThe incumbent risk is not another startup; it is Testlify or TestGorilla adding a $29 per-role SKU on top of their existing sales teams and ATS integrations, closing the wedge in 12 to 18 months.\nThe format itself may be losing share: 72.4% of recruiting leaders are back to in-person for at least some rounds (Google, McKinsey, Cisco, Amazon), so the take-home could shrink as a hiring step over the next 18 months.\nThere is no SEO shortcut. Direct queries return zero volume, so the first 100 customers come from grinding Reddit comments and newsletter guest posts every week for months, with a honest year-one ceiling of $40K to $80K.\nRoast it with your agent",
+    "Founder Fit": "Not every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo SaaS builders with recruiting or HR experience and access to hiring-mana...\nTeams combining B2B product skills with assessment-design, I-O psychology, or...\nFounders without access to hiring teams or experience validating B2B willingn...\nBuilders focused only on AI generation without assessment quality, fairness, ...\n\nA hiring manager, engineering lead, or recruiter-turned-founder who has personally graded 50+ take-homes and is active in r/ExperiencedDevs, r/EngineeringManagers or a hiring newsletter. The right builder reads the Reddit threads for fun and already has strong opinions about rubric design. They do not need to be a strong engineer; coding agents ship the MVP in a weekend. They do need to show up in public every week with a real answer to the AI-era take-home problem.\n\nWHAT IT DEMANDS\n\nDistribution\n9\nBuild\n3\nHiring domain\n8\nSales\n7\nCapital\n2\n\nTHE REALITY\n\nFIRST REVENUE\n\n30-60 days\n\nCAPITAL IN\n\n$3K-$10K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card",
+    "What You'd Sell": "The value ladder.\n\nLead magnet: six free role-specific walkthrough rubric templates, gated by email, delivered as Google Docs or Notion pages with the AI-use policy block baked in. Frontend: $49 per role, one-off. Core: $199 per month team plan, 10 roles per month, shared rubric library, scored submission inbox where the manager uploads a candidate recording and gets a rubric-anchored summary.\n\n1\n\nLEAD MAGNET\n\nRole Rubric Library(Free)\n\nSix downloadable walkthrough rubrics (frontend, backend, data, marketing, ops, PM) with AI-use policy block, gated by email.\n\n2\n\nFRONTEND\n\nSingle Role Generator($49 one-off)\n\nPaste a JD, get the task, rubric, AI-use policy and 15-minute walkthrough script. Stripe checkout, no account.\n\n3\n\nCORE\n\nTeam Plan($199/mo)\n\n10 roles per month, shared rubric library, scored submission inbox that turns a candidate walkthrough recording into a rubric-anchored summary.\n\n4\n\nCONTINUITY\n\nSolo Recruiter Plan($49/mo)\n\nView the full value ladder",
+    "The Plan": "If you started today.\nFirst up.\n\nNobody searches for a take-home builder. The direct queries return zero US monthly volume and even \"take home assignment\" sits at 90 searches a month. SEO will not deliver the first 100 customers. The demand lives in Reddit threads, HR newsletters and X posts where hiring managers are openly asking how to grade AI-polluted submissions. The wedge is to show up in those exact threads with a ready rubric and a working link, over and over, until the tool is the obvious answer.\n\nSee the detailed plan\nYear one, on a napkin.",
+    "Napkin Math": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nReddit threads worked per week (assumption)\n5\nComments with rubric link clicked (assumption)\n150/wk\nEmail signups for rubric library (assumption, 20%)\n30/wk\nNewsletter placements in year one (assumption)\n4\nTotal email list, month 12 (assumption)\n3,500\nOne-off $49 conversion (assumption, 1.5%)\n52 sales\nOne-off revenue\n$2,550\nSolo plan conversion at $49/mo (assumption, 0.8%)\n28 subs\nSolo plan MRR month 12\n$1,370\nTeam plan sales from outbound (assumption, 15 closed)\n15 teams\nTeam plan MRR at $199\n$2,985\nYear 1 revenue (booked)\n$50K\n\nRoughly $42K to $59K booked in year one from a single-channel Reddit-plus-newsletter motion, assuming the comment/newsletter funnel holds and $49 is the right price. Most rows are assumptions; the pricing anchor and community sizes are verified.\n\nTHE CEILING IF IT COMPOUNDS\n$1.5M-$3M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 8/10 for \"Take-Home Assessment Builder That Turns Job D\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nProblem\nI'd like a reply"
+  },
+  "newLayoutExpandedSections": {
+    "The Full Timing Case": {
+      "text": "8\n/10\nTIMING\n\nThe 2026 redesign wave is live right now; walkthrough-rubric is the agreed pattern but nobody ships both halves per-role.\n\nThe take-home broke this year. Fabric analyzed 19,368 live interviews between July 2025 and January 2026 and flagged 38.5% of candidates for AI-assisted cheating. The rate was near half for software engineering and tripled in a single three-month stretch. By February 2026, CodeSignal data showed technical assessment cheating jumped from 16% to 35% of candidates in one year. Karat's survey of 400 engineering leaders said take-home signal is the format degrading fastest. Hiring managers now open a submission and cannot tell what the candidate did and what the model did. The format lost its job.\n\nThe employer response forked in 2026, and both forks need new tools. One path is to go back in person: a Gartner survey found 72.4% of recruiting leaders now run interviews in person to combat fraud, and Google, Cisco and McKinsey publicly reverted some rounds. The other path keeps the take-home but redesigns it: let the candidate use AI, then score a walkthrough of their trade-offs. The ISE 2026 survey found 77% of employers who saw AI misuse are now redesigning assessments. Practitioner guides tell managers to ask for a 15-minute walkthrough of judgment, not output. That is the window the generator sells into: the teams that cannot fly candidates in but still need a work sample that proves something.\n\nTHE SIGNALS\n\nThe signal collapse is measured and recent. Fabric flagged 38.5% of 19,368 interviews for AI cheating from July 2025 to January 2026. CodeSignal saw technical cheating jump from 16% to 35% year over year. 71% of engineering leaders told Karat that assessing technical skills got meaningfully harder.\nThe redesign wave is live. 77% of employers who saw AI misuse are redesigning assessments right now (ISE Student Recruitment Survey 2026). 72.4% of recruiting leaders are back to in-person for at least some rounds. Every hiring manager at a 10 to 500 person team is picking a path this quarter.\nThe walkthrough-rubric pattern is the agreed answer for teams that stay remote. HR Insights Lab, Fabric itself, and hiring-manager threads on r/ExperiencedDevs all land in the same place: let AI in, score judgment, require an explanation round. Nobody ships a per-role tool that does both halves.\nHonest counter: the pendulum may swing all the way back. If in-person keeps winning (Google, McKinsey, Cisco, Amazon, Deloitte are already there), the take-home itself shrinks over the next 18 months and the generator sells into a format that is losing share. The wedge only works if remote-first teams keep take-homes as a step.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Testlify": "https://testlify.com/pricing/",
+        "Fabric State of AI Interview Cheating 2026": "https://fabrichq.ai/blogs/state-of-ai-interview-cheating-in-2026-insights-from-19-368-interviews",
+        "Computerworld": "https://www.computerworld.com/article/4044734/to-counter-ai-cheating-companies-bring-back-in-person-job-interviews.html",
+        "Karat": "https://jobsbyculture.com/blog/take-home-vs-live-coding-2026",
+        "easontechtalk.com / Computerworld": "https://easontechtalk.com/tech-interviews-ai-era/",
+        "\u201cThe real issue isn't AI \"cheating\" but that your current process doesn't reveal job performance indicators. Try giving them a buggy AI-generated...\u201d\n\nr/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1n7viyp/tired_of_people_using_ai_to_cheat_on_take_home/",
+        "\u201cI have been using 3 questions in the past to test candidate knowledge: Take home: given a set of requirements how you improve existing code\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1pqeots/ai_now_solves_my_custom_interview_questions/",
+        "\u201cI'm a senior Java dev, tasked to evaluate Python takehome assignments for intern in a big/famous company\u2026 but dude didn't write a single line, it's all AI\u201d\n\nr/cscareerquestions \u00b7 OP, r/cscareerquesti": "https://www.reddit.com/r/cscareerquestions/comments/1jjeq67/im_evaluating_a_take_home_but_dude_didnt_write_a/",
+        "SHRM": "https://www.shrm.org/labs/resources/when-candidates-can-fake-skills-real-time-assessment-design",
+        "RECRUITABLE HR (CITING HR REVIEW / ISE 2026)": "https://www.recruitablehr.com/blog/ai-interview-cheating-agencies/",
+        "REFOLK (CITING CODESIGNAL + CHECKR 2025)": "https://www.refolk.ai/blog/businessweek-ai-interview-cheating-outbound-sourcing",
+        "HIRE HUB (CITING GREENHOUSE 2026)": "https://www.thehirehub.ai/blog/ai-interview-cheating-detection",
+        "Testlify\n\nINCUMBENT\n\nA mid-market skills assessment platform with 3,500+ role tests; its published Standard plan is $139/mo ($1,668/yr) for 100 candidate credits (about $16.68 per candidate), extra se": "https://testlify.com/pricing/",
+        "TestGorilla\n\nSells a 350+ test library on a credit model; Core is $215/mo ($2,580/yr) for 750 credits, Plus is $520/mo ($6,240/yr), with 1 credit per skill test and 2 credits for AI interviews or job": "https://www.testgorilla.com/pricing/",
+        "Fabric\n\nA 2024-founded Bengaluru startup (about $110K raised) that runs AI-conducted first-round interviews including coding, roleplays, case studies and phone screens; published pricing runs $199 to": "https://fabrichq.ai/pricing",
+        "Karat\n\nA human-led interview-as-a-service; it does not publish pricing but per-interview rates sit between $200 and $450 depending on volume and seniority.": "https://karat.com",
+        "CodeSubmit\n\nA take-home-first developer assessment platform with 800+ pre-built challenges; its Scaleup plan is $299/mo ($239/mo annual) for 30 credits and unlimited team members, with one credit cove": "https://codesubmit.io/pricing",
+        "CoderPad\n\nA technical interview IDE that also does take-homes; Starter is $80/mo billed annually with AI Assist included on every plan, with Team adding take-homes and auto-scored screens.": "https://coderpad.io/pricing/",
+        "iScalePro\n\nAssignments is a direct competitor: paste the role, get an AI-generated take-home with scenario, requirements, deliverables, rubric, and candidates submit documents, GitHub repos or ZIPs th": "https://www.iscalepro.com/assignments/",
+        "Metamindz\n\nTuring is a free browser tool: paste a job description and get a take-home task plus marking rubric, AI rules, and follow-up questions that test whether the candidate understood what they h": "https://www.metamindz.co.uk/tools/take-home-task-generator",
+        "\u201cSo my company wants me to grade a take home assignment and I need to make sure that it isn't AI generated.\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1k33zdh/need_to_grade_a_take_home_assignment_how_do_i/",
+        "\u201cSharing a rubric upfront so candidates know exactly how we'll evaluate. Explicitly stating our stance on AI usage (encouraged, but you own the\u2026\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1r31f4k/how_do_we_set_better_expectations_for_our/",
+        "\u201cIt's always AI slop with the person. It's a focus on the subset of problems that is the most likely to be solved by AI.\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1xouujb/interview_take_homes_in_2026/"
+      }
+    },
+    "Proof & Signals (Full)": {
+      "text": "THE HARD NUMBERS\n\nA 2026 Fabric report cited by SHRM found 59% of hiring managers now suspect candidates of using AI tools during live assessments; across 19,368 live interviews, 38.5% of candidates were flagged for cheating behavior, 48% in technical roles.\n\nSHRM\n\nPer the ISE Student Recruitment Survey 2026 (reported by HR Review), 77% of employers who saw unauthorised AI use in interviews and online assessments are now reviewing or redesigning their assessment process; this is the buyer base actively shopping for a new approach.\n\nRECRUITABLE HR (CITING HR REVIEW / ISE 2026)\n\nCodeSignal February 2026 data shows technical assessment cheating jumped from 16% to 35% of candidates year over year, and only 19% of hiring managers are extremely confident their current process would catch a fake.\n\nREFOLK (CITING CODESIGNAL + CHECKR 2025)\n\nGreenhouse's 2026 research found recruiters observed candidates using AI during interviews in 35% of cases, and 91% of recruiters and hiring managers have spotted or suspected candidate deception (AI-generated resume at 63%, fake references 48%, live AI use in interviews 35%).\n\nHIRE HUB (CITING GREENHOUSE 2026)\n\nPEOPLE ARE ASKING FOR IT\n\n\u201cSo my company wants me to grade a take home assignment and I need to make sure that it isn't AI generated.\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs\n\n\u201cSharing a rubric upfront so candidates know exactly how we'll evaluate. Explicitly stating our stance on AI usage (encouraged, but you own the\u2026\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs\n\n\u201cIt's always AI slop with the person. It's a focus on the subset of problems that is the most likely to be solved by AI.\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs\n\nWHAT THE RESEARCH SAYS\n\nHiring managers doubt what take-homes measure when candidates can use AI\nReported AI-use concerns are prompting a shift toward AI-aware assessment\nFree AI and established assessment platforms make better rubrics\u2014not generation alone\u2014the gap\nAssessment frustration is visible, but buyer engagement and willingness to pay remain unproven\n\nThe analyses support a real and timely problem: hiring teams are concerned that AI-assisted take-homes can obscure candidate skill, and a reported shift toward walkthroughs and explicit AI use creates a plausible opening for rubric-first assessment design. But the evidence is stronger for the problem and broader assessment category than for this product. Search data is adjacent, community activity is largely candidate-side or exploratory, and no paid-customer, conversion, retention, or outcome evidence is supplied. Treat the figures below as reported signals\u2014not proof of market-wide cheating, product efficacy, or willingness to pay $29 per role.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Testlify": "https://testlify.com/pricing/",
+        "Fabric State of AI Interview Cheating 2026": "https://fabrichq.ai/blogs/state-of-ai-interview-cheating-in-2026-insights-from-19-368-interviews",
+        "Computerworld": "https://www.computerworld.com/article/4044734/to-counter-ai-cheating-companies-bring-back-in-person-job-interviews.html",
+        "Karat": "https://jobsbyculture.com/blog/take-home-vs-live-coding-2026",
+        "easontechtalk.com / Computerworld": "https://easontechtalk.com/tech-interviews-ai-era/",
+        "\u201cThe real issue isn't AI \"cheating\" but that your current process doesn't reveal job performance indicators. Try giving them a buggy AI-generated...\u201d\n\nr/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1n7viyp/tired_of_people_using_ai_to_cheat_on_take_home/",
+        "\u201cI have been using 3 questions in the past to test candidate knowledge: Take home: given a set of requirements how you improve existing code\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1pqeots/ai_now_solves_my_custom_interview_questions/",
+        "\u201cI'm a senior Java dev, tasked to evaluate Python takehome assignments for intern in a big/famous company\u2026 but dude didn't write a single line, it's all AI\u201d\n\nr/cscareerquestions \u00b7 OP, r/cscareerquesti": "https://www.reddit.com/r/cscareerquestions/comments/1jjeq67/im_evaluating_a_take_home_but_dude_didnt_write_a/",
+        "SHRM": "https://www.shrm.org/labs/resources/when-candidates-can-fake-skills-real-time-assessment-design",
+        "RECRUITABLE HR (CITING HR REVIEW / ISE 2026)": "https://www.recruitablehr.com/blog/ai-interview-cheating-agencies/",
+        "REFOLK (CITING CODESIGNAL + CHECKR 2025)": "https://www.refolk.ai/blog/businessweek-ai-interview-cheating-outbound-sourcing",
+        "HIRE HUB (CITING GREENHOUSE 2026)": "https://www.thehirehub.ai/blog/ai-interview-cheating-detection",
+        "Testlify\n\nINCUMBENT\n\nA mid-market skills assessment platform with 3,500+ role tests; its published Standard plan is $139/mo ($1,668/yr) for 100 candidate credits (about $16.68 per candidate), extra se": "https://testlify.com/pricing/",
+        "TestGorilla\n\nSells a 350+ test library on a credit model; Core is $215/mo ($2,580/yr) for 750 credits, Plus is $520/mo ($6,240/yr), with 1 credit per skill test and 2 credits for AI interviews or job": "https://www.testgorilla.com/pricing/",
+        "Fabric\n\nA 2024-founded Bengaluru startup (about $110K raised) that runs AI-conducted first-round interviews including coding, roleplays, case studies and phone screens; published pricing runs $199 to": "https://fabrichq.ai/pricing",
+        "Karat\n\nA human-led interview-as-a-service; it does not publish pricing but per-interview rates sit between $200 and $450 depending on volume and seniority.": "https://karat.com",
+        "CodeSubmit\n\nA take-home-first developer assessment platform with 800+ pre-built challenges; its Scaleup plan is $299/mo ($239/mo annual) for 30 credits and unlimited team members, with one credit cove": "https://codesubmit.io/pricing",
+        "CoderPad\n\nA technical interview IDE that also does take-homes; Starter is $80/mo billed annually with AI Assist included on every plan, with Team adding take-homes and auto-scored screens.": "https://coderpad.io/pricing/",
+        "iScalePro\n\nAssignments is a direct competitor: paste the role, get an AI-generated take-home with scenario, requirements, deliverables, rubric, and candidates submit documents, GitHub repos or ZIPs th": "https://www.iscalepro.com/assignments/",
+        "Metamindz\n\nTuring is a free browser tool: paste a job description and get a take-home task plus marking rubric, AI rules, and follow-up questions that test whether the candidate understood what they h": "https://www.metamindz.co.uk/tools/take-home-task-generator",
+        "\u201cSo my company wants me to grade a take home assignment and I need to make sure that it isn't AI generated.\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1k33zdh/need_to_grade_a_take_home_assignment_how_do_i/",
+        "\u201cSharing a rubric upfront so candidates know exactly how we'll evaluate. Explicitly stating our stance on AI usage (encouraged, but you own the\u2026\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1r31f4k/how_do_we_set_better_expectations_for_our/",
+        "\u201cIt's always AI slop with the person. It's a focus on the subset of problems that is the most likely to be solved by AI.\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1xouujb/interview_take_homes_in_2026/"
+      }
+    },
+    "The Opening (Full Market Analysis)": {
+      "text": "The hiring assessment market has two camps. On one side are the full platforms: Testlify at $139 per month for 100 candidate credits a year, TestGorilla Core at $215 per month, CodeSubmit Scaleup at $299 per month, Fabric at $199 to $499 per month, Karat at $200 to $450 per interview with a human engineer. All of them want you to commit to an annual plan and run every hire through their system. All of them bill by candidate credit, not by role.\n\nOn the other side is a 2026 cluster of free JD-to-take-home generators that showed up in the last year. Metamindz Turing gives you three free runs. Taskade ships a free template with an AI review agent. iScalePro generates a role-tailored assignment with a rubric and auto-scores submissions (pricing hidden behind a demo). AssertHired runs a free QA generator and upsells to a $19 per month candidate-side product. Hello Recruiter builds the same thing into a broader recruiting platform.\n\nNobody charges $29 per role for a hiring manager who wants one take-home right now. The free tools give you a prompt; the paid platforms want $1,668 a year and a procurement conversation. A hiring manager filling one marketing role or one ops role has to either download a free template and hope it does not look generic, or sign up for a platform that costs more than the role is worth to test.\n\nThe gap is a priced, lightweight product for the person who runs one to five searches a year. The wedge is the walkthrough rubric. Every platform above bills by the candidate; the pain is that the manager still has to write the task, write the rubric, and figure out the AI stance themselves. Metamindz Turing ships all three of those but gives it away. The paid tier of the same product (rubric plus walkthrough plus AI rules, per role, under $50) does not exist yet. Testlify, TestGorilla or Fabric could add a per-role SKU in a quarter and close it, which is the real risk.\n\nDirect enterprise competitors (paid, annual commit): Testlify $139/mo, TestGorilla Core $215/mo, CodeSubmit Scaleup $299/mo, Fabric $199-$499/mo, CoderPad Starter $80/mo. All credit-metered, all built for teams that hire often.\n\nHuman-led premium: Karat at $200-$450 per interview, no self-serve, built for engineering orgs hiring 50+ per year. A 10-engineer-a-year startup would spend $20K-$30K; priced itself out of the SMB wedge.\n\nFree direct competitors (the real threat): Metamindz Turing gives you a JD-to-task-plus-rubric generator for free. Taskade and Hello Recruiter bundle similar flows into bigger products. iScalePro is the closest direct feature match but hides pricing behind a demo.\n\nThe DIY alternative is a $20 ChatGPT Plus subscription with a saved prompt. 90 US/mo search for \"take home assignment\" and zero for \"take home builder\" says most managers are not even looking for a tool.\n\nThe incumbent risk is not a startup; it is Testlify or TestGorilla adding a $29 per-role SKU on top of an existing user base, sales team and ATS integrations. The window to own this wedge is short.\n\nYour way in: Beats a raw ChatGPT prompt with better task design and a walkthrough rubric that scores judgment, not output; beats Fabric and Testlify by being lightweight, per-role, and zero-setup for teams that do not want a full assessment platform.\n\nThe incumbent to beat: Testlify\n\nWHO\u2019S ALREADY IN THE MARKET\n\nTestlify\n\nINCUMBENT\n\nA mid-market skills assessment platform with 3,500+ role tests; its published Standard plan is $139/mo ($1,668/yr) for 100 candidate credits (about $16.68 per candidate), extra seats at $15/mo, ATS integrations $2,388/yr add-on.\n\nTestGorilla\n\nSells a 350+ test library on a credit model; Core is $215/mo ($2,580/yr) for 750 credits, Plus is $520/mo ($6,240/yr), with 1 credit per skill test and 2 credits for AI interviews or job simulations.\n\nFabric\n\nA 2024-founded Bengaluru startup (about $110K raised) that runs AI-conducted first-round interviews including coding, roleplays, case studies and phone screens; published pricing runs $199 to $499/mo on a credit model (100 credits per 20-minute interview on Scale's 10,000-credit plan), with cheating-review flagging.\n\nKarat\n\nA human-led interview-as-a-service; it does not publish pricing but per-interview rates sit between $200 and $450 depending on volume and seniority.\n\nCodeSubmit\n\nA take-home-first developer assessment platform with 800+ pre-built challenges; its Scaleup plan is $299/mo ($239/mo annual) for 30 credits and unlimited team members, with one credit covering take-home + CodePair + phone screen for the same candidate.\n\nCoderPad\n\nA technical interview IDE that also does take-homes; Starter is $80/mo billed annually with AI Assist included on every plan, with Team adding take-homes and auto-scored screens.\n\niScalePro\n\nAssignments is a direct competitor: paste the role, get an AI-generated take-home with scenario, requirements, deliverables, rubric, and candidates submit documents, GitHub repos or ZIPs that get read and scored automatically.\n\nMetamindz\n\nTuring is a free browser tool: paste a job description and get a take-home task plus marking rubric, AI rules, and follow-up questions that test whether the candidate understood what they handed in.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Testlify": "https://testlify.com/pricing/",
+        "Fabric State of AI Interview Cheating 2026": "https://fabrichq.ai/blogs/state-of-ai-interview-cheating-in-2026-insights-from-19-368-interviews",
+        "Computerworld": "https://www.computerworld.com/article/4044734/to-counter-ai-cheating-companies-bring-back-in-person-job-interviews.html",
+        "Karat": "https://jobsbyculture.com/blog/take-home-vs-live-coding-2026",
+        "easontechtalk.com / Computerworld": "https://easontechtalk.com/tech-interviews-ai-era/",
+        "\u201cThe real issue isn't AI \"cheating\" but that your current process doesn't reveal job performance indicators. Try giving them a buggy AI-generated...\u201d\n\nr/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1n7viyp/tired_of_people_using_ai_to_cheat_on_take_home/",
+        "\u201cI have been using 3 questions in the past to test candidate knowledge: Take home: given a set of requirements how you improve existing code\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1pqeots/ai_now_solves_my_custom_interview_questions/",
+        "\u201cI'm a senior Java dev, tasked to evaluate Python takehome assignments for intern in a big/famous company\u2026 but dude didn't write a single line, it's all AI\u201d\n\nr/cscareerquestions \u00b7 OP, r/cscareerquesti": "https://www.reddit.com/r/cscareerquestions/comments/1jjeq67/im_evaluating_a_take_home_but_dude_didnt_write_a/",
+        "SHRM": "https://www.shrm.org/labs/resources/when-candidates-can-fake-skills-real-time-assessment-design",
+        "RECRUITABLE HR (CITING HR REVIEW / ISE 2026)": "https://www.recruitablehr.com/blog/ai-interview-cheating-agencies/",
+        "REFOLK (CITING CODESIGNAL + CHECKR 2025)": "https://www.refolk.ai/blog/businessweek-ai-interview-cheating-outbound-sourcing",
+        "HIRE HUB (CITING GREENHOUSE 2026)": "https://www.thehirehub.ai/blog/ai-interview-cheating-detection",
+        "Testlify\n\nINCUMBENT\n\nA mid-market skills assessment platform with 3,500+ role tests; its published Standard plan is $139/mo ($1,668/yr) for 100 candidate credits (about $16.68 per candidate), extra se": "https://testlify.com/pricing/",
+        "TestGorilla\n\nSells a 350+ test library on a credit model; Core is $215/mo ($2,580/yr) for 750 credits, Plus is $520/mo ($6,240/yr), with 1 credit per skill test and 2 credits for AI interviews or job": "https://www.testgorilla.com/pricing/",
+        "Fabric\n\nA 2024-founded Bengaluru startup (about $110K raised) that runs AI-conducted first-round interviews including coding, roleplays, case studies and phone screens; published pricing runs $199 to": "https://fabrichq.ai/pricing",
+        "Karat\n\nA human-led interview-as-a-service; it does not publish pricing but per-interview rates sit between $200 and $450 depending on volume and seniority.": "https://karat.com",
+        "CodeSubmit\n\nA take-home-first developer assessment platform with 800+ pre-built challenges; its Scaleup plan is $299/mo ($239/mo annual) for 30 credits and unlimited team members, with one credit cove": "https://codesubmit.io/pricing",
+        "CoderPad\n\nA technical interview IDE that also does take-homes; Starter is $80/mo billed annually with AI Assist included on every plan, with Team adding take-homes and auto-scored screens.": "https://coderpad.io/pricing/",
+        "iScalePro\n\nAssignments is a direct competitor: paste the role, get an AI-generated take-home with scenario, requirements, deliverables, rubric, and candidates submit documents, GitHub repos or ZIPs th": "https://www.iscalepro.com/assignments/",
+        "Metamindz\n\nTuring is a free browser tool: paste a job description and get a take-home task plus marking rubric, AI rules, and follow-up questions that test whether the candidate understood what they h": "https://www.metamindz.co.uk/tools/take-home-task-generator",
+        "\u201cSo my company wants me to grade a take home assignment and I need to make sure that it isn't AI generated.\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1k33zdh/need_to_grade_a_take_home_assignment_how_do_i/",
+        "\u201cSharing a rubric upfront so candidates know exactly how we'll evaluate. Explicitly stating our stance on AI usage (encouraged, but you own the\u2026\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1r31f4k/how_do_we_set_better_expectations_for_our/",
+        "\u201cIt's always AI slop with the person. It's a focus on the subset of problems that is the most likely to be solved by AI.\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1xouujb/interview_take_homes_in_2026/"
+      }
+    },
+    "The Detailed Plan": {
+      "text": "Launch a self-serve SaaS that turns a job description or existing take-home into an editable, rubric-first assessment\u2014with clear AI-use guidance, candidate time limits, and structured walkthrough questions. Start with one role family, then add secure generation, saved assessments, and Stripe billing to test $29-per-role purchases and team subscriptions. Prove repeat use with 100 paying teams in 12 months\u2014then expand the role library and collaboration features. What hiring workflow will you improve next?\n\nTHE FIRST MOVES\n\n1\nWithin 7 days, interview 10 hiring managers about their most recent take-home and ask to review the actual task and rubric.\n2\nCreate and manually test one role-specific example packet, including explicit AI-use instructions, a time estimate, scoring anchors, and walkthrough questions.\n3\nPublish a landing page with a free rubric preview and a $29 paid pilot checkout; invite 20 qualified hiring teams to try it on active roles.\n\nTHE MVP\n\nBuild a self-serve web SaaS for one role family that converts an existing task or job description into editable candidate instructions, an AI-use policy, a time estimate, observable rubric anchors, and walkthrough prompts. Keep hiring decisions human-owned; validate output quality and fairness with expert review before expanding roles or adding integrations.\n\nWHERE THE FIRST USERS COME FROM\n\nLinkedIn and founder/engineering-manager communities \u00b7 Reach founders and hiring managers who can test the product against an active role.\n\nSEO and practical assessment content \u00b7 Find buyers already searching for assessment solutions and educate them on the rubric-first approach.\n\nTargeted outbound to companies with relevant open roles \u00b7 Directly test willingness to pay among teams with an immediate hiring need.\n\nTIMELINE\n\n1-2 weeks\n\nBUDGET\n\n$0-10K\n\nTHE MILESTONE\n\nWithin 12 months, reach 100 paying teams, with at least 30% using the SaaS again within 90 days and documented evidence that assessments are used with real candidates.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Testlify": "https://testlify.com/pricing/",
+        "Fabric State of AI Interview Cheating 2026": "https://fabrichq.ai/blogs/state-of-ai-interview-cheating-in-2026-insights-from-19-368-interviews",
+        "Computerworld": "https://www.computerworld.com/article/4044734/to-counter-ai-cheating-companies-bring-back-in-person-job-interviews.html",
+        "Karat": "https://jobsbyculture.com/blog/take-home-vs-live-coding-2026",
+        "easontechtalk.com / Computerworld": "https://easontechtalk.com/tech-interviews-ai-era/",
+        "\u201cThe real issue isn't AI \"cheating\" but that your current process doesn't reveal job performance indicators. Try giving them a buggy AI-generated...\u201d\n\nr/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1n7viyp/tired_of_people_using_ai_to_cheat_on_take_home/",
+        "\u201cI have been using 3 questions in the past to test candidate knowledge: Take home: given a set of requirements how you improve existing code\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1pqeots/ai_now_solves_my_custom_interview_questions/",
+        "\u201cI'm a senior Java dev, tasked to evaluate Python takehome assignments for intern in a big/famous company\u2026 but dude didn't write a single line, it's all AI\u201d\n\nr/cscareerquestions \u00b7 OP, r/cscareerquesti": "https://www.reddit.com/r/cscareerquestions/comments/1jjeq67/im_evaluating_a_take_home_but_dude_didnt_write_a/",
+        "SHRM": "https://www.shrm.org/labs/resources/when-candidates-can-fake-skills-real-time-assessment-design",
+        "RECRUITABLE HR (CITING HR REVIEW / ISE 2026)": "https://www.recruitablehr.com/blog/ai-interview-cheating-agencies/",
+        "REFOLK (CITING CODESIGNAL + CHECKR 2025)": "https://www.refolk.ai/blog/businessweek-ai-interview-cheating-outbound-sourcing",
+        "HIRE HUB (CITING GREENHOUSE 2026)": "https://www.thehirehub.ai/blog/ai-interview-cheating-detection",
+        "Testlify\n\nINCUMBENT\n\nA mid-market skills assessment platform with 3,500+ role tests; its published Standard plan is $139/mo ($1,668/yr) for 100 candidate credits (about $16.68 per candidate), extra se": "https://testlify.com/pricing/",
+        "TestGorilla\n\nSells a 350+ test library on a credit model; Core is $215/mo ($2,580/yr) for 750 credits, Plus is $520/mo ($6,240/yr), with 1 credit per skill test and 2 credits for AI interviews or job": "https://www.testgorilla.com/pricing/",
+        "Fabric\n\nA 2024-founded Bengaluru startup (about $110K raised) that runs AI-conducted first-round interviews including coding, roleplays, case studies and phone screens; published pricing runs $199 to": "https://fabrichq.ai/pricing",
+        "Karat\n\nA human-led interview-as-a-service; it does not publish pricing but per-interview rates sit between $200 and $450 depending on volume and seniority.": "https://karat.com",
+        "CodeSubmit\n\nA take-home-first developer assessment platform with 800+ pre-built challenges; its Scaleup plan is $299/mo ($239/mo annual) for 30 credits and unlimited team members, with one credit cove": "https://codesubmit.io/pricing",
+        "CoderPad\n\nA technical interview IDE that also does take-homes; Starter is $80/mo billed annually with AI Assist included on every plan, with Team adding take-homes and auto-scored screens.": "https://coderpad.io/pricing/",
+        "iScalePro\n\nAssignments is a direct competitor: paste the role, get an AI-generated take-home with scenario, requirements, deliverables, rubric, and candidates submit documents, GitHub repos or ZIPs th": "https://www.iscalepro.com/assignments/",
+        "Metamindz\n\nTuring is a free browser tool: paste a job description and get a take-home task plus marking rubric, AI rules, and follow-up questions that test whether the candidate understood what they h": "https://www.metamindz.co.uk/tools/take-home-task-generator",
+        "\u201cSo my company wants me to grade a take home assignment and I need to make sure that it isn't AI generated.\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1k33zdh/need_to_grade_a_take_home_assignment_how_do_i/",
+        "\u201cSharing a rubric upfront so candidates know exactly how we'll evaluate. Explicitly stating our stance on AI usage (encouraged, but you own the\u2026\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1r31f4k/how_do_we_set_better_expectations_for_our/",
+        "\u201cIt's always AI slop with the person. It's a focus on the subset of problems that is the most likely to be solved by AI.\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1xouujb/interview_take_homes_in_2026/"
+      }
+    },
+    "The Full Value Ladder": {
+      "text": "1\n\nLEAD MAGNET\n\nRole Rubric Library(Free)\n\nSix downloadable walkthrough rubrics (frontend, backend, data, marketing, ops, PM) with AI-use policy block, gated by email.\n\n2\n\nFRONTEND\n\nSingle Role Generator($49 one-off)\n\nPaste a JD, get the task, rubric, AI-use policy and 15-minute walkthrough script. Stripe checkout, no account.\n\n3\n\nCORE\n\nTeam Plan($199/mo)\n\n10 roles per month, shared rubric library, scored submission inbox that turns a candidate walkthrough recording into a rubric-anchored summary.\n\n4\n\nCONTINUITY\n\nSolo Recruiter Plan($49/mo)\n\n3 roles per month, full rubric library, for solo recruiters and fractional heads of talent who hire monthly.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Testlify": "https://testlify.com/pricing/",
+        "Fabric State of AI Interview Cheating 2026": "https://fabrichq.ai/blogs/state-of-ai-interview-cheating-in-2026-insights-from-19-368-interviews",
+        "Computerworld": "https://www.computerworld.com/article/4044734/to-counter-ai-cheating-companies-bring-back-in-person-job-interviews.html",
+        "Karat": "https://jobsbyculture.com/blog/take-home-vs-live-coding-2026",
+        "easontechtalk.com / Computerworld": "https://easontechtalk.com/tech-interviews-ai-era/",
+        "\u201cThe real issue isn't AI \"cheating\" but that your current process doesn't reveal job performance indicators. Try giving them a buggy AI-generated...\u201d\n\nr/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1n7viyp/tired_of_people_using_ai_to_cheat_on_take_home/",
+        "\u201cI have been using 3 questions in the past to test candidate knowledge: Take home: given a set of requirements how you improve existing code\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1pqeots/ai_now_solves_my_custom_interview_questions/",
+        "\u201cI'm a senior Java dev, tasked to evaluate Python takehome assignments for intern in a big/famous company\u2026 but dude didn't write a single line, it's all AI\u201d\n\nr/cscareerquestions \u00b7 OP, r/cscareerquesti": "https://www.reddit.com/r/cscareerquestions/comments/1jjeq67/im_evaluating_a_take_home_but_dude_didnt_write_a/",
+        "SHRM": "https://www.shrm.org/labs/resources/when-candidates-can-fake-skills-real-time-assessment-design",
+        "RECRUITABLE HR (CITING HR REVIEW / ISE 2026)": "https://www.recruitablehr.com/blog/ai-interview-cheating-agencies/",
+        "REFOLK (CITING CODESIGNAL + CHECKR 2025)": "https://www.refolk.ai/blog/businessweek-ai-interview-cheating-outbound-sourcing",
+        "HIRE HUB (CITING GREENHOUSE 2026)": "https://www.thehirehub.ai/blog/ai-interview-cheating-detection",
+        "Testlify\n\nINCUMBENT\n\nA mid-market skills assessment platform with 3,500+ role tests; its published Standard plan is $139/mo ($1,668/yr) for 100 candidate credits (about $16.68 per candidate), extra se": "https://testlify.com/pricing/",
+        "TestGorilla\n\nSells a 350+ test library on a credit model; Core is $215/mo ($2,580/yr) for 750 credits, Plus is $520/mo ($6,240/yr), with 1 credit per skill test and 2 credits for AI interviews or job": "https://www.testgorilla.com/pricing/",
+        "Fabric\n\nA 2024-founded Bengaluru startup (about $110K raised) that runs AI-conducted first-round interviews including coding, roleplays, case studies and phone screens; published pricing runs $199 to": "https://fabrichq.ai/pricing",
+        "Karat\n\nA human-led interview-as-a-service; it does not publish pricing but per-interview rates sit between $200 and $450 depending on volume and seniority.": "https://karat.com",
+        "CodeSubmit\n\nA take-home-first developer assessment platform with 800+ pre-built challenges; its Scaleup plan is $299/mo ($239/mo annual) for 30 credits and unlimited team members, with one credit cove": "https://codesubmit.io/pricing",
+        "CoderPad\n\nA technical interview IDE that also does take-homes; Starter is $80/mo billed annually with AI Assist included on every plan, with Team adding take-homes and auto-scored screens.": "https://coderpad.io/pricing/",
+        "iScalePro\n\nAssignments is a direct competitor: paste the role, get an AI-generated take-home with scenario, requirements, deliverables, rubric, and candidates submit documents, GitHub repos or ZIPs th": "https://www.iscalepro.com/assignments/",
+        "Metamindz\n\nTuring is a free browser tool: paste a job description and get a take-home task plus marking rubric, AI rules, and follow-up questions that test whether the candidate understood what they h": "https://www.metamindz.co.uk/tools/take-home-task-generator",
+        "\u201cSo my company wants me to grade a take home assignment and I need to make sure that it isn't AI generated.\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1k33zdh/need_to_grade_a_take_home_assignment_how_do_i/",
+        "\u201cSharing a rubric upfront so candidates know exactly how we'll evaluate. Explicitly stating our stance on AI usage (encouraged, but you own the\u2026\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1r31f4k/how_do_we_set_better_expectations_for_our/",
+        "\u201cIt's always AI slop with the person. It's a focus on the subset of problems that is the most likely to be solved by AI.\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1xouujb/interview_take_homes_in_2026/"
+      }
+    }
+  },
+  "glancePopups": {
+    "THE CEILING IF IT COMPOUNDS $1.5M-$3M ARR": {
+      "text": "Where the ceiling comes from.\nWHAT $1.5M ARR TAKES\nSolo plans: 800 at $49/mo\n$470K\nTeam plans: 400 at $199/mo\n$955K\nOne-off $49 generations: 1,500/mo\n$880K\nRubric template packs ($29 one-off)\n$60K\nATS/Greenhouse referral partnerships (assumption)\n$150K\nTotal ceiling\n$2.5M ARR\nHonest annual ceiling for this idea sits at $1.5M to $3M ARR. The $500K ARR headline is reachable in 24 months if team plans land. Beyond $3M you are no longer a per-role generator; you are rebuilding Testlify and competing on a different axis.\nTHE CEILING\nTHE NEXT STEP\nIf you're serious about building a cash-flowing business.",
+      "links": {
+        "Testlify": "https://testlify.com/pricing/",
+        "Fabric State of AI Interview Cheating 2026": "https://fabrichq.ai/blogs/state-of-ai-interview-cheating-in-2026-insights-from-19-368-interviews",
+        "Computerworld": "https://www.computerworld.com/article/4044734/to-counter-ai-cheating-companies-bring-back-in-person-job-interviews.html",
+        "Karat": "https://jobsbyculture.com/blog/take-home-vs-live-coding-2026",
+        "easontechtalk.com / Computerworld": "https://easontechtalk.com/tech-interviews-ai-era/",
+        "\u201cThe real issue isn't AI \"cheating\" but that your current process doesn't reveal job performance indicators. Try giving them a buggy AI-generated...\u201d\n\nr/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1n7viyp/tired_of_people_using_ai_to_cheat_on_take_home/",
+        "\u201cI have been using 3 questions in the past to test candidate knowledge: Take home: given a set of requirements how you improve existing code\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1pqeots/ai_now_solves_my_custom_interview_questions/",
+        "\u201cI'm a senior Java dev, tasked to evaluate Python takehome assignments for intern in a big/famous company\u2026 but dude didn't write a single line, it's all AI\u201d\n\nr/cscareerquestions \u00b7 OP, r/cscareerquesti": "https://www.reddit.com/r/cscareerquestions/comments/1jjeq67/im_evaluating_a_take_home_but_dude_didnt_write_a/",
+        "SHRM": "https://www.shrm.org/labs/resources/when-candidates-can-fake-skills-real-time-assessment-design",
+        "RECRUITABLE HR (CITING HR REVIEW / ISE 2026)": "https://www.recruitablehr.com/blog/ai-interview-cheating-agencies/",
+        "REFOLK (CITING CODESIGNAL + CHECKR 2025)": "https://www.refolk.ai/blog/businessweek-ai-interview-cheating-outbound-sourcing",
+        "HIRE HUB (CITING GREENHOUSE 2026)": "https://www.thehirehub.ai/blog/ai-interview-cheating-detection",
+        "Testlify\n\nINCUMBENT\n\nA mid-market skills assessment platform with 3,500+ role tests; its published Standard plan is $139/mo ($1,668/yr) for 100 candidate credits (about $16.68 per candidate), extra se": "https://testlify.com/pricing/",
+        "TestGorilla\n\nSells a 350+ test library on a credit model; Core is $215/mo ($2,580/yr) for 750 credits, Plus is $520/mo ($6,240/yr), with 1 credit per skill test and 2 credits for AI interviews or job": "https://www.testgorilla.com/pricing/",
+        "Fabric\n\nA 2024-founded Bengaluru startup (about $110K raised) that runs AI-conducted first-round interviews including coding, roleplays, case studies and phone screens; published pricing runs $199 to": "https://fabrichq.ai/pricing",
+        "Karat\n\nA human-led interview-as-a-service; it does not publish pricing but per-interview rates sit between $200 and $450 depending on volume and seniority.": "https://karat.com",
+        "CodeSubmit\n\nA take-home-first developer assessment platform with 800+ pre-built challenges; its Scaleup plan is $299/mo ($239/mo annual) for 30 credits and unlimited team members, with one credit cove": "https://codesubmit.io/pricing",
+        "CoderPad\n\nA technical interview IDE that also does take-homes; Starter is $80/mo billed annually with AI Assist included on every plan, with Team adding take-homes and auto-scored screens.": "https://coderpad.io/pricing/",
+        "iScalePro\n\nAssignments is a direct competitor: paste the role, get an AI-generated take-home with scenario, requirements, deliverables, rubric, and candidates submit documents, GitHub repos or ZIPs th": "https://www.iscalepro.com/assignments/",
+        "Metamindz\n\nTuring is a free browser tool: paste a job description and get a take-home task plus marking rubric, AI rules, and follow-up questions that test whether the candidate understood what they h": "https://www.metamindz.co.uk/tools/take-home-task-generator",
+        "\u201cSo my company wants me to grade a take home assignment and I need to make sure that it isn't AI generated.\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1k33zdh/need_to_grade_a_take_home_assignment_how_do_i/",
+        "\u201cSharing a rubric upfront so candidates know exactly how we'll evaluate. Explicitly stating our stance on AI usage (encouraged, but you own the\u2026\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1r31f4k/how_do_we_set_better_expectations_for_our/",
+        "\u201cIt's always AI slop with the person. It's a focus on the subset of problems that is the most likely to be solved by AI.\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs": "https://www.reddit.com/r/ExperiencedDevs/comments/1xouujb/interview_take_homes_in_2026/"
+      }
+    }
+  },
+  "overallScore": null,
+  "painScore": null,
+  "timingScore": null,
+  "layoutDetected": "new",
+  "siteView": {
+    "version": "v3",
+    "dateLabel": "DEC 25, 2026",
+    "title": "Take-Home Assessment Builder That Turns Job Descriptions Into AI-Era Work Samples",
+    "ibIndex": "7.3",
+    "tags": [
+      "SaaS",
+      "$1.5M-$3M ARR"
+    ],
+    "painSeverity": "8",
+    "hero": [
+      {
+        "label": "HIRING MANAGERS SUSPECT\u2026",
+        "lines": [
+          "59%",
+          "Fabric 2026 report, cited by SHRM"
+        ],
+        "prose": false
+      },
+      {
+        "label": "WHAT IT DEMANDS",
+        "lines": [
+          "Distribution",
+          "Build",
+          "Hiring domain",
+          "Sales",
+          "Capital"
+        ],
+        "prose": false
+      },
+      {
+        "label": "THE REALITY",
+        "lines": [
+          "FIRST REVENUE",
+          "30-60 days",
+          "CAPITAL IN",
+          "$3K-$10K",
+          "DIFFICULTY",
+          "Moderate"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "FIRST REVENUE",
+            "value": "30-60 days"
+          },
+          {
+            "label": "CAPITAL IN",
+            "value": "$3K-$10K"
+          },
+          {
+            "label": "DIFFICULTY",
+            "value": "Moderate"
+          }
+        ]
+      },
+      {
+        "label": "UP AGAINST",
+        "lines": [
+          "Testlify",
+          "A mid-market skills assessment platform with 3,500+ role tests; its published Standard plan is $139/mo ($1,66\u2026",
+          "+ 9 more mapped"
+        ],
+        "prose": false,
+        "href": "https://testlify.com/pricing/"
+      },
+      {
+        "label": "THE PITCH",
+        "lines": [
+          "A hiring manager at a 50-person startup opens the fifth take-home of the week. It is clean, it is correct, and it reads exactly like the other four. Fabric looked at 19,368 interviews between July 2025 and January 2026 and flagged 38.5% of candidates for AI-assisted cheating. CodeSignal saw technical cheating jump from 16% to 35% in a single year. 77% of employers who caught AI misuse are redesigning their assessments right now. The old take-home is dead and the manager has to pick a new path this quarter."
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHO IT'S FOR",
+        "lines": [
+          "Hiring managers and founders at small and mid-size teams (roughly 10-500 employees) who still use take-home assignments for roles like engineering, marketing, ops, and analyst hires."
+        ],
+        "prose": true
+      },
+      {
+        "label": "THE GAP",
+        "lines": [
+          "The market split in two: free generators and $200/mo platforms, nothing priced for one role"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHY NOW",
+        "lines": [
+          "Fabric flagged 38.5% of 19,368 interviews for AI cheating in just six months"
+        ],
+        "prose": true
+      },
+      {
+        "label": "AT A GLANCE",
+        "lines": [
+          "Hiring managers suspect\u2026",
+          "59%",
+          "Pricing",
+          "Free to $49/mo",
+          "Year one",
+          "$40K-$80K",
+          "Ceiling",
+          "$1.5M-$3M ARR"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "Hiring managers suspect\u2026",
+            "value": "59%"
+          },
+          {
+            "label": "Pricing",
+            "value": "Free to $49/mo"
+          },
+          {
+            "label": "Year one",
+            "value": "$40K-$80K"
+          },
+          {
+            "label": "Ceiling",
+            "value": "$1.5M-$3M ARR"
+          }
+        ]
+      },
+      {
+        "label": "WHAT YOU SELL",
+        "lines": [
+          "Team Plan$199/mo"
+        ],
+        "prose": false,
+        "name": "Team Plan",
+        "price": "$199/mo"
+      },
+      {
+        "label": "BIGGEST RISK",
+        "lines": [
+          "Testlify or TestGorilla ship a $29 per-role SKU on top of their existing user bases and sales teams. The wedge window is 12 to 18 months."
+        ],
+        "prose": true
+      }
+    ],
+    "heroMore": null,
+    "sections": [
+      {
+        "id": "whyNow",
+        "kicker": "Why now",
+        "data": {
+          "headline": "Fabric flagged 38.5% of 19,368 interviews for AI cheating in just six months",
+          "paragraphs": [
+            "The take-home broke this year. Fabric analyzed 19,368 live interviews between July 2025 and January 2026 and flagged 38.5% of candidates for AI-assisted cheating. The rate was near half for software engineering and tripled in a single three-month stretch. By February 2026, CodeSignal data showed technical assessment cheating jumped from 16% to 35% of candidates in one year. Karat's survey of 400 engineering leaders said take-home signal is the format degrading fastest. Hiring managers now open a submission and cannot tell what the candidate did and what the model did. The format lost its job.",
+            "The employer response forked in 2026, and both forks need new tools. One path is to go back in person: a Gartner survey found 72.4% of recruiting leaders now run interviews in person to combat fraud, and Google, Cisco and McKinsey publicly reverted some rounds. The other path keeps the take-home but redesigns it: let the candidate use AI, then score a walkthrough of their trade-offs. The ISE 2026 survey found 77% of employers who saw AI misuse are now redesigning assessments. Practitioner guides tell managers to ask for a 15-minute walkthrough of judgment, not output. That is the window the generator sells into: the teams that cannot fly candidates in but still need a work sample that proves something."
+          ],
+          "sources": [
+            {
+              "label": "Fabric State of AI Interview Cheating 2026",
+              "href": "https://fabrichq.ai/blogs/state-of-ai-interview-cheating-in-2026-insights-from-19-368-interviews"
+            },
+            {
+              "label": "Computerworld",
+              "href": "https://www.computerworld.com/article/4044734/to-counter-ai-cheating-companies-bring-back-in-person-job-interviews.html"
+            },
+            {
+              "label": "Karat",
+              "href": "https://jobsbyculture.com/blog/take-home-vs-live-coding-2026"
+            },
+            {
+              "label": "easontechtalk.com / Computerworld",
+              "href": "https://easontechtalk.com/tech-interviews-ai-era/"
+            }
+          ]
+        },
+        "more": {
+          "label": "See the full timing case",
+          "title": "The full timing case.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "/10"
+            },
+            {
+              "type": "h",
+              "text": "TIMING"
+            },
+            {
+              "type": "p",
+              "text": "The 2026 redesign wave is live right now; walkthrough-rubric is the agreed pattern but nobody ships both halves per-role."
+            },
+            {
+              "type": "h",
+              "text": "THE SIGNALS"
+            },
+            {
+              "type": "p",
+              "text": "The signal collapse is measured and recent. Fabric flagged 38.5% of 19,368 interviews for AI cheating from July 2025 to January 2026. CodeSignal saw technical cheating jump from 16% to 35% year over year. 71% of engineering leaders told Karat that assessing technical skills got meaningfully harder."
+            },
+            {
+              "type": "p",
+              "text": "The redesign wave is live. 77% of employers who saw AI misuse are redesigning assessments right now (ISE Student Recruitment Survey 2026). 72.4% of recruiting leaders are back to in-person for at least some rounds. Every hiring manager at a 10 to 500 person team is picking a path this quarter."
+            },
+            {
+              "type": "p",
+              "text": "The walkthrough-rubric pattern is the agreed answer for teams that stay remote. HR Insights Lab, Fabric itself, and hiring-manager threads on r/ExperiencedDevs all land in the same place: let AI in, score judgment, require an explanation round. Nobody ships a per-role tool that does both halves."
+            },
+            {
+              "type": "p",
+              "text": "Honest counter: the pendulum may swing all the way back. If in-person keeps winning (Google, McKinsey, Cisco, Amazon, Deloitte are already there), the take-home itself shrinks over the next 18 months and the generator sells into a format that is losing share. The wedge only works if remote-first teams keep take-homes as a step."
+            }
+          ]
+        }
+      },
+      {
+        "id": "marketSnapshot",
+        "kicker": "Market snapshot",
+        "data": {
+          "title": "The receipts.",
+          "painSeverity": "8",
+          "quotes": [
+            {
+              "quote": "\u201cThe real issue isn't AI \"cheating\" but that your current process doesn't reveal job performance indicators. Try giving them a buggy AI-generated...\u201d",
+              "source": "r/ExperiencedDevs",
+              "href": "https://www.reddit.com/r/ExperiencedDevs/comments/1n7viyp/tired_of_people_using_ai_to_cheat_on_take_home/",
+              "platform": null
+            },
+            {
+              "quote": "\u201cI have been using 3 questions in the past to test candidate knowledge: Take home: given a set of requirements how you improve existing code\u201d",
+              "source": "r/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs",
+              "href": "https://www.reddit.com/r/ExperiencedDevs/comments/1pqeots/ai_now_solves_my_custom_interview_questions/",
+              "platform": null
+            },
+            {
+              "quote": "\u201cI'm a senior Java dev, tasked to evaluate Python takehome assignments for intern in a big/famous company\u2026 but dude didn't write a single line, it's all AI\u201d",
+              "source": "r/cscareerquestions \u00b7 OP, r/cscareerquestions",
+              "href": "https://www.reddit.com/r/cscareerquestions/comments/1jjeq67/im_evaluating_a_take_home_but_dude_didnt_write_a/",
+              "platform": null
+            }
+          ],
+          "receiptsLabel": "All 10 receipts, and where these people gather"
+        },
+        "more": {
+          "label": "All receipts",
+          "title": "Where the pain lives.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "\u201cAI makes it hard to tell who's cheating - Did they write that essay? - Did they build that portfolio? - Did they solve that take-home or did ChatGPT? The interview question changes from \"what did you produce?\" to \"can you think in front of me?\"\u201d"
+            },
+            {
+              "type": "p",
+              "text": "X / Dr. Dominic Ng \u00b7 @DrDominicNg"
+            },
+            {
+              "type": "p",
+              "text": "\u201c1. Give take-home projects. Yes, factor in that your candidates can and will use AI.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "X / @hyhieu226 \u00b7 @hyhieu226"
+            },
+            {
+              "type": "p",
+              "text": "\u201cWe give well-defined outcomes driven tasks that have to be finished in an hour and use of AI is encouraged. The entire attempt is video recorded\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/EngineeringManagers \u00b7 commenter, r/EngineeringManagers"
+            },
+            {
+              "type": "p",
+              "text": "\u201cThird, for take-homes you keep, redesign them around judgment and explanation, not output. Ask the candidate to build something AND record a 15-minute walkthrough of their trade-offs.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "HR Insights Lab"
+            },
+            {
+              "type": "h",
+              "text": "WHERE THEY GATHER"
+            },
+            {
+              "type": "p",
+              "text": "Across Reddit in the last 12 months, hiring managers and engineers post regularly about AI-contaminated take-homes: threads include r/ExperiencedDevs \"Tired of people using AI to cheat on take home tests\" (70+ comments), r/EngineeringManagers \"Spike in AI assisted cheating on interviews\" (30+ comments, 6 months ago), r/webdev \"How should I approach take home assignments in the age of AI\" (30+ comments), r/devops \"Anyone else getting way more take-homes in tech interviews\" (40+ comments), r/jobsearchhacks \"Is AI cheating making hiring worse for everyone\" (30+ comments, 3 months ago).Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/ExperiencedDevs is a central gathering point for hiring managers wrestling with AI-era take-homes: the \"Interview Take Homes in 2026\" thread alone drew 200+ comments one month after posting, with repeat threads on detection, rubrics, and process redesign.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/managers (390K+ members) is seeing active hiring-manager rants about AI-polluted pipelines: \"Drowning in AI slop applications\" pulled 320+ comments, and \"Who Else is Over AI\" pulled 210+.Visit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "whitespace",
+        "kicker": "Whitespace",
+        "data": {
+          "gap": "The market split in two: free generators and $200/mo platforms, nothing priced for one role",
+          "wedge": [
+            "Beats a raw ChatGPT prompt with better task design and a walkthrough rubric that scores judgment, not output; beats Fabric and Testlify by being lightweight, per-role, and zero-setup for teams that do not want a full assessment platform."
+          ],
+          "incumbent": {
+            "name": "Testlify",
+            "href": "https://testlify.com/pricing/"
+          },
+          "other": []
+        },
+        "more": {
+          "label": "Understand the opening",
+          "title": "The opening.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The hiring assessment market has two camps. On one side are the full platforms: Testlify at $139 per month for 100 candidate credits a year, TestGorilla Core at $215 per month, CodeSubmit Scaleup at $299 per month, Fabric at $199 to $499 per month, Karat at $200 to $450 per interview with a human engineer. All of them want you to commit to an annual plan and run every hire through their system. All of them bill by candidate credit, not by role."
+            },
+            {
+              "type": "p",
+              "text": "On the other side is a 2026 cluster of free JD-to-take-home generators that showed up in the last year. Metamindz Turing gives you three free runs. Taskade ships a free template with an AI review agent. iScalePro generates a role-tailored assignment with a rubric and auto-scores submissions (pricing hidden behind a demo). AssertHired runs a free QA generator and upsells to a $19 per month candidate-side product. Hello Recruiter builds the same thing into a broader recruiting platform."
+            },
+            {
+              "type": "p",
+              "text": "Nobody charges $29 per role for a hiring manager who wants one take-home right now. The free tools give you a prompt; the paid platforms want $1,668 a year and a procurement conversation. A hiring manager filling one marketing role or one ops role has to either download a free template and hope it does not look generic, or sign up for a platform that costs more than the role is worth to test."
+            },
+            {
+              "type": "p",
+              "text": "The gap is a priced, lightweight product for the person who runs one to five searches a year. The wedge is the walkthrough rubric. Every platform above bills by the candidate; the pain is that the manager still has to write the task, write the rubric, and figure out the AI stance themselves. Metamindz Turing ships all three of those but gives it away. The paid tier of the same product (rubric plus walkthrough plus AI rules, per role, under $50) does not exist yet. Testlify, TestGorilla or Fabric could add a per-role SKU in a quarter and close it, which is the real risk."
+            },
+            {
+              "type": "p",
+              "text": "Direct enterprise competitors (paid, annual commit): Testlify $139/mo, TestGorilla Core $215/mo, CodeSubmit Scaleup $299/mo, Fabric $199-$499/mo, CoderPad Starter $80/mo. All credit-metered, all built for teams that hire often."
+            },
+            {
+              "type": "p",
+              "text": "Human-led premium: Karat at $200-$450 per interview, no self-serve, built for engineering orgs hiring 50+ per year. A 10-engineer-a-year startup would spend $20K-$30K; priced itself out of the SMB wedge."
+            },
+            {
+              "type": "p",
+              "text": "Free direct competitors (the real threat): Metamindz Turing gives you a JD-to-task-plus-rubric generator for free. Taskade and Hello Recruiter bundle similar flows into bigger products. iScalePro is the closest direct feature match but hides pricing behind a demo."
+            },
+            {
+              "type": "p",
+              "text": "The DIY alternative is a $20 ChatGPT Plus subscription with a saved prompt. 90 US/mo search for \"take home assignment\" and zero for \"take home builder\" says most managers are not even looking for a tool."
+            },
+            {
+              "type": "p",
+              "text": "The incumbent risk is not a startup; it is Testlify or TestGorilla adding a $29 per-role SKU on top of an existing user base, sales team and ATS integrations. The window to own this wedge is short."
+            },
+            {
+              "type": "p",
+              "text": "Your way in: Beats a raw ChatGPT prompt with better task design and a walkthrough rubric that scores judgment, not output; beats Fabric and Testlify by being lightweight, per-role, and zero-setup for teams that do not want a full assessment platform."
+            },
+            {
+              "type": "h",
+              "text": "WHO\u2019S ALREADY IN THE MARKET"
+            }
+          ]
+        }
+      },
+      {
+        "id": "proof",
+        "kicker": "Proof & signals",
+        "data": {
+          "items": [
+            {
+              "text": "A 2026 Fabric report cited by SHRM found 59% of hiring managers now suspect candidates of using AI tools during live assessments; across 19,368 live interviews, 38.5% of candidates were flagged for cheating behavior, 48% in technical roles.",
+              "source": "SHRM",
+              "href": "https://www.shrm.org/labs/resources/when-candidates-can-fake-skills-real-time-assessment-design"
+            },
+            {
+              "text": "Per the ISE Student Recruitment Survey 2026 (reported by HR Review), 77% of employers who saw unauthorised AI use in interviews and online assessments are now reviewing or redesigning their assessment process; this is the buyer base actively shopping for a new approach.",
+              "source": "RECRUITABLE HR (CITING HR REVIEW / ISE 2026)",
+              "href": "https://www.recruitablehr.com/blog/ai-interview-cheating-agencies/"
+            },
+            {
+              "text": "CodeSignal February 2026 data shows technical assessment cheating jumped from 16% to 35% of candidates year over year, and only 19% of hiring managers are extremely confident their current process would catch a fake.",
+              "source": "REFOLK (CITING CODESIGNAL + CHECKR 2025)",
+              "href": "https://www.refolk.ai/blog/businessweek-ai-interview-cheating-outbound-sourcing"
+            },
+            {
+              "text": "Greenhouse's 2026 research found recruiters observed candidates using AI during interviews in 35% of cases, and 91% of recruiters and hiring managers have spotted or suspected candidate deception (AI-generated resume at 63%, fake references 48%, live AI use in interviews 35%).",
+              "source": "HIRE HUB (CITING GREENHOUSE 2026)",
+              "href": "https://www.thehirehub.ai/blog/ai-interview-cheating-detection"
+            }
+          ]
+        },
+        "more": {
+          "label": "Explore the evidence",
+          "title": "Proof & signals.",
+          "blocks": [
+            {
+              "type": "h",
+              "text": "THE HARD NUMBERS"
+            },
+            {
+              "type": "h",
+              "text": "WHAT THE RESEARCH SAYS"
+            },
+            {
+              "type": "p",
+              "text": "Hiring managers doubt what take-homes measure when candidates can use AI"
+            },
+            {
+              "type": "p",
+              "text": "Reported AI-use concerns are prompting a shift toward AI-aware assessment"
+            },
+            {
+              "type": "p",
+              "text": "Free AI and established assessment platforms make better rubrics\u2014not generation alone\u2014the gap"
+            },
+            {
+              "type": "p",
+              "text": "Assessment frustration is visible, but buyer engagement and willingness to pay remain unproven"
+            },
+            {
+              "type": "p",
+              "text": "The analyses support a real and timely problem: hiring teams are concerned that AI-assisted take-homes can obscure candidate skill, and a reported shift toward walkthroughs and explicit AI use creates a plausible opening for rubric-first assessment design. But the evidence is stronger for the problem and broader assessment category than for this product. Search data is adjacent, community activity is largely candidate-side or exploratory, and no paid-customer, conversion, retention, or outcome evidence is supplied. Treat the figures below as reported signals\u2014not proof of market-wide cheating, product efficacy, or willingness to pay $29 per role."
+            }
+          ]
+        }
+      },
+      {
+        "id": "competitors",
+        "kicker": "Who you're up against",
+        "data": {
+          "count": 10,
+          "players": [
+            {
+              "name": "Testlify",
+              "incumbent": true,
+              "description": "A mid-market skills assessment platform with 3,500+ role tests; its published Standard plan is $139/mo ($1,668/yr) for 100 candidate credits (about $16.68 per candidate), extra seats at $15/mo, ATS integrations $2,388/yr add-on.",
+              "href": "https://testlify.com/pricing/"
+            },
+            {
+              "name": "TestGorilla",
+              "incumbent": false,
+              "description": "Sells a 350+ test library on a credit model; Core is $215/mo ($2,580/yr) for 750 credits, Plus is $520/mo ($6,240/yr), with 1 credit per skill test and 2 credits for AI interviews or job simulations.",
+              "href": "https://www.testgorilla.com/pricing/"
+            },
+            {
+              "name": "Fabric",
+              "incumbent": false,
+              "description": "A 2024-founded Bengaluru startup (about $110K raised) that runs AI-conducted first-round interviews including coding, roleplays, case studies and phone screens; published pricing runs $199 to $499/mo on a credit model (100 credits per 20-minute interview on Scale's 10,000-credit plan), with cheating-review flagging.",
+              "href": "https://fabrichq.ai/pricing"
+            },
+            {
+              "name": "Karat",
+              "incumbent": false,
+              "description": "A human-led interview-as-a-service; it does not publish pricing but per-interview rates sit between $200 and $450 depending on volume and seniority.",
+              "href": "https://jobsbyculture.com/blog/take-home-vs-live-coding-2026"
+            },
+            {
+              "name": "CodeSubmit",
+              "incumbent": false,
+              "description": "A take-home-first developer assessment platform with 800+ pre-built challenges; its Scaleup plan is $299/mo ($239/mo annual) for 30 credits and unlimited team members, with one credit covering take-home + CodePair + phone screen for the same candidate.",
+              "href": "https://codesubmit.io/pricing"
+            },
+            {
+              "name": "CoderPad",
+              "incumbent": false,
+              "description": "A technical interview IDE that also does take-homes; Starter is $80/mo billed annually with AI Assist included on every plan, with Team adding take-homes and auto-scored screens.",
+              "href": "https://coderpad.io/pricing/"
+            },
+            {
+              "name": "iScalePro",
+              "incumbent": false,
+              "description": "Assignments is a direct competitor: paste the role, get an AI-generated take-home with scenario, requirements, deliverables, rubric, and candidates submit documents, GitHub repos or ZIPs that get read and scored automatically.",
+              "href": "https://www.iscalepro.com/assignments/"
+            },
+            {
+              "name": "Metamindz",
+              "incumbent": false,
+              "description": "Turing is a free browser tool: paste a job description and get a take-home task plus marking rubric, AI rules, and follow-up questions that test whether the candidate understood what they handed in.",
+              "href": "https://www.metamindz.co.uk/tools/take-home-task-generator"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asking",
+        "kicker": "People are asking for it",
+        "data": {
+          "quotes": [
+            {
+              "quote": "\u201cSo my company wants me to grade a take home assignment and I need to make sure that it isn't AI generated.\u201d",
+              "source": "r/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs",
+              "href": "https://www.reddit.com/r/ExperiencedDevs/comments/1k33zdh/need_to_grade_a_take_home_assignment_how_do_i/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cSharing a rubric upfront so candidates know exactly how we'll evaluate. Explicitly stating our stance on AI usage (encouraged, but you own the\u2026\u201d",
+              "source": "r/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs",
+              "href": "https://www.reddit.com/r/ExperiencedDevs/comments/1r31f4k/how_do_we_set_better_expectations_for_our/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cIt's always AI slop with the person. It's a focus on the subset of problems that is the most likely to be solved by AI.\u201d",
+              "source": "r/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs",
+              "href": "https://www.reddit.com/r/ExperiencedDevs/comments/1xouujb/interview_take_homes_in_2026/",
+              "platform": "REDDIT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "verdict",
+        "kicker": "The verdict",
+        "data": {
+          "title": "Should you build this?",
+          "build": [
+            "The pain is measured, not vibes: Fabric flagged 38.5% of 19,368 interviews for AI cheating in six months and 77% of employers who caught misuse are redesigning assessments this quarter, so hiring managers are actively shopping for a new pattern.",
+            "The exact pattern you would sell (rubric plus walkthrough script, AI allowed) is already the top-voted answer on every r/ExperiencedDevs take-home thread, so you are productizing advice managers are already giving each other for free in Google Docs.",
+            "The market has an obvious pricing hole: $0 free generators like Metamindz on one side, $139-$299/mo platforms like Testlify, TestGorilla and CodeSubmit on the other, nothing priced at $49 per role for the manager who hires three people a year.",
+            "Build cost is near zero with coding agents; the business is really a distribution and taste play, and both are learnable by a founder who has graded 50 take-homes and will post in Reddit threads every week."
+          ],
+          "notBuild": [
+            "Willingness to pay $49 per role is explicitly unproven, and a free Metamindz Turing tool plus a $20 ChatGPT Plus prompt library is good enough for the price-sensitive half of the market.",
+            "The incumbent risk is not another startup; it is Testlify or TestGorilla adding a $29 per-role SKU on top of their existing sales teams and ATS integrations, closing the wedge in 12 to 18 months.",
+            "The format itself may be losing share: 72.4% of recruiting leaders are back to in-person for at least some rounds (Google, McKinsey, Cisco, Amazon), so the take-home could shrink as a hiring step over the next 18 months.",
+            "There is no SEO shortcut. Direct queries return zero volume, so the first 100 customers come from grinding Reddit comments and newsletter guest posts every week for months, with a honest year-one ceiling of $40K to $80K."
+          ]
+        }
+      },
+      {
+        "id": "founderFit",
+        "kicker": "Founder fit",
+        "data": {
+          "title": "Not every good idea is good for you.",
+          "bestFor": [
+            "Solo SaaS builders with recruiting or HR experience and access to hiring-mana...",
+            "Teams combining B2B product skills with assessment-design, I-O psychology, or...",
+            "Founders without access to hiring teams or experience validating B2B willingn...",
+            "Builders focused only on AI generation without assessment quality, fairness, ..."
+          ],
+          "persona": [
+            "A hiring manager, engineering lead, or recruiter-turned-founder who has personally graded 50+ take-homes and is active in r/ExperiencedDevs, r/EngineeringManagers or a hiring newsletter. The right builder reads the Reddit threads for fun and already has strong opinions about rubric design. They do not need to be a strong engineer; coding agents ship the MVP in a weekend. They do need to show up in public every week with a real answer to the AI-era take-home problem."
+          ],
+          "demands": [
+            {
+              "label": "Distribution",
+              "score": 9.0
+            },
+            {
+              "label": "Build",
+              "score": 3.0
+            },
+            {
+              "label": "Hiring domain",
+              "score": 8.0
+            },
+            {
+              "label": "Sales",
+              "score": 7.0
+            },
+            {
+              "label": "Capital",
+              "score": 2.0
+            }
+          ],
+          "reality": [
+            {
+              "label": "FIRST REVENUE",
+              "value": "30-60 days"
+            },
+            {
+              "label": "CAPITAL IN",
+              "value": "$3K-$10K"
+            },
+            {
+              "label": "DIFFICULTY",
+              "value": "Moderate"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valueLadder",
+        "kicker": "What you'd sell",
+        "data": {
+          "title": "The value ladder.",
+          "intro": [
+            "Lead magnet: six free role-specific walkthrough rubric templates, gated by email, delivered as Google Docs or Notion pages with the AI-use policy block baked in. Frontend: $49 per role, one-off. Core: $199 per month team plan, 10 roles per month, shared rubric library, scored submission inbox where the manager uploads a candidate recording and gets a rubric-anchored summary."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "tier": "LEAD MAGNET",
+              "name": "Role Rubric Library",
+              "price": "Free",
+              "description": "Six downloadable walkthrough rubrics (frontend, backend, data, marketing, ops, PM) with AI-use policy block, gated by email."
+            },
+            {
+              "step": 2,
+              "tier": "FRONTEND",
+              "name": "Single Role Generator",
+              "price": "$49 one-off",
+              "description": "Paste a JD, get the task, rubric, AI-use policy and 15-minute walkthrough script. Stripe checkout, no account."
+            },
+            {
+              "step": 3,
+              "tier": "CORE",
+              "name": "Team Plan",
+              "price": "$199/mo",
+              "description": "10 roles per month, shared rubric library, scored submission inbox that turns a candidate walkthrough recording into a rubric-anchored summary."
+            },
+            {
+              "step": 4,
+              "tier": "CONTINUITY",
+              "name": "Solo Recruiter Plan",
+              "price": "$49/mo",
+              "description": ""
+            }
+          ]
+        },
+        "more": {
+          "label": "View the full value ladder",
+          "title": "The full value ladder.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "3 roles per month, full rubric library, for solo recruiters and fractional heads of talent who hire monthly."
+            }
+          ]
+        }
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "data": {
+          "title": "If you started today.",
+          "subtitle": "First up.",
+          "paragraphs": [
+            "Nobody searches for a take-home builder. The direct queries return zero US monthly volume and even \"take home assignment\" sits at 90 searches a month. SEO will not deliver the first 100 customers. The demand lives in Reddit threads, HR newsletters and X posts where hiring managers are openly asking how to grade AI-polluted submissions. The wedge is to show up in those exact threads with a ready rubric and a working link, over and over, until the tool is the obvious answer."
+          ]
+        },
+        "more": {
+          "label": "See the detailed plan",
+          "title": null,
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Launch a self-serve SaaS that turns a job description or existing take-home into an editable, rubric-first assessment\u2014with clear AI-use guidance, candidate time limits, and structured walkthrough questions. Start with one role family, then add secure generation, saved assessments, and Stripe billing to test $29-per-role purchases and team subscriptions. Prove repeat use with 100 paying teams in 12 months\u2014then expand the role library and collaboration features. What hiring workflow will you improve next?"
+            },
+            {
+              "type": "h",
+              "text": "THE FIRST MOVES"
+            },
+            {
+              "type": "p",
+              "text": "Within 7 days, interview 10 hiring managers about their most recent take-home and ask to review the actual task and rubric."
+            },
+            {
+              "type": "p",
+              "text": "Create and manually test one role-specific example packet, including explicit AI-use instructions, a time estimate, scoring anchors, and walkthrough questions."
+            },
+            {
+              "type": "p",
+              "text": "Publish a landing page with a free rubric preview and a $29 paid pilot checkout; invite 20 qualified hiring teams to try it on active roles."
+            },
+            {
+              "type": "h",
+              "text": "THE MVP"
+            },
+            {
+              "type": "p",
+              "text": "Build a self-serve web SaaS for one role family that converts an existing task or job description into editable candidate instructions, an AI-use policy, a time estimate, observable rubric anchors, and walkthrough prompts. Keep hiring decisions human-owned; validate output quality and fairness with expert review before expanding roles or adding integrations."
+            },
+            {
+              "type": "h",
+              "text": "WHERE THE FIRST USERS COME FROM"
+            },
+            {
+              "type": "p",
+              "text": "LinkedIn and founder/engineering-manager communities \u00b7 Reach founders and hiring managers who can test the product against an active role."
+            },
+            {
+              "type": "p",
+              "text": "SEO and practical assessment content \u00b7 Find buyers already searching for assessment solutions and educate them on the rubric-first approach."
+            },
+            {
+              "type": "p",
+              "text": "Targeted outbound to companies with relevant open roles \u00b7 Directly test willingness to pay among teams with an immediate hiring need."
+            },
+            {
+              "type": "h",
+              "text": "TIMELINE"
+            },
+            {
+              "type": "p",
+              "text": "1-2 weeks"
+            },
+            {
+              "type": "h",
+              "text": "BUDGET"
+            },
+            {
+              "type": "p",
+              "text": "$0-10K"
+            },
+            {
+              "type": "h",
+              "text": "THE MILESTONE"
+            },
+            {
+              "type": "p",
+              "text": "Within 12 months, reach 100 paying teams, with at least 30% using the SaaS again within 90 days and documented evidence that assessments are used with real candidates."
+            }
+          ]
+        }
+      },
+      {
+        "id": "napkin",
+        "kicker": "Napkin math",
+        "data": {
+          "title": "Year one, on a napkin.",
+          "intro": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.",
+          "rows": [
+            {
+              "label": "Reddit threads worked per week (assumption)",
+              "value": "5"
+            },
+            {
+              "label": "Comments with rubric link clicked (assumption)",
+              "value": "150/wk"
+            },
+            {
+              "label": "Email signups for rubric library (assumption, 20%)",
+              "value": "30/wk"
+            },
+            {
+              "label": "Newsletter placements in year one (assumption)",
+              "value": "4"
+            },
+            {
+              "label": "Total email list, month 12 (assumption)",
+              "value": "3,500"
+            },
+            {
+              "label": "One-off $49 conversion (assumption, 1.5%)",
+              "value": "52 sales"
+            },
+            {
+              "label": "One-off revenue",
+              "value": "$2,550"
+            },
+            {
+              "label": "Solo plan conversion at $49/mo (assumption, 0.8%)",
+              "value": "28 subs"
+            },
+            {
+              "label": "Solo plan MRR month 12",
+              "value": "$1,370"
+            },
+            {
+              "label": "Team plan sales from outbound (assumption, 15 closed)",
+              "value": "15 teams"
+            },
+            {
+              "label": "Team plan MRR at $199",
+              "value": "$2,985"
+            },
+            {
+              "label": "Year 1 revenue (booked)",
+              "value": "$50K"
+            }
+          ],
+          "summary": [
+            "Roughly $42K to $59K booked in year one from a single-channel Reddit-plus-newsletter motion, assuming the comment/newsletter funnel holds and $49 is the right price. Most rows are assumptions; the pricing anchor and community sizes are verified."
+          ],
+          "ceiling": "$1.5M-$3M ARR"
+        }
+      }
+    ],
+    "popups": [
+      {
+        "label": "THE CEILING IF IT COMPOUNDS $1.5M-$3M ARR",
+        "title": "Where the ceiling comes from.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "WHAT $1.5M ARR TAKES"
+          },
+          {
+            "type": "p",
+            "text": "Solo plans: 800 at $49/mo"
+          },
+          {
+            "type": "p",
+            "text": "$470K"
+          },
+          {
+            "type": "p",
+            "text": "Team plans: 400 at $199/mo"
+          },
+          {
+            "type": "p",
+            "text": "$955K"
+          },
+          {
+            "type": "p",
+            "text": "One-off $49 generations: 1,500/mo"
+          },
+          {
+            "type": "p",
+            "text": "$880K"
+          },
+          {
+            "type": "p",
+            "text": "Rubric template packs ($29 one-off)"
+          },
+          {
+            "type": "p",
+            "text": "$60K"
+          },
+          {
+            "type": "p",
+            "text": "ATS/Greenhouse referral partnerships (assumption)"
+          },
+          {
+            "type": "p",
+            "text": "$150K"
+          },
+          {
+            "type": "p",
+            "text": "Total ceiling"
+          },
+          {
+            "type": "h",
+            "text": "$2.5M ARR"
+          },
+          {
+            "type": "p",
+            "text": "Honest annual ceiling for this idea sits at $1.5M to $3M ARR. The $500K ARR headline is reachable in 24 months if team plans land. Beyond $3M you are no longer a per-role generator; you are rebuilding Testlify and competing on a different axis."
+          },
+          {
+            "type": "h",
+            "text": "THE CEILING"
+          }
+        ]
+      }
+    ],
+    "inlineLinks": [
+      {
+        "text": "Testlify",
+        "href": "https://testlify.com/pricing/"
+      },
+      {
+        "text": "Fabric State of AI Interview Cheating 2026",
+        "href": "https://fabrichq.ai/blogs/state-of-ai-interview-cheating-in-2026-insights-from-19-368-interviews"
+      },
+      {
+        "text": "Computerworld",
+        "href": "https://www.computerworld.com/article/4044734/to-counter-ai-cheating-companies-bring-back-in-person-job-interviews.html"
+      },
+      {
+        "text": "Karat",
+        "href": "https://jobsbyculture.com/blog/take-home-vs-live-coding-2026"
+      },
+      {
+        "text": "easontechtalk.com / Computerworld",
+        "href": "https://easontechtalk.com/tech-interviews-ai-era/"
+      },
+      {
+        "text": "SHRM",
+        "href": "https://www.shrm.org/labs/resources/when-candidates-can-fake-skills-real-time-assessment-design"
+      },
+      {
+        "text": "RECRUITABLE HR (CITING HR REVIEW / ISE 2026)",
+        "href": "https://www.recruitablehr.com/blog/ai-interview-cheating-agencies/"
+      },
+      {
+        "text": "REFOLK (CITING CODESIGNAL + CHECKR 2025)",
+        "href": "https://www.refolk.ai/blog/businessweek-ai-interview-cheating-outbound-sourcing"
+      },
+      {
+        "text": "HIRE HUB (CITING GREENHOUSE 2026)",
+        "href": "https://www.thehirehub.ai/blog/ai-interview-cheating-detection"
+      },
+      {
+        "text": "The Startup Ideas Podcast",
+        "href": "https://www.youtube.com/@GregIsenberg"
+      },
+      {
+        "text": "Visit",
+        "href": "https://www.reddit.com/r/ExperiencedDevs/comments/1n7viyp/tired_of_people_using_ai_to_cheat_on_take_home/"
+      }
+    ],
+    "linkCount": 38,
+    "sourceUrl": "https://www.ideabrowser.com/hub/ideas/today"
+  },
+  "rawText": "Home\nBrowse\nAgents\nMy Stuff\nAbout me\nAccelerator\nProjects\nExample project\nConnect your AI\nTool deals\nAbout Ideabrowser\nHelp & training\n\u00a9 2026 Ideabrowser\n\u00b7\nLegal\nToggle Sidebar\nIdea of the Day\n1\nGo Pro\nS\n\nIDEA OF THE DAY\u00b7DEC 25, 2026\n\nPrevious\nBrowse all\nTake-Home Assessment Builder That Turns Job Descriptions Into AI-Era Work Samples\n\nIB Index 7.3\n\u00b7\nSaaS\n\u00b7\n$1.5M-$3M ARR\n\nCONCEPT MOCKUP\n\nHIRING MANAGERS SUSPECT\u2026\n\n59%\n\nFabric 2026 report, cited by SHRM\n\nWHAT IT DEMANDS\n\nDistribution\nBuild\nHiring domain\nSales\nCapital\n\nTHE REALITY\n\nFIRST REVENUE\n30-60 days\nCAPITAL IN\n$3K-$10K\nDIFFICULTY\nModerate\n\nUP AGAINST\n\nTestlify\n\nA mid-market skills assessment platform with 3,500+ role tests; its published Standard plan is $139/mo ($1,66\u2026\n\n+ 9 more mapped\n\nTHE PITCH\n\nA hiring manager at a 50-person startup opens the fifth take-home of the week. It is clean, it is correct, and it reads exactly like the other four. Fabric looked at 19,368 interviews between July 2025 and January 2026 and flagged 38.5% of candidates for AI-assisted cheating. CodeSignal saw technical cheating jump from 16% to 35% in a single year. 77% of employers who caught AI misuse are redesigning their assessments right now. The old take-home is dead and the manager has to pick a new path this quarter.\n\nWHO IT'S FOR\n\nHiring managers and founders at small and mid-size teams (roughly 10-500 employees) who still use take-home assignments for roles like engineering, marketing, ops, and analyst hires.\n\nTHE GAP\n\nThe market split in two: free generators and $200/mo platforms, nothing priced for one role\n\nWHY NOW\n\nFabric flagged 38.5% of 19,368 interviews for AI cheating in just six months\n\nAT A GLANCE\n\nHiring managers suspect\u2026\n59%\nPricing\nFree to $49/mo\nYear one\n$40K-$80K\nCeiling\n$1.5M-$3M ARR\n\nWHAT YOU SELL\n\nTeam Plan$199/mo\n\nBIGGEST RISK\n\nTestlify or TestGorilla ship a $29 per-role SKU on top of their existing user bases and sales teams. The wedge window is 12 to 18 months.\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nFabric flagged 38.5% of 19,368 interviews for AI cheating in just six months\n\nThe take-home broke this year. Fabric analyzed 19,368 live interviews between July 2025 and January 2026 and flagged 38.5% of candidates for AI-assisted cheating. The rate was near half for software engineering and tripled in a single three-month stretch. By February 2026, CodeSignal data showed technical assessment cheating jumped from 16% to 35% of candidates in one year. Karat's survey of 400 engineering leaders said take-home signal is the format degrading fastest. Hiring managers now open a submission and cannot tell what the candidate did and what the model did. The format lost its job.\n\nThe employer response forked in 2026, and both forks need new tools. One path is to go back in person: a Gartner survey found 72.4% of recruiting leaders now run interviews in person to combat fraud, and Google, Cisco and McKinsey publicly reverted some rounds. The other path keeps the take-home but redesigns it: let the candidate use AI, then score a walkthrough of their trade-offs. The ISE 2026 survey found 77% of employers who saw AI misuse are now redesigning assessments. Practitioner guides tell managers to ask for a 15-minute walkthrough of judgment, not output. That is the window the generator sells into: the teams that cannot fly candidates in but still need a work sample that proves something.\n\nSOURCES\nFabric State of AI Interview Cheating 2026\nComputerworld\nKarat\neasontechtalk.com / Computerworld\nSee the full timing case\n\nMARKET SNAPSHOT\n\nThe receipts.\n\nPAIN\n\n8/10 SEVERITY\n\n\u201cThe real issue isn't AI \"cheating\" but that your current process doesn't reveal job performance indicators. Try giving them a buggy AI-generated...\u201d\n\nr/ExperiencedDevs\n\n\u201cI have been using 3 questions in the past to test candidate knowledge: Take home: given a set of requirements how you improve existing code\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs\n\n\u201cI'm a senior Java dev, tasked to evaluate Python takehome assignments for intern in a big/famous company\u2026 but dude didn't write a single line, it's all AI\u201d\n\nr/cscareerquestions \u00b7 OP, r/cscareerquestions\n\nAll 10 receipts, and where these people gather\n\nWHITESPACE\n\nMARKET GAP\n\nThe market split in two: free generators and $200/mo platforms, nothing priced for one role\n\nUnderstand the opening\n\nTHE WEDGE\n\nBeats a raw ChatGPT prompt with better task design and a walkthrough rubric that scores judgment, not output; beats Fabric and Testlify by being lightweight, per-role, and zero-setup for teams that do not want a full assessment platform.\n\nThe incumbent to beat: Testlify\n\nPROOF & SIGNALS\n\nA 2026 Fabric report cited by SHRM found 59% of hiring managers now suspect candidates of using AI tools during live assessments; across 19,368 live interviews, 38.5% of candidates were flagged for cheating behavior, 48% in technical roles.\n\nSHRM\n\nPer the ISE Student Recruitment Survey 2026 (reported by HR Review), 77% of employers who saw unauthorised AI use in interviews and online assessments are now reviewing or redesigning their assessment process; this is the buyer base actively shopping for a new approach.\n\nRECRUITABLE HR (CITING HR REVIEW / ISE 2026)\n\nCodeSignal February 2026 data shows technical assessment cheating jumped from 16% to 35% of candidates year over year, and only 19% of hiring managers are extremely confident their current process would catch a fake.\n\nREFOLK (CITING CODESIGNAL + CHECKR 2025)\n\nGreenhouse's 2026 research found recruiters observed candidates using AI during interviews in 35% of cases, and 91% of recruiters and hiring managers have spotted or suspected candidate deception (AI-generated resume at 63%, fake references 48%, live AI use in interviews 35%).\n\nHIRE HUB (CITING GREENHOUSE 2026)\nExplore the evidence\n\nWHO YOU'RE UP AGAINST\n\n10 PLAYERS\n\nTestlify\n\nINCUMBENT\n\nA mid-market skills assessment platform with 3,500+ role tests; its published Standard plan is $139/mo ($1,668/yr) for 100 candidate credits (about $16.68 per candidate), extra seats at $15/mo, ATS integrations $2,388/yr add-on.\n\nTestGorilla\n\nSells a 350+ test library on a credit model; Core is $215/mo ($2,580/yr) for 750 credits, Plus is $520/mo ($6,240/yr), with 1 credit per skill test and 2 credits for AI interviews or job simulations.\n\nFabric\n\nA 2024-founded Bengaluru startup (about $110K raised) that runs AI-conducted first-round interviews including coding, roleplays, case studies and phone screens; published pricing runs $199 to $499/mo on a credit model (100 credits per 20-minute interview on Scale's 10,000-credit plan), with cheating-review flagging.\n\nKarat\n\nA human-led interview-as-a-service; it does not publish pricing but per-interview rates sit between $200 and $450 depending on volume and seniority.\n\nCodeSubmit\n\nA take-home-first developer assessment platform with 800+ pre-built challenges; its Scaleup plan is $299/mo ($239/mo annual) for 30 credits and unlimited team members, with one credit covering take-home + CodePair + phone screen for the same candidate.\n\nCoderPad\n\nA technical interview IDE that also does take-homes; Starter is $80/mo billed annually with AI Assist included on every plan, with Team adding take-homes and auto-scored screens.\n\niScalePro\n\nAssignments is a direct competitor: paste the role, get an AI-generated take-home with scenario, requirements, deliverables, rubric, and candidates submit documents, GitHub repos or ZIPs that get read and scored automatically.\n\nMetamindz\n\nTuring is a free browser tool: paste a job description and get a take-home task plus marking rubric, AI rules, and follow-up questions that test whether the candidate understood what they handed in.\n\nPEOPLE ARE ASKING FOR IT\n\nREDDIT\n\n\u201cSo my company wants me to grade a take home assignment and I need to make sure that it isn't AI generated.\u201d\n\nr/ExperiencedDevs \u00b7 OP, r/ExperiencedDevs\n\n\u201cSharing a rubric upfront so candidates know exactly how we'll evaluate. Explicitly stating our stance on AI usage (encouraged, but you own the\u2026\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs\n\n\u201cIt's always AI slop with the person. It's a focus on the subset of problems that is the most likely to be solved by AI.\u201d\n\nr/ExperiencedDevs \u00b7 commenter, r/ExperiencedDevs\n\nTHE VERDICT\n\nShould you build this?\n\nREASONS TO BUILD\n\nThe pain is measured, not vibes: Fabric flagged 38.5% of 19,368 interviews for AI cheating in six months and 77% of employers who caught misuse are redesigning assessments this quarter, so hiring managers are actively shopping for a new pattern.\nThe exact pattern you would sell (rubric plus walkthrough script, AI allowed) is already the top-voted answer on every r/ExperiencedDevs take-home thread, so you are productizing advice managers are already giving each other for free in Google Docs.\nThe market has an obvious pricing hole: $0 free generators like Metamindz on one side, $139-$299/mo platforms like Testlify, TestGorilla and CodeSubmit on the other, nothing priced at $49 per role for the manager who hires three people a year.\nBuild cost is near zero with coding agents; the business is really a distribution and taste play, and both are learnable by a founder who has graded 50 take-homes and will post in Reddit threads every week.\n\nREASONS TO NOT BUILD\n\nWillingness to pay $49 per role is explicitly unproven, and a free Metamindz Turing tool plus a $20 ChatGPT Plus prompt library is good enough for the price-sensitive half of the market.\nThe incumbent risk is not another startup; it is Testlify or TestGorilla adding a $29 per-role SKU on top of their existing sales teams and ATS integrations, closing the wedge in 12 to 18 months.\nThe format itself may be losing share: 72.4% of recruiting leaders are back to in-person for at least some rounds (Google, McKinsey, Cisco, Amazon), so the take-home could shrink as a hiring step over the next 18 months.\nThere is no SEO shortcut. Direct queries return zero volume, so the first 100 customers come from grinding Reddit comments and newsletter guest posts every week for months, with a honest year-one ceiling of $40K to $80K.\nRoast it with your agent\n\nFOUNDER FIT\n\nNot every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nSolo SaaS builders with recruiting or HR experience and access to hiring-mana...\nTeams combining B2B product skills with assessment-design, I-O psychology, or...\nFounders without access to hiring teams or experience validating B2B willingn...\nBuilders focused only on AI generation without assessment quality, fairness, ...\n\nA hiring manager, engineering lead, or recruiter-turned-founder who has personally graded 50+ take-homes and is active in r/ExperiencedDevs, r/EngineeringManagers or a hiring newsletter. The right builder reads the Reddit threads for fun and already has strong opinions about rubric design. They do not need to be a strong engineer; coding agents ship the MVP in a weekend. They do need to show up in public every week with a real answer to the AI-era take-home problem.\n\nWHAT IT DEMANDS\n\nDistribution\n9\nBuild\n3\nHiring domain\n8\nSales\n7\nCapital\n2\n\nTHE REALITY\n\nFIRST REVENUE\n\n30-60 days\n\nCAPITAL IN\n\n$3K-$10K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card\n\nWHAT YOU'D SELL\n\nThe value ladder.\n\nLead magnet: six free role-specific walkthrough rubric templates, gated by email, delivered as Google Docs or Notion pages with the AI-use policy block baked in. Frontend: $49 per role, one-off. Core: $199 per month team plan, 10 roles per month, shared rubric library, scored submission inbox where the manager uploads a candidate recording and gets a rubric-anchored summary.\n\n1\n\nLEAD MAGNET\n\nRole Rubric Library(Free)\n\nSix downloadable walkthrough rubrics (frontend, backend, data, marketing, ops, PM) with AI-use policy block, gated by email.\n\n2\n\nFRONTEND\n\nSingle Role Generator($49 one-off)\n\nPaste a JD, get the task, rubric, AI-use policy and 15-minute walkthrough script. Stripe checkout, no account.\n\n3\n\nCORE\n\nTeam Plan($199/mo)\n\n10 roles per month, shared rubric library, scored submission inbox that turns a candidate walkthrough recording into a rubric-anchored summary.\n\n4\n\nCONTINUITY\n\nSolo Recruiter Plan($49/mo)\n\nView the full value ladder\n\nTHE PLAN\n\nIf you started today.\nFirst up.\n\nNobody searches for a take-home builder. The direct queries return zero US monthly volume and even \"take home assignment\" sits at 90 searches a month. SEO will not deliver the first 100 customers. The demand lives in Reddit threads, HR newsletters and X posts where hiring managers are openly asking how to grade AI-polluted submissions. The wedge is to show up in those exact threads with a ready rubric and a working link, over and over, until the tool is the obvious answer.\n\nSee the detailed plan\nYear one, on a napkin.\nNAPKIN MATH\n\nWhat the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nReddit threads worked per week (assumption)\n5\nComments with rubric link clicked (assumption)\n150/wk\nEmail signups for rubric library (assumption, 20%)\n30/wk\nNewsletter placements in year one (assumption)\n4\nTotal email list, month 12 (assumption)\n3,500\nOne-off $49 conversion (assumption, 1.5%)\n52 sales\nOne-off revenue\n$2,550\nSolo plan conversion at $49/mo (assumption, 0.8%)\n28 subs\nSolo plan MRR month 12\n$1,370\nTeam plan sales from outbound (assumption, 15 closed)\n15 teams\nTeam plan MRR at $199\n$2,985\nYear 1 revenue (booked)\n$50K\n\nRoughly $42K to $59K booked in year one from a single-channel Reddit-plus-newsletter motion, assuming the comment/newsletter funnel holds and $49 is the right price. Most rows are assumptions; the pricing anchor and community sizes are verified.\n\nTHE CEILING IF IT COMPOUNDS\n$1.5M-$3M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\nJam on it with your agent.\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 8/10 for \"Take-Home Assessment Builder That Turns Job D\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nWhat'd you think of this idea?\nChef's kiss\nPretty interesting\nYou didn't bring the heat\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nFeature request\nProblem\nI'd like a reply\nSend feedback\nHide this widget on this device\nFeedback",
+  "status": "not_started",
+  "notes": "",
+  "_source_url": "https://www.ideabrowser.com/hub/ideas/today",
+  "_scraped_at": "2026-12-25T14:22:49.646655+00:00",
+  "_crawl_had_errors": true
+}
