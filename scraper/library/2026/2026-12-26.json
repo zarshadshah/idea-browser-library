@@ -1,0 +1,1154 @@
+{
+  "id": "2026-12-26",
+  "date": "2026-12-26",
+  "title": "Fraud blocker for the inbox, the texts, & the phone",
+  "tagline": "Your mom gets a call. The voice on the other end sounds exactly like your son. He is in jail, he needs $9,000 wired now, do not tell anyone. She wires it. You f...",
+  "badges": [],
+  "description": "Your mom gets a call. The voice on the other end sounds exactly like your son. He is in jail, he needs $9,000 wired now, do not tell anyone. She wires it. You find out at Sunday dinner. The FTC logged 250,000 AI voice-clone complaints in a single quarter of 2026, up from near-zero two years ago. Adults 60+ lost $3.0 billion to fraud last year, and 6,769 single incidents crossed $100,000. Adult children post the same thread every week in r/AgingParents: 'how do you handle scam calls', 'my dad fell for four scams in three weeks', 'exhausted trying to tech-proof my elderly dad'.",
+  "scores": {
+    "opportunity": {
+      "score": null,
+      "label": ""
+    },
+    "problem": {
+      "score": null,
+      "label": ""
+    },
+    "feasibility": {
+      "score": null,
+      "label": ""
+    },
+    "whyNow": {
+      "score": null,
+      "label": ""
+    }
+  },
+  "keywords": [],
+  "marketGap": "",
+  "executionPlan": "",
+  "executionDifficulty": {
+    "score": null,
+    "note": ""
+  },
+  "categorization": {
+    "type": null,
+    "market": null,
+    "target": null,
+    "competitor": null
+  },
+  "communitySignals": {},
+  "communitySignalsDetail": "",
+  "communitySignalsRich": {},
+  "otherCommunitiesExtra": {},
+  "businessFitDeep": {},
+  "scoreCardsDeep": {},
+  "valueEquation": "",
+  "marketMatrix": "",
+  "acpFramework": "",
+  "valueLadderDetail": "",
+  "proofSignals": "",
+  "whyNowDetail": "",
+  "keywordAnalysisDetail": "",
+  "newLayoutSections": {
+    "At a Glance": "App revenue\n$2M/mo\nPricing\nFree to $99 per incident\nYear one\n$90K-$130K\nCeiling\n$8M-$15M ARR\n\nWHAT YOU SELL\n\nFamily Plus$34/mo or $299/yr\n\nBIGGEST RISK\n\nPlatform rules shut the install down. Apple restricts background access to Messages and call audio on iOS; Gmail OAuth scopes for full-read are under tightenin\u2026\n\nInterested?\nAdd to project\nBuild this idea",
+    "Why Now": "The FTC logged 250,000 AI voice-clone complaints in a single quarter of 2026\n\nAT A GLANCE\n\nApp revenue\n$2M/mo\nPricing\nFree to $99 per incident\nYear one\n$90K-$130K\nCeiling\n$8M-$15M ARR\n\nWHAT YOU SELL\n\nFamily Plus$34/mo or $299/yr\n\nBIGGEST RISK\n\nPlatform rules shut the install down. Apple restricts background access to Messages and call audio on iOS; Gmail OAuth scopes for full-read are under tightenin\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nThe FTC logged 250,000 AI voice-clone complaints in a single quarter of 2026\n\nTwo things changed at the same time this year. First, the attack got cheaper and better. The FTC received 250,000 AI voice cloning complaints in Q1 2026 alone, more than in all of 2024. Average loss per victim is $12,500 and some cases exceed $100,000. The success rate on these calls climbed from 12% in 2024 to 34% in 2026. A scammer needs about 30 seconds of audio from a social media clip to clone a grandchild's voice. On November 18, 2026 the FTC issued a consumer alert on the 'Grandpa, I'm in trouble' call, and the Secret Service followed with its own holiday advisory. Losses for adults 60+ hit $3.0 billion in 2025, up 5x since 2020, and 6,769 six-figure loss reports now drive 70% of that total.\n\nSecond, the defense got cheap too. In October 2026 Google turned on Scam Detection in Google Messages powered by on-device Gemini Nano plus cloud Gemini, and expanded it from Pixel to Samsung Galaxy S26, Motorola, OnePlus, Xiaomi, and others. On December 1 Google added conversational AI Call Screen on Pixel 11+ that answers unknown callers and transcribes them live, and pushed Fake Call Detection worldwide. Apple shipped on-device spam text detection in iOS 26 and Impersonation Risk Detection in iOS 27 (Sept 2026). Both platforms now read messages, judge intent, and intervene in real time, which is exactly the technical capability the family product needs. The adult child who could not watch mom's phone at 2am now has a model that can.",
+    "Proof & Signals": "RoboKiller has 10M+ total downloads on the App Store and an estimated 20,000 downloads and $2 million revenue in a single recent month (Sensor Tower), ranked #6 in US Utilities revenue. Real spend on single-channel call blocking is already proven.\n\nAPP STORE\n\nRoboKiller on Google Play alone reports 5M+ downloads with 126K reviews and 3.8-star rating (updated Dec 9, 2026). Across both stores the total is 12M+ downloads per RoboKiller's own site.\n\nGOOGLE PLAY\n\nFTC's October 2026 Protecting Older Consumers report: adults 60+ reported $3.0 billion in fraud losses in 2025, up from $2.4B in 2024 and $600M in 2020 (5x in five years). The FTC estimates true losses between $13.3B and $119.5B.\n\nFTC\n\nFTC counted 6,769 six-figure loss reports from adults 60+ in 2025 (up from 1,136 in 2020). Those 6% of loss reports accounted for 70% of the $3B total, meaning catastrophic single incidents drive the headline.\n\nFTC\nExplore the evidence",
+    "Market Snapshot": "The receipts.\n\nPAIN\n\n9/10 SEVERITY\n\n\u201cI've been trying to find something that helps protect older family members from scams, especially as AI and fake websites get more convincing.\u201d\n\nr/UKPersonalFinance\n\n\u201cWe ended up having to switch my in-laws' phones to a child account where we can monitor everything. They've been scammed twice.\u201d\n\nr/AgingParents \u00b7 commenter on r/AgingParents thread\n\n\u201cIn the past three weeks, my 80 year old father has fallen for 4 scams. It is only because he comes to me to ask me how to complete a task.\u201d\n\nr/AgingParents \u00b7 OP on r/AgingParents\n\nAll 9 receipts, and where these people gather",
+    "Whitespace": "MARKET GAP\n\nSix products already fight for this buyer. The real gap is a family dashboard that watches all three channels at once\n\nUnderstand the opening\n\nTHE WEDGE\n\nBuilt for the family, not the senior. The paying user and the protected user are different people, so onboarding, alerts, and billing target the adult child.\n\nThe incumbent to beat: Aura\n\nPROOF & SIGNALS\n\nRoboKiller has 10M+ total downloads on the App Store and an estimated 20,000 downloads and $2 million revenue in a single recent month (Sensor Tower), ranked #6 in US Utilities revenue. Real spend on single-channel call blocking is already proven.\n\nAPP STORE\n\nRoboKiller on Google Play alone reports 5M+ downloads with 126K reviews and 3.8-star rating (updated Dec 9, 2026). Across both stores the total is 12M+ downloads per RoboKiller's own site.\n\nGOOGLE PLAY\n\nFTC's October 2026 Protecting Older Consumers report: adults 60+ reported $3.0 billion in fraud losses in 2025, up from $2.4B in 2024 and $600M in 2020 (5x in five years). The FTC estimates true losses between $13.3B and $119.5B.\n\nFTC\n\nFTC counted 6,769 six-figure loss reports from adults 60+ in 2025 (up from 1,136 in 2020). Those 6% of loss reports accounted for 70% of the $3B total, meaning catastrophic single incidents drive the headline.\n\nFTC\nExplore the evidence",
+    "Who You're Up Against": "10 PLAYERS\n\nNomorobo\n\n: cheapest call-blocker in the category.\n\nAura\n\nINCUMBENT\n\n: broad identity theft + scam call/text screening suite.\n\nCarefull\n\n: senior-focused financial monitoring built for the adult child caregiver.\n\nNorton Genie\n\n: free AI-powered scam detector from Norton.\n\nBitdefender Scamio\n\n: free AI chatbot scam detector.\n\nRoboKiller\n\n: biggest third-party call/text blocker.\n\nT-Mobile Scam Shield, AT&T ActiveArmor, Verizon Call Filter\n\nCarriers already give every US mobile customer free scam-call blocking.\n\nEverSafe\n\n: purpose-built for elder financial abuse, the closest existing product to the family wedge.",
+    "People Are Asking For It": "REDDIT\n\n\u201cMy (45f) parents (mid-80s), were recently defrauded of almost $9,000. They received a phone call claiming it was their grandson, he had hit a...\u201d\n\nr/AgingParents \u00b7 OP (45F) on r/AgingParents\n\n\u201cExhausted trying to tech-proof my elderly dad against these scams.\u201d\n\nr/eldercare \u00b7 OP on r/eldercare\n\n\u201cmy mom almost got scammed the same way. Luckily I got it as a scam in time and notified the bank teller and they called the cops immediately. These scammers can care less what happens to us because they'll never get caught.\u201d\n\nX post by @Mnky_Grl_716 \u00b7 @Mnky_Grl_716",
+    "The Verdict": "Should you build this?\n\nREASONS TO BUILD\n\nThe pain is loud and expensive: adult children post weekly about parents losing $9K to six figures, and the FTC counted 6,769 six-figure loss reports from 60+ adults in 2025, so a $19/mo product to prevent one call pays for itself in a lifetime.\nThe timing is sharp: FTC logged 250,000 AI voice-clone complaints in Q1 2026 alone and issued a 'Grandpa, I'm in trouble' alert on Nov 18, so the fear is on the front page right now.\nThe incumbent gap is real: Aura Family is close but sells identity theft first, EverSafe is finance-only, Nomorobo is calls-only; nobody owns the three-channel family dashboard with alerts routed to the adult child.\nDistribution is boring but tractable: r/AgingParents has 90.6K subscribers, r/Scams threads pull 700+ comments in a week, and bank fraud teams plus eldercare agencies are a real partnership path worth 50-500 customers each.\n\nREASONS TO NOT BUILD\n\nNobody searches for this: every family framing returns 0 US searches per month on Google Ads, so you are doing one-at-a-time acquisition for at least a year with no paid search funnel to buy your way out.\nApple and Google are the real competitor: iOS 27 Impersonation Risk Detection and Google Scam Detection (5M+ scam messages flagged per month) ship free and on-device, and one family-alert hook in iOS 28 ends the paid wedge.\nPlatform rules can kill the install: iOS blocks background Messages and call-audio access, Gmail OAuth full-read scopes are under tightening review, so the cross-channel promise may collapse to email-only on a policy change.\nThe parent has to accept the install: every uninstall is a $0 lifetime value and that conversation is awkward, hard to close remotely, and the single biggest churn driver nobody has solved.\nRoast it with your agent",
+    "Founder Fit": "Not every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nTechnical teams experienced in elder tech\nFounders with cybersecurity backgrounds\nNon-technical founders unfamiliar with elder needs\nTeams lacking cybersecurity expertise\n\nSomeone 40-55 who already handles tech for a 70+ parent, has shipped a consumer app before, and can stomach a one-at-a-time Reddit-and-partnership grind for 18 months before growth compounds. The founder's own parent is user zero. Bonus if they have a relationship at a regional bank, a credit union fraud team, or an eldercare agency; those partnership calls are the difference between a $120K year-one and a $400K year-one. A pure tech founder with no domain story will lose to Aura on brand and to Apple/Google on default.\n\nWHAT IT DEMANDS\n\nDistribution\n9\nTrust\n9\nPartnership sales\n8\nProduct taste\n6\nTechnical\n4\n\nTHE REALITY\n\nFIRST REVENUE\n\n60-90 days\n\nCAPITAL IN\n\n$15K-$40K\n\nDIFFICULTY\n\nHigh\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card",
+    "What You'd Sell": "The value ladder.\n\nPrice slots between Nomorobo Family ($79.99/yr, calls only) and Aura Family ($29-32/mo, 5 adults, identity-focused). Free scan of a parent's Gmail is the lead magnet: one-page report of phishing hits in the last 90 days. Adult child pays and gets alerts.\n\n1\n\nLEAD MAGNET\n\nScan My Parent's Inbox(Free)\n\nOAuth-connect a parent's Gmail once and get a one-page report of phishing emails, clicked links, and active scam threads in the last 90 days.\n\n2\n\nFRONTEND\n\nFamily Scam Shield($19/mo or $179/yr)\n\nOne parent across call, text, and email. Alerts route to the adult child's phone. Cheaper than Aura Family, broader than Nomorobo.\n\n3\n\nCORE\n\nFamily Plus($34/mo or $299/yr)\n\nTwo parents plus read-only bank monitoring via Plaid for wire and transfer flags. Matches Carefull and EverSafe on finance, adds the message layer.\n\n4\n\nCONTINUITY\n\nConcierge Response($99 per incident)\n\nView the full value ladder",
+    "The Plan": "If you started today.\nFirst up.\n\nNobody is searching for this product yet. Every family-framed query (scam protection for elderly parents, scam blocker app seniors, monitor parents email for scams, family scam alert app) returns 0 US searches per month on Google Ads. Real search volume lives on single-channel generic terms (robocall blocker, 2,400/mo) and on carrier brands (t-mobile scam shield, 9,900/mo). Paid search is not the channel. Google Trends on scam blocker is flat, around 880 searches/mo, peaked in May 2026. Plan for one-at-a-time acquisition, not a pipeline.\n\nSee the detailed plan\nYear one, on a napkin.",
+    "Napkin Math": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nUseful Reddit comments written in 90 days\n120\nFree inbox scans started per comment (assumption)\n3\nFree scans completed in 90 days\n360\nScan to paid conversion (assumption)\n15%\nPaying families after 90 days\n54\nBlended price per family per month\n$19\nMRR at day 90\n$1,026\nScale comments + content to year one\n500 paying\nBlended ARPU (mix of monthly, annual, Plus)\n$17/mo\nYear one ARR\n$102K\nConcierge incidents (3% of base/mo, assumption)\n180/yr\nConcierge revenue at $99\n$17,820\nYear one total\n$120K\n\nFour of seven rows are assumptions (scans per comment, scan-to-paid, Plus mix, concierge rate). The real numbers in this plan are price (anchored to Aura/Carefull/Nomorobo pricing pages) and the community sizes (r/AgingParents 90.6K, r/Scams weekly 700+ comment threads). A competent founder lands $90K-$130K ARR in year one if the free inbox scan actually converts above 10%. Below 5%, this is a $30K hobby.\n\nTHE CEILING IF IT COMPOUNDS\n$8M-$15M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 9/10 for \"Fraud blocker for the inbox, the texts, & the\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nProblem\nI'd like a reply"
+  },
+  "newLayoutExpandedSections": {
+    "The Full Timing Case": {
+      "text": "7\n/10\nTIMING\n\nFTC took 250,000 AI voice-clone complaints in Q1 2026 alone and issued a Nov 18 2026 alert; Google and Apple just shipped the AI defense layer this quarter, proving the category is live.\n\nTwo things changed at the same time this year. First, the attack got cheaper and better. The FTC received 250,000 AI voice cloning complaints in Q1 2026 alone, more than in all of 2024. Average loss per victim is $12,500 and some cases exceed $100,000. The success rate on these calls climbed from 12% in 2024 to 34% in 2026. A scammer needs about 30 seconds of audio from a social media clip to clone a grandchild's voice. On November 18, 2026 the FTC issued a consumer alert on the 'Grandpa, I'm in trouble' call, and the Secret Service followed with its own holiday advisory. Losses for adults 60+ hit $3.0 billion in 2025, up 5x since 2020, and 6,769 six-figure loss reports now drive 70% of that total.\n\nSecond, the defense got cheap too. In October 2026 Google turned on Scam Detection in Google Messages powered by on-device Gemini Nano plus cloud Gemini, and expanded it from Pixel to Samsung Galaxy S26, Motorola, OnePlus, Xiaomi, and others. On December 1 Google added conversational AI Call Screen on Pixel 11+ that answers unknown callers and transcribes them live, and pushed Fake Call Detection worldwide. Apple shipped on-device spam text detection in iOS 26 and Impersonation Risk Detection in iOS 27 (Sept 2026). Both platforms now read messages, judge intent, and intervene in real time, which is exactly the technical capability the family product needs. The adult child who could not watch mom's phone at 2am now has a model that can.\n\nThe buyer side is primed. AARP's January 2026 survey put average fraud worry at 7.1 out of 10, with 15% naming a loved one being victimized as their top fear. 159 million US adults say they worry about becoming victims. 84% have hit at least one scam in the past year. The adult child already lives inside the problem; they just do not yet have a product that bundles the three channels and routes the decision to them.\n\nTHE SIGNALS\n\nAI voice cloning is the new default. FTC took 250,000 complaints in Q1 2026 alone, success rate tripled in two years, 30 seconds of audio is enough to clone.\nCatastrophic single losses drive the fear. Adults 60+ lost $3B in 2025 and 6,769 six-figure loss reports accounted for 70% of the total.\nThe AI defense layer landed this quarter. Google Scam Detection in Messages (Oct 2026, Gemini Nano on-device) and iOS 27 Impersonation Risk Detection (Sept 2026) prove the judgment call is now cheap compute.\nThe buyer is already scared. AARP January 2026 survey: 7.1 out of 10 average worry level, 159M US adults worry, 'loved one victimized' is a top-four fear.\nCounter: the same free OS layer is the biggest why-now risk. A paid monitor has 12-24 months to own the family-alert wedge before Apple and Google eat the single-user job.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Aura": "https://www.aura.com/",
+        "FTC via Valtik Studios": "https://www.valtikstudios.com/blog/ai-voice-cloning-scams",
+        "FTC consumer alert": "https://conservativedailynews.com/2026/12/grandpa-im-in-trouble-ftc-warns-ai-voice-clones-are-powering-holiday-family-emergency-scams/",
+        "Google": "https://www.engadget.com/2286355/android-will-use-gemini-to-warn-you-about-scammy-messages/",
+        "AARP Research": "https://www.aarp.org/pri/topics/work-finances-retirement/fraud-consumer-protection/2026-fraud-survey/",
+        "\u201cI've been trying to find something that helps protect older family members from scams, especially as AI and fake websites get more convincing.\u201d\n\nr/UKPersonalFinance": "https://www.reddit.com/r/UKPersonalFinance/comments/1o1m36u/is_there_any_app_that_helps_protect_elderly/",
+        "\u201cWe ended up having to switch my in-laws' phones to a child account where we can monitor everything. They've been scammed twice.\u201d\n\nr/AgingParents \u00b7 commenter on r/AgingParents thread": "https://www.reddit.com/r/AgingParents/comments/1qtvik5/my_parent_almost_fell_for_a_scam_text_how_do_you/",
+        "\u201cIn the past three weeks, my 80 year old father has fallen for 4 scams. It is only because he comes to me to ask me how to complete a task.\u201d\n\nr/AgingParents \u00b7 OP on r/AgingParents": "https://www.reddit.com/r/AgingParents/comments/1gfa2ox/my_dad_is_not_stupid_and_almost_got_scammed_teach/",
+        "APP STORE": "https://app.sensortower.com/overview/1022831885?country=US",
+        "GOOGLE PLAY": "https://play.google.com/store/apps/details?id=com.robokiller.app",
+        "FTC": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-issues-annual-report-congress-agencys-actions-protect-older-adults",
+        "Nomorobo\n\n: cheapest call-blocker in the category.": "https://www.nomorobo.com/",
+        "Aura\n\nINCUMBENT\n\n: broad identity theft + scam call/text screening suite.": "https://www.aura.com/",
+        "Carefull\n\n: senior-focused financial monitoring built for the adult child caregiver.": "https://getcarefull.com/",
+        "Norton Genie\n\n: free AI-powered scam detector from Norton.": "https://genie.norton.com/",
+        "Bitdefender Scamio\n\n: free AI chatbot scam detector.": "https://www.bitdefender.com/en-us/consumer/scamio",
+        "RoboKiller\n\n: biggest third-party call/text blocker.": "https://www.robokiller.com/",
+        "T-Mobile Scam Shield, AT&T ActiveArmor, Verizon Call Filter\n\nCarriers already give every US mobile customer free scam-call blocking.": "https://www.t-mobile.com/customers/scam-shield",
+        "EverSafe\n\n: purpose-built for elder financial abuse, the closest existing product to the family wedge.": "https://www.eversafe.com/",
+        "\u201cMy (45f) parents (mid-80s), were recently defrauded of almost $9,000. They received a phone call claiming it was their grandson, he had hit a...\u201d\n\nr/AgingParents \u00b7 OP (45F) on r/AgingParents": "https://www.reddit.com/r/AgingParents/comments/1pq5e6w/parents_defrauded_clueless_and_oblivious_great/",
+        "\u201cExhausted trying to tech-proof my elderly dad against these scams.\u201d\n\nr/eldercare \u00b7 OP on r/eldercare": "https://www.reddit.com/r/eldercare/comments/1tnojq1/exhausted_trying_to_techproof_my_elderly_dad/",
+        "\u201cmy mom almost got scammed the same way. Luckily I got it as a scam in time and notified the bank teller and they called the cops immediately. These scammers can care less what happens to us because t": "https://x.com/Mnky_Grl_716/status/2134735105323127056"
+      }
+    },
+    "Proof & Signals (Full)": {
+      "text": "THE HARD NUMBERS\n\nRoboKiller has 10M+ total downloads on the App Store and an estimated 20,000 downloads and $2 million revenue in a single recent month (Sensor Tower), ranked #6 in US Utilities revenue. Real spend on single-channel call blocking is already proven.\n\nAPP STORE\n\nRoboKiller on Google Play alone reports 5M+ downloads with 126K reviews and 3.8-star rating (updated Dec 9, 2026). Across both stores the total is 12M+ downloads per RoboKiller's own site.\n\nGOOGLE PLAY\n\nFTC's October 2026 Protecting Older Consumers report: adults 60+ reported $3.0 billion in fraud losses in 2025, up from $2.4B in 2024 and $600M in 2020 (5x in five years). The FTC estimates true losses between $13.3B and $119.5B.\n\nFTC\n\nFTC counted 6,769 six-figure loss reports from adults 60+ in 2025 (up from 1,136 in 2020). Those 6% of loss reports accounted for 70% of the $3B total, meaning catastrophic single incidents drive the headline.\n\nFTC\n\nPEOPLE ARE ASKING FOR IT\n\n\u201cMy (45f) parents (mid-80s), were recently defrauded of almost $9,000. They received a phone call claiming it was their grandson, he had hit a...\u201d\n\nr/AgingParents \u00b7 OP (45F) on r/AgingParents\n\n\u201cExhausted trying to tech-proof my elderly dad against these scams.\u201d\n\nr/eldercare \u00b7 OP on r/eldercare\n\n\u201cmy mom almost got scammed the same way. Luckily I got it as a scam in time and notified the bank teller and they called the cops immediately. These scammers can care less what happens to us because they'll never get caught.\u201d\n\nX post by @Mnky_Grl_716 \u00b7 @Mnky_Grl_716\n\nWHAT THE RESEARCH SAYS\n\nEmotional Frustration Signals\nTime-Sensitive Needs\nSystemic Barriers\nCommunity Demand & Engagement\n\nThe Scam-Blocker for Seniors idea finds support in several concrete proof signals from ongoing market analyses. The rapid increase in elder fraud losses coupled with the growth in the fraud prevention sector indicates a strong demand for targeted solutions. Despite this, there are significant barriers due to privacy concerns and the nascent state of senior-specific scam prevention apps. Community discussions and rising search interest validate the demand, though direct consumer product adoption still needs strong initial validation.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Aura": "https://www.aura.com/",
+        "FTC via Valtik Studios": "https://www.valtikstudios.com/blog/ai-voice-cloning-scams",
+        "FTC consumer alert": "https://conservativedailynews.com/2026/12/grandpa-im-in-trouble-ftc-warns-ai-voice-clones-are-powering-holiday-family-emergency-scams/",
+        "Google": "https://www.engadget.com/2286355/android-will-use-gemini-to-warn-you-about-scammy-messages/",
+        "AARP Research": "https://www.aarp.org/pri/topics/work-finances-retirement/fraud-consumer-protection/2026-fraud-survey/",
+        "\u201cI've been trying to find something that helps protect older family members from scams, especially as AI and fake websites get more convincing.\u201d\n\nr/UKPersonalFinance": "https://www.reddit.com/r/UKPersonalFinance/comments/1o1m36u/is_there_any_app_that_helps_protect_elderly/",
+        "\u201cWe ended up having to switch my in-laws' phones to a child account where we can monitor everything. They've been scammed twice.\u201d\n\nr/AgingParents \u00b7 commenter on r/AgingParents thread": "https://www.reddit.com/r/AgingParents/comments/1qtvik5/my_parent_almost_fell_for_a_scam_text_how_do_you/",
+        "\u201cIn the past three weeks, my 80 year old father has fallen for 4 scams. It is only because he comes to me to ask me how to complete a task.\u201d\n\nr/AgingParents \u00b7 OP on r/AgingParents": "https://www.reddit.com/r/AgingParents/comments/1gfa2ox/my_dad_is_not_stupid_and_almost_got_scammed_teach/",
+        "APP STORE": "https://app.sensortower.com/overview/1022831885?country=US",
+        "GOOGLE PLAY": "https://play.google.com/store/apps/details?id=com.robokiller.app",
+        "FTC": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-issues-annual-report-congress-agencys-actions-protect-older-adults",
+        "Nomorobo\n\n: cheapest call-blocker in the category.": "https://www.nomorobo.com/",
+        "Aura\n\nINCUMBENT\n\n: broad identity theft + scam call/text screening suite.": "https://www.aura.com/",
+        "Carefull\n\n: senior-focused financial monitoring built for the adult child caregiver.": "https://getcarefull.com/",
+        "Norton Genie\n\n: free AI-powered scam detector from Norton.": "https://genie.norton.com/",
+        "Bitdefender Scamio\n\n: free AI chatbot scam detector.": "https://www.bitdefender.com/en-us/consumer/scamio",
+        "RoboKiller\n\n: biggest third-party call/text blocker.": "https://www.robokiller.com/",
+        "T-Mobile Scam Shield, AT&T ActiveArmor, Verizon Call Filter\n\nCarriers already give every US mobile customer free scam-call blocking.": "https://www.t-mobile.com/customers/scam-shield",
+        "EverSafe\n\n: purpose-built for elder financial abuse, the closest existing product to the family wedge.": "https://www.eversafe.com/",
+        "\u201cMy (45f) parents (mid-80s), were recently defrauded of almost $9,000. They received a phone call claiming it was their grandson, he had hit a...\u201d\n\nr/AgingParents \u00b7 OP (45F) on r/AgingParents": "https://www.reddit.com/r/AgingParents/comments/1pq5e6w/parents_defrauded_clueless_and_oblivious_great/",
+        "\u201cExhausted trying to tech-proof my elderly dad against these scams.\u201d\n\nr/eldercare \u00b7 OP on r/eldercare": "https://www.reddit.com/r/eldercare/comments/1tnojq1/exhausted_trying_to_techproof_my_elderly_dad/",
+        "\u201cmy mom almost got scammed the same way. Luckily I got it as a scam in time and notified the bank teller and they called the cops immediately. These scammers can care less what happens to us because t": "https://x.com/Mnky_Grl_716/status/2134735105323127056"
+      }
+    },
+    "The Opening (Full Market Analysis)": {
+      "text": "Two things got much louder in 2025-26: the operating systems and the finance partners. Apple iOS 26 added on-device spam text detection and an Unknown Senders folder; iOS 27 in September 2026 shipped Impersonation Risk Detection, which warns the user at the moment they are about to act on a scam, across channels. Google's Scam Detection in Messages and Phone now flags 5 million+ suspected scam calls and texts every month, uses on-device Gemini Nano for unknown senders, and extended into Take a Message for voicemail. Fake Call Detection spots calls that impersonate a saved contact. All of it is free and on by default or opt-in. A paid monitoring layer on top of iOS and Android now has to beat free, on-device, OS-level judgment, with better permissions than Apple or Google will ever grant a third party. The second shift: Carefull is now bundled free by banks like The Cooperative Bank and partnered with Nationwide, which signals how this market distributes (through the trusted institution, not direct-to-consumer).\n\nCarriers: T-Mobile Scam Shield, AT&T ActiveArmor, Verizon Call Filter. Free on every US line. Block known scam numbers, filter spam texts. $0-$7/mo for premium tiers.\n\nNomorobo: cheapest call blocker. Basic $2.99/mo, Family $79.99/yr for 4 devices. SMS + phishing text included. No email. AARP partner.\n\nRoboKiller: biggest app by downloads (10M+). $10-$13/mo per line. Spam call + text block, Answer Bots. Single user, no family alert.\n\nNorton Genie and Bitdefender Scamio: free AI chatbots. User pastes in a suspicious message, gets a verdict. On-demand only, not always-on.\n\nCarefull: $29.99/mo retail, free via bank partners. Monitors bank accounts for 30+ elder-fraud red flags. Family Circle gets alerts. Finance only, no messages.\n\nEverSafe: $7.49-$26.99/mo. Purpose-built for elder financial abuse. Trusted Advocate gets read-only alerts. Ships an email scam monitoring add-on at $5.99/mo per inbox via Catch.ai. AARP award winner.\n\nApple iOS 26-27 and Google Android: free, on-device scam detection across texts, calls, voicemail. Google alone flags 5M+ scam calls and texts per month. Rising each quarter.\n\nYour way in: Built for the family, not the senior. The paying user and the protected user are different people, so onboarding, alerts, and billing target the adult child.\n\nThe incumbent to beat: Aura\n\nWHO\u2019S ALREADY IN THE MARKET\n\nNomorobo\n\n: cheapest call-blocker in the category.\n\nAura\n\nINCUMBENT\n\n: broad identity theft + scam call/text screening suite.\n\nCarefull\n\n: senior-focused financial monitoring built for the adult child caregiver.\n\nNorton Genie\n\n: free AI-powered scam detector from Norton.\n\nBitdefender Scamio\n\n: free AI chatbot scam detector.\n\nRoboKiller\n\n: biggest third-party call/text blocker.\n\nT-Mobile Scam Shield, AT&T ActiveArmor, Verizon Call Filter\n\nCarriers already give every US mobile customer free scam-call blocking.\n\nEverSafe\n\n: purpose-built for elder financial abuse, the closest existing product to the family wedge.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Aura": "https://www.aura.com/",
+        "FTC via Valtik Studios": "https://www.valtikstudios.com/blog/ai-voice-cloning-scams",
+        "FTC consumer alert": "https://conservativedailynews.com/2026/12/grandpa-im-in-trouble-ftc-warns-ai-voice-clones-are-powering-holiday-family-emergency-scams/",
+        "Google": "https://www.engadget.com/2286355/android-will-use-gemini-to-warn-you-about-scammy-messages/",
+        "AARP Research": "https://www.aarp.org/pri/topics/work-finances-retirement/fraud-consumer-protection/2026-fraud-survey/",
+        "\u201cI've been trying to find something that helps protect older family members from scams, especially as AI and fake websites get more convincing.\u201d\n\nr/UKPersonalFinance": "https://www.reddit.com/r/UKPersonalFinance/comments/1o1m36u/is_there_any_app_that_helps_protect_elderly/",
+        "\u201cWe ended up having to switch my in-laws' phones to a child account where we can monitor everything. They've been scammed twice.\u201d\n\nr/AgingParents \u00b7 commenter on r/AgingParents thread": "https://www.reddit.com/r/AgingParents/comments/1qtvik5/my_parent_almost_fell_for_a_scam_text_how_do_you/",
+        "\u201cIn the past three weeks, my 80 year old father has fallen for 4 scams. It is only because he comes to me to ask me how to complete a task.\u201d\n\nr/AgingParents \u00b7 OP on r/AgingParents": "https://www.reddit.com/r/AgingParents/comments/1gfa2ox/my_dad_is_not_stupid_and_almost_got_scammed_teach/",
+        "APP STORE": "https://app.sensortower.com/overview/1022831885?country=US",
+        "GOOGLE PLAY": "https://play.google.com/store/apps/details?id=com.robokiller.app",
+        "FTC": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-issues-annual-report-congress-agencys-actions-protect-older-adults",
+        "Nomorobo\n\n: cheapest call-blocker in the category.": "https://www.nomorobo.com/",
+        "Aura\n\nINCUMBENT\n\n: broad identity theft + scam call/text screening suite.": "https://www.aura.com/",
+        "Carefull\n\n: senior-focused financial monitoring built for the adult child caregiver.": "https://getcarefull.com/",
+        "Norton Genie\n\n: free AI-powered scam detector from Norton.": "https://genie.norton.com/",
+        "Bitdefender Scamio\n\n: free AI chatbot scam detector.": "https://www.bitdefender.com/en-us/consumer/scamio",
+        "RoboKiller\n\n: biggest third-party call/text blocker.": "https://www.robokiller.com/",
+        "T-Mobile Scam Shield, AT&T ActiveArmor, Verizon Call Filter\n\nCarriers already give every US mobile customer free scam-call blocking.": "https://www.t-mobile.com/customers/scam-shield",
+        "EverSafe\n\n: purpose-built for elder financial abuse, the closest existing product to the family wedge.": "https://www.eversafe.com/",
+        "\u201cMy (45f) parents (mid-80s), were recently defrauded of almost $9,000. They received a phone call claiming it was their grandson, he had hit a...\u201d\n\nr/AgingParents \u00b7 OP (45F) on r/AgingParents": "https://www.reddit.com/r/AgingParents/comments/1pq5e6w/parents_defrauded_clueless_and_oblivious_great/",
+        "\u201cExhausted trying to tech-proof my elderly dad against these scams.\u201d\n\nr/eldercare \u00b7 OP on r/eldercare": "https://www.reddit.com/r/eldercare/comments/1tnojq1/exhausted_trying_to_techproof_my_elderly_dad/",
+        "\u201cmy mom almost got scammed the same way. Luckily I got it as a scam in time and notified the bank teller and they called the cops immediately. These scammers can care less what happens to us because t": "https://x.com/Mnky_Grl_716/status/2134735105323127056"
+      }
+    },
+    "The Detailed Plan": {
+      "text": "Launch with an MVP app offering real-time scam alerts to protect seniors, uniquely scanning emails and calls. Integrate AI libraries for fast deployment and engage users on Facebook and Reddit. Next, add SMS monitoring within six months to expand features. Ready to revolutionize elder care security?\n\nTHE FIRST MOVES\n\n1\nCreate detailed wireframes for MVP\n2\nDevelop initial marketing materials and campaigns\n3\nSchedule webinars for lead generation\n\nTHE MVP\n\nCreate a basic app for email and call scanning with alerts to family members.\n\nWHERE THE FIRST USERS COME FROM\n\nFacebook Groups \u00b7 Active communities discuss elder care\n\nReddit \u00b7 Immediate access to tech-savvy audience\n\nTIMELINE\n\n2-4 weeks\n\nBUDGET\n\n$0-10K\n\nTHE MILESTONE\n\n5000 users and 2000 active subscriptions\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Aura": "https://www.aura.com/",
+        "FTC via Valtik Studios": "https://www.valtikstudios.com/blog/ai-voice-cloning-scams",
+        "FTC consumer alert": "https://conservativedailynews.com/2026/12/grandpa-im-in-trouble-ftc-warns-ai-voice-clones-are-powering-holiday-family-emergency-scams/",
+        "Google": "https://www.engadget.com/2286355/android-will-use-gemini-to-warn-you-about-scammy-messages/",
+        "AARP Research": "https://www.aarp.org/pri/topics/work-finances-retirement/fraud-consumer-protection/2026-fraud-survey/",
+        "\u201cI've been trying to find something that helps protect older family members from scams, especially as AI and fake websites get more convincing.\u201d\n\nr/UKPersonalFinance": "https://www.reddit.com/r/UKPersonalFinance/comments/1o1m36u/is_there_any_app_that_helps_protect_elderly/",
+        "\u201cWe ended up having to switch my in-laws' phones to a child account where we can monitor everything. They've been scammed twice.\u201d\n\nr/AgingParents \u00b7 commenter on r/AgingParents thread": "https://www.reddit.com/r/AgingParents/comments/1qtvik5/my_parent_almost_fell_for_a_scam_text_how_do_you/",
+        "\u201cIn the past three weeks, my 80 year old father has fallen for 4 scams. It is only because he comes to me to ask me how to complete a task.\u201d\n\nr/AgingParents \u00b7 OP on r/AgingParents": "https://www.reddit.com/r/AgingParents/comments/1gfa2ox/my_dad_is_not_stupid_and_almost_got_scammed_teach/",
+        "APP STORE": "https://app.sensortower.com/overview/1022831885?country=US",
+        "GOOGLE PLAY": "https://play.google.com/store/apps/details?id=com.robokiller.app",
+        "FTC": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-issues-annual-report-congress-agencys-actions-protect-older-adults",
+        "Nomorobo\n\n: cheapest call-blocker in the category.": "https://www.nomorobo.com/",
+        "Aura\n\nINCUMBENT\n\n: broad identity theft + scam call/text screening suite.": "https://www.aura.com/",
+        "Carefull\n\n: senior-focused financial monitoring built for the adult child caregiver.": "https://getcarefull.com/",
+        "Norton Genie\n\n: free AI-powered scam detector from Norton.": "https://genie.norton.com/",
+        "Bitdefender Scamio\n\n: free AI chatbot scam detector.": "https://www.bitdefender.com/en-us/consumer/scamio",
+        "RoboKiller\n\n: biggest third-party call/text blocker.": "https://www.robokiller.com/",
+        "T-Mobile Scam Shield, AT&T ActiveArmor, Verizon Call Filter\n\nCarriers already give every US mobile customer free scam-call blocking.": "https://www.t-mobile.com/customers/scam-shield",
+        "EverSafe\n\n: purpose-built for elder financial abuse, the closest existing product to the family wedge.": "https://www.eversafe.com/",
+        "\u201cMy (45f) parents (mid-80s), were recently defrauded of almost $9,000. They received a phone call claiming it was their grandson, he had hit a...\u201d\n\nr/AgingParents \u00b7 OP (45F) on r/AgingParents": "https://www.reddit.com/r/AgingParents/comments/1pq5e6w/parents_defrauded_clueless_and_oblivious_great/",
+        "\u201cExhausted trying to tech-proof my elderly dad against these scams.\u201d\n\nr/eldercare \u00b7 OP on r/eldercare": "https://www.reddit.com/r/eldercare/comments/1tnojq1/exhausted_trying_to_techproof_my_elderly_dad/",
+        "\u201cmy mom almost got scammed the same way. Luckily I got it as a scam in time and notified the bank teller and they called the cops immediately. These scammers can care less what happens to us because t": "https://x.com/Mnky_Grl_716/status/2134735105323127056"
+      }
+    },
+    "The Full Value Ladder": {
+      "text": "1\n\nLEAD MAGNET\n\nScan My Parent's Inbox(Free)\n\nOAuth-connect a parent's Gmail once and get a one-page report of phishing emails, clicked links, and active scam threads in the last 90 days.\n\n2\n\nFRONTEND\n\nFamily Scam Shield($19/mo or $179/yr)\n\nOne parent across call, text, and email. Alerts route to the adult child's phone. Cheaper than Aura Family, broader than Nomorobo.\n\n3\n\nCORE\n\nFamily Plus($34/mo or $299/yr)\n\nTwo parents plus read-only bank monitoring via Plaid for wire and transfer flags. Matches Carefull and EverSafe on finance, adds the message layer.\n\n4\n\nCONTINUITY\n\nConcierge Response($99 per incident)\n\nOn-call human picks up when a voice-clone or urgent-wire scam triggers. Talks the parent (or the adult child) through the next hour. Priced for the six-figure loss shape of the market.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Aura": "https://www.aura.com/",
+        "FTC via Valtik Studios": "https://www.valtikstudios.com/blog/ai-voice-cloning-scams",
+        "FTC consumer alert": "https://conservativedailynews.com/2026/12/grandpa-im-in-trouble-ftc-warns-ai-voice-clones-are-powering-holiday-family-emergency-scams/",
+        "Google": "https://www.engadget.com/2286355/android-will-use-gemini-to-warn-you-about-scammy-messages/",
+        "AARP Research": "https://www.aarp.org/pri/topics/work-finances-retirement/fraud-consumer-protection/2026-fraud-survey/",
+        "\u201cI've been trying to find something that helps protect older family members from scams, especially as AI and fake websites get more convincing.\u201d\n\nr/UKPersonalFinance": "https://www.reddit.com/r/UKPersonalFinance/comments/1o1m36u/is_there_any_app_that_helps_protect_elderly/",
+        "\u201cWe ended up having to switch my in-laws' phones to a child account where we can monitor everything. They've been scammed twice.\u201d\n\nr/AgingParents \u00b7 commenter on r/AgingParents thread": "https://www.reddit.com/r/AgingParents/comments/1qtvik5/my_parent_almost_fell_for_a_scam_text_how_do_you/",
+        "\u201cIn the past three weeks, my 80 year old father has fallen for 4 scams. It is only because he comes to me to ask me how to complete a task.\u201d\n\nr/AgingParents \u00b7 OP on r/AgingParents": "https://www.reddit.com/r/AgingParents/comments/1gfa2ox/my_dad_is_not_stupid_and_almost_got_scammed_teach/",
+        "APP STORE": "https://app.sensortower.com/overview/1022831885?country=US",
+        "GOOGLE PLAY": "https://play.google.com/store/apps/details?id=com.robokiller.app",
+        "FTC": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-issues-annual-report-congress-agencys-actions-protect-older-adults",
+        "Nomorobo\n\n: cheapest call-blocker in the category.": "https://www.nomorobo.com/",
+        "Aura\n\nINCUMBENT\n\n: broad identity theft + scam call/text screening suite.": "https://www.aura.com/",
+        "Carefull\n\n: senior-focused financial monitoring built for the adult child caregiver.": "https://getcarefull.com/",
+        "Norton Genie\n\n: free AI-powered scam detector from Norton.": "https://genie.norton.com/",
+        "Bitdefender Scamio\n\n: free AI chatbot scam detector.": "https://www.bitdefender.com/en-us/consumer/scamio",
+        "RoboKiller\n\n: biggest third-party call/text blocker.": "https://www.robokiller.com/",
+        "T-Mobile Scam Shield, AT&T ActiveArmor, Verizon Call Filter\n\nCarriers already give every US mobile customer free scam-call blocking.": "https://www.t-mobile.com/customers/scam-shield",
+        "EverSafe\n\n: purpose-built for elder financial abuse, the closest existing product to the family wedge.": "https://www.eversafe.com/",
+        "\u201cMy (45f) parents (mid-80s), were recently defrauded of almost $9,000. They received a phone call claiming it was their grandson, he had hit a...\u201d\n\nr/AgingParents \u00b7 OP (45F) on r/AgingParents": "https://www.reddit.com/r/AgingParents/comments/1pq5e6w/parents_defrauded_clueless_and_oblivious_great/",
+        "\u201cExhausted trying to tech-proof my elderly dad against these scams.\u201d\n\nr/eldercare \u00b7 OP on r/eldercare": "https://www.reddit.com/r/eldercare/comments/1tnojq1/exhausted_trying_to_techproof_my_elderly_dad/",
+        "\u201cmy mom almost got scammed the same way. Luckily I got it as a scam in time and notified the bank teller and they called the cops immediately. These scammers can care less what happens to us because t": "https://x.com/Mnky_Grl_716/status/2134735105323127056"
+      }
+    }
+  },
+  "glancePopups": {
+    "THE CEILING IF IT COMPOUNDS $8M-$15M ARR": {
+      "text": "Where the ceiling comes from.\nWHAT $8M ARR TAKES\nUS adults 60+ who lost money to fraud in 2025 (FTC)\n~2M\nShare with a concerned adult child (assumption, 40%)\n800K\nTAM: addressable paying families\n800K\n5-year realistic penetration (assumption, 2%)\n16,000\nCore subscription ARR at $19/mo blended\n$3.6M\nPlus tier mix 25% at +$15/mo uplift\n+$720K\nConcierge: 3% monthly incident rate at $99\n+$570K\nBank/eldercare white-label: 10 partners x 2K accounts x $5/mo\n+$1.2M\nAARP-style affiliate / member-benefits split\n+$400K\nHonest ceiling is $6M-$8M ARR on direct + $2M-$4M on white-label + affiliate, call it $8M-$15M ARR at 5-year steady state. Not venture scale on its own, but a strong cash business that an Aura or AARP would pay to buy.\nTHE CEILING\nTHE NEXT STEP\nIf you're serious about building a cash-flowing business.",
+      "links": {
+        "Aura": "https://www.aura.com/",
+        "FTC via Valtik Studios": "https://www.valtikstudios.com/blog/ai-voice-cloning-scams",
+        "FTC consumer alert": "https://conservativedailynews.com/2026/12/grandpa-im-in-trouble-ftc-warns-ai-voice-clones-are-powering-holiday-family-emergency-scams/",
+        "Google": "https://www.engadget.com/2286355/android-will-use-gemini-to-warn-you-about-scammy-messages/",
+        "AARP Research": "https://www.aarp.org/pri/topics/work-finances-retirement/fraud-consumer-protection/2026-fraud-survey/",
+        "\u201cI've been trying to find something that helps protect older family members from scams, especially as AI and fake websites get more convincing.\u201d\n\nr/UKPersonalFinance": "https://www.reddit.com/r/UKPersonalFinance/comments/1o1m36u/is_there_any_app_that_helps_protect_elderly/",
+        "\u201cWe ended up having to switch my in-laws' phones to a child account where we can monitor everything. They've been scammed twice.\u201d\n\nr/AgingParents \u00b7 commenter on r/AgingParents thread": "https://www.reddit.com/r/AgingParents/comments/1qtvik5/my_parent_almost_fell_for_a_scam_text_how_do_you/",
+        "\u201cIn the past three weeks, my 80 year old father has fallen for 4 scams. It is only because he comes to me to ask me how to complete a task.\u201d\n\nr/AgingParents \u00b7 OP on r/AgingParents": "https://www.reddit.com/r/AgingParents/comments/1gfa2ox/my_dad_is_not_stupid_and_almost_got_scammed_teach/",
+        "APP STORE": "https://app.sensortower.com/overview/1022831885?country=US",
+        "GOOGLE PLAY": "https://play.google.com/store/apps/details?id=com.robokiller.app",
+        "FTC": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-issues-annual-report-congress-agencys-actions-protect-older-adults",
+        "Nomorobo\n\n: cheapest call-blocker in the category.": "https://www.nomorobo.com/",
+        "Aura\n\nINCUMBENT\n\n: broad identity theft + scam call/text screening suite.": "https://www.aura.com/",
+        "Carefull\n\n: senior-focused financial monitoring built for the adult child caregiver.": "https://getcarefull.com/",
+        "Norton Genie\n\n: free AI-powered scam detector from Norton.": "https://genie.norton.com/",
+        "Bitdefender Scamio\n\n: free AI chatbot scam detector.": "https://www.bitdefender.com/en-us/consumer/scamio",
+        "RoboKiller\n\n: biggest third-party call/text blocker.": "https://www.robokiller.com/",
+        "T-Mobile Scam Shield, AT&T ActiveArmor, Verizon Call Filter\n\nCarriers already give every US mobile customer free scam-call blocking.": "https://www.t-mobile.com/customers/scam-shield",
+        "EverSafe\n\n: purpose-built for elder financial abuse, the closest existing product to the family wedge.": "https://www.eversafe.com/",
+        "\u201cMy (45f) parents (mid-80s), were recently defrauded of almost $9,000. They received a phone call claiming it was their grandson, he had hit a...\u201d\n\nr/AgingParents \u00b7 OP (45F) on r/AgingParents": "https://www.reddit.com/r/AgingParents/comments/1pq5e6w/parents_defrauded_clueless_and_oblivious_great/",
+        "\u201cExhausted trying to tech-proof my elderly dad against these scams.\u201d\n\nr/eldercare \u00b7 OP on r/eldercare": "https://www.reddit.com/r/eldercare/comments/1tnojq1/exhausted_trying_to_techproof_my_elderly_dad/",
+        "\u201cmy mom almost got scammed the same way. Luckily I got it as a scam in time and notified the bank teller and they called the cops immediately. These scammers can care less what happens to us because t": "https://x.com/Mnky_Grl_716/status/2134735105323127056"
+      }
+    }
+  },
+  "overallScore": null,
+  "painScore": null,
+  "timingScore": null,
+  "layoutDetected": "new",
+  "siteView": {
+    "version": "v3",
+    "dateLabel": "DEC 26, 2026",
+    "title": "Fraud blocker for the inbox, the texts, & the phone",
+    "ibIndex": "6.8",
+    "tags": [
+      "B2C",
+      "SaaS",
+      "$8M-$15M ARR"
+    ],
+    "painSeverity": "9",
+    "hero": [
+      {
+        "label": "APP REVENUE",
+        "lines": [
+          "$2M/mo",
+          "RoboKiller alone, single-channel call blocker, App Store"
+        ],
+        "prose": false
+      },
+      {
+        "label": "WHAT IT DEMANDS",
+        "lines": [
+          "Distribution",
+          "Trust",
+          "Partnership sales",
+          "Product taste",
+          "Technical"
+        ],
+        "prose": false
+      },
+      {
+        "label": "THE REALITY",
+        "lines": [
+          "FIRST REVENUE",
+          "60-90 days",
+          "CAPITAL IN",
+          "$15K-$40K",
+          "DIFFICULTY",
+          "High"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "FIRST REVENUE",
+            "value": "60-90 days"
+          },
+          {
+            "label": "CAPITAL IN",
+            "value": "$15K-$40K"
+          },
+          {
+            "label": "DIFFICULTY",
+            "value": "High"
+          }
+        ]
+      },
+      {
+        "label": "UP AGAINST",
+        "lines": [
+          "Aura",
+          ": broad identity theft + scam call/text screening suite.",
+          "+ 9 more mapped"
+        ],
+        "prose": false,
+        "href": "https://www.aura.com/"
+      },
+      {
+        "label": "THE PITCH",
+        "lines": [
+          "Your mom gets a call. The voice on the other end sounds exactly like your son. He is in jail, he needs $9,000 wired now, do not tell anyone. She wires it. You find out at Sunday dinner. The FTC logged 250,000 AI voice-clone complaints in a single quarter of 2026, up from near-zero two years ago. Adults 60+ lost $3.0 billion to fraud last year, and 6,769 single incidents crossed $100,000. Adult children post the same thread every week in r/AgingParents: 'how do you handle scam calls', 'my dad fell for four scams in three weeks', 'exhausted trying to tech-proof my elderly dad'."
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHO IT'S FOR",
+        "lines": [
+          "Adult children (40-60) of aging parents (70+), especially those living in a different city from the parent, who already handle some tech support for mom or dad and have been scared by a close call or a known loss."
+        ],
+        "prose": true
+      },
+      {
+        "label": "THE GAP",
+        "lines": [
+          "Six products already fight for this buyer. The real gap is a family dashboard that watches all three channels at once"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHY NOW",
+        "lines": [
+          "The FTC logged 250,000 AI voice-clone complaints in a single quarter of 2026"
+        ],
+        "prose": true
+      },
+      {
+        "label": "AT A GLANCE",
+        "lines": [
+          "App revenue",
+          "$2M/mo",
+          "Pricing",
+          "Free to $99 per incident",
+          "Year one",
+          "$90K-$130K",
+          "Ceiling",
+          "$8M-$15M ARR"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "App revenue",
+            "value": "$2M/mo"
+          },
+          {
+            "label": "Pricing",
+            "value": "Free to $99 per incident"
+          },
+          {
+            "label": "Year one",
+            "value": "$90K-$130K"
+          },
+          {
+            "label": "Ceiling",
+            "value": "$8M-$15M ARR"
+          }
+        ]
+      },
+      {
+        "label": "WHAT YOU SELL",
+        "lines": [
+          "Family Plus$34/mo or $299/yr"
+        ],
+        "prose": false,
+        "name": "Family Plus",
+        "price": "$34/mo or $299/yr"
+      },
+      {
+        "label": "BIGGEST RISK",
+        "lines": [
+          "Platform rules shut the install down. Apple restricts background access to Messages and call audio on iOS; Gmail OAuth scopes for full-read are under tightenin\u2026"
+        ],
+        "prose": true
+      }
+    ],
+    "heroMore": null,
+    "sections": [
+      {
+        "id": "whyNow",
+        "kicker": "Why now",
+        "data": {
+          "headline": "The FTC logged 250,000 AI voice-clone complaints in a single quarter of 2026",
+          "paragraphs": [
+            "Two things changed at the same time this year. First, the attack got cheaper and better. The FTC received 250,000 AI voice cloning complaints in Q1 2026 alone, more than in all of 2024. Average loss per victim is $12,500 and some cases exceed $100,000. The success rate on these calls climbed from 12% in 2024 to 34% in 2026. A scammer needs about 30 seconds of audio from a social media clip to clone a grandchild's voice. On November 18, 2026 the FTC issued a consumer alert on the 'Grandpa, I'm in trouble' call, and the Secret Service followed with its own holiday advisory. Losses for adults 60+ hit $3.0 billion in 2025, up 5x since 2020, and 6,769 six-figure loss reports now drive 70% of that total.",
+            "Second, the defense got cheap too. In October 2026 Google turned on Scam Detection in Google Messages powered by on-device Gemini Nano plus cloud Gemini, and expanded it from Pixel to Samsung Galaxy S26, Motorola, OnePlus, Xiaomi, and others. On December 1 Google added conversational AI Call Screen on Pixel 11+ that answers unknown callers and transcribes them live, and pushed Fake Call Detection worldwide. Apple shipped on-device spam text detection in iOS 26 and Impersonation Risk Detection in iOS 27 (Sept 2026). Both platforms now read messages, judge intent, and intervene in real time, which is exactly the technical capability the family product needs. The adult child who could not watch mom's phone at 2am now has a model that can."
+          ],
+          "sources": [
+            {
+              "label": "FTC via Valtik Studios",
+              "href": "https://www.valtikstudios.com/blog/ai-voice-cloning-scams"
+            },
+            {
+              "label": "FTC consumer alert",
+              "href": "https://conservativedailynews.com/2026/12/grandpa-im-in-trouble-ftc-warns-ai-voice-clones-are-powering-holiday-family-emergency-scams/"
+            },
+            {
+              "label": "Google",
+              "href": "https://www.engadget.com/2286355/android-will-use-gemini-to-warn-you-about-scammy-messages/"
+            },
+            {
+              "label": "AARP Research",
+              "href": "https://www.aarp.org/pri/topics/work-finances-retirement/fraud-consumer-protection/2026-fraud-survey/"
+            }
+          ]
+        },
+        "more": {
+          "label": "See the full timing case",
+          "title": "The full timing case.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "7"
+            },
+            {
+              "type": "p",
+              "text": "/10"
+            },
+            {
+              "type": "h",
+              "text": "TIMING"
+            },
+            {
+              "type": "p",
+              "text": "FTC took 250,000 AI voice-clone complaints in Q1 2026 alone and issued a Nov 18 2026 alert; Google and Apple just shipped the AI defense layer this quarter, proving the category is live."
+            },
+            {
+              "type": "p",
+              "text": "The buyer side is primed. AARP's January 2026 survey put average fraud worry at 7.1 out of 10, with 15% naming a loved one being victimized as their top fear. 159 million US adults say they worry about becoming victims. 84% have hit at least one scam in the past year. The adult child already lives inside the problem; they just do not yet have a product that bundles the three channels and routes the decision to them."
+            },
+            {
+              "type": "h",
+              "text": "THE SIGNALS"
+            },
+            {
+              "type": "p",
+              "text": "AI voice cloning is the new default. FTC took 250,000 complaints in Q1 2026 alone, success rate tripled in two years, 30 seconds of audio is enough to clone."
+            },
+            {
+              "type": "p",
+              "text": "Catastrophic single losses drive the fear. Adults 60+ lost $3B in 2025 and 6,769 six-figure loss reports accounted for 70% of the total."
+            },
+            {
+              "type": "p",
+              "text": "The AI defense layer landed this quarter. Google Scam Detection in Messages (Oct 2026, Gemini Nano on-device) and iOS 27 Impersonation Risk Detection (Sept 2026) prove the judgment call is now cheap compute."
+            },
+            {
+              "type": "p",
+              "text": "The buyer is already scared. AARP January 2026 survey: 7.1 out of 10 average worry level, 159M US adults worry, 'loved one victimized' is a top-four fear."
+            },
+            {
+              "type": "p",
+              "text": "Counter: the same free OS layer is the biggest why-now risk. A paid monitor has 12-24 months to own the family-alert wedge before Apple and Google eat the single-user job."
+            }
+          ]
+        }
+      },
+      {
+        "id": "marketSnapshot",
+        "kicker": "Market snapshot",
+        "data": {
+          "title": "The receipts.",
+          "painSeverity": "9",
+          "quotes": [
+            {
+              "quote": "\u201cI've been trying to find something that helps protect older family members from scams, especially as AI and fake websites get more convincing.\u201d",
+              "source": "r/UKPersonalFinance",
+              "href": "https://www.reddit.com/r/UKPersonalFinance/comments/1o1m36u/is_there_any_app_that_helps_protect_elderly/",
+              "platform": null
+            },
+            {
+              "quote": "\u201cWe ended up having to switch my in-laws' phones to a child account where we can monitor everything. They've been scammed twice.\u201d",
+              "source": "r/AgingParents \u00b7 commenter on r/AgingParents thread",
+              "href": "https://www.reddit.com/r/AgingParents/comments/1qtvik5/my_parent_almost_fell_for_a_scam_text_how_do_you/",
+              "platform": null
+            },
+            {
+              "quote": "\u201cIn the past three weeks, my 80 year old father has fallen for 4 scams. It is only because he comes to me to ask me how to complete a task.\u201d",
+              "source": "r/AgingParents \u00b7 OP on r/AgingParents",
+              "href": "https://www.reddit.com/r/AgingParents/comments/1gfa2ox/my_dad_is_not_stupid_and_almost_got_scammed_teach/",
+              "platform": null
+            }
+          ],
+          "receiptsLabel": "All 9 receipts, and where these people gather"
+        },
+        "more": {
+          "label": "All receipts",
+          "title": "Where the pain lives.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "\u201cSo dementia mom managed to give some scammer her banking information and got scammed out almost $200 while my 91 yr old dad just sat there & let her talk to them on the phone. Now it's in my lap to deal with.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "X post by @ddenean \u00b7 @ddenean"
+            },
+            {
+              "type": "p",
+              "text": "\u201cI just found out my mom (77), a university professor, was scammed out of hundreds of thousands of dollars. I'm mad for so many reasons.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/GenX \u00b7 OP on r/GenX"
+            },
+            {
+              "type": "p",
+              "text": "\u201cMy Mom (72 female) keeps falling pray to scammers. Try to find ways to minimize the damage done when she gives out personal information.\u201d"
+            },
+            {
+              "type": "h",
+              "text": "WHERE THEY GATHER"
+            },
+            {
+              "type": "p",
+              "text": "r/AgingParents has 90.6K subscribers, is majority women (per 2025 ACM research study), and explicitly bans app/product recommendation posts, meaning adult-child caregivers gather there but founders cannot market in-subreddit.Visit"
+            },
+            {
+              "type": "p",
+              "text": "Multiple recent (2026) Reddit threads from adult children explicitly ask how to protect aging parents from scams: r/AgingParents \"how do you handle scam calls\" (10+ comments, 11mo ago), r/eldercare \"Looking for tips to protect an aging parent from phone/online scams\" (30+ comments), r/computerhelp \"how to protect an elderly relative from online scams\" (1 month ago), r/eldercare \"My parents were scammed out of their retirement\" (30+ comments, 4mo ago). Comments recommend single-channel tools (Hiya, Truecaller, Nomorobo, Bitdefender) with no family-cross-channel product named.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/Scams thread \"Older parent scammed for years\" posted one week ago has 730+ comments, showing real-time, high-volume adult-child discussion of parents in long-running scams.Visit"
+            },
+            {
+              "type": "p",
+              "text": "Adult children bring the same question to many different subreddits besides r/AgingParents: r/eldercare, r/personalfinance, r/UKPersonalFinance, r/techforlife, r/computerhelp, r/findareddit, r/Scams. Demand is diffuse and problem-shaped rather than product-shaped.Visit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "whitespace",
+        "kicker": "Whitespace",
+        "data": {
+          "gap": "Six products already fight for this buyer. The real gap is a family dashboard that watches all three channels at once",
+          "wedge": [
+            "Built for the family, not the senior. The paying user and the protected user are different people, so onboarding, alerts, and billing target the adult child."
+          ],
+          "incumbent": {
+            "name": "Aura",
+            "href": "https://www.aura.com/"
+          },
+          "other": []
+        },
+        "more": {
+          "label": "Understand the opening",
+          "title": "The opening.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Two things got much louder in 2025-26: the operating systems and the finance partners. Apple iOS 26 added on-device spam text detection and an Unknown Senders folder; iOS 27 in September 2026 shipped Impersonation Risk Detection, which warns the user at the moment they are about to act on a scam, across channels. Google's Scam Detection in Messages and Phone now flags 5 million+ suspected scam calls and texts every month, uses on-device Gemini Nano for unknown senders, and extended into Take a Message for voicemail. Fake Call Detection spots calls that impersonate a saved contact. All of it is free and on by default or opt-in. A paid monitoring layer on top of iOS and Android now has to beat free, on-device, OS-level judgment, with better permissions than Apple or Google will ever grant a third party. The second shift: Carefull is now bundled free by banks like The Cooperative Bank and partnered with Nationwide, which signals how this market distributes (through the trusted institution, not direct-to-consumer)."
+            },
+            {
+              "type": "p",
+              "text": "Carriers: T-Mobile Scam Shield, AT&T ActiveArmor, Verizon Call Filter. Free on every US line. Block known scam numbers, filter spam texts. $0-$7/mo for premium tiers."
+            },
+            {
+              "type": "p",
+              "text": "Nomorobo: cheapest call blocker. Basic $2.99/mo, Family $79.99/yr for 4 devices. SMS + phishing text included. No email. AARP partner."
+            },
+            {
+              "type": "p",
+              "text": "RoboKiller: biggest app by downloads (10M+). $10-$13/mo per line. Spam call + text block, Answer Bots. Single user, no family alert."
+            },
+            {
+              "type": "p",
+              "text": "Norton Genie and Bitdefender Scamio: free AI chatbots. User pastes in a suspicious message, gets a verdict. On-demand only, not always-on."
+            },
+            {
+              "type": "p",
+              "text": "Carefull: $29.99/mo retail, free via bank partners. Monitors bank accounts for 30+ elder-fraud red flags. Family Circle gets alerts. Finance only, no messages."
+            },
+            {
+              "type": "p",
+              "text": "EverSafe: $7.49-$26.99/mo. Purpose-built for elder financial abuse. Trusted Advocate gets read-only alerts. Ships an email scam monitoring add-on at $5.99/mo per inbox via Catch.ai. AARP award winner."
+            },
+            {
+              "type": "p",
+              "text": "Apple iOS 26-27 and Google Android: free, on-device scam detection across texts, calls, voicemail. Google alone flags 5M+ scam calls and texts per month. Rising each quarter."
+            },
+            {
+              "type": "p",
+              "text": "Your way in: Built for the family, not the senior. The paying user and the protected user are different people, so onboarding, alerts, and billing target the adult child."
+            },
+            {
+              "type": "h",
+              "text": "WHO\u2019S ALREADY IN THE MARKET"
+            }
+          ]
+        }
+      },
+      {
+        "id": "proof",
+        "kicker": "Proof & signals",
+        "data": {
+          "items": [
+            {
+              "text": "RoboKiller has 10M+ total downloads on the App Store and an estimated 20,000 downloads and $2 million revenue in a single recent month (Sensor Tower), ranked #6 in US Utilities revenue. Real spend on single-channel call blocking is already proven.",
+              "source": "APP STORE",
+              "href": "https://app.sensortower.com/overview/1022831885?country=US"
+            },
+            {
+              "text": "RoboKiller on Google Play alone reports 5M+ downloads with 126K reviews and 3.8-star rating (updated Dec 9, 2026). Across both stores the total is 12M+ downloads per RoboKiller's own site.",
+              "source": "GOOGLE PLAY",
+              "href": "https://play.google.com/store/apps/details?id=com.robokiller.app"
+            },
+            {
+              "text": "FTC's October 2026 Protecting Older Consumers report: adults 60+ reported $3.0 billion in fraud losses in 2025, up from $2.4B in 2024 and $600M in 2020 (5x in five years). The FTC estimates true losses between $13.3B and $119.5B.",
+              "source": "FTC",
+              "href": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-issues-annual-report-congress-agencys-actions-protect-older-adults"
+            },
+            {
+              "text": "FTC counted 6,769 six-figure loss reports from adults 60+ in 2025 (up from 1,136 in 2020). Those 6% of loss reports accounted for 70% of the $3B total, meaning catastrophic single incidents drive the headline.",
+              "source": "FTC",
+              "href": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-issues-annual-report-congress-agencys-actions-protect-older-adults"
+            }
+          ]
+        },
+        "more": {
+          "label": "Explore the evidence",
+          "title": "Proof & signals.",
+          "blocks": [
+            {
+              "type": "h",
+              "text": "THE HARD NUMBERS"
+            },
+            {
+              "type": "h",
+              "text": "WHAT THE RESEARCH SAYS"
+            },
+            {
+              "type": "p",
+              "text": "Emotional Frustration Signals"
+            },
+            {
+              "type": "p",
+              "text": "Time-Sensitive Needs"
+            },
+            {
+              "type": "p",
+              "text": "Systemic Barriers"
+            },
+            {
+              "type": "p",
+              "text": "Community Demand & Engagement"
+            },
+            {
+              "type": "p",
+              "text": "The Scam-Blocker for Seniors idea finds support in several concrete proof signals from ongoing market analyses. The rapid increase in elder fraud losses coupled with the growth in the fraud prevention sector indicates a strong demand for targeted solutions. Despite this, there are significant barriers due to privacy concerns and the nascent state of senior-specific scam prevention apps. Community discussions and rising search interest validate the demand, though direct consumer product adoption still needs strong initial validation."
+            }
+          ]
+        }
+      },
+      {
+        "id": "competitors",
+        "kicker": "Who you're up against",
+        "data": {
+          "count": 10,
+          "players": [
+            {
+              "name": "Nomorobo",
+              "incumbent": false,
+              "description": ": cheapest call-blocker in the category.",
+              "href": "https://www.nomorobo.com/"
+            },
+            {
+              "name": "Aura",
+              "incumbent": true,
+              "description": ": broad identity theft + scam call/text screening suite.",
+              "href": "https://www.aura.com/"
+            },
+            {
+              "name": "Carefull",
+              "incumbent": false,
+              "description": ": senior-focused financial monitoring built for the adult child caregiver.",
+              "href": "https://getcarefull.com/"
+            },
+            {
+              "name": "Norton Genie",
+              "incumbent": false,
+              "description": ": free AI-powered scam detector from Norton.",
+              "href": "https://genie.norton.com/"
+            },
+            {
+              "name": "Bitdefender Scamio",
+              "incumbent": false,
+              "description": ": free AI chatbot scam detector.",
+              "href": "https://www.bitdefender.com/en-us/consumer/scamio"
+            },
+            {
+              "name": "RoboKiller",
+              "incumbent": false,
+              "description": ": biggest third-party call/text blocker.",
+              "href": "https://www.robokiller.com/"
+            },
+            {
+              "name": "T-Mobile Scam Shield, AT&T ActiveArmor, Verizon Call Filter",
+              "incumbent": false,
+              "description": "Carriers already give every US mobile customer free scam-call blocking.",
+              "href": "https://www.t-mobile.com/customers/scam-shield"
+            },
+            {
+              "name": "EverSafe",
+              "incumbent": false,
+              "description": ": purpose-built for elder financial abuse, the closest existing product to the family wedge.",
+              "href": "https://www.eversafe.com/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asking",
+        "kicker": "People are asking for it",
+        "data": {
+          "quotes": [
+            {
+              "quote": "\u201cMy (45f) parents (mid-80s), were recently defrauded of almost $9,000. They received a phone call claiming it was their grandson, he had hit a...\u201d",
+              "source": "r/AgingParents \u00b7 OP (45F) on r/AgingParents",
+              "href": "https://www.reddit.com/r/AgingParents/comments/1pq5e6w/parents_defrauded_clueless_and_oblivious_great/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cExhausted trying to tech-proof my elderly dad against these scams.\u201d",
+              "source": "r/eldercare \u00b7 OP on r/eldercare",
+              "href": "https://www.reddit.com/r/eldercare/comments/1tnojq1/exhausted_trying_to_techproof_my_elderly_dad/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cmy mom almost got scammed the same way. Luckily I got it as a scam in time and notified the bank teller and they called the cops immediately. These scammers can care less what happens to us because they'll never get caught.\u201d",
+              "source": "X post by @Mnky_Grl_716 \u00b7 @Mnky_Grl_716",
+              "href": "https://x.com/Mnky_Grl_716/status/2134735105323127056",
+              "platform": "REDDIT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "verdict",
+        "kicker": "The verdict",
+        "data": {
+          "title": "Should you build this?",
+          "build": [
+            "The pain is loud and expensive: adult children post weekly about parents losing $9K to six figures, and the FTC counted 6,769 six-figure loss reports from 60+ adults in 2025, so a $19/mo product to prevent one call pays for itself in a lifetime.",
+            "The timing is sharp: FTC logged 250,000 AI voice-clone complaints in Q1 2026 alone and issued a 'Grandpa, I'm in trouble' alert on Nov 18, so the fear is on the front page right now.",
+            "The incumbent gap is real: Aura Family is close but sells identity theft first, EverSafe is finance-only, Nomorobo is calls-only; nobody owns the three-channel family dashboard with alerts routed to the adult child.",
+            "Distribution is boring but tractable: r/AgingParents has 90.6K subscribers, r/Scams threads pull 700+ comments in a week, and bank fraud teams plus eldercare agencies are a real partnership path worth 50-500 customers each."
+          ],
+          "notBuild": [
+            "Nobody searches for this: every family framing returns 0 US searches per month on Google Ads, so you are doing one-at-a-time acquisition for at least a year with no paid search funnel to buy your way out.",
+            "Apple and Google are the real competitor: iOS 27 Impersonation Risk Detection and Google Scam Detection (5M+ scam messages flagged per month) ship free and on-device, and one family-alert hook in iOS 28 ends the paid wedge.",
+            "Platform rules can kill the install: iOS blocks background Messages and call-audio access, Gmail OAuth full-read scopes are under tightening review, so the cross-channel promise may collapse to email-only on a policy change.",
+            "The parent has to accept the install: every uninstall is a $0 lifetime value and that conversation is awkward, hard to close remotely, and the single biggest churn driver nobody has solved."
+          ]
+        }
+      },
+      {
+        "id": "founderFit",
+        "kicker": "Founder fit",
+        "data": {
+          "title": "Not every good idea is good for you.",
+          "bestFor": [
+            "Technical teams experienced in elder tech",
+            "Founders with cybersecurity backgrounds",
+            "Non-technical founders unfamiliar with elder needs",
+            "Teams lacking cybersecurity expertise"
+          ],
+          "persona": [
+            "Someone 40-55 who already handles tech for a 70+ parent, has shipped a consumer app before, and can stomach a one-at-a-time Reddit-and-partnership grind for 18 months before growth compounds. The founder's own parent is user zero. Bonus if they have a relationship at a regional bank, a credit union fraud team, or an eldercare agency; those partnership calls are the difference between a $120K year-one and a $400K year-one. A pure tech founder with no domain story will lose to Aura on brand and to Apple/Google on default."
+          ],
+          "demands": [
+            {
+              "label": "Distribution",
+              "score": 9.0
+            },
+            {
+              "label": "Trust",
+              "score": 9.0
+            },
+            {
+              "label": "Partnership sales",
+              "score": 8.0
+            },
+            {
+              "label": "Product taste",
+              "score": 6.0
+            },
+            {
+              "label": "Technical",
+              "score": 4.0
+            }
+          ],
+          "reality": [
+            {
+              "label": "FIRST REVENUE",
+              "value": "60-90 days"
+            },
+            {
+              "label": "CAPITAL IN",
+              "value": "$15K-$40K"
+            },
+            {
+              "label": "DIFFICULTY",
+              "value": "High"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valueLadder",
+        "kicker": "What you'd sell",
+        "data": {
+          "title": "The value ladder.",
+          "intro": [
+            "Price slots between Nomorobo Family ($79.99/yr, calls only) and Aura Family ($29-32/mo, 5 adults, identity-focused). Free scan of a parent's Gmail is the lead magnet: one-page report of phishing hits in the last 90 days. Adult child pays and gets alerts."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "tier": "LEAD MAGNET",
+              "name": "Scan My Parent's Inbox",
+              "price": "Free",
+              "description": "OAuth-connect a parent's Gmail once and get a one-page report of phishing emails, clicked links, and active scam threads in the last 90 days."
+            },
+            {
+              "step": 2,
+              "tier": "FRONTEND",
+              "name": "Family Scam Shield",
+              "price": "$19/mo or $179/yr",
+              "description": "One parent across call, text, and email. Alerts route to the adult child's phone. Cheaper than Aura Family, broader than Nomorobo."
+            },
+            {
+              "step": 3,
+              "tier": "CORE",
+              "name": "Family Plus",
+              "price": "$34/mo or $299/yr",
+              "description": "Two parents plus read-only bank monitoring via Plaid for wire and transfer flags. Matches Carefull and EverSafe on finance, adds the message layer."
+            },
+            {
+              "step": 4,
+              "tier": "CONTINUITY",
+              "name": "Concierge Response",
+              "price": "$99 per incident",
+              "description": ""
+            }
+          ]
+        },
+        "more": {
+          "label": "View the full value ladder",
+          "title": "The full value ladder.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "On-call human picks up when a voice-clone or urgent-wire scam triggers. Talks the parent (or the adult child) through the next hour. Priced for the six-figure loss shape of the market."
+            }
+          ]
+        }
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "data": {
+          "title": "If you started today.",
+          "subtitle": "First up.",
+          "paragraphs": [
+            "Nobody is searching for this product yet. Every family-framed query (scam protection for elderly parents, scam blocker app seniors, monitor parents email for scams, family scam alert app) returns 0 US searches per month on Google Ads. Real search volume lives on single-channel generic terms (robocall blocker, 2,400/mo) and on carrier brands (t-mobile scam shield, 9,900/mo). Paid search is not the channel. Google Trends on scam blocker is flat, around 880 searches/mo, peaked in May 2026. Plan for one-at-a-time acquisition, not a pipeline."
+          ]
+        },
+        "more": {
+          "label": "See the detailed plan",
+          "title": null,
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Launch with an MVP app offering real-time scam alerts to protect seniors, uniquely scanning emails and calls. Integrate AI libraries for fast deployment and engage users on Facebook and Reddit. Next, add SMS monitoring within six months to expand features. Ready to revolutionize elder care security?"
+            },
+            {
+              "type": "h",
+              "text": "THE FIRST MOVES"
+            },
+            {
+              "type": "p",
+              "text": "Create detailed wireframes for MVP"
+            },
+            {
+              "type": "p",
+              "text": "Develop initial marketing materials and campaigns"
+            },
+            {
+              "type": "p",
+              "text": "Schedule webinars for lead generation"
+            },
+            {
+              "type": "h",
+              "text": "THE MVP"
+            },
+            {
+              "type": "p",
+              "text": "Create a basic app for email and call scanning with alerts to family members."
+            },
+            {
+              "type": "h",
+              "text": "WHERE THE FIRST USERS COME FROM"
+            },
+            {
+              "type": "p",
+              "text": "Facebook Groups \u00b7 Active communities discuss elder care"
+            },
+            {
+              "type": "p",
+              "text": "Reddit \u00b7 Immediate access to tech-savvy audience"
+            },
+            {
+              "type": "h",
+              "text": "TIMELINE"
+            },
+            {
+              "type": "p",
+              "text": "2-4 weeks"
+            },
+            {
+              "type": "h",
+              "text": "BUDGET"
+            },
+            {
+              "type": "p",
+              "text": "$0-10K"
+            },
+            {
+              "type": "h",
+              "text": "THE MILESTONE"
+            },
+            {
+              "type": "p",
+              "text": "5000 users and 2000 active subscriptions"
+            }
+          ]
+        }
+      },
+      {
+        "id": "napkin",
+        "kicker": "Napkin math",
+        "data": {
+          "title": "Year one, on a napkin.",
+          "intro": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.",
+          "rows": [
+            {
+              "label": "Useful Reddit comments written in 90 days",
+              "value": "120"
+            },
+            {
+              "label": "Free inbox scans started per comment (assumption)",
+              "value": "3"
+            },
+            {
+              "label": "Free scans completed in 90 days",
+              "value": "360"
+            },
+            {
+              "label": "Scan to paid conversion (assumption)",
+              "value": "15%"
+            },
+            {
+              "label": "Paying families after 90 days",
+              "value": "54"
+            },
+            {
+              "label": "Blended price per family per month",
+              "value": "$19"
+            },
+            {
+              "label": "MRR at day 90",
+              "value": "$1,026"
+            },
+            {
+              "label": "Scale comments + content to year one",
+              "value": "500 paying"
+            },
+            {
+              "label": "Blended ARPU (mix of monthly, annual, Plus)",
+              "value": "$17/mo"
+            },
+            {
+              "label": "Year one ARR",
+              "value": "$102K"
+            },
+            {
+              "label": "Concierge incidents (3% of base/mo, assumption)",
+              "value": "180/yr"
+            },
+            {
+              "label": "Concierge revenue at $99",
+              "value": "$17,820"
+            },
+            {
+              "label": "Year one total",
+              "value": "$120K"
+            }
+          ],
+          "summary": [
+            "Four of seven rows are assumptions (scans per comment, scan-to-paid, Plus mix, concierge rate). The real numbers in this plan are price (anchored to Aura/Carefull/Nomorobo pricing pages) and the community sizes (r/AgingParents 90.6K, r/Scams weekly 700+ comment threads). A competent founder lands $90K-$130K ARR in year one if the free inbox scan actually converts above 10%. Below 5%, this is a $30K hobby."
+          ],
+          "ceiling": "$8M-$15M ARR"
+        }
+      }
+    ],
+    "popups": [
+      {
+        "label": "THE CEILING IF IT COMPOUNDS $8M-$15M ARR",
+        "title": "Where the ceiling comes from.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "WHAT $8M ARR TAKES"
+          },
+          {
+            "type": "p",
+            "text": "US adults 60+ who lost money to fraud in 2025 (FTC)"
+          },
+          {
+            "type": "p",
+            "text": "~2M"
+          },
+          {
+            "type": "p",
+            "text": "Share with a concerned adult child (assumption, 40%)"
+          },
+          {
+            "type": "p",
+            "text": "800K"
+          },
+          {
+            "type": "p",
+            "text": "TAM: addressable paying families"
+          },
+          {
+            "type": "p",
+            "text": "800K"
+          },
+          {
+            "type": "p",
+            "text": "5-year realistic penetration (assumption, 2%)"
+          },
+          {
+            "type": "p",
+            "text": "16,000"
+          },
+          {
+            "type": "p",
+            "text": "Core subscription ARR at $19/mo blended"
+          },
+          {
+            "type": "p",
+            "text": "$3.6M"
+          },
+          {
+            "type": "p",
+            "text": "Plus tier mix 25% at +$15/mo uplift"
+          },
+          {
+            "type": "p",
+            "text": "+$720K"
+          },
+          {
+            "type": "p",
+            "text": "Concierge: 3% monthly incident rate at $99"
+          },
+          {
+            "type": "p",
+            "text": "+$570K"
+          },
+          {
+            "type": "p",
+            "text": "Bank/eldercare white-label: 10 partners x 2K accounts x $5/mo"
+          },
+          {
+            "type": "p",
+            "text": "+$1.2M"
+          },
+          {
+            "type": "p",
+            "text": "AARP-style affiliate / member-benefits split"
+          },
+          {
+            "type": "p",
+            "text": "+$400K"
+          },
+          {
+            "type": "p",
+            "text": "Honest ceiling is $6M-$8M ARR on direct + $2M-$4M on white-label + affiliate, call it $8M-$15M ARR at 5-year steady state. Not venture scale on its own, but a strong cash business that an Aura or AARP would pay to buy."
+          },
+          {
+            "type": "h",
+            "text": "THE CEILING"
+          }
+        ]
+      }
+    ],
+    "inlineLinks": [
+      {
+        "text": "Aura",
+        "href": "https://www.aura.com/"
+      },
+      {
+        "text": "FTC via Valtik Studios",
+        "href": "https://www.valtikstudios.com/blog/ai-voice-cloning-scams"
+      },
+      {
+        "text": "FTC consumer alert",
+        "href": "https://conservativedailynews.com/2026/12/grandpa-im-in-trouble-ftc-warns-ai-voice-clones-are-powering-holiday-family-emergency-scams/"
+      },
+      {
+        "text": "Google",
+        "href": "https://www.engadget.com/2286355/android-will-use-gemini-to-warn-you-about-scammy-messages/"
+      },
+      {
+        "text": "AARP Research",
+        "href": "https://www.aarp.org/pri/topics/work-finances-retirement/fraud-consumer-protection/2026-fraud-survey/"
+      },
+      {
+        "text": "APP STORE",
+        "href": "https://app.sensortower.com/overview/1022831885?country=US"
+      },
+      {
+        "text": "GOOGLE PLAY",
+        "href": "https://play.google.com/store/apps/details?id=com.robokiller.app"
+      },
+      {
+        "text": "FTC",
+        "href": "https://www.ftc.gov/news-events/news/press-releases/2026/10/ftc-issues-annual-report-congress-agencys-actions-protect-older-adults"
+      },
+      {
+        "text": "The Startup Ideas Podcast",
+        "href": "https://www.youtube.com/@GregIsenberg"
+      },
+      {
+        "text": "Visit",
+        "href": "https://www.postpone.app/subreddit-lists/parenting-family"
+      }
+    ],
+    "linkCount": 38,
+    "sourceUrl": "https://www.ideabrowser.com/hub/ideas/today"
+  },
+  "rawText": "Home\nBrowse\nAgents\nMy Stuff\nAbout me\nAccelerator\nProjects\nExample project\nConnect your AI\nTool deals\nAbout Ideabrowser\nHelp & training\n\u00a9 2026 Ideabrowser\n\u00b7\nLegal\nToggle Sidebar\nIdea of the Day\n1\nGo Pro\nS\n\nIDEA OF THE DAY\u00b7DEC 26, 2026\n\nPrevious\nBrowse all\nFraud blocker for the inbox, the texts, & the phone\n\nIB Index 6.8\n\u00b7\nB2C \u00b7 SaaS\n\u00b7\n$8M-$15M ARR\n\nCONCEPT MOCKUP\n\nAPP REVENUE\n\n$2M/mo\n\nRoboKiller alone, single-channel call blocker, App Store\n\nWHAT IT DEMANDS\n\nDistribution\nTrust\nPartnership sales\nProduct taste\nTechnical\n\nTHE REALITY\n\nFIRST REVENUE\n60-90 days\nCAPITAL IN\n$15K-$40K\nDIFFICULTY\nHigh\n\nUP AGAINST\n\nAura\n\n: broad identity theft + scam call/text screening suite.\n\n+ 9 more mapped\n\nTHE PITCH\n\nYour mom gets a call. The voice on the other end sounds exactly like your son. He is in jail, he needs $9,000 wired now, do not tell anyone. She wires it. You find out at Sunday dinner. The FTC logged 250,000 AI voice-clone complaints in a single quarter of 2026, up from near-zero two years ago. Adults 60+ lost $3.0 billion to fraud last year, and 6,769 single incidents crossed $100,000. Adult children post the same thread every week in r/AgingParents: 'how do you handle scam calls', 'my dad fell for four scams in three weeks', 'exhausted trying to tech-proof my elderly dad'.\n\nWHO IT'S FOR\n\nAdult children (40-60) of aging parents (70+), especially those living in a different city from the parent, who already handle some tech support for mom or dad and have been scared by a close call or a known loss.\n\nTHE GAP\n\nSix products already fight for this buyer. The real gap is a family dashboard that watches all three channels at once\n\nWHY NOW\n\nThe FTC logged 250,000 AI voice-clone complaints in a single quarter of 2026\n\nAT A GLANCE\n\nApp revenue\n$2M/mo\nPricing\nFree to $99 per incident\nYear one\n$90K-$130K\nCeiling\n$8M-$15M ARR\n\nWHAT YOU SELL\n\nFamily Plus$34/mo or $299/yr\n\nBIGGEST RISK\n\nPlatform rules shut the install down. Apple restricts background access to Messages and call audio on iOS; Gmail OAuth scopes for full-read are under tightenin\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nThe FTC logged 250,000 AI voice-clone complaints in a single quarter of 2026\n\nTwo things changed at the same time this year. First, the attack got cheaper and better. The FTC received 250,000 AI voice cloning complaints in Q1 2026 alone, more than in all of 2024. Average loss per victim is $12,500 and some cases exceed $100,000. The success rate on these calls climbed from 12% in 2024 to 34% in 2026. A scammer needs about 30 seconds of audio from a social media clip to clone a grandchild's voice. On November 18, 2026 the FTC issued a consumer alert on the 'Grandpa, I'm in trouble' call, and the Secret Service followed with its own holiday advisory. Losses for adults 60+ hit $3.0 billion in 2025, up 5x since 2020, and 6,769 six-figure loss reports now drive 70% of that total.\n\nSecond, the defense got cheap too. In October 2026 Google turned on Scam Detection in Google Messages powered by on-device Gemini Nano plus cloud Gemini, and expanded it from Pixel to Samsung Galaxy S26, Motorola, OnePlus, Xiaomi, and others. On December 1 Google added conversational AI Call Screen on Pixel 11+ that answers unknown callers and transcribes them live, and pushed Fake Call Detection worldwide. Apple shipped on-device spam text detection in iOS 26 and Impersonation Risk Detection in iOS 27 (Sept 2026). Both platforms now read messages, judge intent, and intervene in real time, which is exactly the technical capability the family product needs. The adult child who could not watch mom's phone at 2am now has a model that can.\n\nSOURCES\nFTC via Valtik Studios\nFTC consumer alert\nGoogle\nAARP Research\nSee the full timing case\n\nMARKET SNAPSHOT\n\nThe receipts.\n\nPAIN\n\n9/10 SEVERITY\n\n\u201cI've been trying to find something that helps protect older family members from scams, especially as AI and fake websites get more convincing.\u201d\n\nr/UKPersonalFinance\n\n\u201cWe ended up having to switch my in-laws' phones to a child account where we can monitor everything. They've been scammed twice.\u201d\n\nr/AgingParents \u00b7 commenter on r/AgingParents thread\n\n\u201cIn the past three weeks, my 80 year old father has fallen for 4 scams. It is only because he comes to me to ask me how to complete a task.\u201d\n\nr/AgingParents \u00b7 OP on r/AgingParents\n\nAll 9 receipts, and where these people gather\n\nWHITESPACE\n\nMARKET GAP\n\nSix products already fight for this buyer. The real gap is a family dashboard that watches all three channels at once\n\nUnderstand the opening\n\nTHE WEDGE\n\nBuilt for the family, not the senior. The paying user and the protected user are different people, so onboarding, alerts, and billing target the adult child.\n\nThe incumbent to beat: Aura\n\nPROOF & SIGNALS\n\nRoboKiller has 10M+ total downloads on the App Store and an estimated 20,000 downloads and $2 million revenue in a single recent month (Sensor Tower), ranked #6 in US Utilities revenue. Real spend on single-channel call blocking is already proven.\n\nAPP STORE\n\nRoboKiller on Google Play alone reports 5M+ downloads with 126K reviews and 3.8-star rating (updated Dec 9, 2026). Across both stores the total is 12M+ downloads per RoboKiller's own site.\n\nGOOGLE PLAY\n\nFTC's October 2026 Protecting Older Consumers report: adults 60+ reported $3.0 billion in fraud losses in 2025, up from $2.4B in 2024 and $600M in 2020 (5x in five years). The FTC estimates true losses between $13.3B and $119.5B.\n\nFTC\n\nFTC counted 6,769 six-figure loss reports from adults 60+ in 2025 (up from 1,136 in 2020). Those 6% of loss reports accounted for 70% of the $3B total, meaning catastrophic single incidents drive the headline.\n\nFTC\nExplore the evidence\n\nWHO YOU'RE UP AGAINST\n\n10 PLAYERS\n\nNomorobo\n\n: cheapest call-blocker in the category.\n\nAura\n\nINCUMBENT\n\n: broad identity theft + scam call/text screening suite.\n\nCarefull\n\n: senior-focused financial monitoring built for the adult child caregiver.\n\nNorton Genie\n\n: free AI-powered scam detector from Norton.\n\nBitdefender Scamio\n\n: free AI chatbot scam detector.\n\nRoboKiller\n\n: biggest third-party call/text blocker.\n\nT-Mobile Scam Shield, AT&T ActiveArmor, Verizon Call Filter\n\nCarriers already give every US mobile customer free scam-call blocking.\n\nEverSafe\n\n: purpose-built for elder financial abuse, the closest existing product to the family wedge.\n\nPEOPLE ARE ASKING FOR IT\n\nREDDIT\n\n\u201cMy (45f) parents (mid-80s), were recently defrauded of almost $9,000. They received a phone call claiming it was their grandson, he had hit a...\u201d\n\nr/AgingParents \u00b7 OP (45F) on r/AgingParents\n\n\u201cExhausted trying to tech-proof my elderly dad against these scams.\u201d\n\nr/eldercare \u00b7 OP on r/eldercare\n\n\u201cmy mom almost got scammed the same way. Luckily I got it as a scam in time and notified the bank teller and they called the cops immediately. These scammers can care less what happens to us because they'll never get caught.\u201d\n\nX post by @Mnky_Grl_716 \u00b7 @Mnky_Grl_716\n\nTHE VERDICT\n\nShould you build this?\n\nREASONS TO BUILD\n\nThe pain is loud and expensive: adult children post weekly about parents losing $9K to six figures, and the FTC counted 6,769 six-figure loss reports from 60+ adults in 2025, so a $19/mo product to prevent one call pays for itself in a lifetime.\nThe timing is sharp: FTC logged 250,000 AI voice-clone complaints in Q1 2026 alone and issued a 'Grandpa, I'm in trouble' alert on Nov 18, so the fear is on the front page right now.\nThe incumbent gap is real: Aura Family is close but sells identity theft first, EverSafe is finance-only, Nomorobo is calls-only; nobody owns the three-channel family dashboard with alerts routed to the adult child.\nDistribution is boring but tractable: r/AgingParents has 90.6K subscribers, r/Scams threads pull 700+ comments in a week, and bank fraud teams plus eldercare agencies are a real partnership path worth 50-500 customers each.\n\nREASONS TO NOT BUILD\n\nNobody searches for this: every family framing returns 0 US searches per month on Google Ads, so you are doing one-at-a-time acquisition for at least a year with no paid search funnel to buy your way out.\nApple and Google are the real competitor: iOS 27 Impersonation Risk Detection and Google Scam Detection (5M+ scam messages flagged per month) ship free and on-device, and one family-alert hook in iOS 28 ends the paid wedge.\nPlatform rules can kill the install: iOS blocks background Messages and call-audio access, Gmail OAuth full-read scopes are under tightening review, so the cross-channel promise may collapse to email-only on a policy change.\nThe parent has to accept the install: every uninstall is a $0 lifetime value and that conversation is awkward, hard to close remotely, and the single biggest churn driver nobody has solved.\nRoast it with your agent\n\nFOUNDER FIT\n\nNot every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nTechnical teams experienced in elder tech\nFounders with cybersecurity backgrounds\nNon-technical founders unfamiliar with elder needs\nTeams lacking cybersecurity expertise\n\nSomeone 40-55 who already handles tech for a 70+ parent, has shipped a consumer app before, and can stomach a one-at-a-time Reddit-and-partnership grind for 18 months before growth compounds. The founder's own parent is user zero. Bonus if they have a relationship at a regional bank, a credit union fraud team, or an eldercare agency; those partnership calls are the difference between a $120K year-one and a $400K year-one. A pure tech founder with no domain story will lose to Aura on brand and to Apple/Google on default.\n\nWHAT IT DEMANDS\n\nDistribution\n9\nTrust\n9\nPartnership sales\n8\nProduct taste\n6\nTechnical\n4\n\nTHE REALITY\n\nFIRST REVENUE\n\n60-90 days\n\nCAPITAL IN\n\n$15K-$40K\n\nDIFFICULTY\n\nHigh\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card\n\nWHAT YOU'D SELL\n\nThe value ladder.\n\nPrice slots between Nomorobo Family ($79.99/yr, calls only) and Aura Family ($29-32/mo, 5 adults, identity-focused). Free scan of a parent's Gmail is the lead magnet: one-page report of phishing hits in the last 90 days. Adult child pays and gets alerts.\n\n1\n\nLEAD MAGNET\n\nScan My Parent's Inbox(Free)\n\nOAuth-connect a parent's Gmail once and get a one-page report of phishing emails, clicked links, and active scam threads in the last 90 days.\n\n2\n\nFRONTEND\n\nFamily Scam Shield($19/mo or $179/yr)\n\nOne parent across call, text, and email. Alerts route to the adult child's phone. Cheaper than Aura Family, broader than Nomorobo.\n\n3\n\nCORE\n\nFamily Plus($34/mo or $299/yr)\n\nTwo parents plus read-only bank monitoring via Plaid for wire and transfer flags. Matches Carefull and EverSafe on finance, adds the message layer.\n\n4\n\nCONTINUITY\n\nConcierge Response($99 per incident)\n\nView the full value ladder\n\nTHE PLAN\n\nIf you started today.\nFirst up.\n\nNobody is searching for this product yet. Every family-framed query (scam protection for elderly parents, scam blocker app seniors, monitor parents email for scams, family scam alert app) returns 0 US searches per month on Google Ads. Real search volume lives on single-channel generic terms (robocall blocker, 2,400/mo) and on carrier brands (t-mobile scam shield, 9,900/mo). Paid search is not the channel. Google Trends on scam blocker is flat, around 880 searches/mo, peaked in May 2026. Plan for one-at-a-time acquisition, not a pipeline.\n\nSee the detailed plan\nYear one, on a napkin.\nNAPKIN MATH\n\nWhat the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nUseful Reddit comments written in 90 days\n120\nFree inbox scans started per comment (assumption)\n3\nFree scans completed in 90 days\n360\nScan to paid conversion (assumption)\n15%\nPaying families after 90 days\n54\nBlended price per family per month\n$19\nMRR at day 90\n$1,026\nScale comments + content to year one\n500 paying\nBlended ARPU (mix of monthly, annual, Plus)\n$17/mo\nYear one ARR\n$102K\nConcierge incidents (3% of base/mo, assumption)\n180/yr\nConcierge revenue at $99\n$17,820\nYear one total\n$120K\n\nFour of seven rows are assumptions (scans per comment, scan-to-paid, Plus mix, concierge rate). The real numbers in this plan are price (anchored to Aura/Carefull/Nomorobo pricing pages) and the community sizes (r/AgingParents 90.6K, r/Scams weekly 700+ comment threads). A competent founder lands $90K-$130K ARR in year one if the free inbox scan actually converts above 10%. Below 5%, this is a $30K hobby.\n\nTHE CEILING IF IT COMPOUNDS\n$8M-$15M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\nJam on it with your agent.\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 9/10 for \"Fraud blocker for the inbox, the texts, & the\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nWhat'd you think of this idea?\nChef's kiss\nPretty interesting\nYou didn't bring the heat\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nFeature request\nProblem\nI'd like a reply\nSend feedback\nHide this widget on this device\nFeedback",
+  "status": "not_started",
+  "notes": "",
+  "_source_url": "https://www.ideabrowser.com/hub/ideas/today",
+  "_scraped_at": "2026-12-26T13:51:33.121244+00:00",
+  "_crawl_had_errors": true
+}
