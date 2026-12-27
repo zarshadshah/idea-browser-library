@@ -1,0 +1,1186 @@
+{
+  "id": "2026-12-27",
+  "date": "2026-12-27",
+  "title": "Code audit for apps built without a developer",
+  "tagline": "Someone typed a prompt into Lovable, Bolt, or Cursor last month, got a working app, and hooked up Stripe. It looks finished. It is not. RedAccess scanned 380,00...",
+  "badges": [],
+  "description": "Someone typed a prompt into Lovable, Bolt, or Cursor last month, got a working app, and hooked up Stripe. It looks finished. It is not. RedAccess scanned 380,000 vibe-coded apps in May 2026 and found 5,000 leaking real data. A University of Virginia paper this year found that only 10.5% of AI builds that pass functional tests are actually secure. The owner cannot read the code, so they do not know which side of that line they are on.",
+  "scores": {
+    "opportunity": {
+      "score": null,
+      "label": ""
+    },
+    "problem": {
+      "score": null,
+      "label": ""
+    },
+    "feasibility": {
+      "score": null,
+      "label": ""
+    },
+    "whyNow": {
+      "score": null,
+      "label": ""
+    }
+  },
+  "keywords": [],
+  "marketGap": "",
+  "executionPlan": "",
+  "executionDifficulty": {
+    "score": null,
+    "note": ""
+  },
+  "categorization": {
+    "type": null,
+    "market": null,
+    "target": null,
+    "competitor": null
+  },
+  "communitySignals": {},
+  "communitySignalsDetail": "",
+  "communitySignalsRich": {},
+  "otherCommunitiesExtra": {},
+  "businessFitDeep": {},
+  "scoreCardsDeep": {},
+  "valueEquation": "",
+  "marketMatrix": "",
+  "acpFramework": "",
+  "valueLadderDetail": "",
+  "proofSignals": "",
+  "whyNowDetail": "",
+  "keywordAnalysisDetail": "",
+  "newLayoutSections": {
+    "At a Glance": "Community size\n334.5K\nPricing\n$0 to $29/mo per app\nYear one\n$80K-$120K\nCeiling\n$6M-$8M ARR\n\nWHAT YOU SELL\n\nToken Saver Fix Pack$499-$1,500\n\nBIGGEST RISK\n\nLovable, Bolt, or Replit ships a good enough native scanner and makes it free. Lovable already launched a $100 native pentest in March 2026; if the next releas\u2026\n\nInterested?\nAdd to project\nBuild this idea",
+    "Why Now": "RedAccess scanned 380,000 vibe-coded apps in May 2026 and found 5,000 leaking real data\n\nAT A GLANCE\n\nCommunity size\n334.5K\nPricing\n$0 to $29/mo per app\nYear one\n$80K-$120K\nCeiling\n$6M-$8M ARR\n\nWHAT YOU SELL\n\nToken Saver Fix Pack$499-$1,500\n\nBIGGEST RISK\n\nLovable, Bolt, or Replit ships a good enough native scanner and makes it free. Lovable already launched a $100 native pentest in March 2026; if the next releas\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nRedAccess scanned 380,000 vibe-coded apps in May 2026 and found 5,000 leaking real data\n\nThree curves crossed in the first half of 2026 and made the audit a real product, not a scolding.\n\nFirst, the code got AI-written at scale. Sonar's January 2026 survey put AI at 42% of committed code. Google said 75% of new code in April 2026 was AI-generated. Microsoft reported 20 to 30%. Second, the non-technical builder base got huge. Lovable alone hit 8 million users by February 2026, 50 million total projects, and 1 million new projects per week by June, drawing 600 million monthly visits to apps built on the platform. Third, the breach reports moved from one-off anecdotes to systematic counts. Georgia Tech's Vibe Security Radar tracked CVEs directly attributed to AI-generated code climbing from 6 in January 2026 to 15 in February to 35 in March. In May 2026, RedAccess scanned about 380,000 apps built on Lovable, Base44, Replit, and Netlify: 5,000 leaked sensitive data, including medical records, bank financials, and clinical trial statuses. Lovable's own postmortem admitted that for eleven weeks in early 2026, any logged-in user could read the source code and AI chat history of any public project. The Tea app leak in July 2025 (72,000 photos, 13,000 IDs, FBI investigation) was the story a normal owner heard on the news. IBM's 2025 Cost of a Data Breach report now says 20% of organizations have had a breach linked to AI-generated or shadow AI code.",
+    "Proof & Signals": "Existing pricing benchmark: professional code audits run $1,000-$5,000 for small (<20k LOC), $5,000-$15,000 for medium codebases. Vibe-audit-specific packages range $500-$3,000. The Kelley Blue Book layer would sit on top of these.\n\nGOODFIRMS\n\nReddit reference in the boss-hacked-lovable-app thread: 50+ comments, 2 months old, one commenter says they are booking a penetration test before launch. The buyer intent is emerging in the comments, not the search bar.\n\nR/LOVABLE\n\nVeracode's 2025 report tested 100+ LLMs across 80 coding tasks: 45% of AI-generated code contains OWASP Top 10 vulnerabilities. Java hit 70% failure. Cross-site scripting defenses failed 86% of the time, log injection 88%. Two years of model progress did not move the number.\n\nVERACODE GENAI CODE SECURITY REPORT (2025), VIA MOTHASA SUBSTACK SUMMARY\n\nA University of Virginia paper (Dec 2025) found that AI coding agents pass functional tests 61% of the time, but only 10.5% of those passing solutions were actually secure. Multi-round fix-it loops increased critical vulnerabilities by 37% after five iterations.\n\nUNIVERSITY OF VIRGINIA PAPER (DEC 2025), VIA MOTHASA SUMMARY\nExplore the evidence",
+    "Market Snapshot": "The receipts.\n\nPAIN\n\n8/10 SEVERITY\n\n\u201cA lot of people who never wrote a line of code are shipping real products with Lovable, Bolt, v0, Cursor and Replit. Real customers, real revenue, and no idea what is sitting underneath. Not because they were careless. Because nobody built the tools for them.\u2026\u201d\n\n@VladTkDev on X \u00b7 VladTkDev\n\n\u201cThis is the single biggest challenge with vibe coding. The most obvious problem is that they're going to build stuff insecurely. We're due for a very rude awakening.\u201d\n\nSimon Willison via Yahoo/Semafor \u00b7 Simon Willison\n\n\u201cYes you have to get an actual developer to look over the app to make sure everything is correct and secure and make sure to check Supabase.\u201d\n\nr/lovable thread: \"My boss hacked our clients lovable built app in less than...\" \u00b7 r/lovable commenter\n\nAll 8 receipts, and where these people gather",
+    "Whitespace": "MARKET GAP\n\nEight scanners in one week and the agency stack: the gap is a repeat-buyer scorecard, not a one-off report\n\nUnderstand the opening\n\nTHE WEDGE\n\nOwners today have no way to price a fix: coders charge thousands and owners cannot judge fair value. The doctor becomes the Kelley Blue Book for code repairs, and batching fixes saves tokens versus twenty agent loops, so it pays for itself.\n\nThe incumbent to beat: VibeCheck and peers\n\nPROOF & SIGNALS\n\nExisting pricing benchmark: professional code audits run $1,000-$5,000 for small (<20k LOC), $5,000-$15,000 for medium codebases. Vibe-audit-specific packages range $500-$3,000. The Kelley Blue Book layer would sit on top of these.\n\nGOODFIRMS\n\nReddit reference in the boss-hacked-lovable-app thread: 50+ comments, 2 months old, one commenter says they are booking a penetration test before launch. The buyer intent is emerging in the comments, not the search bar.\n\nR/LOVABLE\n\nVeracode's 2025 report tested 100+ LLMs across 80 coding tasks: 45% of AI-generated code contains OWASP Top 10 vulnerabilities. Java hit 70% failure. Cross-site scripting defenses failed 86% of the time, log injection 88%. Two years of model progress did not move the number.\n\nVERACODE GENAI CODE SECURITY REPORT (2025), VIA MOTHASA SUBSTACK SUMMARY\n\nA University of Virginia paper (Dec 2025) found that AI coding agents pass functional tests 61% of the time, but only 10.5% of those passing solutions were actually secure. Multi-round fix-it loops increased critical vulnerabilities by 37% after five iterations.\n\nUNIVERSITY OF VIRGINIA PAPER (DEC 2025), VIA MOTHASA SUMMARY\nExplore the evidence",
+    "Who You're Up Against": "10 PLAYERS\n\nValletta Software\n\nSells a \"Vibe Coding Audit\" from $199, fixed-fee, senior engineer reads repo end to end, buyer-facing summary for fundraising diligence.\n\nSherlock Forensics\n\nSells vibe coding security audits from $1,500 CAD, targeting AI-built SaaS apps for injection flaws, broken auth, exposed APIs, hardcoded secrets across Cursor, Bolt, Lovable, Replit, v0.\n\nVibecode Audit\n\nVibecode-audit.com runs a 20-engineer distributed team offering vibe code audits with 24-48hr turnaround, testimonials from founders who fixed issues in a weekend.\n\nvibecoding.app agency directory\n\nBeesoul offers a structured 12-page vibe code audit from $2,500.\n\nSnyk\n\nSells a developer-first AI security platform.\n\nSonarQube\n\nThe deep-static-analysis incumbent.\n\nUpwork\n\nFreelancers now list productized vibe-code audits.\n\nVibeCheck and peers\n\nINCUMBENT\n\nA crowded SaaS scanner tier has emerged, aimed straight at non-technical vibe-coded app owners.",
+    "People Are Asking For It": "REDDIT\n\n\u201cThe danger with vibe-coded apps is that the app can look finished on the surface while basic security assumptions were never actually checked.\u201d\n\nr/vibecoding thread: \"anyone building apps with AI ever worried about...\" \u00b7 r/vibecoding commenter\n\n\u201cLovable's Security Scan checks if RLS exists, not if it's restrictive. Default-generated policies are often true for everything.\u201d\n\nr/lovable thread: \"6 things that broke when my Lovable apps got their first real users\" \u00b7 r/lovable OP\n\n\u201cIf you're vibe coding with Claude/Cursor/Lovable/Bolt. Everyone talks about SQL injection. Almost nobody talks about the bugs that get exploited every day. When auditing websites these are the issues I repeatedly find: IDOR (users accessing data they\u2026\u201d\n\n@Blauzus on X \u00b7 Blauzus",
+    "The Verdict": "Should you build this?\n\nREASONS TO BUILD\n\nThe pain is measured now, not projected: RedAccess scanned 380,000 vibe-coded apps in May 2026 and found 5,000 leaking sensitive data, and only 10.5% of passing AI builds are actually secure per UVA.\nYou have a captive community of 388,000 owners in r/vibecoding plus r/lovable, and every hacked-app thread pulls 40-150 comments from panicked owners who need exactly this product.\nFive agencies already sell one-off vibe-code audits from $199 to $2,500, which proves the price and the buyer, but none of them sell a per-ship scorecard with a token-priced fix quote, so the wedge is real.\nThe founder does not need a huge team: AI agents run the scans and draft the reports, so a solo security engineer who reads Lovable and Cursor code can ship the scanner in a month and spend the rest of the year on distribution.\n\nREASONS TO NOT BUILD\n\nLovable, Bolt, and Replit are moving on the audit layer themselves; Lovable already launched a $100 native pentest in March 2026, and if the next release covers restrictive-policy checks the platform default eats the wedge.\nOwner-language search is dead: 'AI generated code audit', 'lovable app security', and 'vibe coding security' all return 0 searches per month, so paid acquisition does not work and the founder has to grind Reddit for a year.\nThe buyer may keep flipping back to a developer: developer-language terms like 'AI code review' pull 1,300/mo at $63 CPC, which suggests the paying customer is the developer the owner hires, not the owner themselves.\nThe market is already crowded and the plain-language report is table stakes: four incumbents advertise it verbatim, so without the scorecard-plus-fix-quote layer this is just the ninth scanner in a race to $5/mo.\nRoast it with your agent",
+    "Founder Fit": "Not every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nFounders familiar with AI app deployment\nTeams skilled in user-friendly UX design\nTech-only founders without customer empathy\nFounders new to AI tool integrations\n\nA security-engineer founder who can read a Cursor/Lovable/Bolt codebase in an hour, spot IDOR and exposed secrets on sight, and is willing to spend two hours a day in r/lovable and r/vibecoding replying to hacked-app threads with a scorecard in hand. Second-best fit: an ex-agency operator who has already sold pen-tests and knows how to build a productized fix pipeline. The scanning stack is table stakes now (Snyk, Semgrep, custom rules on Claude Code); the moat is the trust score plus the fix-cost quote nobody else offers. AI leverage covers the scanner build and the report writing. What stays scarce is credibility (a public GitHub of found bugs, a X account that gets cited) and the grind of showing up daily in the two subreddits.\n\nWHAT IT DEMANDS\n\nSecurity depth\n9\nDistribution\n9\nContent\n7\nSales\n5\nCapital\n3\n\nTHE REALITY\n\nFIRST REVENUE\n\n60-90 days\n\nCAPITAL IN\n\n$5K-$15K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card",
+    "What You'd Sell": "The value ladder.\n\nFree scan and public scorecard is the wedge: gets the app into the system and creates the fix-quote list. Charge for fixes, not findings: batched Token Saver pass beats twenty agent loops on token cost. Continuity is per-ship scanning at $29/mo per app, priced against the SaaS scanner tier not per-dev tools.\n\n1\n\nLEAD MAGNET\n\nFree Vibe Risk Score($0)\n\nConnect the repo or paste the URL. Get a 0-100 scorecard and a public security.md, same format every time. Lists every issue with a fix-cost estimate in dollars and tokens.\n\n2\n\nFRONTEND\n\nHuman-Reviewed Audit($299 flat)\n\nA senior engineer reads the top 20 flagged items in 48 hours and writes a plain-language report the owner can hand to a developer or an investor. Priced just above Valletta's $199 entry.\n\n3\n\nCORE\n\nToken Saver Fix Pack($499-$1,500)\n\nBatched fix pass that groups related bugs into one agent run instead of twenty. One flat quote per app, undercuts Sherlock ($1,500 CAD) and Beesoul ($2,500). Owner approves the quote before the run.\n\n4\n\nCONTINUITY\n\nPer-Ship Scorecard($29/mo per app)\n\nView the full value ladder",
+    "The Plan": "If you started today.\nFirst up.\n\nSearch is dead for this product. \"AI generated code audit\" gets 0 searches a month. \"Lovable app security\" gets 0. \"Vibe coding security\" gets 0. The umbrella term \"vibe coding\" gets 110,000 searches but those are people learning to build, not owners looking to get audited. Paid search will not work here yet, and any founder who plans on inbound is going to starve.\n\nSee the detailed plan\nYear one, on a napkin.",
+    "Napkin Math": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nr/vibecoding + r/lovable members (verified)\n388,200\nReddit threads to comment on / week (assumption)\n20\nFree scans run in 90 days (assumption)\n300\nFree-to-paid conversion (assumption)\n8%\nPaying customers in 90 days\n24\nBlended price per paying customer (verified mix)\n$450\nFirst 90-day revenue\n$10,800\nYear-one paying customers (assumption)\n180\nYear-one one-shot revenue\n$81,000\nContinuity subs by month 12 (assumption)\n60 apps\nContinuity ARR at $29/mo/app\n$20,880\nYear-one total revenue\n$100K-$110K\n\nRealistic year one: a founder living in the two subreddits, publishing one hacked-app post-mortem a week, converts 8% of free scans to paid at a $450 blend. Most rows are assumptions; the price points and community sizes are verified. If comment presence does not convert at 8%, cut this in half.\n\nTHE CEILING IF IT COMPOUNDS\n$6M-$8M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 8/10 for \"Code audit for apps built without a developer\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nProblem\nI'd like a reply"
+  },
+  "newLayoutExpandedSections": {
+    "The Full Timing Case": {
+      "text": "7\n/10\nTIMING\n\nThree curves crossed in 2026: 42-75% of new code is AI-written, Lovable hit 8M users and 1M projects/week, and CVEs from AI code went 6-15-35 Jan-Feb-Mar. Counter-signal: Google Trends off the March peak and Lovable's own $100 pentest launched.\n\nThree curves crossed in the first half of 2026 and made the audit a real product, not a scolding.\n\nFirst, the code got AI-written at scale. Sonar's January 2026 survey put AI at 42% of committed code. Google said 75% of new code in April 2026 was AI-generated. Microsoft reported 20 to 30%. Second, the non-technical builder base got huge. Lovable alone hit 8 million users by February 2026, 50 million total projects, and 1 million new projects per week by June, drawing 600 million monthly visits to apps built on the platform. Third, the breach reports moved from one-off anecdotes to systematic counts. Georgia Tech's Vibe Security Radar tracked CVEs directly attributed to AI-generated code climbing from 6 in January 2026 to 15 in February to 35 in March. In May 2026, RedAccess scanned about 380,000 apps built on Lovable, Base44, Replit, and Netlify: 5,000 leaked sensitive data, including medical records, bank financials, and clinical trial statuses. Lovable's own postmortem admitted that for eleven weeks in early 2026, any logged-in user could read the source code and AI chat history of any public project. The Tea app leak in July 2025 (72,000 photos, 13,000 IDs, FBI investigation) was the story a normal owner heard on the news. IBM's 2025 Cost of a Data Breach report now says 20% of organizations have had a breach linked to AI-generated or shadow AI code.\n\nThe honest counter: the window may not stay open long. Google Trends for 'vibe coding' peaked in March 2026 and has drifted down since. The platforms themselves are moving into the audit line. Lovable shipped a built-in $100 pentest in March 2026, and its v2.0 security scan is the default green check most owners will see first. If Lovable, Bolt, and Replit ship a real audit product before an independent scorecard gets to scale, they can bundle the audit with the build and end the discussion. The bet is that platform-native scans check what the platform ships (does RLS exist?) rather than what the app actually leaks (is the policy tight enough?), and that owners will pay a third party they trust to grade the platform, not the platform to grade itself.\n\nTHE SIGNALS\n\n42% of committed code is AI-written (Sonar, Jan 2026). Google: 75% of new code in April 2026.\nLovable: 8M users, 50M projects, 1M new projects per week, 600M monthly visits to apps built on it.\nRedAccess May 2026: 380,000 vibe-coded apps scanned, 5,000 leaking sensitive data.\nGeorgia Tech Vibe Security Radar: CVEs from AI-generated code went 6 (Jan) to 15 (Feb) to 35 (Mar 2026).\nIBM 2025: 20% of organizations reported a breach tied to AI-generated or shadow AI code.\nCounter-signal: Lovable shipped a $100 native pentest in March 2026 and Google Trends for 'vibe coding' is off its March 2026 peak.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "VibeCheck and peers": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k",
+        "uvik.net": "https://uvik.net/blog/ai-code-generation-statistics/",
+        "TechCrunch, Sacra": "https://techcrunch.com/2026/06/09/lovable-says-it-has-hit-500m-in-annualized-revenue-with-1-million-new-projects-a-week/",
+        "vibegraveyard.ai": "https://vibegraveyard.ai/story/redaccess-vibe-coded-apps-380k-data-exposure-study/",
+        "secure.com": "https://www.secure.com/blog/appsec/vibe-coding-security-risks",
+        "\u201cA lot of people who never wrote a line of code are shipping real products with Lovable, Bolt, v0, Cursor and Replit. Real customers, real revenue, and no idea what is sitting underneath. Not because": "https://x.com/VladTkDev/status/2086822095351136462",
+        "\u201cThis is the single biggest challenge with vibe coding. The most obvious problem is that they're going to build stuff insecurely. We're due for a very rude awakening.\u201d\n\nSimon Willison via Yahoo/Semafo": "https://tech.yahoo.com/cybersecurity/articles/hottest-vibe-coding-startup-may-175840430.html",
+        "\u201cYes you have to get an actual developer to look over the app to make sure everything is correct and secure and make sure to check Supabase.\u201d\n\nr/lovable thread: \"My boss hacked our clients lovable bui": "https://www.reddit.com/r/lovable/comments/1tqcw0c/my_boss_hacked_our_clients_lovable_built_app_in/",
+        "GOODFIRMS": "https://www.goodfirms.co/blog/how-much-does-vibe-coding-cost",
+        "R/LOVABLE": "https://www.reddit.com/r/lovable/comments/1tqcw0c/my_boss_hacked_our_clients_lovable_built_app_in/",
+        "VERACODE GENAI CODE SECURITY REPORT (2025), VIA MOTHASA SUBSTACK SUMMARY": "https://mothasa.substack.com/p/vibe-coding-has-a-security-problem",
+        "UNIVERSITY OF VIRGINIA PAPER (DEC 2025), VIA MOTHASA SUMMARY": "https://mothasa.substack.com/p/vibe-coding-has-a-security-problem",
+        "Valletta Software\n\nSells a \"Vibe Coding Audit\" from $199, fixed-fee, senior engineer reads repo end to end, buyer-facing summary for fundraising diligence.": "https://vallettasoftware.com/blog/post/vibe-coding-audit",
+        "Sherlock Forensics\n\nSells vibe coding security audits from $1,500 CAD, targeting AI-built SaaS apps for injection flaws, broken auth, exposed APIs, hardcoded secrets across Cursor, Bolt, Lovable, Repl": "https://www.sherlockforensics.com/pages/vibe-coding-security.html",
+        "Vibecode Audit\n\nVibecode-audit.com runs a 20-engineer distributed team offering vibe code audits with 24-48hr turnaround, testimonials from founders who fixed issues in a weekend.": "https://vibecode-audit.com/",
+        "vibecoding.app agency directory\n\nBeesoul offers a structured 12-page vibe code audit from $2,500.": "https://vibecoding.app/blog/best-vibe-code-audit-agencies",
+        "Snyk\n\nSells a developer-first AI security platform.": "https://snyk.io/plans/",
+        "SonarQube\n\nThe deep-static-analysis incumbent.": "https://www.sonarsource.com/plans-and-pricing/",
+        "Upwork\n\nFreelancers now list productized vibe-code audits.": "https://www.upwork.com/services/product/development-it-an-audit-fix-of-your-ai-generated-vibe-coded-web-app-2038656466676550274",
+        "VibeCheck and peers\n\nINCUMBENT\n\nA crowded SaaS scanner tier has emerged, aimed straight at non-technical vibe-coded app owners.": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k",
+        "\u201cThe danger with vibe-coded apps is that the app can look finished on the surface while basic security assumptions were never actually checked.\u201d\n\nr/vibecoding thread: \"anyone building apps with AI eve": "https://www.reddit.com/r/vibecoding/comments/1ubswpi/anyone_building_apps_with_ai_ever_worried_about/",
+        "\u201cLovable's Security Scan checks if RLS exists, not if it's restrictive. Default-generated policies are often true for everything.\u201d\n\nr/lovable thread: \"6 things that broke when my Lovable apps got thei": "https://www.reddit.com/r/lovable/comments/1t1kkf6/6_things_that_broke_when_my_lovable_apps_got/",
+        "\u201cIf you're vibe coding with Claude/Cursor/Lovable/Bolt. Everyone talks about SQL injection. Almost nobody talks about the bugs that get exploited every day. When auditing websites these are the issues": "https://x.com/Blauzus/status/2085526211816558748"
+      }
+    },
+    "Proof & Signals (Full)": {
+      "text": "THE HARD NUMBERS\n\nExisting pricing benchmark: professional code audits run $1,000-$5,000 for small (<20k LOC), $5,000-$15,000 for medium codebases. Vibe-audit-specific packages range $500-$3,000. The Kelley Blue Book layer would sit on top of these.\n\nGOODFIRMS\n\nReddit reference in the boss-hacked-lovable-app thread: 50+ comments, 2 months old, one commenter says they are booking a penetration test before launch. The buyer intent is emerging in the comments, not the search bar.\n\nR/LOVABLE\n\nVeracode's 2025 report tested 100+ LLMs across 80 coding tasks: 45% of AI-generated code contains OWASP Top 10 vulnerabilities. Java hit 70% failure. Cross-site scripting defenses failed 86% of the time, log injection 88%. Two years of model progress did not move the number.\n\nVERACODE GENAI CODE SECURITY REPORT (2025), VIA MOTHASA SUBSTACK SUMMARY\n\nA University of Virginia paper (Dec 2025) found that AI coding agents pass functional tests 61% of the time, but only 10.5% of those passing solutions were actually secure. Multi-round fix-it loops increased critical vulnerabilities by 37% after five iterations.\n\nUNIVERSITY OF VIRGINIA PAPER (DEC 2025), VIA MOTHASA SUMMARY\n\nPEOPLE ARE ASKING FOR IT\n\n\u201cThe danger with vibe-coded apps is that the app can look finished on the surface while basic security assumptions were never actually checked.\u201d\n\nr/vibecoding thread: \"anyone building apps with AI ever worried about...\" \u00b7 r/vibecoding commenter\n\n\u201cLovable's Security Scan checks if RLS exists, not if it's restrictive. Default-generated policies are often true for everything.\u201d\n\nr/lovable thread: \"6 things that broke when my Lovable apps got their first real users\" \u00b7 r/lovable OP\n\n\u201cIf you're vibe coding with Claude/Cursor/Lovable/Bolt. Everyone talks about SQL injection. Almost nobody talks about the bugs that get exploited every day. When auditing websites these are the issues I repeatedly find: IDOR (users accessing data they\u2026\u201d\n\n@Blauzus on X \u00b7 Blauzus\n\nWHAT THE RESEARCH SAYS\n\nPain Points\nTiming\nBarriers\nCommunity Demand\n\nThe business idea of providing code clarity for non-technical app owners is supported by strong demand signals from the AI development market, yet faces challenges such as potential user apathy and competition from existing platforms. The opportunity exists to capture market share by clearly differentiating through a focus on owner readiness and user-friendly reports.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "VibeCheck and peers": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k",
+        "uvik.net": "https://uvik.net/blog/ai-code-generation-statistics/",
+        "TechCrunch, Sacra": "https://techcrunch.com/2026/06/09/lovable-says-it-has-hit-500m-in-annualized-revenue-with-1-million-new-projects-a-week/",
+        "vibegraveyard.ai": "https://vibegraveyard.ai/story/redaccess-vibe-coded-apps-380k-data-exposure-study/",
+        "secure.com": "https://www.secure.com/blog/appsec/vibe-coding-security-risks",
+        "\u201cA lot of people who never wrote a line of code are shipping real products with Lovable, Bolt, v0, Cursor and Replit. Real customers, real revenue, and no idea what is sitting underneath. Not because": "https://x.com/VladTkDev/status/2086822095351136462",
+        "\u201cThis is the single biggest challenge with vibe coding. The most obvious problem is that they're going to build stuff insecurely. We're due for a very rude awakening.\u201d\n\nSimon Willison via Yahoo/Semafo": "https://tech.yahoo.com/cybersecurity/articles/hottest-vibe-coding-startup-may-175840430.html",
+        "\u201cYes you have to get an actual developer to look over the app to make sure everything is correct and secure and make sure to check Supabase.\u201d\n\nr/lovable thread: \"My boss hacked our clients lovable bui": "https://www.reddit.com/r/lovable/comments/1tqcw0c/my_boss_hacked_our_clients_lovable_built_app_in/",
+        "GOODFIRMS": "https://www.goodfirms.co/blog/how-much-does-vibe-coding-cost",
+        "R/LOVABLE": "https://www.reddit.com/r/lovable/comments/1tqcw0c/my_boss_hacked_our_clients_lovable_built_app_in/",
+        "VERACODE GENAI CODE SECURITY REPORT (2025), VIA MOTHASA SUBSTACK SUMMARY": "https://mothasa.substack.com/p/vibe-coding-has-a-security-problem",
+        "UNIVERSITY OF VIRGINIA PAPER (DEC 2025), VIA MOTHASA SUMMARY": "https://mothasa.substack.com/p/vibe-coding-has-a-security-problem",
+        "Valletta Software\n\nSells a \"Vibe Coding Audit\" from $199, fixed-fee, senior engineer reads repo end to end, buyer-facing summary for fundraising diligence.": "https://vallettasoftware.com/blog/post/vibe-coding-audit",
+        "Sherlock Forensics\n\nSells vibe coding security audits from $1,500 CAD, targeting AI-built SaaS apps for injection flaws, broken auth, exposed APIs, hardcoded secrets across Cursor, Bolt, Lovable, Repl": "https://www.sherlockforensics.com/pages/vibe-coding-security.html",
+        "Vibecode Audit\n\nVibecode-audit.com runs a 20-engineer distributed team offering vibe code audits with 24-48hr turnaround, testimonials from founders who fixed issues in a weekend.": "https://vibecode-audit.com/",
+        "vibecoding.app agency directory\n\nBeesoul offers a structured 12-page vibe code audit from $2,500.": "https://vibecoding.app/blog/best-vibe-code-audit-agencies",
+        "Snyk\n\nSells a developer-first AI security platform.": "https://snyk.io/plans/",
+        "SonarQube\n\nThe deep-static-analysis incumbent.": "https://www.sonarsource.com/plans-and-pricing/",
+        "Upwork\n\nFreelancers now list productized vibe-code audits.": "https://www.upwork.com/services/product/development-it-an-audit-fix-of-your-ai-generated-vibe-coded-web-app-2038656466676550274",
+        "VibeCheck and peers\n\nINCUMBENT\n\nA crowded SaaS scanner tier has emerged, aimed straight at non-technical vibe-coded app owners.": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k",
+        "\u201cThe danger with vibe-coded apps is that the app can look finished on the surface while basic security assumptions were never actually checked.\u201d\n\nr/vibecoding thread: \"anyone building apps with AI eve": "https://www.reddit.com/r/vibecoding/comments/1ubswpi/anyone_building_apps_with_ai_ever_worried_about/",
+        "\u201cLovable's Security Scan checks if RLS exists, not if it's restrictive. Default-generated policies are often true for everything.\u201d\n\nr/lovable thread: \"6 things that broke when my Lovable apps got thei": "https://www.reddit.com/r/lovable/comments/1t1kkf6/6_things_that_broke_when_my_lovable_apps_got/",
+        "\u201cIf you're vibe coding with Claude/Cursor/Lovable/Bolt. Everyone talks about SQL injection. Almost nobody talks about the bugs that get exploited every day. When auditing websites these are the issues": "https://x.com/Blauzus/status/2085526211816558748"
+      }
+    },
+    "The Opening (Full Market Analysis)": {
+      "text": "The vibe-code audit market is already crowded. It splits into three tiers, and each tier is filling in fast.\n\nThe low tier is the exploding SaaS scanner set. A March 2026 dev.to review counted eight named scanners for vibe-coded apps, up from three the week before. Names include VibeCheck, Vibe App Scanner, Aikido, ChakraView, and amihackable.dev. Typical price ladder: $5 for a quick scan, $14 for a deep report, $29 per month for ongoing monitoring. This is exactly the buyer the idea targets, and the price point is already set below what a usage-based token-linked model can charge.\n\nThe high tier is the developer-team platform. Snyk sells to developers at $25 per contributing dev per month with an AI-agent security product launched at RSAC 2026. SonarQube sells to engineering orgs at $34 per month for cloud or $2,500 per year self-hosted. Neither is aimed at a non-technical Lovable owner, so they matter as sales-cycle context, not head-to-head.\n\nThe platforms themselves have entered the game. Lovable shipped built-in security scanning in version 2.0. Owners already know from Reddit that the built-in scan checks whether Row Level Security exists but not whether the policy is restrictive. The incumbent scan misses the real bugs, which is a real wedge, but it also means the buyer sees a green check inside Lovable and does not go looking for a paid tool.\n\nFreelancers own the fix side. Upwork lists productized vibe-code audit gigs from software architects with a 10+ year background, tiered as audit only, audit plus 3 fixes, or audit plus 7 fixes. Fiverr ran a full campaign around vibe-coded app rescue. Freelance pricing sits between the SaaS scanners and the agencies at $100 to $500 per gig, with the fix work priced separately.\n\nThe gap. Every product in the market is a one-off report. Scanner, agency, freelancer: buy the scan, get the PDF, go fix or hire. The idea's real wedge is the part nobody sells yet: a repeat-buyer scorecard that lives on top of the repo, updates on every ship, quotes each fix in tokens or dollars against a batched agent run, and stays with the app as it grows. Beesoul, Snyk, or Lovable itself could bolt this on in a quarter if a solo founder proves the format sells. The window is the six months before that happens.\n\nLow tier ($5-$29/mo, SaaS scanners): VibeCheck, Aikido, ChakraView, amihackable.dev, Vibe App Scanner. Same buyer, price already set below the token-linked model.\n\nMid tier ($199-$3,000 flat): Valletta $199+, Sherlock Forensics $1,500 CAD, Beesoul $2,500+, Varyence $2,500+, Vibecode-audit.com 24-48h. Beesoul already owns the reference-standard slot in listicles.\n\nHigh tier ($25-$50 per dev per month): Snyk and SonarQube. Wrong buyer, but they set the ceiling and can drop down if the segment gets big enough.\n\nPlatform-native ($0): Lovable added security scanning in v2.0. Checks the wrong thing, but it is the default green check the owner sees first.\n\nFreelance/marketplace ($100-$500 per gig): Upwork productized audits, Fiverr rescue campaigns, solo operators like Damian Galarza with follow-on retainers. Fix work is priced separately by the hour.\n\nReal gap: nobody sells a per-ship scorecard priced against the cost of the fix. Every offer today is one-off; no one has the Kelley Blue Book layer that quotes a fair fix price the owner can pay in tokens or credits.\n\nYour way in: Owners today have no way to price a fix: coders charge thousands and owners cannot judge fair value. The doctor becomes the Kelley Blue Book for code repairs, and batching fixes saves tokens versus twenty agent loops, so it pays for itself.\n\nThe incumbent to beat: VibeCheck and peers\n\nWHO\u2019S ALREADY IN THE MARKET\n\nValletta Software\n\nSells a \"Vibe Coding Audit\" from $199, fixed-fee, senior engineer reads repo end to end, buyer-facing summary for fundraising diligence.\n\nSherlock Forensics\n\nSells vibe coding security audits from $1,500 CAD, targeting AI-built SaaS apps for injection flaws, broken auth, exposed APIs, hardcoded secrets across Cursor, Bolt, Lovable, Replit, v0.\n\nVibecode Audit\n\nVibecode-audit.com runs a 20-engineer distributed team offering vibe code audits with 24-48hr turnaround, testimonials from founders who fixed issues in a weekend.\n\nvibecoding.app agency directory\n\nBeesoul offers a structured 12-page vibe code audit from $2,500.\n\nSnyk\n\nSells a developer-first AI security platform.\n\nSonarQube\n\nThe deep-static-analysis incumbent.\n\nUpwork\n\nFreelancers now list productized vibe-code audits.\n\nVibeCheck and peers\n\nINCUMBENT\n\nA crowded SaaS scanner tier has emerged, aimed straight at non-technical vibe-coded app owners.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "VibeCheck and peers": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k",
+        "uvik.net": "https://uvik.net/blog/ai-code-generation-statistics/",
+        "TechCrunch, Sacra": "https://techcrunch.com/2026/06/09/lovable-says-it-has-hit-500m-in-annualized-revenue-with-1-million-new-projects-a-week/",
+        "vibegraveyard.ai": "https://vibegraveyard.ai/story/redaccess-vibe-coded-apps-380k-data-exposure-study/",
+        "secure.com": "https://www.secure.com/blog/appsec/vibe-coding-security-risks",
+        "\u201cA lot of people who never wrote a line of code are shipping real products with Lovable, Bolt, v0, Cursor and Replit. Real customers, real revenue, and no idea what is sitting underneath. Not because": "https://x.com/VladTkDev/status/2086822095351136462",
+        "\u201cThis is the single biggest challenge with vibe coding. The most obvious problem is that they're going to build stuff insecurely. We're due for a very rude awakening.\u201d\n\nSimon Willison via Yahoo/Semafo": "https://tech.yahoo.com/cybersecurity/articles/hottest-vibe-coding-startup-may-175840430.html",
+        "\u201cYes you have to get an actual developer to look over the app to make sure everything is correct and secure and make sure to check Supabase.\u201d\n\nr/lovable thread: \"My boss hacked our clients lovable bui": "https://www.reddit.com/r/lovable/comments/1tqcw0c/my_boss_hacked_our_clients_lovable_built_app_in/",
+        "GOODFIRMS": "https://www.goodfirms.co/blog/how-much-does-vibe-coding-cost",
+        "R/LOVABLE": "https://www.reddit.com/r/lovable/comments/1tqcw0c/my_boss_hacked_our_clients_lovable_built_app_in/",
+        "VERACODE GENAI CODE SECURITY REPORT (2025), VIA MOTHASA SUBSTACK SUMMARY": "https://mothasa.substack.com/p/vibe-coding-has-a-security-problem",
+        "UNIVERSITY OF VIRGINIA PAPER (DEC 2025), VIA MOTHASA SUMMARY": "https://mothasa.substack.com/p/vibe-coding-has-a-security-problem",
+        "Valletta Software\n\nSells a \"Vibe Coding Audit\" from $199, fixed-fee, senior engineer reads repo end to end, buyer-facing summary for fundraising diligence.": "https://vallettasoftware.com/blog/post/vibe-coding-audit",
+        "Sherlock Forensics\n\nSells vibe coding security audits from $1,500 CAD, targeting AI-built SaaS apps for injection flaws, broken auth, exposed APIs, hardcoded secrets across Cursor, Bolt, Lovable, Repl": "https://www.sherlockforensics.com/pages/vibe-coding-security.html",
+        "Vibecode Audit\n\nVibecode-audit.com runs a 20-engineer distributed team offering vibe code audits with 24-48hr turnaround, testimonials from founders who fixed issues in a weekend.": "https://vibecode-audit.com/",
+        "vibecoding.app agency directory\n\nBeesoul offers a structured 12-page vibe code audit from $2,500.": "https://vibecoding.app/blog/best-vibe-code-audit-agencies",
+        "Snyk\n\nSells a developer-first AI security platform.": "https://snyk.io/plans/",
+        "SonarQube\n\nThe deep-static-analysis incumbent.": "https://www.sonarsource.com/plans-and-pricing/",
+        "Upwork\n\nFreelancers now list productized vibe-code audits.": "https://www.upwork.com/services/product/development-it-an-audit-fix-of-your-ai-generated-vibe-coded-web-app-2038656466676550274",
+        "VibeCheck and peers\n\nINCUMBENT\n\nA crowded SaaS scanner tier has emerged, aimed straight at non-technical vibe-coded app owners.": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k",
+        "\u201cThe danger with vibe-coded apps is that the app can look finished on the surface while basic security assumptions were never actually checked.\u201d\n\nr/vibecoding thread: \"anyone building apps with AI eve": "https://www.reddit.com/r/vibecoding/comments/1ubswpi/anyone_building_apps_with_ai_ever_worried_about/",
+        "\u201cLovable's Security Scan checks if RLS exists, not if it's restrictive. Default-generated policies are often true for everything.\u201d\n\nr/lovable thread: \"6 things that broke when my Lovable apps got thei": "https://www.reddit.com/r/lovable/comments/1t1kkf6/6_things_that_broke_when_my_lovable_apps_got/",
+        "\u201cIf you're vibe coding with Claude/Cursor/Lovable/Bolt. Everyone talks about SQL injection. Almost nobody talks about the bugs that get exploited every day. When auditing websites these are the issues": "https://x.com/Blauzus/status/2085526211816558748"
+      }
+    },
+    "The Detailed Plan": {
+      "text": "Launch with an MVP delivering plain-English code reviews for non-tech founders, integrating with major platforms for quick insights. Target with LinkedIn Ads and forum engagement to gain traction, then expand features for error detection and cost predictions. Ready to revolutionize app ownership understanding?\n\nTHE FIRST MOVES\n\n1\nDevelop the MVP with essential features\n2\nLaunch initial LinkedIn marketing campaign\n3\nSet up a feedback loop with early users for improvements\n\nTHE MVP\n\nProvide basic code review in plain-English reports via SaaS integration, targeting key platforms.\n\nWHERE THE FIRST USERS COME FROM\n\nLinkedIn Ads \u00b7 Direct reach to tech-focused professionals and entrepreneurs\n\nReddit and GitHub forums \u00b7 Engagement with relevant communities\n\nWebinar partnerships \u00b7 Leverage existing educational platforms\n\nTIMELINE\n\n2-4 weeks\n\nBUDGET\n\n$0-10K\n\nTHE MILESTONE\n\nAchieve 5,000 active subscriptions and establish 10 strategic partnerships with tech agencies\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "VibeCheck and peers": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k",
+        "uvik.net": "https://uvik.net/blog/ai-code-generation-statistics/",
+        "TechCrunch, Sacra": "https://techcrunch.com/2026/06/09/lovable-says-it-has-hit-500m-in-annualized-revenue-with-1-million-new-projects-a-week/",
+        "vibegraveyard.ai": "https://vibegraveyard.ai/story/redaccess-vibe-coded-apps-380k-data-exposure-study/",
+        "secure.com": "https://www.secure.com/blog/appsec/vibe-coding-security-risks",
+        "\u201cA lot of people who never wrote a line of code are shipping real products with Lovable, Bolt, v0, Cursor and Replit. Real customers, real revenue, and no idea what is sitting underneath. Not because": "https://x.com/VladTkDev/status/2086822095351136462",
+        "\u201cThis is the single biggest challenge with vibe coding. The most obvious problem is that they're going to build stuff insecurely. We're due for a very rude awakening.\u201d\n\nSimon Willison via Yahoo/Semafo": "https://tech.yahoo.com/cybersecurity/articles/hottest-vibe-coding-startup-may-175840430.html",
+        "\u201cYes you have to get an actual developer to look over the app to make sure everything is correct and secure and make sure to check Supabase.\u201d\n\nr/lovable thread: \"My boss hacked our clients lovable bui": "https://www.reddit.com/r/lovable/comments/1tqcw0c/my_boss_hacked_our_clients_lovable_built_app_in/",
+        "GOODFIRMS": "https://www.goodfirms.co/blog/how-much-does-vibe-coding-cost",
+        "R/LOVABLE": "https://www.reddit.com/r/lovable/comments/1tqcw0c/my_boss_hacked_our_clients_lovable_built_app_in/",
+        "VERACODE GENAI CODE SECURITY REPORT (2025), VIA MOTHASA SUBSTACK SUMMARY": "https://mothasa.substack.com/p/vibe-coding-has-a-security-problem",
+        "UNIVERSITY OF VIRGINIA PAPER (DEC 2025), VIA MOTHASA SUMMARY": "https://mothasa.substack.com/p/vibe-coding-has-a-security-problem",
+        "Valletta Software\n\nSells a \"Vibe Coding Audit\" from $199, fixed-fee, senior engineer reads repo end to end, buyer-facing summary for fundraising diligence.": "https://vallettasoftware.com/blog/post/vibe-coding-audit",
+        "Sherlock Forensics\n\nSells vibe coding security audits from $1,500 CAD, targeting AI-built SaaS apps for injection flaws, broken auth, exposed APIs, hardcoded secrets across Cursor, Bolt, Lovable, Repl": "https://www.sherlockforensics.com/pages/vibe-coding-security.html",
+        "Vibecode Audit\n\nVibecode-audit.com runs a 20-engineer distributed team offering vibe code audits with 24-48hr turnaround, testimonials from founders who fixed issues in a weekend.": "https://vibecode-audit.com/",
+        "vibecoding.app agency directory\n\nBeesoul offers a structured 12-page vibe code audit from $2,500.": "https://vibecoding.app/blog/best-vibe-code-audit-agencies",
+        "Snyk\n\nSells a developer-first AI security platform.": "https://snyk.io/plans/",
+        "SonarQube\n\nThe deep-static-analysis incumbent.": "https://www.sonarsource.com/plans-and-pricing/",
+        "Upwork\n\nFreelancers now list productized vibe-code audits.": "https://www.upwork.com/services/product/development-it-an-audit-fix-of-your-ai-generated-vibe-coded-web-app-2038656466676550274",
+        "VibeCheck and peers\n\nINCUMBENT\n\nA crowded SaaS scanner tier has emerged, aimed straight at non-technical vibe-coded app owners.": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k",
+        "\u201cThe danger with vibe-coded apps is that the app can look finished on the surface while basic security assumptions were never actually checked.\u201d\n\nr/vibecoding thread: \"anyone building apps with AI eve": "https://www.reddit.com/r/vibecoding/comments/1ubswpi/anyone_building_apps_with_ai_ever_worried_about/",
+        "\u201cLovable's Security Scan checks if RLS exists, not if it's restrictive. Default-generated policies are often true for everything.\u201d\n\nr/lovable thread: \"6 things that broke when my Lovable apps got thei": "https://www.reddit.com/r/lovable/comments/1t1kkf6/6_things_that_broke_when_my_lovable_apps_got/",
+        "\u201cIf you're vibe coding with Claude/Cursor/Lovable/Bolt. Everyone talks about SQL injection. Almost nobody talks about the bugs that get exploited every day. When auditing websites these are the issues": "https://x.com/Blauzus/status/2085526211816558748"
+      }
+    },
+    "The Full Value Ladder": {
+      "text": "1\n\nLEAD MAGNET\n\nFree Vibe Risk Score($0)\n\nConnect the repo or paste the URL. Get a 0-100 scorecard and a public security.md, same format every time. Lists every issue with a fix-cost estimate in dollars and tokens.\n\n2\n\nFRONTEND\n\nHuman-Reviewed Audit($299 flat)\n\nA senior engineer reads the top 20 flagged items in 48 hours and writes a plain-language report the owner can hand to a developer or an investor. Priced just above Valletta's $199 entry.\n\n3\n\nCORE\n\nToken Saver Fix Pack($499-$1,500)\n\nBatched fix pass that groups related bugs into one agent run instead of twenty. One flat quote per app, undercuts Sherlock ($1,500 CAD) and Beesoul ($2,500). Owner approves the quote before the run.\n\n4\n\nCONTINUITY\n\nPer-Ship Scorecard($29/mo per app)\n\nRuns on every PR, updates the security.md, flags new bugs with a fresh fix quote. Sits at the top of the $5-$29 SaaS scanner tier, sold per app not per developer.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "VibeCheck and peers": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k",
+        "uvik.net": "https://uvik.net/blog/ai-code-generation-statistics/",
+        "TechCrunch, Sacra": "https://techcrunch.com/2026/06/09/lovable-says-it-has-hit-500m-in-annualized-revenue-with-1-million-new-projects-a-week/",
+        "vibegraveyard.ai": "https://vibegraveyard.ai/story/redaccess-vibe-coded-apps-380k-data-exposure-study/",
+        "secure.com": "https://www.secure.com/blog/appsec/vibe-coding-security-risks",
+        "\u201cA lot of people who never wrote a line of code are shipping real products with Lovable, Bolt, v0, Cursor and Replit. Real customers, real revenue, and no idea what is sitting underneath. Not because": "https://x.com/VladTkDev/status/2086822095351136462",
+        "\u201cThis is the single biggest challenge with vibe coding. The most obvious problem is that they're going to build stuff insecurely. We're due for a very rude awakening.\u201d\n\nSimon Willison via Yahoo/Semafo": "https://tech.yahoo.com/cybersecurity/articles/hottest-vibe-coding-startup-may-175840430.html",
+        "\u201cYes you have to get an actual developer to look over the app to make sure everything is correct and secure and make sure to check Supabase.\u201d\n\nr/lovable thread: \"My boss hacked our clients lovable bui": "https://www.reddit.com/r/lovable/comments/1tqcw0c/my_boss_hacked_our_clients_lovable_built_app_in/",
+        "GOODFIRMS": "https://www.goodfirms.co/blog/how-much-does-vibe-coding-cost",
+        "R/LOVABLE": "https://www.reddit.com/r/lovable/comments/1tqcw0c/my_boss_hacked_our_clients_lovable_built_app_in/",
+        "VERACODE GENAI CODE SECURITY REPORT (2025), VIA MOTHASA SUBSTACK SUMMARY": "https://mothasa.substack.com/p/vibe-coding-has-a-security-problem",
+        "UNIVERSITY OF VIRGINIA PAPER (DEC 2025), VIA MOTHASA SUMMARY": "https://mothasa.substack.com/p/vibe-coding-has-a-security-problem",
+        "Valletta Software\n\nSells a \"Vibe Coding Audit\" from $199, fixed-fee, senior engineer reads repo end to end, buyer-facing summary for fundraising diligence.": "https://vallettasoftware.com/blog/post/vibe-coding-audit",
+        "Sherlock Forensics\n\nSells vibe coding security audits from $1,500 CAD, targeting AI-built SaaS apps for injection flaws, broken auth, exposed APIs, hardcoded secrets across Cursor, Bolt, Lovable, Repl": "https://www.sherlockforensics.com/pages/vibe-coding-security.html",
+        "Vibecode Audit\n\nVibecode-audit.com runs a 20-engineer distributed team offering vibe code audits with 24-48hr turnaround, testimonials from founders who fixed issues in a weekend.": "https://vibecode-audit.com/",
+        "vibecoding.app agency directory\n\nBeesoul offers a structured 12-page vibe code audit from $2,500.": "https://vibecoding.app/blog/best-vibe-code-audit-agencies",
+        "Snyk\n\nSells a developer-first AI security platform.": "https://snyk.io/plans/",
+        "SonarQube\n\nThe deep-static-analysis incumbent.": "https://www.sonarsource.com/plans-and-pricing/",
+        "Upwork\n\nFreelancers now list productized vibe-code audits.": "https://www.upwork.com/services/product/development-it-an-audit-fix-of-your-ai-generated-vibe-coded-web-app-2038656466676550274",
+        "VibeCheck and peers\n\nINCUMBENT\n\nA crowded SaaS scanner tier has emerged, aimed straight at non-technical vibe-coded app owners.": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k",
+        "\u201cThe danger with vibe-coded apps is that the app can look finished on the surface while basic security assumptions were never actually checked.\u201d\n\nr/vibecoding thread: \"anyone building apps with AI eve": "https://www.reddit.com/r/vibecoding/comments/1ubswpi/anyone_building_apps_with_ai_ever_worried_about/",
+        "\u201cLovable's Security Scan checks if RLS exists, not if it's restrictive. Default-generated policies are often true for everything.\u201d\n\nr/lovable thread: \"6 things that broke when my Lovable apps got thei": "https://www.reddit.com/r/lovable/comments/1t1kkf6/6_things_that_broke_when_my_lovable_apps_got/",
+        "\u201cIf you're vibe coding with Claude/Cursor/Lovable/Bolt. Everyone talks about SQL injection. Almost nobody talks about the bugs that get exploited every day. When auditing websites these are the issues": "https://x.com/Blauzus/status/2085526211816558748"
+      }
+    }
+  },
+  "glancePopups": {
+    "THE CEILING IF IT COMPOUNDS $6M-$8M ARR": {
+      "text": "Where the ceiling comes from.\nWHAT $6M ARR TAKES\nLovable users alone (verified, Feb 2026)\n8,000,000\nNew projects per week on Lovable (verified)\n1,000,000\nApps with real users and revenue (assumption 2%)\n160,000\nServiceable owners across all platforms (assumption)\n300,000\nPaid audit penetration at ceiling (assumption 3%)\n9,000 apps\nOne-shot audit revenue at $500 average\n$4.5M\nContinuity subs at 30% attach, $29/mo\n$940K ARR\nPlatform partnership (Lovable/Bolt rev-share)\n$500K-$1M\nBatched fix Token Saver upsell (30% take)\n$800K\nBlended annual ceiling\n$6M-$8M\nCeiling is set by the number of vibe-coded apps that reach paying-user status, not by the total user count. Base44/Replit/Bolt/Lovable together give a serviceable pool near 300K owners; 3% paid penetration is the realistic upper edge. A platform deal is the swing factor: with Lovable rev-share, ceiling roughly doubles.\nTHE CEILING\nTHE NEXT STEP\nIf you're serious about building a cash-flowing business.",
+      "links": {
+        "VibeCheck and peers": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k",
+        "uvik.net": "https://uvik.net/blog/ai-code-generation-statistics/",
+        "TechCrunch, Sacra": "https://techcrunch.com/2026/06/09/lovable-says-it-has-hit-500m-in-annualized-revenue-with-1-million-new-projects-a-week/",
+        "vibegraveyard.ai": "https://vibegraveyard.ai/story/redaccess-vibe-coded-apps-380k-data-exposure-study/",
+        "secure.com": "https://www.secure.com/blog/appsec/vibe-coding-security-risks",
+        "\u201cA lot of people who never wrote a line of code are shipping real products with Lovable, Bolt, v0, Cursor and Replit. Real customers, real revenue, and no idea what is sitting underneath. Not because": "https://x.com/VladTkDev/status/2086822095351136462",
+        "\u201cThis is the single biggest challenge with vibe coding. The most obvious problem is that they're going to build stuff insecurely. We're due for a very rude awakening.\u201d\n\nSimon Willison via Yahoo/Semafo": "https://tech.yahoo.com/cybersecurity/articles/hottest-vibe-coding-startup-may-175840430.html",
+        "\u201cYes you have to get an actual developer to look over the app to make sure everything is correct and secure and make sure to check Supabase.\u201d\n\nr/lovable thread: \"My boss hacked our clients lovable bui": "https://www.reddit.com/r/lovable/comments/1tqcw0c/my_boss_hacked_our_clients_lovable_built_app_in/",
+        "GOODFIRMS": "https://www.goodfirms.co/blog/how-much-does-vibe-coding-cost",
+        "R/LOVABLE": "https://www.reddit.com/r/lovable/comments/1tqcw0c/my_boss_hacked_our_clients_lovable_built_app_in/",
+        "VERACODE GENAI CODE SECURITY REPORT (2025), VIA MOTHASA SUBSTACK SUMMARY": "https://mothasa.substack.com/p/vibe-coding-has-a-security-problem",
+        "UNIVERSITY OF VIRGINIA PAPER (DEC 2025), VIA MOTHASA SUMMARY": "https://mothasa.substack.com/p/vibe-coding-has-a-security-problem",
+        "Valletta Software\n\nSells a \"Vibe Coding Audit\" from $199, fixed-fee, senior engineer reads repo end to end, buyer-facing summary for fundraising diligence.": "https://vallettasoftware.com/blog/post/vibe-coding-audit",
+        "Sherlock Forensics\n\nSells vibe coding security audits from $1,500 CAD, targeting AI-built SaaS apps for injection flaws, broken auth, exposed APIs, hardcoded secrets across Cursor, Bolt, Lovable, Repl": "https://www.sherlockforensics.com/pages/vibe-coding-security.html",
+        "Vibecode Audit\n\nVibecode-audit.com runs a 20-engineer distributed team offering vibe code audits with 24-48hr turnaround, testimonials from founders who fixed issues in a weekend.": "https://vibecode-audit.com/",
+        "vibecoding.app agency directory\n\nBeesoul offers a structured 12-page vibe code audit from $2,500.": "https://vibecoding.app/blog/best-vibe-code-audit-agencies",
+        "Snyk\n\nSells a developer-first AI security platform.": "https://snyk.io/plans/",
+        "SonarQube\n\nThe deep-static-analysis incumbent.": "https://www.sonarsource.com/plans-and-pricing/",
+        "Upwork\n\nFreelancers now list productized vibe-code audits.": "https://www.upwork.com/services/product/development-it-an-audit-fix-of-your-ai-generated-vibe-coded-web-app-2038656466676550274",
+        "VibeCheck and peers\n\nINCUMBENT\n\nA crowded SaaS scanner tier has emerged, aimed straight at non-technical vibe-coded app owners.": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k",
+        "\u201cThe danger with vibe-coded apps is that the app can look finished on the surface while basic security assumptions were never actually checked.\u201d\n\nr/vibecoding thread: \"anyone building apps with AI eve": "https://www.reddit.com/r/vibecoding/comments/1ubswpi/anyone_building_apps_with_ai_ever_worried_about/",
+        "\u201cLovable's Security Scan checks if RLS exists, not if it's restrictive. Default-generated policies are often true for everything.\u201d\n\nr/lovable thread: \"6 things that broke when my Lovable apps got thei": "https://www.reddit.com/r/lovable/comments/1t1kkf6/6_things_that_broke_when_my_lovable_apps_got/",
+        "\u201cIf you're vibe coding with Claude/Cursor/Lovable/Bolt. Everyone talks about SQL injection. Almost nobody talks about the bugs that get exploited every day. When auditing websites these are the issues": "https://x.com/Blauzus/status/2085526211816558748"
+      }
+    }
+  },
+  "overallScore": null,
+  "painScore": null,
+  "timingScore": null,
+  "layoutDetected": "new",
+  "siteView": {
+    "version": "v3",
+    "dateLabel": "DEC 27, 2026",
+    "title": "Code audit for apps built without a developer",
+    "ibIndex": "7.0",
+    "tags": [
+      "Service",
+      "$6M-$8M ARR"
+    ],
+    "painSeverity": "8",
+    "hero": [
+      {
+        "label": "COMMUNITY SIZE",
+        "lines": [
+          "334.5K",
+          "r/vibecoding followers, primary buyer pool"
+        ],
+        "prose": false
+      },
+      {
+        "label": "WHAT IT DEMANDS",
+        "lines": [
+          "Security depth",
+          "Distribution",
+          "Content",
+          "Sales",
+          "Capital"
+        ],
+        "prose": false
+      },
+      {
+        "label": "THE REALITY",
+        "lines": [
+          "FIRST REVENUE",
+          "60-90 days",
+          "CAPITAL IN",
+          "$5K-$15K",
+          "DIFFICULTY",
+          "Moderate"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "FIRST REVENUE",
+            "value": "60-90 days"
+          },
+          {
+            "label": "CAPITAL IN",
+            "value": "$5K-$15K"
+          },
+          {
+            "label": "DIFFICULTY",
+            "value": "Moderate"
+          }
+        ]
+      },
+      {
+        "label": "UP AGAINST",
+        "lines": [
+          "VibeCheck and peers",
+          "A crowded SaaS scanner tier has emerged, aimed straight at non-technical vibe-coded app owners.",
+          "+ 9 more mapped"
+        ],
+        "prose": false,
+        "href": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k"
+      },
+      {
+        "label": "THE PITCH",
+        "lines": [
+          "Someone typed a prompt into Lovable, Bolt, or Cursor last month, got a working app, and hooked up Stripe. It looks finished. It is not. RedAccess scanned 380,000 vibe-coded apps in May 2026 and found 5,000 leaking real data. A University of Virginia paper this year found that only 10.5% of AI builds that pass functional tests are actually secure. The owner cannot read the code, so they do not know which side of that line they are on."
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHO IT'S FOR",
+        "lines": [
+          "Non-technical owners of apps built with AI coding tools (Cursor, Claude Code, Lovable, Bolt, Replit Agent, v0) who ship to real users but cannot read the code themselves."
+        ],
+        "prose": true
+      },
+      {
+        "label": "THE GAP",
+        "lines": [
+          "Eight scanners in one week and the agency stack: the gap is a repeat-buyer scorecard, not a one-off report"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHY NOW",
+        "lines": [
+          "RedAccess scanned 380,000 vibe-coded apps in May 2026 and found 5,000 leaking real data"
+        ],
+        "prose": true
+      },
+      {
+        "label": "AT A GLANCE",
+        "lines": [
+          "Community size",
+          "334.5K",
+          "Pricing",
+          "$0 to $29/mo per app",
+          "Year one",
+          "$80K-$120K",
+          "Ceiling",
+          "$6M-$8M ARR"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "Community size",
+            "value": "334.5K"
+          },
+          {
+            "label": "Pricing",
+            "value": "$0 to $29/mo per app"
+          },
+          {
+            "label": "Year one",
+            "value": "$80K-$120K"
+          },
+          {
+            "label": "Ceiling",
+            "value": "$6M-$8M ARR"
+          }
+        ]
+      },
+      {
+        "label": "WHAT YOU SELL",
+        "lines": [
+          "Token Saver Fix Pack$499-$1,500"
+        ],
+        "prose": false,
+        "name": "Token Saver Fix Pack",
+        "price": "$499-$1,500"
+      },
+      {
+        "label": "BIGGEST RISK",
+        "lines": [
+          "Lovable, Bolt, or Replit ships a good enough native scanner and makes it free. Lovable already launched a $100 native pentest in March 2026; if the next releas\u2026"
+        ],
+        "prose": true
+      }
+    ],
+    "heroMore": null,
+    "sections": [
+      {
+        "id": "whyNow",
+        "kicker": "Why now",
+        "data": {
+          "headline": "RedAccess scanned 380,000 vibe-coded apps in May 2026 and found 5,000 leaking real data",
+          "paragraphs": [
+            "Three curves crossed in the first half of 2026 and made the audit a real product, not a scolding.",
+            "First, the code got AI-written at scale. Sonar's January 2026 survey put AI at 42% of committed code. Google said 75% of new code in April 2026 was AI-generated. Microsoft reported 20 to 30%. Second, the non-technical builder base got huge. Lovable alone hit 8 million users by February 2026, 50 million total projects, and 1 million new projects per week by June, drawing 600 million monthly visits to apps built on the platform. Third, the breach reports moved from one-off anecdotes to systematic counts. Georgia Tech's Vibe Security Radar tracked CVEs directly attributed to AI-generated code climbing from 6 in January 2026 to 15 in February to 35 in March. In May 2026, RedAccess scanned about 380,000 apps built on Lovable, Base44, Replit, and Netlify: 5,000 leaked sensitive data, including medical records, bank financials, and clinical trial statuses. Lovable's own postmortem admitted that for eleven weeks in early 2026, any logged-in user could read the source code and AI chat history of any public project. The Tea app leak in July 2025 (72,000 photos, 13,000 IDs, FBI investigation) was the story a normal owner heard on the news. IBM's 2025 Cost of a Data Breach report now says 20% of organizations have had a breach linked to AI-generated or shadow AI code."
+          ],
+          "sources": [
+            {
+              "label": "uvik.net",
+              "href": "https://uvik.net/blog/ai-code-generation-statistics/"
+            },
+            {
+              "label": "TechCrunch, Sacra",
+              "href": "https://techcrunch.com/2026/06/09/lovable-says-it-has-hit-500m-in-annualized-revenue-with-1-million-new-projects-a-week/"
+            },
+            {
+              "label": "vibegraveyard.ai",
+              "href": "https://vibegraveyard.ai/story/redaccess-vibe-coded-apps-380k-data-exposure-study/"
+            },
+            {
+              "label": "secure.com",
+              "href": "https://www.secure.com/blog/appsec/vibe-coding-security-risks"
+            }
+          ]
+        },
+        "more": {
+          "label": "See the full timing case",
+          "title": "The full timing case.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "/10"
+            },
+            {
+              "type": "h",
+              "text": "TIMING"
+            },
+            {
+              "type": "p",
+              "text": "Three curves crossed in 2026: 42-75% of new code is AI-written, Lovable hit 8M users and 1M projects/week, and CVEs from AI code went 6-15-35 Jan-Feb-Mar. Counter-signal: Google Trends off the March peak and Lovable's own $100 pentest launched."
+            },
+            {
+              "type": "p",
+              "text": "The honest counter: the window may not stay open long. Google Trends for 'vibe coding' peaked in March 2026 and has drifted down since. The platforms themselves are moving into the audit line. Lovable shipped a built-in $100 pentest in March 2026, and its v2.0 security scan is the default green check most owners will see first. If Lovable, Bolt, and Replit ship a real audit product before an independent scorecard gets to scale, they can bundle the audit with the build and end the discussion. The bet is that platform-native scans check what the platform ships (does RLS exist?) rather than what the app actually leaks (is the policy tight enough?), and that owners will pay a third party they trust to grade the platform, not the platform to grade itself."
+            },
+            {
+              "type": "h",
+              "text": "THE SIGNALS"
+            },
+            {
+              "type": "p",
+              "text": "42% of committed code is AI-written (Sonar, Jan 2026). Google: 75% of new code in April 2026."
+            },
+            {
+              "type": "p",
+              "text": "Lovable: 8M users, 50M projects, 1M new projects per week, 600M monthly visits to apps built on it."
+            },
+            {
+              "type": "p",
+              "text": "RedAccess May 2026: 380,000 vibe-coded apps scanned, 5,000 leaking sensitive data."
+            },
+            {
+              "type": "p",
+              "text": "Georgia Tech Vibe Security Radar: CVEs from AI-generated code went 6 (Jan) to 15 (Feb) to 35 (Mar 2026)."
+            },
+            {
+              "type": "p",
+              "text": "IBM 2025: 20% of organizations reported a breach tied to AI-generated or shadow AI code."
+            },
+            {
+              "type": "p",
+              "text": "Counter-signal: Lovable shipped a $100 native pentest in March 2026 and Google Trends for 'vibe coding' is off its March 2026 peak."
+            }
+          ]
+        }
+      },
+      {
+        "id": "marketSnapshot",
+        "kicker": "Market snapshot",
+        "data": {
+          "title": "The receipts.",
+          "painSeverity": "8",
+          "quotes": [
+            {
+              "quote": "\u201cA lot of people who never wrote a line of code are shipping real products with Lovable, Bolt, v0, Cursor and Replit. Real customers, real revenue, and no idea what is sitting underneath. Not because they were careless. Because nobody built the tools for them.\u2026\u201d",
+              "source": "@VladTkDev on X \u00b7 VladTkDev",
+              "href": "https://x.com/VladTkDev/status/2086822095351136462",
+              "platform": null
+            },
+            {
+              "quote": "\u201cThis is the single biggest challenge with vibe coding. The most obvious problem is that they're going to build stuff insecurely. We're due for a very rude awakening.\u201d",
+              "source": "Simon Willison via Yahoo/Semafor \u00b7 Simon Willison",
+              "href": "https://tech.yahoo.com/cybersecurity/articles/hottest-vibe-coding-startup-may-175840430.html",
+              "platform": null
+            },
+            {
+              "quote": "\u201cYes you have to get an actual developer to look over the app to make sure everything is correct and secure and make sure to check Supabase.\u201d",
+              "source": "r/lovable thread: \"My boss hacked our clients lovable built app in less than...\" \u00b7 r/lovable commenter",
+              "href": "https://www.reddit.com/r/lovable/comments/1tqcw0c/my_boss_hacked_our_clients_lovable_built_app_in/",
+              "platform": null
+            }
+          ],
+          "receiptsLabel": "All 8 receipts, and where these people gather"
+        },
+        "more": {
+          "label": "All receipts",
+          "title": "Where the pain lives.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "\u201cYou can't even write proper tests to find out what's going on if you don't know what security measures you need, what you ended up with, what they should achieve, or what success and failure might look like. After all, having bad, broken, or zero security\u2026\u201d"
+            },
+            {
+              "type": "p",
+              "text": "Yahoo Tech feature on vibe coding security"
+            },
+            {
+              "type": "p",
+              "text": "\u201cLooking through the codebases generated by vibe-coders, I've found numerous problems: severely out of date dependencies, logging of sensitive information / API keys, unnecessary amounts of code, bizarre API calls. These problems exist in human code too, it's\u2026\u201d"
+            },
+            {
+              "type": "p",
+              "text": "The Tech Enabler on Substack"
+            },
+            {
+              "type": "h",
+              "text": "WHERE THEY GATHER"
+            },
+            {
+              "type": "p",
+              "text": "r/vibecoding has 334,500+ followers. This is the addressable audience: non-technical builders shipping AI-built apps who might buy a code audit.Visit"
+            },
+            {
+              "type": "p",
+              "text": "Reddit thread \"170 Lovable apps got hacked because of one Supabase\" (r/vibecoding, 7 months old, 40+ comments): 170+ apps had exposed databases, home addresses, financial data, API keys, payment records; one breach affected 13,000 users.Visit"
+            },
+            {
+              "type": "p",
+              "text": "Reddit thread \"I vibe hacked a Lovable-showcased app. 16 vulnerabilities\" (r/lovable, 5 months ago, 20+ comments): 18,697 user records exposed, no auth needed, AI-generated code that worked but was never reviewed.Visit"
+            },
+            {
+              "type": "p",
+              "text": "Reddit thread \"A hacker is making a list of vibecoded apps, 198 scanned\" (r/programming, 6 months ago, 150+ comments): scanned apps with exploitable high-severity vulnerabilities, not noisy noise. Confirms the original brief anecdote.Visit"
+            },
+            {
+              "type": "p",
+              "text": "Reddit thread \"9 out of 10 vibe coded app have security issue that can ruin\" (r/vibecoding, 2 months ago, 10+ comments): owners worrying about API keys exposed, skipped protections, legal hit.Visit"
+            },
+            {
+              "type": "p",
+              "text": "Two problem-first subreddits already exist: r/vibehacking (210+ followers, AI-assisted code security scanning) and r/vibecodingsecurity (70+ followers, mostly about hardcoded API keys in front-end code). Small, but the topic has its own permanent homes.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/lovable subreddit has 53,700+ followers as of Aug 2026. This is the specific pool of AI-app-builder owners who need this audit, distinct from the broader r/vibecoding.Visit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "whitespace",
+        "kicker": "Whitespace",
+        "data": {
+          "gap": "Eight scanners in one week and the agency stack: the gap is a repeat-buyer scorecard, not a one-off report",
+          "wedge": [
+            "Owners today have no way to price a fix: coders charge thousands and owners cannot judge fair value. The doctor becomes the Kelley Blue Book for code repairs, and batching fixes saves tokens versus twenty agent loops, so it pays for itself."
+          ],
+          "incumbent": {
+            "name": "VibeCheck and peers",
+            "href": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k"
+          },
+          "other": []
+        },
+        "more": {
+          "label": "Understand the opening",
+          "title": "The opening.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The vibe-code audit market is already crowded. It splits into three tiers, and each tier is filling in fast."
+            },
+            {
+              "type": "p",
+              "text": "The low tier is the exploding SaaS scanner set. A March 2026 dev.to review counted eight named scanners for vibe-coded apps, up from three the week before. Names include VibeCheck, Vibe App Scanner, Aikido, ChakraView, and amihackable.dev. Typical price ladder: $5 for a quick scan, $14 for a deep report, $29 per month for ongoing monitoring. This is exactly the buyer the idea targets, and the price point is already set below what a usage-based token-linked model can charge."
+            },
+            {
+              "type": "p",
+              "text": "The high tier is the developer-team platform. Snyk sells to developers at $25 per contributing dev per month with an AI-agent security product launched at RSAC 2026. SonarQube sells to engineering orgs at $34 per month for cloud or $2,500 per year self-hosted. Neither is aimed at a non-technical Lovable owner, so they matter as sales-cycle context, not head-to-head."
+            },
+            {
+              "type": "p",
+              "text": "The platforms themselves have entered the game. Lovable shipped built-in security scanning in version 2.0. Owners already know from Reddit that the built-in scan checks whether Row Level Security exists but not whether the policy is restrictive. The incumbent scan misses the real bugs, which is a real wedge, but it also means the buyer sees a green check inside Lovable and does not go looking for a paid tool."
+            },
+            {
+              "type": "p",
+              "text": "Freelancers own the fix side. Upwork lists productized vibe-code audit gigs from software architects with a 10+ year background, tiered as audit only, audit plus 3 fixes, or audit plus 7 fixes. Fiverr ran a full campaign around vibe-coded app rescue. Freelance pricing sits between the SaaS scanners and the agencies at $100 to $500 per gig, with the fix work priced separately."
+            },
+            {
+              "type": "p",
+              "text": "The gap. Every product in the market is a one-off report. Scanner, agency, freelancer: buy the scan, get the PDF, go fix or hire. The idea's real wedge is the part nobody sells yet: a repeat-buyer scorecard that lives on top of the repo, updates on every ship, quotes each fix in tokens or dollars against a batched agent run, and stays with the app as it grows. Beesoul, Snyk, or Lovable itself could bolt this on in a quarter if a solo founder proves the format sells. The window is the six months before that happens."
+            },
+            {
+              "type": "p",
+              "text": "Low tier ($5-$29/mo, SaaS scanners): VibeCheck, Aikido, ChakraView, amihackable.dev, Vibe App Scanner. Same buyer, price already set below the token-linked model."
+            },
+            {
+              "type": "p",
+              "text": "Mid tier ($199-$3,000 flat): Valletta $199+, Sherlock Forensics $1,500 CAD, Beesoul $2,500+, Varyence $2,500+, Vibecode-audit.com 24-48h. Beesoul already owns the reference-standard slot in listicles."
+            },
+            {
+              "type": "p",
+              "text": "High tier ($25-$50 per dev per month): Snyk and SonarQube. Wrong buyer, but they set the ceiling and can drop down if the segment gets big enough."
+            },
+            {
+              "type": "p",
+              "text": "Platform-native ($0): Lovable added security scanning in v2.0. Checks the wrong thing, but it is the default green check the owner sees first."
+            },
+            {
+              "type": "p",
+              "text": "Freelance/marketplace ($100-$500 per gig): Upwork productized audits, Fiverr rescue campaigns, solo operators like Damian Galarza with follow-on retainers. Fix work is priced separately by the hour."
+            },
+            {
+              "type": "p",
+              "text": "Real gap: nobody sells a per-ship scorecard priced against the cost of the fix. Every offer today is one-off; no one has the Kelley Blue Book layer that quotes a fair fix price the owner can pay in tokens or credits."
+            },
+            {
+              "type": "p",
+              "text": "Your way in: Owners today have no way to price a fix: coders charge thousands and owners cannot judge fair value. The doctor becomes the Kelley Blue Book for code repairs, and batching fixes saves tokens versus twenty agent loops, so it pays for itself."
+            },
+            {
+              "type": "h",
+              "text": "WHO\u2019S ALREADY IN THE MARKET"
+            }
+          ]
+        }
+      },
+      {
+        "id": "proof",
+        "kicker": "Proof & signals",
+        "data": {
+          "items": [
+            {
+              "text": "Existing pricing benchmark: professional code audits run $1,000-$5,000 for small (<20k LOC), $5,000-$15,000 for medium codebases. Vibe-audit-specific packages range $500-$3,000. The Kelley Blue Book layer would sit on top of these.",
+              "source": "GOODFIRMS",
+              "href": "https://www.goodfirms.co/blog/how-much-does-vibe-coding-cost"
+            },
+            {
+              "text": "Reddit reference in the boss-hacked-lovable-app thread: 50+ comments, 2 months old, one commenter says they are booking a penetration test before launch. The buyer intent is emerging in the comments, not the search bar.",
+              "source": "R/LOVABLE",
+              "href": "https://www.reddit.com/r/lovable/comments/1tqcw0c/my_boss_hacked_our_clients_lovable_built_app_in/"
+            },
+            {
+              "text": "Veracode's 2025 report tested 100+ LLMs across 80 coding tasks: 45% of AI-generated code contains OWASP Top 10 vulnerabilities. Java hit 70% failure. Cross-site scripting defenses failed 86% of the time, log injection 88%. Two years of model progress did not move the number. VERACODE GENAI CODE SECURITY REPORT (2025), VIA MOTHASA SUBSTACK SUMMARY A University of Virginia paper (Dec 2025) found that AI coding agents pass functional tests 61% of the time, but only 10.5% of those passing solutions were actually secure. Multi-round fix-it loops increased critical vulnerabilities by 37% after five iterations.",
+              "source": "UNIVERSITY OF VIRGINIA PAPER (DEC 2025), VIA MOTHASA SUMMARY",
+              "href": "https://mothasa.substack.com/p/vibe-coding-has-a-security-problem"
+            }
+          ]
+        },
+        "more": {
+          "label": "Explore the evidence",
+          "title": "Proof & signals.",
+          "blocks": [
+            {
+              "type": "h",
+              "text": "THE HARD NUMBERS"
+            },
+            {
+              "type": "h",
+              "text": "WHAT THE RESEARCH SAYS"
+            },
+            {
+              "type": "p",
+              "text": "Pain Points"
+            },
+            {
+              "type": "p",
+              "text": "Timing"
+            },
+            {
+              "type": "p",
+              "text": "Barriers"
+            },
+            {
+              "type": "p",
+              "text": "Community Demand"
+            },
+            {
+              "type": "p",
+              "text": "The business idea of providing code clarity for non-technical app owners is supported by strong demand signals from the AI development market, yet faces challenges such as potential user apathy and competition from existing platforms. The opportunity exists to capture market share by clearly differentiating through a focus on owner readiness and user-friendly reports."
+            }
+          ]
+        }
+      },
+      {
+        "id": "competitors",
+        "kicker": "Who you're up against",
+        "data": {
+          "count": 10,
+          "players": [
+            {
+              "name": "Valletta Software",
+              "incumbent": false,
+              "description": "Sells a \"Vibe Coding Audit\" from $199, fixed-fee, senior engineer reads repo end to end, buyer-facing summary for fundraising diligence.",
+              "href": "https://vallettasoftware.com/blog/post/vibe-coding-audit"
+            },
+            {
+              "name": "Sherlock Forensics",
+              "incumbent": false,
+              "description": "Sells vibe coding security audits from $1,500 CAD, targeting AI-built SaaS apps for injection flaws, broken auth, exposed APIs, hardcoded secrets across Cursor, Bolt, Lovable, Replit, v0.",
+              "href": "https://www.sherlockforensics.com/pages/vibe-coding-security.html"
+            },
+            {
+              "name": "Vibecode Audit",
+              "incumbent": false,
+              "description": "Vibecode-audit.com runs a 20-engineer distributed team offering vibe code audits with 24-48hr turnaround, testimonials from founders who fixed issues in a weekend.",
+              "href": "https://vibecode-audit.com/"
+            },
+            {
+              "name": "vibecoding.app agency directory",
+              "incumbent": false,
+              "description": "Beesoul offers a structured 12-page vibe code audit from $2,500.",
+              "href": "https://vibecoding.app/blog/best-vibe-code-audit-agencies"
+            },
+            {
+              "name": "Snyk",
+              "incumbent": false,
+              "description": "Sells a developer-first AI security platform.",
+              "href": "https://snyk.io/plans/"
+            },
+            {
+              "name": "SonarQube",
+              "incumbent": false,
+              "description": "The deep-static-analysis incumbent.",
+              "href": "https://www.sonarsource.com/plans-and-pricing/"
+            },
+            {
+              "name": "Upwork",
+              "incumbent": false,
+              "description": "Freelancers now list productized vibe-code audits.",
+              "href": "https://www.upwork.com/services/product/development-it-an-audit-fix-of-your-ai-generated-vibe-coded-web-app-2038656466676550274"
+            },
+            {
+              "name": "VibeCheck and peers",
+              "incumbent": true,
+              "description": "A crowded SaaS scanner tier has emerged, aimed straight at non-technical vibe-coded app owners.",
+              "href": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asking",
+        "kicker": "People are asking for it",
+        "data": {
+          "quotes": [
+            {
+              "quote": "\u201cThe danger with vibe-coded apps is that the app can look finished on the surface while basic security assumptions were never actually checked.\u201d",
+              "source": "r/vibecoding thread: \"anyone building apps with AI ever worried about...\" \u00b7 r/vibecoding commenter",
+              "href": "https://www.reddit.com/r/vibecoding/comments/1ubswpi/anyone_building_apps_with_ai_ever_worried_about/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cLovable's Security Scan checks if RLS exists, not if it's restrictive. Default-generated policies are often true for everything.\u201d",
+              "source": "r/lovable thread: \"6 things that broke when my Lovable apps got their first real users\" \u00b7 r/lovable OP",
+              "href": "https://www.reddit.com/r/lovable/comments/1t1kkf6/6_things_that_broke_when_my_lovable_apps_got/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cIf you're vibe coding with Claude/Cursor/Lovable/Bolt. Everyone talks about SQL injection. Almost nobody talks about the bugs that get exploited every day. When auditing websites these are the issues I repeatedly find: IDOR (users accessing data they\u2026\u201d",
+              "source": "@Blauzus on X \u00b7 Blauzus",
+              "href": "https://x.com/Blauzus/status/2085526211816558748",
+              "platform": "REDDIT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "verdict",
+        "kicker": "The verdict",
+        "data": {
+          "title": "Should you build this?",
+          "build": [
+            "The pain is measured now, not projected: RedAccess scanned 380,000 vibe-coded apps in May 2026 and found 5,000 leaking sensitive data, and only 10.5% of passing AI builds are actually secure per UVA.",
+            "You have a captive community of 388,000 owners in r/vibecoding plus r/lovable, and every hacked-app thread pulls 40-150 comments from panicked owners who need exactly this product.",
+            "Five agencies already sell one-off vibe-code audits from $199 to $2,500, which proves the price and the buyer, but none of them sell a per-ship scorecard with a token-priced fix quote, so the wedge is real.",
+            "The founder does not need a huge team: AI agents run the scans and draft the reports, so a solo security engineer who reads Lovable and Cursor code can ship the scanner in a month and spend the rest of the year on distribution."
+          ],
+          "notBuild": [
+            "Lovable, Bolt, and Replit are moving on the audit layer themselves; Lovable already launched a $100 native pentest in March 2026, and if the next release covers restrictive-policy checks the platform default eats the wedge.",
+            "Owner-language search is dead: 'AI generated code audit', 'lovable app security', and 'vibe coding security' all return 0 searches per month, so paid acquisition does not work and the founder has to grind Reddit for a year.",
+            "The buyer may keep flipping back to a developer: developer-language terms like 'AI code review' pull 1,300/mo at $63 CPC, which suggests the paying customer is the developer the owner hires, not the owner themselves.",
+            "The market is already crowded and the plain-language report is table stakes: four incumbents advertise it verbatim, so without the scorecard-plus-fix-quote layer this is just the ninth scanner in a race to $5/mo."
+          ]
+        }
+      },
+      {
+        "id": "founderFit",
+        "kicker": "Founder fit",
+        "data": {
+          "title": "Not every good idea is good for you.",
+          "bestFor": [
+            "Founders familiar with AI app deployment",
+            "Teams skilled in user-friendly UX design",
+            "Tech-only founders without customer empathy",
+            "Founders new to AI tool integrations"
+          ],
+          "persona": [
+            "A security-engineer founder who can read a Cursor/Lovable/Bolt codebase in an hour, spot IDOR and exposed secrets on sight, and is willing to spend two hours a day in r/lovable and r/vibecoding replying to hacked-app threads with a scorecard in hand. Second-best fit: an ex-agency operator who has already sold pen-tests and knows how to build a productized fix pipeline. The scanning stack is table stakes now (Snyk, Semgrep, custom rules on Claude Code); the moat is the trust score plus the fix-cost quote nobody else offers. AI leverage covers the scanner build and the report writing. What stays scarce is credibility (a public GitHub of found bugs, a X account that gets cited) and the grind of showing up daily in the two subreddits."
+          ],
+          "demands": [
+            {
+              "label": "Security depth",
+              "score": 9.0
+            },
+            {
+              "label": "Distribution",
+              "score": 9.0
+            },
+            {
+              "label": "Content",
+              "score": 7.0
+            },
+            {
+              "label": "Sales",
+              "score": 5.0
+            },
+            {
+              "label": "Capital",
+              "score": 3.0
+            }
+          ],
+          "reality": [
+            {
+              "label": "FIRST REVENUE",
+              "value": "60-90 days"
+            },
+            {
+              "label": "CAPITAL IN",
+              "value": "$5K-$15K"
+            },
+            {
+              "label": "DIFFICULTY",
+              "value": "Moderate"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valueLadder",
+        "kicker": "What you'd sell",
+        "data": {
+          "title": "The value ladder.",
+          "intro": [
+            "Free scan and public scorecard is the wedge: gets the app into the system and creates the fix-quote list. Charge for fixes, not findings: batched Token Saver pass beats twenty agent loops on token cost. Continuity is per-ship scanning at $29/mo per app, priced against the SaaS scanner tier not per-dev tools."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "tier": "LEAD MAGNET",
+              "name": "Free Vibe Risk Score",
+              "price": "$0",
+              "description": "Connect the repo or paste the URL. Get a 0-100 scorecard and a public security.md, same format every time. Lists every issue with a fix-cost estimate in dollars and tokens."
+            },
+            {
+              "step": 2,
+              "tier": "FRONTEND",
+              "name": "Human-Reviewed Audit",
+              "price": "$299 flat",
+              "description": "A senior engineer reads the top 20 flagged items in 48 hours and writes a plain-language report the owner can hand to a developer or an investor. Priced just above Valletta's $199 entry."
+            },
+            {
+              "step": 3,
+              "tier": "CORE",
+              "name": "Token Saver Fix Pack",
+              "price": "$499-$1,500",
+              "description": "Batched fix pass that groups related bugs into one agent run instead of twenty. One flat quote per app, undercuts Sherlock ($1,500 CAD) and Beesoul ($2,500). Owner approves the quote before the run."
+            },
+            {
+              "step": 4,
+              "tier": "CONTINUITY",
+              "name": "Per-Ship Scorecard",
+              "price": "$29/mo per app",
+              "description": ""
+            }
+          ]
+        },
+        "more": {
+          "label": "View the full value ladder",
+          "title": "The full value ladder.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Runs on every PR, updates the security.md, flags new bugs with a fresh fix quote. Sits at the top of the $5-$29 SaaS scanner tier, sold per app not per developer."
+            }
+          ]
+        }
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "data": {
+          "title": "If you started today.",
+          "subtitle": "First up.",
+          "paragraphs": [
+            "Search is dead for this product. \"AI generated code audit\" gets 0 searches a month. \"Lovable app security\" gets 0. \"Vibe coding security\" gets 0. The umbrella term \"vibe coding\" gets 110,000 searches but those are people learning to build, not owners looking to get audited. Paid search will not work here yet, and any founder who plans on inbound is going to starve."
+          ]
+        },
+        "more": {
+          "label": "See the detailed plan",
+          "title": null,
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Launch with an MVP delivering plain-English code reviews for non-tech founders, integrating with major platforms for quick insights. Target with LinkedIn Ads and forum engagement to gain traction, then expand features for error detection and cost predictions. Ready to revolutionize app ownership understanding?"
+            },
+            {
+              "type": "h",
+              "text": "THE FIRST MOVES"
+            },
+            {
+              "type": "p",
+              "text": "Develop the MVP with essential features"
+            },
+            {
+              "type": "p",
+              "text": "Launch initial LinkedIn marketing campaign"
+            },
+            {
+              "type": "p",
+              "text": "Set up a feedback loop with early users for improvements"
+            },
+            {
+              "type": "h",
+              "text": "THE MVP"
+            },
+            {
+              "type": "p",
+              "text": "Provide basic code review in plain-English reports via SaaS integration, targeting key platforms."
+            },
+            {
+              "type": "h",
+              "text": "WHERE THE FIRST USERS COME FROM"
+            },
+            {
+              "type": "p",
+              "text": "LinkedIn Ads \u00b7 Direct reach to tech-focused professionals and entrepreneurs"
+            },
+            {
+              "type": "p",
+              "text": "Reddit and GitHub forums \u00b7 Engagement with relevant communities"
+            },
+            {
+              "type": "p",
+              "text": "Webinar partnerships \u00b7 Leverage existing educational platforms"
+            },
+            {
+              "type": "h",
+              "text": "TIMELINE"
+            },
+            {
+              "type": "p",
+              "text": "2-4 weeks"
+            },
+            {
+              "type": "h",
+              "text": "BUDGET"
+            },
+            {
+              "type": "p",
+              "text": "$0-10K"
+            },
+            {
+              "type": "h",
+              "text": "THE MILESTONE"
+            },
+            {
+              "type": "p",
+              "text": "Achieve 5,000 active subscriptions and establish 10 strategic partnerships with tech agencies"
+            }
+          ]
+        }
+      },
+      {
+        "id": "napkin",
+        "kicker": "Napkin math",
+        "data": {
+          "title": "Year one, on a napkin.",
+          "intro": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.",
+          "rows": [
+            {
+              "label": "r/vibecoding + r/lovable members (verified)",
+              "value": "388,200"
+            },
+            {
+              "label": "Reddit threads to comment on / week (assumption)",
+              "value": "20"
+            },
+            {
+              "label": "Free scans run in 90 days (assumption)",
+              "value": "300"
+            },
+            {
+              "label": "Free-to-paid conversion (assumption)",
+              "value": "8%"
+            },
+            {
+              "label": "Paying customers in 90 days",
+              "value": "24"
+            },
+            {
+              "label": "Blended price per paying customer (verified mix)",
+              "value": "$450"
+            },
+            {
+              "label": "First 90-day revenue",
+              "value": "$10,800"
+            },
+            {
+              "label": "Year-one paying customers (assumption)",
+              "value": "180"
+            },
+            {
+              "label": "Year-one one-shot revenue",
+              "value": "$81,000"
+            },
+            {
+              "label": "Continuity subs by month 12 (assumption)",
+              "value": "60 apps"
+            },
+            {
+              "label": "Continuity ARR at $29/mo/app",
+              "value": "$20,880"
+            },
+            {
+              "label": "Year-one total revenue",
+              "value": "$100K-$110K"
+            }
+          ],
+          "summary": [
+            "Realistic year one: a founder living in the two subreddits, publishing one hacked-app post-mortem a week, converts 8% of free scans to paid at a $450 blend. Most rows are assumptions; the price points and community sizes are verified. If comment presence does not convert at 8%, cut this in half."
+          ],
+          "ceiling": "$6M-$8M ARR"
+        }
+      }
+    ],
+    "popups": [
+      {
+        "label": "THE CEILING IF IT COMPOUNDS $6M-$8M ARR",
+        "title": "Where the ceiling comes from.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "WHAT $6M ARR TAKES"
+          },
+          {
+            "type": "p",
+            "text": "Lovable users alone (verified, Feb 2026)"
+          },
+          {
+            "type": "p",
+            "text": "8,000,000"
+          },
+          {
+            "type": "p",
+            "text": "New projects per week on Lovable (verified)"
+          },
+          {
+            "type": "p",
+            "text": "1,000,000"
+          },
+          {
+            "type": "p",
+            "text": "Apps with real users and revenue (assumption 2%)"
+          },
+          {
+            "type": "p",
+            "text": "160,000"
+          },
+          {
+            "type": "p",
+            "text": "Serviceable owners across all platforms (assumption)"
+          },
+          {
+            "type": "p",
+            "text": "300,000"
+          },
+          {
+            "type": "p",
+            "text": "Paid audit penetration at ceiling (assumption 3%)"
+          },
+          {
+            "type": "p",
+            "text": "9,000 apps"
+          },
+          {
+            "type": "p",
+            "text": "One-shot audit revenue at $500 average"
+          },
+          {
+            "type": "p",
+            "text": "$4.5M"
+          },
+          {
+            "type": "p",
+            "text": "Continuity subs at 30% attach, $29/mo"
+          },
+          {
+            "type": "h",
+            "text": "$940K ARR"
+          },
+          {
+            "type": "p",
+            "text": "Platform partnership (Lovable/Bolt rev-share)"
+          },
+          {
+            "type": "h",
+            "text": "$500K-$1M"
+          },
+          {
+            "type": "p",
+            "text": "Batched fix Token Saver upsell (30% take)"
+          },
+          {
+            "type": "p",
+            "text": "$800K"
+          },
+          {
+            "type": "p",
+            "text": "Blended annual ceiling"
+          },
+          {
+            "type": "h",
+            "text": "$6M-$8M"
+          },
+          {
+            "type": "p",
+            "text": "Ceiling is set by the number of vibe-coded apps that reach paying-user status, not by the total user count. Base44/Replit/Bolt/Lovable together give a serviceable pool near 300K owners; 3% paid penetration is the realistic upper edge. A platform deal is the swing factor: with Lovable rev-share, ceiling roughly doubles."
+          },
+          {
+            "type": "h",
+            "text": "THE CEILING"
+          }
+        ]
+      }
+    ],
+    "inlineLinks": [
+      {
+        "text": "VibeCheck and peers",
+        "href": "https://dev.to/solobillions/i-tested-every-vibe-coding-security-scanner-2026-heres-what-actually-works-p9k"
+      },
+      {
+        "text": "uvik.net",
+        "href": "https://uvik.net/blog/ai-code-generation-statistics/"
+      },
+      {
+        "text": "TechCrunch, Sacra",
+        "href": "https://techcrunch.com/2026/06/09/lovable-says-it-has-hit-500m-in-annualized-revenue-with-1-million-new-projects-a-week/"
+      },
+      {
+        "text": "vibegraveyard.ai",
+        "href": "https://vibegraveyard.ai/story/redaccess-vibe-coded-apps-380k-data-exposure-study/"
+      },
+      {
+        "text": "secure.com",
+        "href": "https://www.secure.com/blog/appsec/vibe-coding-security-risks"
+      },
+      {
+        "text": "GOODFIRMS",
+        "href": "https://www.goodfirms.co/blog/how-much-does-vibe-coding-cost"
+      },
+      {
+        "text": "R/LOVABLE",
+        "href": "https://www.reddit.com/r/lovable/comments/1tqcw0c/my_boss_hacked_our_clients_lovable_built_app_in/"
+      },
+      {
+        "text": "UNIVERSITY OF VIRGINIA PAPER (DEC 2025), VIA MOTHASA SUMMARY",
+        "href": "https://mothasa.substack.com/p/vibe-coding-has-a-security-problem"
+      },
+      {
+        "text": "The Startup Ideas Podcast",
+        "href": "https://www.youtube.com/@GregIsenberg"
+      },
+      {
+        "text": "Visit",
+        "href": "https://www.reddit.com/r/vibecoding/"
+      }
+    ],
+    "linkCount": 40,
+    "sourceUrl": "https://www.ideabrowser.com/hub/ideas/today"
+  },
+  "rawText": "Home\nBrowse\nAgents\nMy Stuff\nAbout me\nAccelerator\nProjects\nExample project\nConnect your AI\nTool deals\nAbout Ideabrowser\nHelp & training\n\u00a9 2026 Ideabrowser\n\u00b7\nLegal\nToggle Sidebar\nIdea of the Day\n1\nGo Pro\nS\n\nIDEA OF THE DAY\u00b7DEC 27, 2026\n\nPrevious\nBrowse all\nCode audit for apps built without a developer\n\nIB Index 7.0\n\u00b7\nService\n\u00b7\n$6M-$8M ARR\n\nCONCEPT MOCKUP\n\nCOMMUNITY SIZE\n\n334.5K\n\nr/vibecoding followers, primary buyer pool\n\nWHAT IT DEMANDS\n\nSecurity depth\nDistribution\nContent\nSales\nCapital\n\nTHE REALITY\n\nFIRST REVENUE\n60-90 days\nCAPITAL IN\n$5K-$15K\nDIFFICULTY\nModerate\n\nUP AGAINST\n\nVibeCheck and peers\n\nA crowded SaaS scanner tier has emerged, aimed straight at non-technical vibe-coded app owners.\n\n+ 9 more mapped\n\nTHE PITCH\n\nSomeone typed a prompt into Lovable, Bolt, or Cursor last month, got a working app, and hooked up Stripe. It looks finished. It is not. RedAccess scanned 380,000 vibe-coded apps in May 2026 and found 5,000 leaking real data. A University of Virginia paper this year found that only 10.5% of AI builds that pass functional tests are actually secure. The owner cannot read the code, so they do not know which side of that line they are on.\n\nWHO IT'S FOR\n\nNon-technical owners of apps built with AI coding tools (Cursor, Claude Code, Lovable, Bolt, Replit Agent, v0) who ship to real users but cannot read the code themselves.\n\nTHE GAP\n\nEight scanners in one week and the agency stack: the gap is a repeat-buyer scorecard, not a one-off report\n\nWHY NOW\n\nRedAccess scanned 380,000 vibe-coded apps in May 2026 and found 5,000 leaking real data\n\nAT A GLANCE\n\nCommunity size\n334.5K\nPricing\n$0 to $29/mo per app\nYear one\n$80K-$120K\nCeiling\n$6M-$8M ARR\n\nWHAT YOU SELL\n\nToken Saver Fix Pack$499-$1,500\n\nBIGGEST RISK\n\nLovable, Bolt, or Replit ships a good enough native scanner and makes it free. Lovable already launched a $100 native pentest in March 2026; if the next releas\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nRedAccess scanned 380,000 vibe-coded apps in May 2026 and found 5,000 leaking real data\n\nThree curves crossed in the first half of 2026 and made the audit a real product, not a scolding.\n\nFirst, the code got AI-written at scale. Sonar's January 2026 survey put AI at 42% of committed code. Google said 75% of new code in April 2026 was AI-generated. Microsoft reported 20 to 30%. Second, the non-technical builder base got huge. Lovable alone hit 8 million users by February 2026, 50 million total projects, and 1 million new projects per week by June, drawing 600 million monthly visits to apps built on the platform. Third, the breach reports moved from one-off anecdotes to systematic counts. Georgia Tech's Vibe Security Radar tracked CVEs directly attributed to AI-generated code climbing from 6 in January 2026 to 15 in February to 35 in March. In May 2026, RedAccess scanned about 380,000 apps built on Lovable, Base44, Replit, and Netlify: 5,000 leaked sensitive data, including medical records, bank financials, and clinical trial statuses. Lovable's own postmortem admitted that for eleven weeks in early 2026, any logged-in user could read the source code and AI chat history of any public project. The Tea app leak in July 2025 (72,000 photos, 13,000 IDs, FBI investigation) was the story a normal owner heard on the news. IBM's 2025 Cost of a Data Breach report now says 20% of organizations have had a breach linked to AI-generated or shadow AI code.\n\nSOURCES\nuvik.net\nTechCrunch, Sacra\nvibegraveyard.ai\nsecure.com\nSee the full timing case\n\nMARKET SNAPSHOT\n\nThe receipts.\n\nPAIN\n\n8/10 SEVERITY\n\n\u201cA lot of people who never wrote a line of code are shipping real products with Lovable, Bolt, v0, Cursor and Replit. Real customers, real revenue, and no idea what is sitting underneath. Not because they were careless. Because nobody built the tools for them.\u2026\u201d\n\n@VladTkDev on X \u00b7 VladTkDev\n\n\u201cThis is the single biggest challenge with vibe coding. The most obvious problem is that they're going to build stuff insecurely. We're due for a very rude awakening.\u201d\n\nSimon Willison via Yahoo/Semafor \u00b7 Simon Willison\n\n\u201cYes you have to get an actual developer to look over the app to make sure everything is correct and secure and make sure to check Supabase.\u201d\n\nr/lovable thread: \"My boss hacked our clients lovable built app in less than...\" \u00b7 r/lovable commenter\n\nAll 8 receipts, and where these people gather\n\nWHITESPACE\n\nMARKET GAP\n\nEight scanners in one week and the agency stack: the gap is a repeat-buyer scorecard, not a one-off report\n\nUnderstand the opening\n\nTHE WEDGE\n\nOwners today have no way to price a fix: coders charge thousands and owners cannot judge fair value. The doctor becomes the Kelley Blue Book for code repairs, and batching fixes saves tokens versus twenty agent loops, so it pays for itself.\n\nThe incumbent to beat: VibeCheck and peers\n\nPROOF & SIGNALS\n\nExisting pricing benchmark: professional code audits run $1,000-$5,000 for small (<20k LOC), $5,000-$15,000 for medium codebases. Vibe-audit-specific packages range $500-$3,000. The Kelley Blue Book layer would sit on top of these.\n\nGOODFIRMS\n\nReddit reference in the boss-hacked-lovable-app thread: 50+ comments, 2 months old, one commenter says they are booking a penetration test before launch. The buyer intent is emerging in the comments, not the search bar.\n\nR/LOVABLE\n\nVeracode's 2025 report tested 100+ LLMs across 80 coding tasks: 45% of AI-generated code contains OWASP Top 10 vulnerabilities. Java hit 70% failure. Cross-site scripting defenses failed 86% of the time, log injection 88%. Two years of model progress did not move the number.\n\nVERACODE GENAI CODE SECURITY REPORT (2025), VIA MOTHASA SUBSTACK SUMMARY\n\nA University of Virginia paper (Dec 2025) found that AI coding agents pass functional tests 61% of the time, but only 10.5% of those passing solutions were actually secure. Multi-round fix-it loops increased critical vulnerabilities by 37% after five iterations.\n\nUNIVERSITY OF VIRGINIA PAPER (DEC 2025), VIA MOTHASA SUMMARY\nExplore the evidence\n\nWHO YOU'RE UP AGAINST\n\n10 PLAYERS\n\nValletta Software\n\nSells a \"Vibe Coding Audit\" from $199, fixed-fee, senior engineer reads repo end to end, buyer-facing summary for fundraising diligence.\n\nSherlock Forensics\n\nSells vibe coding security audits from $1,500 CAD, targeting AI-built SaaS apps for injection flaws, broken auth, exposed APIs, hardcoded secrets across Cursor, Bolt, Lovable, Replit, v0.\n\nVibecode Audit\n\nVibecode-audit.com runs a 20-engineer distributed team offering vibe code audits with 24-48hr turnaround, testimonials from founders who fixed issues in a weekend.\n\nvibecoding.app agency directory\n\nBeesoul offers a structured 12-page vibe code audit from $2,500.\n\nSnyk\n\nSells a developer-first AI security platform.\n\nSonarQube\n\nThe deep-static-analysis incumbent.\n\nUpwork\n\nFreelancers now list productized vibe-code audits.\n\nVibeCheck and peers\n\nINCUMBENT\n\nA crowded SaaS scanner tier has emerged, aimed straight at non-technical vibe-coded app owners.\n\nPEOPLE ARE ASKING FOR IT\n\nREDDIT\n\n\u201cThe danger with vibe-coded apps is that the app can look finished on the surface while basic security assumptions were never actually checked.\u201d\n\nr/vibecoding thread: \"anyone building apps with AI ever worried about...\" \u00b7 r/vibecoding commenter\n\n\u201cLovable's Security Scan checks if RLS exists, not if it's restrictive. Default-generated policies are often true for everything.\u201d\n\nr/lovable thread: \"6 things that broke when my Lovable apps got their first real users\" \u00b7 r/lovable OP\n\n\u201cIf you're vibe coding with Claude/Cursor/Lovable/Bolt. Everyone talks about SQL injection. Almost nobody talks about the bugs that get exploited every day. When auditing websites these are the issues I repeatedly find: IDOR (users accessing data they\u2026\u201d\n\n@Blauzus on X \u00b7 Blauzus\n\nTHE VERDICT\n\nShould you build this?\n\nREASONS TO BUILD\n\nThe pain is measured now, not projected: RedAccess scanned 380,000 vibe-coded apps in May 2026 and found 5,000 leaking sensitive data, and only 10.5% of passing AI builds are actually secure per UVA.\nYou have a captive community of 388,000 owners in r/vibecoding plus r/lovable, and every hacked-app thread pulls 40-150 comments from panicked owners who need exactly this product.\nFive agencies already sell one-off vibe-code audits from $199 to $2,500, which proves the price and the buyer, but none of them sell a per-ship scorecard with a token-priced fix quote, so the wedge is real.\nThe founder does not need a huge team: AI agents run the scans and draft the reports, so a solo security engineer who reads Lovable and Cursor code can ship the scanner in a month and spend the rest of the year on distribution.\n\nREASONS TO NOT BUILD\n\nLovable, Bolt, and Replit are moving on the audit layer themselves; Lovable already launched a $100 native pentest in March 2026, and if the next release covers restrictive-policy checks the platform default eats the wedge.\nOwner-language search is dead: 'AI generated code audit', 'lovable app security', and 'vibe coding security' all return 0 searches per month, so paid acquisition does not work and the founder has to grind Reddit for a year.\nThe buyer may keep flipping back to a developer: developer-language terms like 'AI code review' pull 1,300/mo at $63 CPC, which suggests the paying customer is the developer the owner hires, not the owner themselves.\nThe market is already crowded and the plain-language report is table stakes: four incumbents advertise it verbatim, so without the scorecard-plus-fix-quote layer this is just the ninth scanner in a race to $5/mo.\nRoast it with your agent\n\nFOUNDER FIT\n\nNot every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nFounders familiar with AI app deployment\nTeams skilled in user-friendly UX design\nTech-only founders without customer empathy\nFounders new to AI tool integrations\n\nA security-engineer founder who can read a Cursor/Lovable/Bolt codebase in an hour, spot IDOR and exposed secrets on sight, and is willing to spend two hours a day in r/lovable and r/vibecoding replying to hacked-app threads with a scorecard in hand. Second-best fit: an ex-agency operator who has already sold pen-tests and knows how to build a productized fix pipeline. The scanning stack is table stakes now (Snyk, Semgrep, custom rules on Claude Code); the moat is the trust score plus the fix-cost quote nobody else offers. AI leverage covers the scanner build and the report writing. What stays scarce is credibility (a public GitHub of found bugs, a X account that gets cited) and the grind of showing up daily in the two subreddits.\n\nWHAT IT DEMANDS\n\nSecurity depth\n9\nDistribution\n9\nContent\n7\nSales\n5\nCapital\n3\n\nTHE REALITY\n\nFIRST REVENUE\n\n60-90 days\n\nCAPITAL IN\n\n$5K-$15K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card\n\nWHAT YOU'D SELL\n\nThe value ladder.\n\nFree scan and public scorecard is the wedge: gets the app into the system and creates the fix-quote list. Charge for fixes, not findings: batched Token Saver pass beats twenty agent loops on token cost. Continuity is per-ship scanning at $29/mo per app, priced against the SaaS scanner tier not per-dev tools.\n\n1\n\nLEAD MAGNET\n\nFree Vibe Risk Score($0)\n\nConnect the repo or paste the URL. Get a 0-100 scorecard and a public security.md, same format every time. Lists every issue with a fix-cost estimate in dollars and tokens.\n\n2\n\nFRONTEND\n\nHuman-Reviewed Audit($299 flat)\n\nA senior engineer reads the top 20 flagged items in 48 hours and writes a plain-language report the owner can hand to a developer or an investor. Priced just above Valletta's $199 entry.\n\n3\n\nCORE\n\nToken Saver Fix Pack($499-$1,500)\n\nBatched fix pass that groups related bugs into one agent run instead of twenty. One flat quote per app, undercuts Sherlock ($1,500 CAD) and Beesoul ($2,500). Owner approves the quote before the run.\n\n4\n\nCONTINUITY\n\nPer-Ship Scorecard($29/mo per app)\n\nView the full value ladder\n\nTHE PLAN\n\nIf you started today.\nFirst up.\n\nSearch is dead for this product. \"AI generated code audit\" gets 0 searches a month. \"Lovable app security\" gets 0. \"Vibe coding security\" gets 0. The umbrella term \"vibe coding\" gets 110,000 searches but those are people learning to build, not owners looking to get audited. Paid search will not work here yet, and any founder who plans on inbound is going to starve.\n\nSee the detailed plan\nYear one, on a napkin.\nNAPKIN MATH\n\nWhat the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nr/vibecoding + r/lovable members (verified)\n388,200\nReddit threads to comment on / week (assumption)\n20\nFree scans run in 90 days (assumption)\n300\nFree-to-paid conversion (assumption)\n8%\nPaying customers in 90 days\n24\nBlended price per paying customer (verified mix)\n$450\nFirst 90-day revenue\n$10,800\nYear-one paying customers (assumption)\n180\nYear-one one-shot revenue\n$81,000\nContinuity subs by month 12 (assumption)\n60 apps\nContinuity ARR at $29/mo/app\n$20,880\nYear-one total revenue\n$100K-$110K\n\nRealistic year one: a founder living in the two subreddits, publishing one hacked-app post-mortem a week, converts 8% of free scans to paid at a $450 blend. Most rows are assumptions; the price points and community sizes are verified. If comment presence does not convert at 8%, cut this in half.\n\nTHE CEILING IF IT COMPOUNDS\n$6M-$8M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\nJam on it with your agent.\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 8/10 for \"Code audit for apps built without a developer\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nWhat'd you think of this idea?\nChef's kiss\nPretty interesting\nYou didn't bring the heat\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nFeature request\nProblem\nI'd like a reply\nSend feedback\nHide this widget on this device\nFeedback",
+  "status": "not_started",
+  "notes": "",
+  "_source_url": "https://www.ideabrowser.com/hub/ideas/today",
+  "_scraped_at": "2026-12-27T14:04:50.301346+00:00",
+  "_crawl_had_errors": true
+}
