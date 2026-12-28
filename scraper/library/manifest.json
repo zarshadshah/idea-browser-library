@@ -1,6 +1,12 @@
 {
   "ideas": [
     {
+      "id": "2026-12-28",
+      "title": "Adaptive meal app that syncs with GLP-1 cycles",
+      "path": "library/2026/2026-12-28.json",
+      "had_errors": true
+    },
+    {
       "id": "2026-12-27",
       "title": "Code audit for apps built without a developer",
       "path": "library/2026/2026-12-27.json",
