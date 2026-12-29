@@ -1,6 +1,12 @@
 {
   "ideas": [
     {
+      "id": "2026-12-29",
+      "title": "Service that captures on-the-job footage as robotics training data",
+      "path": "library/2026/2026-12-29.json",
+      "had_errors": true
+    },
+    {
       "id": "2026-12-28",
       "title": "Adaptive meal app that syncs with GLP-1 cycles",
       "path": "library/2026/2026-12-28.json",
