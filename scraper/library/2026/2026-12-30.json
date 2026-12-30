@@ -1,0 +1,1142 @@
+{
+  "id": "2026-12-30",
+  "date": "2026-12-30",
+  "title": "Scoped API key and permission dashboard for AI agents",
+  "tagline": "A startup CTO wakes up to a $35,000 Gemini bill after one API key gets compromised and burned in three hours. Another builder loses $100 and still cannot figure...",
+  "badges": [],
+  "description": "A startup CTO wakes up to a $35,000 Gemini bill after one API key gets compromised and burned in three hours. Another builder loses $100 and still cannot figure out how their agent leaked the key. Three agents on one shared key is the default at every startup running agents in production, because setting up separate credentials for each one was the slow path on the sprint. Gravitee's 2026 survey of 919 practitioners found 88% of organizations had agent security incidents in the past year and 45.6% still authenticate agents with shared API keys. The pain is loud on r/AI_Agents (513K followers) every week.",
+  "scores": {
+    "opportunity": {
+      "score": null,
+      "label": ""
+    },
+    "problem": {
+      "score": null,
+      "label": ""
+    },
+    "feasibility": {
+      "score": null,
+      "label": ""
+    },
+    "whyNow": {
+      "score": null,
+      "label": ""
+    }
+  },
+  "keywords": [],
+  "marketGap": "",
+  "executionPlan": "",
+  "executionDifficulty": {
+    "score": null,
+    "note": ""
+  },
+  "categorization": {
+    "type": null,
+    "market": null,
+    "target": null,
+    "competitor": null
+  },
+  "communitySignals": {},
+  "communitySignalsDetail": "",
+  "communitySignalsRich": {},
+  "otherCommunitiesExtra": {},
+  "businessFitDeep": {},
+  "scoreCardsDeep": {},
+  "valueEquation": "",
+  "marketMatrix": "",
+  "acpFramework": "",
+  "valueLadderDetail": "",
+  "proofSignals": "",
+  "whyNowDetail": "",
+  "keywordAnalysisDetail": "",
+  "newLayoutSections": {
+    "At a Glance": "Community size\n513K\nPricing\nFree to $500/mo + $15/agent\nYear one\n$80K-$150K\nCeiling\n$3M-$4M ARR\n\nWHAT YOU SELL\n\nAgent Control Plane$20/agent/mo\n\nBIGGEST RISK\n\nAuth0 (Okta) or Doppler ships a free per-agent identity tier before you hit 500 paying teams. Auth0 already has Auth for MCP at $35 per month; Doppler lets age\u2026\n\nInterested?\nAdd to project\nBuild this idea",
+    "Why Now": "Enterprise agents in production jumped 40% to 71% in one year, and the incidents started landing\n\nAT A GLANCE\n\nCommunity size\n513K\nPricing\nFree to $500/mo + $15/agent\nYear one\n$80K-$150K\nCeiling\n$3M-$4M ARR\n\nWHAT YOU SELL\n\nAgent Control Plane$20/agent/mo\n\nBIGGEST RISK\n\nAuth0 (Okta) or Doppler ships a free per-agent identity tier before you hit 500 paying teams. Auth0 already has Auth for MCP at $35 per month; Doppler lets age\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nEnterprise agents in production jumped 40% to 71% in one year, and the incidents started landing\n\n2026 is the year agents stopped being pilots and became production infrastructure. Zapier's survey of 513 enterprise leaders found AI agents in production jumped from 40% to 71% in a single year. Model Context Protocol, the way agents call tools, went from 1,200 public servers in Q1 2025 to more than 10,000 by March 2026, with SDK downloads at 97 million per month. 28% of Fortune 500 companies now run MCP servers. Every one of those agents needs a credential, and today most of them share one.\n\nThe security tax is landing at the same time. Gravitee's 2026 survey of 919 practitioners found 88% of organizations reported confirmed or suspected AI agent security incidents in the past year, and 45.6% still authenticate agents with shared API keys. The MCP ecosystem shipped 72 security advisories on the official reference servers in 2026 alone, with CISA listing two LiteLLM MCP CVEs as actively exploited. The big identity vendors read the room: Microsoft Entra Agent ID hit GA on April 30, AWS IAM added agent and workload identities in preview on December 1, and Auth0 shipped Auth for MCP in May. The three pure-play non-human identity leaders (Astrix, Oasis, Natoma) were all acquired between May and September, which validates the category and clears the independent startup tier at the same time. A founder shipping in early 2027 lands into a market that now knows the problem has a name, has budget cycles opening around it, and has no independent vendor serving the 5-to-50-agent team.",
+    "Proof & Signals": "Gravitee's State of AI Agent Security 2026 survey of 919 practitioners found 88% of organizations reported confirmed or suspected AI agent security incidents in the past year.\n\nGRAVITEE STATE OF AI AGENT SECURITY 2026\n\nGravitee's survey found 45.6% of teams list API keys as an agent-to-agent authentication method, grouped with insecure shared methods; only 21.9% treat AI agents as independent identity-bearing entities.\n\nGRAVITEE STATE OF AI AGENT SECURITY 2026\n\nTeleport's 2026 State of AI in Enterprise Infrastructure Security report (205 CISOs and security architects) found 70% of enterprises have AI agents in production and 70% report those agents have more access than equivalent human roles.\n\nTELEPORT STATE OF AI IN ENTERPRISE INFRASTRUCTURE SECURITY 2026\n\nSecurity Boulevard cites Okta research showing 91% of organizations already use AI agents while only 10% have a well-developed non-human identity strategy.\n\nOKTA RESEARCH VIA SECURITY BOULEVARD\nExplore the evidence",
+    "Market Snapshot": "The receipts.\n\nPAIN\n\n8/10 SEVERITY\n\n\u201cGive an agent an API key and it will leak it. Not maliciously. It'll echo it in a debug log, paste it into the wrong tool call,\u201d\n\nr/AI_Agents \u00b7 r/AI_Agents poster\n\n\u201chand-writing a role/permission scope for every new AI agent is becoming the real tax\u201d\n\nr/mlops \u00b7 r/mlops poster\n\n\u201cRunning 3 agents at this point. One processes inbound emails, one does nightly data cleanup, one handles Stripe webhooks. Realized recently they all share...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)\n\nAll 10 receipts, and where these people gather",
+    "Whitespace": "MARKET GAP\n\nThe category got bought; the startup tier is still empty\n\nUnderstand the opening\n\nTHE WEDGE\n\nPurpose-built for AI agents (not humans, not generic API keys), priced and packaged for startups instead of enterprise buyers, and shippable without a security team on the customer side.\n\nThe incumbent to beat: Doppler\n\nPROOF & SIGNALS\n\nGravitee's State of AI Agent Security 2026 survey of 919 practitioners found 88% of organizations reported confirmed or suspected AI agent security incidents in the past year.\n\nGRAVITEE STATE OF AI AGENT SECURITY 2026\n\nGravitee's survey found 45.6% of teams list API keys as an agent-to-agent authentication method, grouped with insecure shared methods; only 21.9% treat AI agents as independent identity-bearing entities.\n\nGRAVITEE STATE OF AI AGENT SECURITY 2026\n\nTeleport's 2026 State of AI in Enterprise Infrastructure Security report (205 CISOs and security architects) found 70% of enterprises have AI agents in production and 70% report those agents have more access than equivalent human roles.\n\nTELEPORT STATE OF AI IN ENTERPRISE INFRASTRUCTURE SECURITY 2026\n\nSecurity Boulevard cites Okta research showing 91% of organizations already use AI agents while only 10% have a well-developed non-human identity strategy.\n\nOKTA RESEARCH VIA SECURITY BOULEVARD\nExplore the evidence",
+    "Who You're Up Against": "10 PLAYERS\n\nAstrix Security\n\n, the leading purpose-built non-human identity platform, was acquired by Cisco for about $400M (deal announced May 4, 2026; completed June 29, 2026) and ended standalone sales of new licenses on June 30, 2026; prior pricing was ~$300K base plus $100K per platform monitored (Fortune 500 only).\n\nOasis Security\n\n, the other category leader in non-human identity, was acquired by Cyera for about $1B (agreement July 2026, closed September 2026) and now operates as \"Cyera Identity.\" Enterprise sales-led pricing, no public tiers, built for Fortune 1000 identity teams in regulated industries.\n\nArcade.dev\n\nA developer-first MCP authorization runtime for AI agents: Free at $0/mo (2,000 auth events + 2,000 tool calls), Team at $25/mo + $0.01 per tool call, Enterprise custom with VPC/air-gapped deployment.\n\nPermit.io\n\nSells fine-grained authorization (RBAC/ABAC/ReBAC) for apps, APIs, and AI agents, with an MCP Gateway and agent-identity interrogation.\n\nToken Security\n\nThe leading independent non-human identity vendor, positioned as \"identity-first AI agent security\" with 1,000+ integrations.\n\nNatoma\n\n, an MCP-native identity governance gateway for AI agents, signed a definitive agreement to be acquired by Snowflake on May 27, 2026 (~$110M reported).\n\nMicrosoft Entra Agent ID\n\nHit general availability April 30, 2026 and is bundled with Agent 365 at $15/user/month (or $99/user/month in the Microsoft 365 E7 Frontier Suite).\n\nDoppler\n\nINCUMBENT\n\nA secrets manager that explicitly bills per human seat and lets AI agents and other non-human identities ride free, with an MCP server and scoped service tokens.",
+    "People Are Asking For It": "REDDIT\n\n\u201cI still don't know how it leaked. But putting a real key somewhere the agent can read it means it can also copy it somewhere else. And I want my...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)\n\n\u201cI was checking the email and saw a google email from an hour ago, when i check my ai studio, saw 35K+ balance. Normal usage is $250 a month.\u201d\n\nr/googlecloud \u00b7 u/ (OP)\n\n\u201cGiving an agent access to an API isn't particularly difficult. The scary part is giving it permission to change things.\u201d\n\nr/AI_Agents \u00b7 u/ (commenter)",
+    "The Verdict": "Should you build this?\n\nREASONS TO BUILD\n\nThe pain is already costing builders money: one developer woke up to a $35,000 Gemini bill in three hours from a single compromised key, and r/AI_Agents has a 30-comment thread titled 'the agent leaked the keys, the bill hit the card'.\nThe startup tier is empty right now: Cisco bought Astrix ($400M, closed June), Cyera bought Oasis ($1B, closed September), Snowflake bought Natoma (~$110M, May), and Token Security sells $50K-$200K contracts through demo-only sales that no startup will swipe a card for.\nAn AI-leveraged solo founder can ship the dashboard in a quarter and fund year one with hand-sold $5K audits (18 of them = $90K) while the $49/mo Starter plan compounds from the free CLI funnel.\nTiming is unusually clean: Entra Agent ID went GA April 30, Auth0 for MCP went GA May 21, AWS IAM agent identity hit preview December 1, so the category is validated but the startup-priced slot is still open.\n\nREASONS TO NOT BUILD\n\nNobody searches for the product by name: 'AI agent IAM', 'agent IAM', and 'scoped API keys' all return zero monthly volume on Google Ads, so year one is a comments-first grind in 3 subreddits, not demand capture.\nDoppler already lets AI agents ride free at $21 per human seat and Auth0 for MCP starts at $35/mo with 25K MAU free; either can close the wedge with one pricing-page update.\nReddit is full of builders saying 'I know shared keys are bad' who still ship shared keys; the free audit has to scare them into paying within two sprints or the funnel stalls at services revenue.\nAWS IAM agent identity went to preview December 1, 2026; if the IAM team ships a usable per-agent dashboard before Series B, 'built for startups' becomes 'you already have it in your AWS console'.\nRoast it with your agent",
+    "Founder Fit": "Not every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nTechnical founders with security expertise\nTeams with SaaS and startup experience\nNon-technical founders unfamiliar with APIs\nAnyone lacking startup experience\n\nAn engineer who has shipped at least one production agent and knows OAuth, RBAC, and short-lived tokens cold. Bonus points if they already answer questions in r/AI_Agents or r/LangChain under a known handle. The AI coding agents can ship the product; what cannot be faked is the credibility to tell a CTO 'your three agents share a key and here is the one-hour fix'. A former platform or devrel engineer from Doppler, Infisical, Auth0, Okta, or a security startup fits perfectly. A security-only founder without agent-building scars will miss the specific pain and build another enterprise NHI tool.\n\nWHAT IT DEMANDS\n\nDistribution\n9\nDomain depth\n9\nSales\n5\nContent\n8\nCapital\n3\n\nTHE REALITY\n\nFIRST REVENUE\n\n60-120 days\n\nCAPITAL IN\n\n$10K-$30K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card",
+    "What You'd Sell": "The value ladder.\n\nLead with a free Shared Key Audit CLI: scans a repo plus a connected API provider (OpenAI, Stripe, Postgres) and returns a report naming each shared key, the agents sharing it, and the blast radius if it leaks. Starter plan $49 per month flat for the first 5 agents: per-agent identities, scoped permissions for the top 10 APIs (OpenAI, Anthropic, Stripe, GitHub, Postgres, Slack, Gmail, HubSpot, Supabase, Linear), 30-day audit log. Core plan $20 per agent per month (volume discount above 25 agents): all providers, full RBAC and tool-level scopes, 1 year audit log, kill switch, Slack alerts on anomalous agent behavior.\n\n1\n\nLEAD MAGNET\n\nShared Key Audit CLI(Free)\n\nOpen-source CLI scans your repo and API providers, returns a report of every shared key, which agents touch it, and the blast radius if leaked.\n\n2\n\nFRONTEND\n\nStarter (5 agents)($49/mo flat)\n\nPer-agent identities, scoped permissions for top 10 providers, 30-day audit log, Slack alerts. A swipe-the-card price for a 2-person team.\n\n3\n\nCORE\n\nAgent Control Plane($20/agent/mo)\n\nFull RBAC, tool-level scopes, kill switch, 1-year audit log, anomaly detection. Matched to Infisical's per-identity price, below Auth0 Pro.\n\n4\n\nCONTINUITY\n\nCompliance Plus($500/mo + $15/agent)\n\nView the full value ladder",
+    "The Plan": "If you started today.\nFirst up.\n\nSearch is dead for the product name. 'AI agent IAM', 'agent IAM', and 'scoped API keys' all show zero monthly volume on Google Ads. The pain is loud but buyers do not search for the fix by name. The first 100 customers come from the builder communities where the pain gets posted every week: r/AI_Agents (513K followers), r/LangChain, r/mlops, and the MCP developer threads on X. One at a time, by showing up with a free tool and a specific answer.\n\nSee the detailed plan\nYear one, on a napkin.",
+    "Napkin Math": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nr/AI_Agents thread reach (community size)\n513K followers\nPosts + comments driving CLI installs (90 days)\n30 posts\nCLI installs from community + Show HN\n2,000\nInstall to free-account signup (assumption, 10%)\n200 signups\nFree to paid Starter conversion (assumption, 20%)\n40 paid teams\nStarter price per team\n$49/mo\nStarter MRR at month 12\n$1,960\nPaid agent audits (hand-sold, assumption)\n18 at $5K\nAudit revenue year one\n$90,000\nUpgrades to Core at avg 15 agents ($300/mo) assumed 8 teams\n$2,400 MRR\nTotal MRR exiting year one\n$4,360\nYear one booked revenue (subs + services)\n~$115K\n\nMost rows above the install number are assumptions. Conversion rates (10% install-to-signup, 20% free-to-paid) are informed guesses, not evidence from this niche. The audit services line is the only cash that does not depend on a funnel working; it also caps at how many weeks the founder can personally deliver.\n\nTHE CEILING IF IT COMPOUNDS\n$3M-$4M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 8/10 for \"Scoped API key and permission dashboard for A\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nProblem\nI'd like a reply"
+  },
+  "newLayoutExpandedSections": {
+    "The Full Timing Case": {
+      "text": "8\n/10\nTIMING\n\nAstrix, Oasis, and Natoma all got acquired in 2026 and AWS IAM agent identity hit preview December 1, which is the open-window moment before the hyperscalers close it.\n\n2026 is the year agents stopped being pilots and became production infrastructure. Zapier's survey of 513 enterprise leaders found AI agents in production jumped from 40% to 71% in a single year. Model Context Protocol, the way agents call tools, went from 1,200 public servers in Q1 2025 to more than 10,000 by March 2026, with SDK downloads at 97 million per month. 28% of Fortune 500 companies now run MCP servers. Every one of those agents needs a credential, and today most of them share one.\n\nThe security tax is landing at the same time. Gravitee's 2026 survey of 919 practitioners found 88% of organizations reported confirmed or suspected AI agent security incidents in the past year, and 45.6% still authenticate agents with shared API keys. The MCP ecosystem shipped 72 security advisories on the official reference servers in 2026 alone, with CISA listing two LiteLLM MCP CVEs as actively exploited. The big identity vendors read the room: Microsoft Entra Agent ID hit GA on April 30, AWS IAM added agent and workload identities in preview on December 1, and Auth0 shipped Auth for MCP in May. The three pure-play non-human identity leaders (Astrix, Oasis, Natoma) were all acquired between May and September, which validates the category and clears the independent startup tier at the same time. A founder shipping in early 2027 lands into a market that now knows the problem has a name, has budget cycles opening around it, and has no independent vendor serving the 5-to-50-agent team.\n\nTHE SIGNALS\n\nAgents crossed into production: 71% of enterprises run agents in production in 2026, up from 40% in 2025 (Zapier, n=513).\nMCP became the plumbing: 10,000+ public servers by March 2026, 97M SDK downloads a month, 28% of Fortune 500 running MCP.\nIncidents are here: 88% of orgs report agent security incidents in 2026 (Gravitee, n=919); 72 MCP advisories on reference servers alone; CISA lists MCP CVEs as exploited.\nHyperscalers validated the category: Entra Agent ID GA April 30, Auth0 for MCP GA May 21, AWS IAM agent identity preview December 1.\nPure-plays got bought: Cisco-Astrix (~$400M, June), Cyera-Oasis (~$1B, September), Snowflake-Natoma (~$110M, May) opened the independent startup tier.\nHonest counter: solution-side search terms (AI agent IAM, agent IAM, scoped API keys) show zero monthly volume on Google Ads. Buyers feel the pain but do not search for the product name yet, which means education and distribution, not demand capture, is year one.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Doppler": "https://www.doppler.com/pricing",
+        "Zapier 2026 AI Agents survey": "https://zapier.com/blog/ai-agents-survey/",
+        "MCP Enterprise Adoption Guide 2026": "https://baeseokjae.github.io/posts/mcp-enterprise-adoption-guide-2026/",
+        "MCP Server Vulnerabilities Tracker": "https://presenc.ai/research/mcp-server-vulnerabilities-tracker",
+        "Gravitee State of AI Agent Security 2026": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control",
+        "\u201cGive an agent an API key and it will leak it. Not maliciously. It'll echo it in a debug log, paste it into the wrong tool call,\u201d\n\nr/AI_Agents \u00b7 r/AI_Agents poster": "https://www.reddit.com/r/AI_Agents/comments/1rjcxf7/agents_need_your_api_keys_but_you_cant_trust_them/",
+        "\u201chand-writing a role/permission scope for every new AI agent is becoming the real tax\u201d\n\nr/mlops \u00b7 r/mlops poster": "https://www.reddit.com/r/mlops/comments/1wf5a21/how_are_you_handling_permissions_for_ai_agents_as/",
+        "\u201cRunning 3 agents at this point. One processes inbound emails, one does nightly data cleanup, one handles Stripe webhooks. Realized recently they all share...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)": "https://www.reddit.com/r/AI_Agents/comments/1sc39dc/how_do_you_manage_api_keys_when_you_have_multiple/",
+        "GRAVITEE STATE OF AI AGENT SECURITY 2026": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control",
+        "TELEPORT STATE OF AI IN ENTERPRISE INFRASTRUCTURE SECURITY 2026": "https://aiautomationglobal.com/blog/ai-agent-security-identity-crisis-enterprise-2026",
+        "OKTA RESEARCH VIA SECURITY BOULEVARD": "https://x.com/securityblvd/status/2098520717255999874",
+        "Astrix Security\n\n, the leading purpose-built non-human identity platform, was acquired by Cisco for about $400M (deal announced May 4, 2026; completed June 29, 2026) and ended standalone sales of new": "https://cipherssecurity.com/non-human-identity-security-platforms-2026/",
+        "Oasis Security\n\n, the other category leader in non-human identity, was acquired by Cyera for about $1B (agreement July 2026, closed September 2026) and now operates as \"Cyera Identity.\" Enterprise sal": "https://www.oasis.security/",
+        "Arcade.dev\n\nA developer-first MCP authorization runtime for AI agents: Free at $0/mo (2,000 auth events + 2,000 tool calls), Team at $25/mo + $0.01 per tool call, Enterprise custom with VPC/air-gapped": "https://www.arcade.dev/pricing",
+        "Permit.io\n\nSells fine-grained authorization (RBAC/ABAC/ReBAC) for apps, APIs, and AI agents, with an MCP Gateway and agent-identity interrogation.": "https://www.permit.io/pricing",
+        "Token Security\n\nThe leading independent non-human identity vendor, positioned as \"identity-first AI agent security\" with 1,000+ integrations.": "https://token.security/",
+        "Natoma\n\n, an MCP-native identity governance gateway for AI agents, signed a definitive agreement to be acquired by Snowflake on May 27, 2026 (~$110M reported).": "https://aws.amazon.com/marketplace/pp/prodview-vo2zh2yhvwdww",
+        "Microsoft Entra Agent ID\n\nHit general availability April 30, 2026 and is bundled with Agent 365 at $15/user/month (or $99/user/month in the Microsoft 365 E7 Frontier Suite).": "https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-agent-id",
+        "Doppler\n\nINCUMBENT\n\nA secrets manager that explicitly bills per human seat and lets AI agents and other non-human identities ride free, with an MCP server and scoped service tokens.": "https://www.doppler.com/pricing",
+        "\u201cI still don't know how it leaked. But putting a real key somewhere the agent can read it means it can also copy it somewhere else. And I want my...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)": "https://www.reddit.com/r/AI_Agents/comments/1w8zx24/i_gave_my_agent_an_api_key_and_lost_100_im_still/",
+        "\u201cI was checking the email and saw a google email from an hour ago, when i check my ai studio, saw 35K+ balance. Normal usage is $250 a month.\u201d\n\nr/googlecloud \u00b7 u/ (OP)": "https://www.reddit.com/r/googlecloud/comments/1txtr36/gemini_api_usage_spike_35k_in_3_hours_api_key/",
+        "\u201cGiving an agent access to an API isn't particularly difficult. The scary part is giving it permission to change things.\u201d\n\nr/AI_Agents \u00b7 u/ (commenter)": "https://www.reddit.com/r/AI_Agents/comments/1wh7s92/at_what_point_do_you_stop_trusting_an_ai_agent/"
+      }
+    },
+    "Proof & Signals (Full)": {
+      "text": "THE HARD NUMBERS\n\nGravitee's State of AI Agent Security 2026 survey of 919 practitioners found 88% of organizations reported confirmed or suspected AI agent security incidents in the past year.\n\nGRAVITEE STATE OF AI AGENT SECURITY 2026\n\nGravitee's survey found 45.6% of teams list API keys as an agent-to-agent authentication method, grouped with insecure shared methods; only 21.9% treat AI agents as independent identity-bearing entities.\n\nGRAVITEE STATE OF AI AGENT SECURITY 2026\n\nTeleport's 2026 State of AI in Enterprise Infrastructure Security report (205 CISOs and security architects) found 70% of enterprises have AI agents in production and 70% report those agents have more access than equivalent human roles.\n\nTELEPORT STATE OF AI IN ENTERPRISE INFRASTRUCTURE SECURITY 2026\n\nSecurity Boulevard cites Okta research showing 91% of organizations already use AI agents while only 10% have a well-developed non-human identity strategy.\n\nOKTA RESEARCH VIA SECURITY BOULEVARD\n\nPEOPLE ARE ASKING FOR IT\n\n\u201cI still don't know how it leaked. But putting a real key somewhere the agent can read it means it can also copy it somewhere else. And I want my...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)\n\n\u201cI was checking the email and saw a google email from an hour ago, when i check my ai studio, saw 35K+ balance. Normal usage is $250 a month.\u201d\n\nr/googlecloud \u00b7 u/ (OP)\n\n\u201cGiving an agent access to an API isn't particularly difficult. The scary part is giving it permission to change things.\u201d\n\nr/AI_Agents \u00b7 u/ (commenter)\n\nWHAT THE RESEARCH SAYS\n\nEmotional Frustration Signals\nTime-Sensitive Needs\nSystemic Barriers\nCommunity Demand & Engagement\n\nThe AI Agent Identity Management Platform targets a significant demand in AI security for startups, validated by high incident rates, acute timing needs, and existing engagement in relevant communities.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Doppler": "https://www.doppler.com/pricing",
+        "Zapier 2026 AI Agents survey": "https://zapier.com/blog/ai-agents-survey/",
+        "MCP Enterprise Adoption Guide 2026": "https://baeseokjae.github.io/posts/mcp-enterprise-adoption-guide-2026/",
+        "MCP Server Vulnerabilities Tracker": "https://presenc.ai/research/mcp-server-vulnerabilities-tracker",
+        "Gravitee State of AI Agent Security 2026": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control",
+        "\u201cGive an agent an API key and it will leak it. Not maliciously. It'll echo it in a debug log, paste it into the wrong tool call,\u201d\n\nr/AI_Agents \u00b7 r/AI_Agents poster": "https://www.reddit.com/r/AI_Agents/comments/1rjcxf7/agents_need_your_api_keys_but_you_cant_trust_them/",
+        "\u201chand-writing a role/permission scope for every new AI agent is becoming the real tax\u201d\n\nr/mlops \u00b7 r/mlops poster": "https://www.reddit.com/r/mlops/comments/1wf5a21/how_are_you_handling_permissions_for_ai_agents_as/",
+        "\u201cRunning 3 agents at this point. One processes inbound emails, one does nightly data cleanup, one handles Stripe webhooks. Realized recently they all share...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)": "https://www.reddit.com/r/AI_Agents/comments/1sc39dc/how_do_you_manage_api_keys_when_you_have_multiple/",
+        "GRAVITEE STATE OF AI AGENT SECURITY 2026": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control",
+        "TELEPORT STATE OF AI IN ENTERPRISE INFRASTRUCTURE SECURITY 2026": "https://aiautomationglobal.com/blog/ai-agent-security-identity-crisis-enterprise-2026",
+        "OKTA RESEARCH VIA SECURITY BOULEVARD": "https://x.com/securityblvd/status/2098520717255999874",
+        "Astrix Security\n\n, the leading purpose-built non-human identity platform, was acquired by Cisco for about $400M (deal announced May 4, 2026; completed June 29, 2026) and ended standalone sales of new": "https://cipherssecurity.com/non-human-identity-security-platforms-2026/",
+        "Oasis Security\n\n, the other category leader in non-human identity, was acquired by Cyera for about $1B (agreement July 2026, closed September 2026) and now operates as \"Cyera Identity.\" Enterprise sal": "https://www.oasis.security/",
+        "Arcade.dev\n\nA developer-first MCP authorization runtime for AI agents: Free at $0/mo (2,000 auth events + 2,000 tool calls), Team at $25/mo + $0.01 per tool call, Enterprise custom with VPC/air-gapped": "https://www.arcade.dev/pricing",
+        "Permit.io\n\nSells fine-grained authorization (RBAC/ABAC/ReBAC) for apps, APIs, and AI agents, with an MCP Gateway and agent-identity interrogation.": "https://www.permit.io/pricing",
+        "Token Security\n\nThe leading independent non-human identity vendor, positioned as \"identity-first AI agent security\" with 1,000+ integrations.": "https://token.security/",
+        "Natoma\n\n, an MCP-native identity governance gateway for AI agents, signed a definitive agreement to be acquired by Snowflake on May 27, 2026 (~$110M reported).": "https://aws.amazon.com/marketplace/pp/prodview-vo2zh2yhvwdww",
+        "Microsoft Entra Agent ID\n\nHit general availability April 30, 2026 and is bundled with Agent 365 at $15/user/month (or $99/user/month in the Microsoft 365 E7 Frontier Suite).": "https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-agent-id",
+        "Doppler\n\nINCUMBENT\n\nA secrets manager that explicitly bills per human seat and lets AI agents and other non-human identities ride free, with an MCP server and scoped service tokens.": "https://www.doppler.com/pricing",
+        "\u201cI still don't know how it leaked. But putting a real key somewhere the agent can read it means it can also copy it somewhere else. And I want my...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)": "https://www.reddit.com/r/AI_Agents/comments/1w8zx24/i_gave_my_agent_an_api_key_and_lost_100_im_still/",
+        "\u201cI was checking the email and saw a google email from an hour ago, when i check my ai studio, saw 35K+ balance. Normal usage is $250 a month.\u201d\n\nr/googlecloud \u00b7 u/ (OP)": "https://www.reddit.com/r/googlecloud/comments/1txtr36/gemini_api_usage_spike_35k_in_3_hours_api_key/",
+        "\u201cGiving an agent access to an API isn't particularly difficult. The scary part is giving it permission to change things.\u201d\n\nr/AI_Agents \u00b7 u/ (commenter)": "https://www.reddit.com/r/AI_Agents/comments/1wh7s92/at_what_point_do_you_stop_trusting_an_ai_agent/"
+      }
+    },
+    "The Opening (Full Market Analysis)": {
+      "text": "The non-human identity market moved fast in 2026. Cisco bought Astrix for about $400M and ended standalone sales on June 30. Cyera bought Oasis for about $1B and runs it as Cyera Identity. Snowflake agreed to buy Natoma to fold it into Cortex. Microsoft shipped Entra Agent ID in April and bundled it into Agent 365 at $15 per user per month, or $99 per user in the E7 suite. The pure-play category leaders are gone or going; the survivors sell to Fortune 1000 security teams at $50,000 to $400,000 a year through a demo form.\n\nAt the other end of the market sit developer tools that solve a slice of the problem. Doppler and Infisical hand agents secrets at run time: Doppler at $21 per human seat with agents free, Infisical at $20 per identity per month. Arcade.dev brokers per-user OAuth for agents at $25 a month plus usage. Permit.io sells policy-as-code authorization from $5 a month. None of them give the startup CTO one dashboard showing every agent as its own identity, with scoped keys, revocation, and an audit log of what each agent did.\n\nThe gap is the middle. A team with 5 to 50 agents in production has no self-serve, per-agent IAM product priced in the hundreds of dollars a month. Doppler is the real incumbent because it is already installed, but it is a secrets vault, not an identity layer: it does not issue per-agent identities, enforce scoped permissions, or log agent actions by agent. Infisical gets closer with per-identity billing and Agent Vault, but it still thinks of the problem as secrets delivery. Permit.io and Arcade are authorization runtimes that sit inside the application code; they do not give a founder a board-ready dashboard of \"which agent, which key, which permission, last used when.\" The Microsoft stack covers Copilot agents inside Microsoft tenants, and leaves Linear-plus-Stripe-plus-Postgres startups outside.\n\nThe wedge is a per-agent control plane that ships in an afternoon, costs $99 to $499 a month, and shows the CTO a live inventory: every agent, its scoped keys, what it is allowed to touch, and an action log an auditor could read. Infisical is the closest live threat; it could add an \"agent inventory\" view on top of Agent Vault in a quarter. Doppler could do the same by extending service tokens into named identities. The window to own the startup tier is real but not wide.\n\nAstrix (Cisco), Oasis (Cyera), and Natoma (Snowflake): three of the four pure-play NHI leaders were acquired in 2026; new standalone licenses stopped at Astrix on June 30.\n\nToken Security and Clutch remain independent but sell $50K-$200K a year contracts through demo-only sales; no startup will swipe a card for that.\n\nMicrosoft Entra Agent ID is $15 per user per month inside Agent 365, bundled with M365 Copilot; it does not serve teams whose agents live outside the Microsoft tenant.\n\nArcade.dev ($25/mo + $0.01 per tool call) and Permit.io ($5-$25/mo) are developer tools for authorization and OAuth brokering, not per-agent identity dashboards.\n\nDoppler ($21 per human seat, agents free) is the DIY default most startups already use; it ships secrets but does not issue per-agent identities or log agent actions.\n\nInfisical ($20/identity/mo + Agent Vault at $1 per 10K requests) comes closest; still positioned as a secrets manager rather than an agent control plane.\n\nYour way in: Purpose-built for AI agents (not humans, not generic API keys), priced and packaged for startups instead of enterprise buyers, and shippable without a security team on the customer side.\n\nThe incumbent to beat: Doppler\n\nWHO\u2019S ALREADY IN THE MARKET\n\nAstrix Security\n\n, the leading purpose-built non-human identity platform, was acquired by Cisco for about $400M (deal announced May 4, 2026; completed June 29, 2026) and ended standalone sales of new licenses on June 30, 2026; prior pricing was ~$300K base plus $100K per platform monitored (Fortune 500 only).\n\nOasis Security\n\n, the other category leader in non-human identity, was acquired by Cyera for about $1B (agreement July 2026, closed September 2026) and now operates as \"Cyera Identity.\" Enterprise sales-led pricing, no public tiers, built for Fortune 1000 identity teams in regulated industries.\n\nArcade.dev\n\nA developer-first MCP authorization runtime for AI agents: Free at $0/mo (2,000 auth events + 2,000 tool calls), Team at $25/mo + $0.01 per tool call, Enterprise custom with VPC/air-gapped deployment.\n\nPermit.io\n\nSells fine-grained authorization (RBAC/ABAC/ReBAC) for apps, APIs, and AI agents, with an MCP Gateway and agent-identity interrogation.\n\nToken Security\n\nThe leading independent non-human identity vendor, positioned as \"identity-first AI agent security\" with 1,000+ integrations.\n\nNatoma\n\n, an MCP-native identity governance gateway for AI agents, signed a definitive agreement to be acquired by Snowflake on May 27, 2026 (~$110M reported).\n\nMicrosoft Entra Agent ID\n\nHit general availability April 30, 2026 and is bundled with Agent 365 at $15/user/month (or $99/user/month in the Microsoft 365 E7 Frontier Suite).\n\nDoppler\n\nINCUMBENT\n\nA secrets manager that explicitly bills per human seat and lets AI agents and other non-human identities ride free, with an MCP server and scoped service tokens.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Doppler": "https://www.doppler.com/pricing",
+        "Zapier 2026 AI Agents survey": "https://zapier.com/blog/ai-agents-survey/",
+        "MCP Enterprise Adoption Guide 2026": "https://baeseokjae.github.io/posts/mcp-enterprise-adoption-guide-2026/",
+        "MCP Server Vulnerabilities Tracker": "https://presenc.ai/research/mcp-server-vulnerabilities-tracker",
+        "Gravitee State of AI Agent Security 2026": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control",
+        "\u201cGive an agent an API key and it will leak it. Not maliciously. It'll echo it in a debug log, paste it into the wrong tool call,\u201d\n\nr/AI_Agents \u00b7 r/AI_Agents poster": "https://www.reddit.com/r/AI_Agents/comments/1rjcxf7/agents_need_your_api_keys_but_you_cant_trust_them/",
+        "\u201chand-writing a role/permission scope for every new AI agent is becoming the real tax\u201d\n\nr/mlops \u00b7 r/mlops poster": "https://www.reddit.com/r/mlops/comments/1wf5a21/how_are_you_handling_permissions_for_ai_agents_as/",
+        "\u201cRunning 3 agents at this point. One processes inbound emails, one does nightly data cleanup, one handles Stripe webhooks. Realized recently they all share...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)": "https://www.reddit.com/r/AI_Agents/comments/1sc39dc/how_do_you_manage_api_keys_when_you_have_multiple/",
+        "GRAVITEE STATE OF AI AGENT SECURITY 2026": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control",
+        "TELEPORT STATE OF AI IN ENTERPRISE INFRASTRUCTURE SECURITY 2026": "https://aiautomationglobal.com/blog/ai-agent-security-identity-crisis-enterprise-2026",
+        "OKTA RESEARCH VIA SECURITY BOULEVARD": "https://x.com/securityblvd/status/2098520717255999874",
+        "Astrix Security\n\n, the leading purpose-built non-human identity platform, was acquired by Cisco for about $400M (deal announced May 4, 2026; completed June 29, 2026) and ended standalone sales of new": "https://cipherssecurity.com/non-human-identity-security-platforms-2026/",
+        "Oasis Security\n\n, the other category leader in non-human identity, was acquired by Cyera for about $1B (agreement July 2026, closed September 2026) and now operates as \"Cyera Identity.\" Enterprise sal": "https://www.oasis.security/",
+        "Arcade.dev\n\nA developer-first MCP authorization runtime for AI agents: Free at $0/mo (2,000 auth events + 2,000 tool calls), Team at $25/mo + $0.01 per tool call, Enterprise custom with VPC/air-gapped": "https://www.arcade.dev/pricing",
+        "Permit.io\n\nSells fine-grained authorization (RBAC/ABAC/ReBAC) for apps, APIs, and AI agents, with an MCP Gateway and agent-identity interrogation.": "https://www.permit.io/pricing",
+        "Token Security\n\nThe leading independent non-human identity vendor, positioned as \"identity-first AI agent security\" with 1,000+ integrations.": "https://token.security/",
+        "Natoma\n\n, an MCP-native identity governance gateway for AI agents, signed a definitive agreement to be acquired by Snowflake on May 27, 2026 (~$110M reported).": "https://aws.amazon.com/marketplace/pp/prodview-vo2zh2yhvwdww",
+        "Microsoft Entra Agent ID\n\nHit general availability April 30, 2026 and is bundled with Agent 365 at $15/user/month (or $99/user/month in the Microsoft 365 E7 Frontier Suite).": "https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-agent-id",
+        "Doppler\n\nINCUMBENT\n\nA secrets manager that explicitly bills per human seat and lets AI agents and other non-human identities ride free, with an MCP server and scoped service tokens.": "https://www.doppler.com/pricing",
+        "\u201cI still don't know how it leaked. But putting a real key somewhere the agent can read it means it can also copy it somewhere else. And I want my...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)": "https://www.reddit.com/r/AI_Agents/comments/1w8zx24/i_gave_my_agent_an_api_key_and_lost_100_im_still/",
+        "\u201cI was checking the email and saw a google email from an hour ago, when i check my ai studio, saw 35K+ balance. Normal usage is $250 a month.\u201d\n\nr/googlecloud \u00b7 u/ (OP)": "https://www.reddit.com/r/googlecloud/comments/1txtr36/gemini_api_usage_spike_35k_in_3_hours_api_key/",
+        "\u201cGiving an agent access to an API isn't particularly difficult. The scary part is giving it permission to change things.\u201d\n\nr/AI_Agents \u00b7 u/ (commenter)": "https://www.reddit.com/r/AI_Agents/comments/1wh7s92/at_what_point_do_you_stop_trusting_an_ai_agent/"
+      }
+    },
+    "The Detailed Plan": {
+      "text": "Launch a tailored MVP offering secure identity management for AI agents, solving key security pain points for startups and mid-market tech teams. Integrate with AI frameworks for quick wins, then leverage webinar-driven insights to refine offerings. Ready to hit 1,000 active accounts? Expand with advanced analytics and premium tiers.\n\nTHE FIRST MOVES\n\n1\nDesign MVP flow in AIDev Studio\n2\nSchedule and promote webinars\n3\nEngage with Reddit and Discord communities\n\nTHE MVP\n\nSecure identity management for AI agents with scoped permissions.\n\nWHERE THE FIRST USERS COME FROM\n\nReddit/Discord \u00b7 Targeted niche communities\n\nTIMELINE\n\n1-2 weeks\n\nBUDGET\n\n$10K-50K\n\nTHE MILESTONE\n\nAchieve 1,000 active paying accounts\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Doppler": "https://www.doppler.com/pricing",
+        "Zapier 2026 AI Agents survey": "https://zapier.com/blog/ai-agents-survey/",
+        "MCP Enterprise Adoption Guide 2026": "https://baeseokjae.github.io/posts/mcp-enterprise-adoption-guide-2026/",
+        "MCP Server Vulnerabilities Tracker": "https://presenc.ai/research/mcp-server-vulnerabilities-tracker",
+        "Gravitee State of AI Agent Security 2026": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control",
+        "\u201cGive an agent an API key and it will leak it. Not maliciously. It'll echo it in a debug log, paste it into the wrong tool call,\u201d\n\nr/AI_Agents \u00b7 r/AI_Agents poster": "https://www.reddit.com/r/AI_Agents/comments/1rjcxf7/agents_need_your_api_keys_but_you_cant_trust_them/",
+        "\u201chand-writing a role/permission scope for every new AI agent is becoming the real tax\u201d\n\nr/mlops \u00b7 r/mlops poster": "https://www.reddit.com/r/mlops/comments/1wf5a21/how_are_you_handling_permissions_for_ai_agents_as/",
+        "\u201cRunning 3 agents at this point. One processes inbound emails, one does nightly data cleanup, one handles Stripe webhooks. Realized recently they all share...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)": "https://www.reddit.com/r/AI_Agents/comments/1sc39dc/how_do_you_manage_api_keys_when_you_have_multiple/",
+        "GRAVITEE STATE OF AI AGENT SECURITY 2026": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control",
+        "TELEPORT STATE OF AI IN ENTERPRISE INFRASTRUCTURE SECURITY 2026": "https://aiautomationglobal.com/blog/ai-agent-security-identity-crisis-enterprise-2026",
+        "OKTA RESEARCH VIA SECURITY BOULEVARD": "https://x.com/securityblvd/status/2098520717255999874",
+        "Astrix Security\n\n, the leading purpose-built non-human identity platform, was acquired by Cisco for about $400M (deal announced May 4, 2026; completed June 29, 2026) and ended standalone sales of new": "https://cipherssecurity.com/non-human-identity-security-platforms-2026/",
+        "Oasis Security\n\n, the other category leader in non-human identity, was acquired by Cyera for about $1B (agreement July 2026, closed September 2026) and now operates as \"Cyera Identity.\" Enterprise sal": "https://www.oasis.security/",
+        "Arcade.dev\n\nA developer-first MCP authorization runtime for AI agents: Free at $0/mo (2,000 auth events + 2,000 tool calls), Team at $25/mo + $0.01 per tool call, Enterprise custom with VPC/air-gapped": "https://www.arcade.dev/pricing",
+        "Permit.io\n\nSells fine-grained authorization (RBAC/ABAC/ReBAC) for apps, APIs, and AI agents, with an MCP Gateway and agent-identity interrogation.": "https://www.permit.io/pricing",
+        "Token Security\n\nThe leading independent non-human identity vendor, positioned as \"identity-first AI agent security\" with 1,000+ integrations.": "https://token.security/",
+        "Natoma\n\n, an MCP-native identity governance gateway for AI agents, signed a definitive agreement to be acquired by Snowflake on May 27, 2026 (~$110M reported).": "https://aws.amazon.com/marketplace/pp/prodview-vo2zh2yhvwdww",
+        "Microsoft Entra Agent ID\n\nHit general availability April 30, 2026 and is bundled with Agent 365 at $15/user/month (or $99/user/month in the Microsoft 365 E7 Frontier Suite).": "https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-agent-id",
+        "Doppler\n\nINCUMBENT\n\nA secrets manager that explicitly bills per human seat and lets AI agents and other non-human identities ride free, with an MCP server and scoped service tokens.": "https://www.doppler.com/pricing",
+        "\u201cI still don't know how it leaked. But putting a real key somewhere the agent can read it means it can also copy it somewhere else. And I want my...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)": "https://www.reddit.com/r/AI_Agents/comments/1w8zx24/i_gave_my_agent_an_api_key_and_lost_100_im_still/",
+        "\u201cI was checking the email and saw a google email from an hour ago, when i check my ai studio, saw 35K+ balance. Normal usage is $250 a month.\u201d\n\nr/googlecloud \u00b7 u/ (OP)": "https://www.reddit.com/r/googlecloud/comments/1txtr36/gemini_api_usage_spike_35k_in_3_hours_api_key/",
+        "\u201cGiving an agent access to an API isn't particularly difficult. The scary part is giving it permission to change things.\u201d\n\nr/AI_Agents \u00b7 u/ (commenter)": "https://www.reddit.com/r/AI_Agents/comments/1wh7s92/at_what_point_do_you_stop_trusting_an_ai_agent/"
+      }
+    },
+    "The Full Value Ladder": {
+      "text": "1\n\nLEAD MAGNET\n\nShared Key Audit CLI(Free)\n\nOpen-source CLI scans your repo and API providers, returns a report of every shared key, which agents touch it, and the blast radius if leaked.\n\n2\n\nFRONTEND\n\nStarter (5 agents)($49/mo flat)\n\nPer-agent identities, scoped permissions for top 10 providers, 30-day audit log, Slack alerts. A swipe-the-card price for a 2-person team.\n\n3\n\nCORE\n\nAgent Control Plane($20/agent/mo)\n\nFull RBAC, tool-level scopes, kill switch, 1-year audit log, anomaly detection. Matched to Infisical's per-identity price, below Auth0 Pro.\n\n4\n\nCONTINUITY\n\nCompliance Plus($500/mo + $15/agent)\n\nSSO, SOC 2 Type II report, 3-year audit retention, quarterly security review. The on-ramp for Series B teams who need audit evidence.\n\nTHE NEXT STEP\n\nIf you're serious about building a cash-flowing business.\n\nGo Pro",
+      "links": {
+        "Doppler": "https://www.doppler.com/pricing",
+        "Zapier 2026 AI Agents survey": "https://zapier.com/blog/ai-agents-survey/",
+        "MCP Enterprise Adoption Guide 2026": "https://baeseokjae.github.io/posts/mcp-enterprise-adoption-guide-2026/",
+        "MCP Server Vulnerabilities Tracker": "https://presenc.ai/research/mcp-server-vulnerabilities-tracker",
+        "Gravitee State of AI Agent Security 2026": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control",
+        "\u201cGive an agent an API key and it will leak it. Not maliciously. It'll echo it in a debug log, paste it into the wrong tool call,\u201d\n\nr/AI_Agents \u00b7 r/AI_Agents poster": "https://www.reddit.com/r/AI_Agents/comments/1rjcxf7/agents_need_your_api_keys_but_you_cant_trust_them/",
+        "\u201chand-writing a role/permission scope for every new AI agent is becoming the real tax\u201d\n\nr/mlops \u00b7 r/mlops poster": "https://www.reddit.com/r/mlops/comments/1wf5a21/how_are_you_handling_permissions_for_ai_agents_as/",
+        "\u201cRunning 3 agents at this point. One processes inbound emails, one does nightly data cleanup, one handles Stripe webhooks. Realized recently they all share...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)": "https://www.reddit.com/r/AI_Agents/comments/1sc39dc/how_do_you_manage_api_keys_when_you_have_multiple/",
+        "GRAVITEE STATE OF AI AGENT SECURITY 2026": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control",
+        "TELEPORT STATE OF AI IN ENTERPRISE INFRASTRUCTURE SECURITY 2026": "https://aiautomationglobal.com/blog/ai-agent-security-identity-crisis-enterprise-2026",
+        "OKTA RESEARCH VIA SECURITY BOULEVARD": "https://x.com/securityblvd/status/2098520717255999874",
+        "Astrix Security\n\n, the leading purpose-built non-human identity platform, was acquired by Cisco for about $400M (deal announced May 4, 2026; completed June 29, 2026) and ended standalone sales of new": "https://cipherssecurity.com/non-human-identity-security-platforms-2026/",
+        "Oasis Security\n\n, the other category leader in non-human identity, was acquired by Cyera for about $1B (agreement July 2026, closed September 2026) and now operates as \"Cyera Identity.\" Enterprise sal": "https://www.oasis.security/",
+        "Arcade.dev\n\nA developer-first MCP authorization runtime for AI agents: Free at $0/mo (2,000 auth events + 2,000 tool calls), Team at $25/mo + $0.01 per tool call, Enterprise custom with VPC/air-gapped": "https://www.arcade.dev/pricing",
+        "Permit.io\n\nSells fine-grained authorization (RBAC/ABAC/ReBAC) for apps, APIs, and AI agents, with an MCP Gateway and agent-identity interrogation.": "https://www.permit.io/pricing",
+        "Token Security\n\nThe leading independent non-human identity vendor, positioned as \"identity-first AI agent security\" with 1,000+ integrations.": "https://token.security/",
+        "Natoma\n\n, an MCP-native identity governance gateway for AI agents, signed a definitive agreement to be acquired by Snowflake on May 27, 2026 (~$110M reported).": "https://aws.amazon.com/marketplace/pp/prodview-vo2zh2yhvwdww",
+        "Microsoft Entra Agent ID\n\nHit general availability April 30, 2026 and is bundled with Agent 365 at $15/user/month (or $99/user/month in the Microsoft 365 E7 Frontier Suite).": "https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-agent-id",
+        "Doppler\n\nINCUMBENT\n\nA secrets manager that explicitly bills per human seat and lets AI agents and other non-human identities ride free, with an MCP server and scoped service tokens.": "https://www.doppler.com/pricing",
+        "\u201cI still don't know how it leaked. But putting a real key somewhere the agent can read it means it can also copy it somewhere else. And I want my...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)": "https://www.reddit.com/r/AI_Agents/comments/1w8zx24/i_gave_my_agent_an_api_key_and_lost_100_im_still/",
+        "\u201cI was checking the email and saw a google email from an hour ago, when i check my ai studio, saw 35K+ balance. Normal usage is $250 a month.\u201d\n\nr/googlecloud \u00b7 u/ (OP)": "https://www.reddit.com/r/googlecloud/comments/1txtr36/gemini_api_usage_spike_35k_in_3_hours_api_key/",
+        "\u201cGiving an agent access to an API isn't particularly difficult. The scary part is giving it permission to change things.\u201d\n\nr/AI_Agents \u00b7 u/ (commenter)": "https://www.reddit.com/r/AI_Agents/comments/1wh7s92/at_what_point_do_you_stop_trusting_an_ai_agent/"
+      }
+    }
+  },
+  "glancePopups": {
+    "THE CEILING IF IT COMPOUNDS $3M-$4M ARR": {
+      "text": "Where the ceiling comes from.\nWHAT $3M ARR TAKES\nUS startups with 5-50 AI agents in production (est.)\n~15,000\nServiceable with self-serve pricing (assumption, 30%)\n4,500 teams\nReachable share in 3 years (assumption, 15%)\n675 teams\nAvg plan after mix (Starter + Core blend)\n$350/mo\nSubscription ARR ceiling\n$2.8M\nEnterprise Continuity ($15K ACV, 40 logos)\n$600K\nServices (audits + implementation, 60/yr at $5K)\n$300K\nMCP directory / affiliate referrals (est.)\n$100K\nHonest annual ceiling is $3M to $4M ARR as an independent business. Above that you are selling into Fortune 1000 and competing head-on with Token Security, Entra Agent ID, and whatever Cisco builds on Astrix, which is a different company with a sales team.\nTHE CEILING\nTHE NEXT STEP\nIf you're serious about building a cash-flowing business.",
+      "links": {
+        "Doppler": "https://www.doppler.com/pricing",
+        "Zapier 2026 AI Agents survey": "https://zapier.com/blog/ai-agents-survey/",
+        "MCP Enterprise Adoption Guide 2026": "https://baeseokjae.github.io/posts/mcp-enterprise-adoption-guide-2026/",
+        "MCP Server Vulnerabilities Tracker": "https://presenc.ai/research/mcp-server-vulnerabilities-tracker",
+        "Gravitee State of AI Agent Security 2026": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control",
+        "\u201cGive an agent an API key and it will leak it. Not maliciously. It'll echo it in a debug log, paste it into the wrong tool call,\u201d\n\nr/AI_Agents \u00b7 r/AI_Agents poster": "https://www.reddit.com/r/AI_Agents/comments/1rjcxf7/agents_need_your_api_keys_but_you_cant_trust_them/",
+        "\u201chand-writing a role/permission scope for every new AI agent is becoming the real tax\u201d\n\nr/mlops \u00b7 r/mlops poster": "https://www.reddit.com/r/mlops/comments/1wf5a21/how_are_you_handling_permissions_for_ai_agents_as/",
+        "\u201cRunning 3 agents at this point. One processes inbound emails, one does nightly data cleanup, one handles Stripe webhooks. Realized recently they all share...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)": "https://www.reddit.com/r/AI_Agents/comments/1sc39dc/how_do_you_manage_api_keys_when_you_have_multiple/",
+        "GRAVITEE STATE OF AI AGENT SECURITY 2026": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control",
+        "TELEPORT STATE OF AI IN ENTERPRISE INFRASTRUCTURE SECURITY 2026": "https://aiautomationglobal.com/blog/ai-agent-security-identity-crisis-enterprise-2026",
+        "OKTA RESEARCH VIA SECURITY BOULEVARD": "https://x.com/securityblvd/status/2098520717255999874",
+        "Astrix Security\n\n, the leading purpose-built non-human identity platform, was acquired by Cisco for about $400M (deal announced May 4, 2026; completed June 29, 2026) and ended standalone sales of new": "https://cipherssecurity.com/non-human-identity-security-platforms-2026/",
+        "Oasis Security\n\n, the other category leader in non-human identity, was acquired by Cyera for about $1B (agreement July 2026, closed September 2026) and now operates as \"Cyera Identity.\" Enterprise sal": "https://www.oasis.security/",
+        "Arcade.dev\n\nA developer-first MCP authorization runtime for AI agents: Free at $0/mo (2,000 auth events + 2,000 tool calls), Team at $25/mo + $0.01 per tool call, Enterprise custom with VPC/air-gapped": "https://www.arcade.dev/pricing",
+        "Permit.io\n\nSells fine-grained authorization (RBAC/ABAC/ReBAC) for apps, APIs, and AI agents, with an MCP Gateway and agent-identity interrogation.": "https://www.permit.io/pricing",
+        "Token Security\n\nThe leading independent non-human identity vendor, positioned as \"identity-first AI agent security\" with 1,000+ integrations.": "https://token.security/",
+        "Natoma\n\n, an MCP-native identity governance gateway for AI agents, signed a definitive agreement to be acquired by Snowflake on May 27, 2026 (~$110M reported).": "https://aws.amazon.com/marketplace/pp/prodview-vo2zh2yhvwdww",
+        "Microsoft Entra Agent ID\n\nHit general availability April 30, 2026 and is bundled with Agent 365 at $15/user/month (or $99/user/month in the Microsoft 365 E7 Frontier Suite).": "https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-agent-id",
+        "Doppler\n\nINCUMBENT\n\nA secrets manager that explicitly bills per human seat and lets AI agents and other non-human identities ride free, with an MCP server and scoped service tokens.": "https://www.doppler.com/pricing",
+        "\u201cI still don't know how it leaked. But putting a real key somewhere the agent can read it means it can also copy it somewhere else. And I want my...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)": "https://www.reddit.com/r/AI_Agents/comments/1w8zx24/i_gave_my_agent_an_api_key_and_lost_100_im_still/",
+        "\u201cI was checking the email and saw a google email from an hour ago, when i check my ai studio, saw 35K+ balance. Normal usage is $250 a month.\u201d\n\nr/googlecloud \u00b7 u/ (OP)": "https://www.reddit.com/r/googlecloud/comments/1txtr36/gemini_api_usage_spike_35k_in_3_hours_api_key/",
+        "\u201cGiving an agent access to an API isn't particularly difficult. The scary part is giving it permission to change things.\u201d\n\nr/AI_Agents \u00b7 u/ (commenter)": "https://www.reddit.com/r/AI_Agents/comments/1wh7s92/at_what_point_do_you_stop_trusting_an_ai_agent/"
+      }
+    }
+  },
+  "overallScore": null,
+  "painScore": null,
+  "timingScore": null,
+  "layoutDetected": "new",
+  "siteView": {
+    "version": "v3",
+    "dateLabel": "DEC 30, 2026",
+    "title": "Scoped API key and permission dashboard for AI agents",
+    "ibIndex": "7.3",
+    "tags": [
+      "B2B",
+      "SaaS",
+      "$3M-$4M ARR"
+    ],
+    "painSeverity": "8",
+    "hero": [
+      {
+        "label": "COMMUNITY SIZE",
+        "lines": [
+          "513K",
+          "r/AI_Agents, fresh threads daily on shared-key pain"
+        ],
+        "prose": false
+      },
+      {
+        "label": "WHAT IT DEMANDS",
+        "lines": [
+          "Distribution",
+          "Domain depth",
+          "Sales",
+          "Content",
+          "Capital"
+        ],
+        "prose": false
+      },
+      {
+        "label": "THE REALITY",
+        "lines": [
+          "FIRST REVENUE",
+          "60-120 days",
+          "CAPITAL IN",
+          "$10K-$30K",
+          "DIFFICULTY",
+          "Moderate"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "FIRST REVENUE",
+            "value": "60-120 days"
+          },
+          {
+            "label": "CAPITAL IN",
+            "value": "$10K-$30K"
+          },
+          {
+            "label": "DIFFICULTY",
+            "value": "Moderate"
+          }
+        ]
+      },
+      {
+        "label": "UP AGAINST",
+        "lines": [
+          "Doppler",
+          "A secrets manager that explicitly bills per human seat and lets AI agents and other non-human identities ride\u2026",
+          "+ 9 more mapped"
+        ],
+        "prose": false,
+        "href": "https://www.doppler.com/pricing"
+      },
+      {
+        "label": "THE PITCH",
+        "lines": [
+          "A startup CTO wakes up to a $35,000 Gemini bill after one API key gets compromised and burned in three hours. Another builder loses $100 and still cannot figure out how their agent leaked the key. Three agents on one shared key is the default at every startup running agents in production, because setting up separate credentials for each one was the slow path on the sprint. Gravitee's 2026 survey of 919 practitioners found 88% of organizations had agent security incidents in the past year and 45.6% still authenticate agents with shared API keys. The pain is loud on r/AI_Agents (513K followers) every week."
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHO IT'S FOR",
+        "lines": [
+          "CTOs and engineering leads at startups and mid-market tech teams running 5 to 50 AI agents, who know shared API keys are a liability but have no dedicated security team to fix it."
+        ],
+        "prose": true
+      },
+      {
+        "label": "THE GAP",
+        "lines": [
+          "The category got bought; the startup tier is still empty"
+        ],
+        "prose": true
+      },
+      {
+        "label": "WHY NOW",
+        "lines": [
+          "Enterprise agents in production jumped 40% to 71% in one year, and the incidents started landing"
+        ],
+        "prose": true
+      },
+      {
+        "label": "AT A GLANCE",
+        "lines": [
+          "Community size",
+          "513K",
+          "Pricing",
+          "Free to $500/mo + $15/agent",
+          "Year one",
+          "$80K-$150K",
+          "Ceiling",
+          "$3M-$4M ARR"
+        ],
+        "prose": false,
+        "pairs": [
+          {
+            "label": "Community size",
+            "value": "513K"
+          },
+          {
+            "label": "Pricing",
+            "value": "Free to $500/mo + $15/agent"
+          },
+          {
+            "label": "Year one",
+            "value": "$80K-$150K"
+          },
+          {
+            "label": "Ceiling",
+            "value": "$3M-$4M ARR"
+          }
+        ]
+      },
+      {
+        "label": "WHAT YOU SELL",
+        "lines": [
+          "Agent Control Plane$20/agent/mo"
+        ],
+        "prose": false,
+        "name": "Agent Control Plane",
+        "price": "$20/agent/mo"
+      },
+      {
+        "label": "BIGGEST RISK",
+        "lines": [
+          "Auth0 (Okta) or Doppler ships a free per-agent identity tier before you hit 500 paying teams. Auth0 already has Auth for MCP at $35 per month; Doppler lets age\u2026"
+        ],
+        "prose": true
+      }
+    ],
+    "heroMore": null,
+    "sections": [
+      {
+        "id": "whyNow",
+        "kicker": "Why now",
+        "data": {
+          "headline": "Enterprise agents in production jumped 40% to 71% in one year, and the incidents started landing",
+          "paragraphs": [
+            "2026 is the year agents stopped being pilots and became production infrastructure. Zapier's survey of 513 enterprise leaders found AI agents in production jumped from 40% to 71% in a single year. Model Context Protocol, the way agents call tools, went from 1,200 public servers in Q1 2025 to more than 10,000 by March 2026, with SDK downloads at 97 million per month. 28% of Fortune 500 companies now run MCP servers. Every one of those agents needs a credential, and today most of them share one.",
+            "The security tax is landing at the same time. Gravitee's 2026 survey of 919 practitioners found 88% of organizations reported confirmed or suspected AI agent security incidents in the past year, and 45.6% still authenticate agents with shared API keys. The MCP ecosystem shipped 72 security advisories on the official reference servers in 2026 alone, with CISA listing two LiteLLM MCP CVEs as actively exploited. The big identity vendors read the room: Microsoft Entra Agent ID hit GA on April 30, AWS IAM added agent and workload identities in preview on December 1, and Auth0 shipped Auth for MCP in May. The three pure-play non-human identity leaders (Astrix, Oasis, Natoma) were all acquired between May and September, which validates the category and clears the independent startup tier at the same time. A founder shipping in early 2027 lands into a market that now knows the problem has a name, has budget cycles opening around it, and has no independent vendor serving the 5-to-50-agent team."
+          ],
+          "sources": [
+            {
+              "label": "Zapier 2026 AI Agents survey",
+              "href": "https://zapier.com/blog/ai-agents-survey/"
+            },
+            {
+              "label": "MCP Enterprise Adoption Guide 2026",
+              "href": "https://baeseokjae.github.io/posts/mcp-enterprise-adoption-guide-2026/"
+            },
+            {
+              "label": "MCP Server Vulnerabilities Tracker",
+              "href": "https://presenc.ai/research/mcp-server-vulnerabilities-tracker"
+            },
+            {
+              "label": "Gravitee State of AI Agent Security 2026",
+              "href": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control"
+            }
+          ]
+        },
+        "more": {
+          "label": "See the full timing case",
+          "title": "The full timing case.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "/10"
+            },
+            {
+              "type": "h",
+              "text": "TIMING"
+            },
+            {
+              "type": "p",
+              "text": "Astrix, Oasis, and Natoma all got acquired in 2026 and AWS IAM agent identity hit preview December 1, which is the open-window moment before the hyperscalers close it."
+            },
+            {
+              "type": "h",
+              "text": "THE SIGNALS"
+            },
+            {
+              "type": "p",
+              "text": "Agents crossed into production: 71% of enterprises run agents in production in 2026, up from 40% in 2025 (Zapier, n=513)."
+            },
+            {
+              "type": "p",
+              "text": "MCP became the plumbing: 10,000+ public servers by March 2026, 97M SDK downloads a month, 28% of Fortune 500 running MCP."
+            },
+            {
+              "type": "p",
+              "text": "Incidents are here: 88% of orgs report agent security incidents in 2026 (Gravitee, n=919); 72 MCP advisories on reference servers alone; CISA lists MCP CVEs as exploited."
+            },
+            {
+              "type": "p",
+              "text": "Hyperscalers validated the category: Entra Agent ID GA April 30, Auth0 for MCP GA May 21, AWS IAM agent identity preview December 1."
+            },
+            {
+              "type": "p",
+              "text": "Pure-plays got bought: Cisco-Astrix (~$400M, June), Cyera-Oasis (~$1B, September), Snowflake-Natoma (~$110M, May) opened the independent startup tier."
+            },
+            {
+              "type": "p",
+              "text": "Honest counter: solution-side search terms (AI agent IAM, agent IAM, scoped API keys) show zero monthly volume on Google Ads. Buyers feel the pain but do not search for the product name yet, which means education and distribution, not demand capture, is year one."
+            }
+          ]
+        }
+      },
+      {
+        "id": "marketSnapshot",
+        "kicker": "Market snapshot",
+        "data": {
+          "title": "The receipts.",
+          "painSeverity": "8",
+          "quotes": [
+            {
+              "quote": "\u201cGive an agent an API key and it will leak it. Not maliciously. It'll echo it in a debug log, paste it into the wrong tool call,\u201d",
+              "source": "r/AI_Agents \u00b7 r/AI_Agents poster",
+              "href": "https://www.reddit.com/r/AI_Agents/comments/1rjcxf7/agents_need_your_api_keys_but_you_cant_trust_them/",
+              "platform": null
+            },
+            {
+              "quote": "\u201chand-writing a role/permission scope for every new AI agent is becoming the real tax\u201d",
+              "source": "r/mlops \u00b7 r/mlops poster",
+              "href": "https://www.reddit.com/r/mlops/comments/1wf5a21/how_are_you_handling_permissions_for_ai_agents_as/",
+              "platform": null
+            },
+            {
+              "quote": "\u201cRunning 3 agents at this point. One processes inbound emails, one does nightly data cleanup, one handles Stripe webhooks. Realized recently they all share...\u201d",
+              "source": "r/AI_Agents \u00b7 u/ (OP)",
+              "href": "https://www.reddit.com/r/AI_Agents/comments/1sc39dc/how_do_you_manage_api_keys_when_you_have_multiple/",
+              "platform": null
+            }
+          ],
+          "receiptsLabel": "All 10 receipts, and where these people gather"
+        },
+        "more": {
+          "label": "All receipts",
+          "title": "Where the pain lives.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "\u201cThe root cause was that the agent had access to credentials it was never granted. The fix is credential scoping. Each task gets exactly the...\u201d"
+            },
+            {
+              "type": "p",
+              "text": "\u201cMost teams can rotate a leaked API key in minutes. They cannot kill a misbehaving agent's access in under an hour, because the agent was never built as a first-class identity in the first place.\u201d"
+            },
+            {
+              "type": "p",
+              "text": "X (PromptSmithAI) \u00b7 @PromptSmithAI"
+            },
+            {
+              "type": "p",
+              "text": "\u201cI work a lot with infrastructure, and for a while the access side of it was just a mess. Every internal tool had its own login. Some were behind a proxy...\u201d"
+            },
+            {
+              "type": "p",
+              "text": "\u201cShared API keys are a liability. When one agent gets compromised, you have to rotate everything. Per-agent keys mean you revoke one without...\u201d"
+            },
+            {
+              "type": "p",
+              "text": "r/LangChain \u00b7 u/ (OP)"
+            },
+            {
+              "type": "h",
+              "text": "WHERE THEY GATHER"
+            },
+            {
+              "type": "p",
+              "text": "r/AI_Agents has 513K+ followers and runs active threads on the exact problem; one December 2026 thread titled \"Why sharing one API key across AI agents is a disaster\" was posted 2 days ago, another titled \"Your API can't tell a human from an agent on a shared key\" one week ago.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/LangChain practitioners openly debate whether to roll custom middleware, restrict scopes at the API gateway, or rely on human-in-the-loop for agent API access.Visit"
+            },
+            {
+              "type": "p",
+              "text": "r/AI_Agents thread from 4 months ago titled \"The agent leaked the keys, the bill hit the card\" drew 30+ comments on agents dumping keys onto the open internet.Visit"
+            }
+          ]
+        }
+      },
+      {
+        "id": "whitespace",
+        "kicker": "Whitespace",
+        "data": {
+          "gap": "The category got bought; the startup tier is still empty",
+          "wedge": [
+            "Purpose-built for AI agents (not humans, not generic API keys), priced and packaged for startups instead of enterprise buyers, and shippable without a security team on the customer side."
+          ],
+          "incumbent": {
+            "name": "Doppler",
+            "href": "https://www.doppler.com/pricing"
+          },
+          "other": []
+        },
+        "more": {
+          "label": "Understand the opening",
+          "title": "The opening.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "The non-human identity market moved fast in 2026. Cisco bought Astrix for about $400M and ended standalone sales on June 30. Cyera bought Oasis for about $1B and runs it as Cyera Identity. Snowflake agreed to buy Natoma to fold it into Cortex. Microsoft shipped Entra Agent ID in April and bundled it into Agent 365 at $15 per user per month, or $99 per user in the E7 suite. The pure-play category leaders are gone or going; the survivors sell to Fortune 1000 security teams at $50,000 to $400,000 a year through a demo form."
+            },
+            {
+              "type": "p",
+              "text": "At the other end of the market sit developer tools that solve a slice of the problem. Doppler and Infisical hand agents secrets at run time: Doppler at $21 per human seat with agents free, Infisical at $20 per identity per month. Arcade.dev brokers per-user OAuth for agents at $25 a month plus usage. Permit.io sells policy-as-code authorization from $5 a month. None of them give the startup CTO one dashboard showing every agent as its own identity, with scoped keys, revocation, and an audit log of what each agent did."
+            },
+            {
+              "type": "p",
+              "text": "The gap is the middle. A team with 5 to 50 agents in production has no self-serve, per-agent IAM product priced in the hundreds of dollars a month. Doppler is the real incumbent because it is already installed, but it is a secrets vault, not an identity layer: it does not issue per-agent identities, enforce scoped permissions, or log agent actions by agent. Infisical gets closer with per-identity billing and Agent Vault, but it still thinks of the problem as secrets delivery. Permit.io and Arcade are authorization runtimes that sit inside the application code; they do not give a founder a board-ready dashboard of \"which agent, which key, which permission, last used when.\" The Microsoft stack covers Copilot agents inside Microsoft tenants, and leaves Linear-plus-Stripe-plus-Postgres startups outside."
+            },
+            {
+              "type": "p",
+              "text": "The wedge is a per-agent control plane that ships in an afternoon, costs $99 to $499 a month, and shows the CTO a live inventory: every agent, its scoped keys, what it is allowed to touch, and an action log an auditor could read. Infisical is the closest live threat; it could add an \"agent inventory\" view on top of Agent Vault in a quarter. Doppler could do the same by extending service tokens into named identities. The window to own the startup tier is real but not wide."
+            },
+            {
+              "type": "p",
+              "text": "Astrix (Cisco), Oasis (Cyera), and Natoma (Snowflake): three of the four pure-play NHI leaders were acquired in 2026; new standalone licenses stopped at Astrix on June 30."
+            },
+            {
+              "type": "p",
+              "text": "Token Security and Clutch remain independent but sell $50K-$200K a year contracts through demo-only sales; no startup will swipe a card for that."
+            },
+            {
+              "type": "p",
+              "text": "Microsoft Entra Agent ID is $15 per user per month inside Agent 365, bundled with M365 Copilot; it does not serve teams whose agents live outside the Microsoft tenant."
+            },
+            {
+              "type": "p",
+              "text": "Arcade.dev ($25/mo + $0.01 per tool call) and Permit.io ($5-$25/mo) are developer tools for authorization and OAuth brokering, not per-agent identity dashboards."
+            },
+            {
+              "type": "p",
+              "text": "Doppler ($21 per human seat, agents free) is the DIY default most startups already use; it ships secrets but does not issue per-agent identities or log agent actions."
+            },
+            {
+              "type": "p",
+              "text": "Infisical ($20/identity/mo + Agent Vault at $1 per 10K requests) comes closest; still positioned as a secrets manager rather than an agent control plane."
+            },
+            {
+              "type": "p",
+              "text": "Your way in: Purpose-built for AI agents (not humans, not generic API keys), priced and packaged for startups instead of enterprise buyers, and shippable without a security team on the customer side."
+            },
+            {
+              "type": "h",
+              "text": "WHO\u2019S ALREADY IN THE MARKET"
+            }
+          ]
+        }
+      },
+      {
+        "id": "proof",
+        "kicker": "Proof & signals",
+        "data": {
+          "items": [
+            {
+              "text": "Gravitee's State of AI Agent Security 2026 survey of 919 practitioners found 88% of organizations reported confirmed or suspected AI agent security incidents in the past year.",
+              "source": "GRAVITEE STATE OF AI AGENT SECURITY 2026",
+              "href": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control"
+            },
+            {
+              "text": "Gravitee's survey found 45.6% of teams list API keys as an agent-to-agent authentication method, grouped with insecure shared methods; only 21.9% treat AI agents as independent identity-bearing entities.",
+              "source": "GRAVITEE STATE OF AI AGENT SECURITY 2026",
+              "href": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control"
+            },
+            {
+              "text": "Teleport's 2026 State of AI in Enterprise Infrastructure Security report (205 CISOs and security architects) found 70% of enterprises have AI agents in production and 70% report those agents have more access than equivalent human roles.",
+              "source": "TELEPORT STATE OF AI IN ENTERPRISE INFRASTRUCTURE SECURITY 2026",
+              "href": "https://aiautomationglobal.com/blog/ai-agent-security-identity-crisis-enterprise-2026"
+            },
+            {
+              "text": "Security Boulevard cites Okta research showing 91% of organizations already use AI agents while only 10% have a well-developed non-human identity strategy.",
+              "source": "OKTA RESEARCH VIA SECURITY BOULEVARD",
+              "href": "https://x.com/securityblvd/status/2098520717255999874"
+            }
+          ]
+        },
+        "more": {
+          "label": "Explore the evidence",
+          "title": "Proof & signals.",
+          "blocks": [
+            {
+              "type": "h",
+              "text": "THE HARD NUMBERS"
+            },
+            {
+              "type": "h",
+              "text": "WHAT THE RESEARCH SAYS"
+            },
+            {
+              "type": "p",
+              "text": "Emotional Frustration Signals"
+            },
+            {
+              "type": "p",
+              "text": "Time-Sensitive Needs"
+            },
+            {
+              "type": "p",
+              "text": "Systemic Barriers"
+            },
+            {
+              "type": "p",
+              "text": "Community Demand & Engagement"
+            },
+            {
+              "type": "p",
+              "text": "The AI Agent Identity Management Platform targets a significant demand in AI security for startups, validated by high incident rates, acute timing needs, and existing engagement in relevant communities."
+            }
+          ]
+        }
+      },
+      {
+        "id": "competitors",
+        "kicker": "Who you're up against",
+        "data": {
+          "count": 10,
+          "players": [
+            {
+              "name": "Astrix Security",
+              "incumbent": false,
+              "description": ", the leading purpose-built non-human identity platform, was acquired by Cisco for about $400M (deal announced May 4, 2026; completed June 29, 2026) and ended standalone sales of new licenses on June 30, 2026; prior pricing was ~$300K base plus $100K per platform monitored (Fortune 500 only).",
+              "href": "https://cipherssecurity.com/non-human-identity-security-platforms-2026/"
+            },
+            {
+              "name": "Oasis Security",
+              "incumbent": false,
+              "description": ", the other category leader in non-human identity, was acquired by Cyera for about $1B (agreement July 2026, closed September 2026) and now operates as \"Cyera Identity.\" Enterprise sales-led pricing, no public tiers, built for Fortune 1000 identity teams in regulated industries.",
+              "href": "https://www.oasis.security/"
+            },
+            {
+              "name": "Arcade.dev",
+              "incumbent": false,
+              "description": "A developer-first MCP authorization runtime for AI agents: Free at $0/mo (2,000 auth events + 2,000 tool calls), Team at $25/mo + $0.01 per tool call, Enterprise custom with VPC/air-gapped deployment.",
+              "href": "https://www.arcade.dev/pricing"
+            },
+            {
+              "name": "Permit.io",
+              "incumbent": false,
+              "description": "Sells fine-grained authorization (RBAC/ABAC/ReBAC) for apps, APIs, and AI agents, with an MCP Gateway and agent-identity interrogation.",
+              "href": "https://www.permit.io/pricing"
+            },
+            {
+              "name": "Token Security",
+              "incumbent": false,
+              "description": "The leading independent non-human identity vendor, positioned as \"identity-first AI agent security\" with 1,000+ integrations.",
+              "href": "https://token.security/"
+            },
+            {
+              "name": "Natoma",
+              "incumbent": false,
+              "description": ", an MCP-native identity governance gateway for AI agents, signed a definitive agreement to be acquired by Snowflake on May 27, 2026 (~$110M reported).",
+              "href": "https://aws.amazon.com/marketplace/pp/prodview-vo2zh2yhvwdww"
+            },
+            {
+              "name": "Microsoft Entra Agent ID",
+              "incumbent": false,
+              "description": "Hit general availability April 30, 2026 and is bundled with Agent 365 at $15/user/month (or $99/user/month in the Microsoft 365 E7 Frontier Suite).",
+              "href": "https://www.microsoft.com/en-us/security/business/identity-access/microsoft-entra-agent-id"
+            },
+            {
+              "name": "Doppler",
+              "incumbent": true,
+              "description": "A secrets manager that explicitly bills per human seat and lets AI agents and other non-human identities ride free, with an MCP server and scoped service tokens.",
+              "href": "https://www.doppler.com/pricing"
+            }
+          ]
+        }
+      },
+      {
+        "id": "asking",
+        "kicker": "People are asking for it",
+        "data": {
+          "quotes": [
+            {
+              "quote": "\u201cI still don't know how it leaked. But putting a real key somewhere the agent can read it means it can also copy it somewhere else. And I want my...\u201d",
+              "source": "r/AI_Agents \u00b7 u/ (OP)",
+              "href": "https://www.reddit.com/r/AI_Agents/comments/1w8zx24/i_gave_my_agent_an_api_key_and_lost_100_im_still/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cI was checking the email and saw a google email from an hour ago, when i check my ai studio, saw 35K+ balance. Normal usage is $250 a month.\u201d",
+              "source": "r/googlecloud \u00b7 u/ (OP)",
+              "href": "https://www.reddit.com/r/googlecloud/comments/1txtr36/gemini_api_usage_spike_35k_in_3_hours_api_key/",
+              "platform": "REDDIT"
+            },
+            {
+              "quote": "\u201cGiving an agent access to an API isn't particularly difficult. The scary part is giving it permission to change things.\u201d",
+              "source": "r/AI_Agents \u00b7 u/ (commenter)",
+              "href": "https://www.reddit.com/r/AI_Agents/comments/1wh7s92/at_what_point_do_you_stop_trusting_an_ai_agent/",
+              "platform": "REDDIT"
+            }
+          ]
+        }
+      },
+      {
+        "id": "verdict",
+        "kicker": "The verdict",
+        "data": {
+          "title": "Should you build this?",
+          "build": [
+            "The pain is already costing builders money: one developer woke up to a $35,000 Gemini bill in three hours from a single compromised key, and r/AI_Agents has a 30-comment thread titled 'the agent leaked the keys, the bill hit the card'.",
+            "The startup tier is empty right now: Cisco bought Astrix ($400M, closed June), Cyera bought Oasis ($1B, closed September), Snowflake bought Natoma (~$110M, May), and Token Security sells $50K-$200K contracts through demo-only sales that no startup will swipe a card for.",
+            "An AI-leveraged solo founder can ship the dashboard in a quarter and fund year one with hand-sold $5K audits (18 of them = $90K) while the $49/mo Starter plan compounds from the free CLI funnel.",
+            "Timing is unusually clean: Entra Agent ID went GA April 30, Auth0 for MCP went GA May 21, AWS IAM agent identity hit preview December 1, so the category is validated but the startup-priced slot is still open."
+          ],
+          "notBuild": [
+            "Nobody searches for the product by name: 'AI agent IAM', 'agent IAM', and 'scoped API keys' all return zero monthly volume on Google Ads, so year one is a comments-first grind in 3 subreddits, not demand capture.",
+            "Doppler already lets AI agents ride free at $21 per human seat and Auth0 for MCP starts at $35/mo with 25K MAU free; either can close the wedge with one pricing-page update.",
+            "Reddit is full of builders saying 'I know shared keys are bad' who still ship shared keys; the free audit has to scare them into paying within two sprints or the funnel stalls at services revenue.",
+            "AWS IAM agent identity went to preview December 1, 2026; if the IAM team ships a usable per-agent dashboard before Series B, 'built for startups' becomes 'you already have it in your AWS console'."
+          ]
+        }
+      },
+      {
+        "id": "founderFit",
+        "kicker": "Founder fit",
+        "data": {
+          "title": "Not every good idea is good for you.",
+          "bestFor": [
+            "Technical founders with security expertise",
+            "Teams with SaaS and startup experience",
+            "Non-technical founders unfamiliar with APIs",
+            "Anyone lacking startup experience"
+          ],
+          "persona": [
+            "An engineer who has shipped at least one production agent and knows OAuth, RBAC, and short-lived tokens cold. Bonus points if they already answer questions in r/AI_Agents or r/LangChain under a known handle. The AI coding agents can ship the product; what cannot be faked is the credibility to tell a CTO 'your three agents share a key and here is the one-hour fix'. A former platform or devrel engineer from Doppler, Infisical, Auth0, Okta, or a security startup fits perfectly. A security-only founder without agent-building scars will miss the specific pain and build another enterprise NHI tool."
+          ],
+          "demands": [
+            {
+              "label": "Distribution",
+              "score": 9.0
+            },
+            {
+              "label": "Domain depth",
+              "score": 9.0
+            },
+            {
+              "label": "Sales",
+              "score": 5.0
+            },
+            {
+              "label": "Content",
+              "score": 8.0
+            },
+            {
+              "label": "Capital",
+              "score": 3.0
+            }
+          ],
+          "reality": [
+            {
+              "label": "FIRST REVENUE",
+              "value": "60-120 days"
+            },
+            {
+              "label": "CAPITAL IN",
+              "value": "$10K-$30K"
+            },
+            {
+              "label": "DIFFICULTY",
+              "value": "Moderate"
+            }
+          ]
+        }
+      },
+      {
+        "id": "valueLadder",
+        "kicker": "What you'd sell",
+        "data": {
+          "title": "The value ladder.",
+          "intro": [
+            "Lead with a free Shared Key Audit CLI: scans a repo plus a connected API provider (OpenAI, Stripe, Postgres) and returns a report naming each shared key, the agents sharing it, and the blast radius if it leaks. Starter plan $49 per month flat for the first 5 agents: per-agent identities, scoped permissions for the top 10 APIs (OpenAI, Anthropic, Stripe, GitHub, Postgres, Slack, Gmail, HubSpot, Supabase, Linear), 30-day audit log. Core plan $20 per agent per month (volume discount above 25 agents): all providers, full RBAC and tool-level scopes, 1 year audit log, kill switch, Slack alerts on anomalous agent behavior."
+          ],
+          "steps": [
+            {
+              "step": 1,
+              "tier": "LEAD MAGNET",
+              "name": "Shared Key Audit CLI",
+              "price": "Free",
+              "description": "Open-source CLI scans your repo and API providers, returns a report of every shared key, which agents touch it, and the blast radius if leaked."
+            },
+            {
+              "step": 2,
+              "tier": "FRONTEND",
+              "name": "Starter (5 agents)",
+              "price": "$49/mo flat",
+              "description": "Per-agent identities, scoped permissions for top 10 providers, 30-day audit log, Slack alerts. A swipe-the-card price for a 2-person team."
+            },
+            {
+              "step": 3,
+              "tier": "CORE",
+              "name": "Agent Control Plane",
+              "price": "$20/agent/mo",
+              "description": "Full RBAC, tool-level scopes, kill switch, 1-year audit log, anomaly detection. Matched to Infisical's per-identity price, below Auth0 Pro."
+            },
+            {
+              "step": 4,
+              "tier": "CONTINUITY",
+              "name": "Compliance Plus",
+              "price": "$500/mo + $15/agent",
+              "description": ""
+            }
+          ]
+        },
+        "more": {
+          "label": "View the full value ladder",
+          "title": "The full value ladder.",
+          "blocks": [
+            {
+              "type": "p",
+              "text": "SSO, SOC 2 Type II report, 3-year audit retention, quarterly security review. The on-ramp for Series B teams who need audit evidence."
+            }
+          ]
+        }
+      },
+      {
+        "id": "plan",
+        "kicker": "The plan",
+        "data": {
+          "title": "If you started today.",
+          "subtitle": "First up.",
+          "paragraphs": [
+            "Search is dead for the product name. 'AI agent IAM', 'agent IAM', and 'scoped API keys' all show zero monthly volume on Google Ads. The pain is loud but buyers do not search for the fix by name. The first 100 customers come from the builder communities where the pain gets posted every week: r/AI_Agents (513K followers), r/LangChain, r/mlops, and the MCP developer threads on X. One at a time, by showing up with a free tool and a specific answer."
+          ]
+        },
+        "more": {
+          "label": "See the detailed plan",
+          "title": null,
+          "blocks": [
+            {
+              "type": "p",
+              "text": "Launch a tailored MVP offering secure identity management for AI agents, solving key security pain points for startups and mid-market tech teams. Integrate with AI frameworks for quick wins, then leverage webinar-driven insights to refine offerings. Ready to hit 1,000 active accounts? Expand with advanced analytics and premium tiers."
+            },
+            {
+              "type": "h",
+              "text": "THE FIRST MOVES"
+            },
+            {
+              "type": "p",
+              "text": "Design MVP flow in AIDev Studio"
+            },
+            {
+              "type": "p",
+              "text": "Schedule and promote webinars"
+            },
+            {
+              "type": "p",
+              "text": "Engage with Reddit and Discord communities"
+            },
+            {
+              "type": "h",
+              "text": "THE MVP"
+            },
+            {
+              "type": "p",
+              "text": "Secure identity management for AI agents with scoped permissions."
+            },
+            {
+              "type": "h",
+              "text": "WHERE THE FIRST USERS COME FROM"
+            },
+            {
+              "type": "p",
+              "text": "Reddit/Discord \u00b7 Targeted niche communities"
+            },
+            {
+              "type": "h",
+              "text": "TIMELINE"
+            },
+            {
+              "type": "p",
+              "text": "1-2 weeks"
+            },
+            {
+              "type": "h",
+              "text": "BUDGET"
+            },
+            {
+              "type": "h",
+              "text": "$10K-50K"
+            },
+            {
+              "type": "h",
+              "text": "THE MILESTONE"
+            },
+            {
+              "type": "p",
+              "text": "Achieve 1,000 active paying accounts"
+            }
+          ]
+        }
+      },
+      {
+        "id": "napkin",
+        "kicker": "Napkin math",
+        "data": {
+          "title": "Year one, on a napkin.",
+          "intro": "What the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.",
+          "rows": [
+            {
+              "label": "r/AI_Agents thread reach (community size)",
+              "value": "513K followers"
+            },
+            {
+              "label": "Posts + comments driving CLI installs (90 days)",
+              "value": "30 posts"
+            },
+            {
+              "label": "CLI installs from community + Show HN",
+              "value": "2,000"
+            },
+            {
+              "label": "Install to free-account signup (assumption, 10%)",
+              "value": "200 signups"
+            },
+            {
+              "label": "Free to paid Starter conversion (assumption, 20%)",
+              "value": "40 paid teams"
+            },
+            {
+              "label": "Starter price per team",
+              "value": "$49/mo"
+            },
+            {
+              "label": "Starter MRR at month 12",
+              "value": "$1,960"
+            },
+            {
+              "label": "Paid agent audits (hand-sold, assumption)",
+              "value": "18 at $5K"
+            },
+            {
+              "label": "Audit revenue year one",
+              "value": "$90,000"
+            },
+            {
+              "label": "Upgrades to Core at avg 15 agents ($300/mo) assumed 8 teams",
+              "value": "$2,400 MRR"
+            },
+            {
+              "label": "Total MRR exiting year one",
+              "value": "$4,360"
+            },
+            {
+              "label": "Year one booked revenue (subs + services)",
+              "value": "~$115K"
+            }
+          ],
+          "summary": [
+            "Most rows above the install number are assumptions. Conversion rates (10% install-to-signup, 20% free-to-paid) are informed guesses, not evidence from this niche. The audit services line is the only cash that does not depend on a funnel working; it also caps at how many weeks the founder can personally deliver."
+          ],
+          "ceiling": "$3M-$4M ARR"
+        }
+      }
+    ],
+    "popups": [
+      {
+        "label": "THE CEILING IF IT COMPOUNDS $3M-$4M ARR",
+        "title": "Where the ceiling comes from.",
+        "blocks": [
+          {
+            "type": "h",
+            "text": "WHAT $3M ARR TAKES"
+          },
+          {
+            "type": "p",
+            "text": "US startups with 5-50 AI agents in production (est.)"
+          },
+          {
+            "type": "p",
+            "text": "~15,000"
+          },
+          {
+            "type": "p",
+            "text": "Serviceable with self-serve pricing (assumption, 30%)"
+          },
+          {
+            "type": "p",
+            "text": "4,500 teams"
+          },
+          {
+            "type": "p",
+            "text": "Reachable share in 3 years (assumption, 15%)"
+          },
+          {
+            "type": "p",
+            "text": "675 teams"
+          },
+          {
+            "type": "p",
+            "text": "Avg plan after mix (Starter + Core blend)"
+          },
+          {
+            "type": "p",
+            "text": "$350/mo"
+          },
+          {
+            "type": "p",
+            "text": "Subscription ARR ceiling"
+          },
+          {
+            "type": "p",
+            "text": "$2.8M"
+          },
+          {
+            "type": "p",
+            "text": "Enterprise Continuity ($15K ACV, 40 logos)"
+          },
+          {
+            "type": "p",
+            "text": "$600K"
+          },
+          {
+            "type": "p",
+            "text": "Services (audits + implementation, 60/yr at $5K)"
+          },
+          {
+            "type": "p",
+            "text": "$300K"
+          },
+          {
+            "type": "p",
+            "text": "MCP directory / affiliate referrals (est.)"
+          },
+          {
+            "type": "p",
+            "text": "$100K"
+          },
+          {
+            "type": "p",
+            "text": "Honest annual ceiling is $3M to $4M ARR as an independent business. Above that you are selling into Fortune 1000 and competing head-on with Token Security, Entra Agent ID, and whatever Cisco builds on Astrix, which is a different company with a sales team."
+          },
+          {
+            "type": "h",
+            "text": "THE CEILING"
+          }
+        ]
+      }
+    ],
+    "inlineLinks": [
+      {
+        "text": "Doppler",
+        "href": "https://www.doppler.com/pricing"
+      },
+      {
+        "text": "Zapier 2026 AI Agents survey",
+        "href": "https://zapier.com/blog/ai-agents-survey/"
+      },
+      {
+        "text": "MCP Enterprise Adoption Guide 2026",
+        "href": "https://baeseokjae.github.io/posts/mcp-enterprise-adoption-guide-2026/"
+      },
+      {
+        "text": "MCP Server Vulnerabilities Tracker",
+        "href": "https://presenc.ai/research/mcp-server-vulnerabilities-tracker"
+      },
+      {
+        "text": "Gravitee State of AI Agent Security 2026",
+        "href": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control"
+      },
+      {
+        "text": "GRAVITEE STATE OF AI AGENT SECURITY 2026",
+        "href": "https://www.gravitee.io/blog/state-of-ai-agent-security-2026-report-when-adoption-outpaces-control"
+      },
+      {
+        "text": "TELEPORT STATE OF AI IN ENTERPRISE INFRASTRUCTURE SECURITY 2026",
+        "href": "https://aiautomationglobal.com/blog/ai-agent-security-identity-crisis-enterprise-2026"
+      },
+      {
+        "text": "OKTA RESEARCH VIA SECURITY BOULEVARD",
+        "href": "https://x.com/securityblvd/status/2098520717255999874"
+      },
+      {
+        "text": "The Startup Ideas Podcast",
+        "href": "https://www.youtube.com/@GregIsenberg"
+      },
+      {
+        "text": "Visit",
+        "href": "https://www.reddit.com/r/AI_Agents/"
+      }
+    ],
+    "linkCount": 37,
+    "sourceUrl": "https://www.ideabrowser.com/hub/ideas/today"
+  },
+  "rawText": "Home\nBrowse\nAgents\nMy Stuff\nAbout me\nAccelerator\nProjects\nExample project\nConnect your AI\nTool deals\nAbout Ideabrowser\nHelp & training\n\u00a9 2026 Ideabrowser\n\u00b7\nLegal\nToggle Sidebar\nIdea of the Day\n1\nGo Pro\nS\n\nIDEA OF THE DAY\u00b7DEC 30, 2026\n\nPrevious\nBrowse all\nScoped API key and permission dashboard for AI agents\n\nIB Index 7.3\n\u00b7\nB2B \u00b7 SaaS\n\u00b7\n$3M-$4M ARR\n\nCONCEPT MOCKUP\n\nCOMMUNITY SIZE\n\n513K\n\nr/AI_Agents, fresh threads daily on shared-key pain\n\nWHAT IT DEMANDS\n\nDistribution\nDomain depth\nSales\nContent\nCapital\n\nTHE REALITY\n\nFIRST REVENUE\n60-120 days\nCAPITAL IN\n$10K-$30K\nDIFFICULTY\nModerate\n\nUP AGAINST\n\nDoppler\n\nA secrets manager that explicitly bills per human seat and lets AI agents and other non-human identities ride\u2026\n\n+ 9 more mapped\n\nTHE PITCH\n\nA startup CTO wakes up to a $35,000 Gemini bill after one API key gets compromised and burned in three hours. Another builder loses $100 and still cannot figure out how their agent leaked the key. Three agents on one shared key is the default at every startup running agents in production, because setting up separate credentials for each one was the slow path on the sprint. Gravitee's 2026 survey of 919 practitioners found 88% of organizations had agent security incidents in the past year and 45.6% still authenticate agents with shared API keys. The pain is loud on r/AI_Agents (513K followers) every week.\n\nWHO IT'S FOR\n\nCTOs and engineering leads at startups and mid-market tech teams running 5 to 50 AI agents, who know shared API keys are a liability but have no dedicated security team to fix it.\n\nTHE GAP\n\nThe category got bought; the startup tier is still empty\n\nWHY NOW\n\nEnterprise agents in production jumped 40% to 71% in one year, and the incidents started landing\n\nAT A GLANCE\n\nCommunity size\n513K\nPricing\nFree to $500/mo + $15/agent\nYear one\n$80K-$150K\nCeiling\n$3M-$4M ARR\n\nWHAT YOU SELL\n\nAgent Control Plane$20/agent/mo\n\nBIGGEST RISK\n\nAuth0 (Okta) or Doppler ships a free per-agent identity tier before you hit 500 paying teams. Auth0 already has Auth for MCP at $35 per month; Doppler lets age\u2026\n\nInterested?\nAdd to project\nBuild this idea\n\nWHY NOW\n\nEnterprise agents in production jumped 40% to 71% in one year, and the incidents started landing\n\n2026 is the year agents stopped being pilots and became production infrastructure. Zapier's survey of 513 enterprise leaders found AI agents in production jumped from 40% to 71% in a single year. Model Context Protocol, the way agents call tools, went from 1,200 public servers in Q1 2025 to more than 10,000 by March 2026, with SDK downloads at 97 million per month. 28% of Fortune 500 companies now run MCP servers. Every one of those agents needs a credential, and today most of them share one.\n\nThe security tax is landing at the same time. Gravitee's 2026 survey of 919 practitioners found 88% of organizations reported confirmed or suspected AI agent security incidents in the past year, and 45.6% still authenticate agents with shared API keys. The MCP ecosystem shipped 72 security advisories on the official reference servers in 2026 alone, with CISA listing two LiteLLM MCP CVEs as actively exploited. The big identity vendors read the room: Microsoft Entra Agent ID hit GA on April 30, AWS IAM added agent and workload identities in preview on December 1, and Auth0 shipped Auth for MCP in May. The three pure-play non-human identity leaders (Astrix, Oasis, Natoma) were all acquired between May and September, which validates the category and clears the independent startup tier at the same time. A founder shipping in early 2027 lands into a market that now knows the problem has a name, has budget cycles opening around it, and has no independent vendor serving the 5-to-50-agent team.\n\nSOURCES\nZapier 2026 AI Agents survey\nMCP Enterprise Adoption Guide 2026\nMCP Server Vulnerabilities Tracker\nGravitee State of AI Agent Security 2026\nSee the full timing case\n\nMARKET SNAPSHOT\n\nThe receipts.\n\nPAIN\n\n8/10 SEVERITY\n\n\u201cGive an agent an API key and it will leak it. Not maliciously. It'll echo it in a debug log, paste it into the wrong tool call,\u201d\n\nr/AI_Agents \u00b7 r/AI_Agents poster\n\n\u201chand-writing a role/permission scope for every new AI agent is becoming the real tax\u201d\n\nr/mlops \u00b7 r/mlops poster\n\n\u201cRunning 3 agents at this point. One processes inbound emails, one does nightly data cleanup, one handles Stripe webhooks. Realized recently they all share...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)\n\nAll 10 receipts, and where these people gather\n\nWHITESPACE\n\nMARKET GAP\n\nThe category got bought; the startup tier is still empty\n\nUnderstand the opening\n\nTHE WEDGE\n\nPurpose-built for AI agents (not humans, not generic API keys), priced and packaged for startups instead of enterprise buyers, and shippable without a security team on the customer side.\n\nThe incumbent to beat: Doppler\n\nPROOF & SIGNALS\n\nGravitee's State of AI Agent Security 2026 survey of 919 practitioners found 88% of organizations reported confirmed or suspected AI agent security incidents in the past year.\n\nGRAVITEE STATE OF AI AGENT SECURITY 2026\n\nGravitee's survey found 45.6% of teams list API keys as an agent-to-agent authentication method, grouped with insecure shared methods; only 21.9% treat AI agents as independent identity-bearing entities.\n\nGRAVITEE STATE OF AI AGENT SECURITY 2026\n\nTeleport's 2026 State of AI in Enterprise Infrastructure Security report (205 CISOs and security architects) found 70% of enterprises have AI agents in production and 70% report those agents have more access than equivalent human roles.\n\nTELEPORT STATE OF AI IN ENTERPRISE INFRASTRUCTURE SECURITY 2026\n\nSecurity Boulevard cites Okta research showing 91% of organizations already use AI agents while only 10% have a well-developed non-human identity strategy.\n\nOKTA RESEARCH VIA SECURITY BOULEVARD\nExplore the evidence\n\nWHO YOU'RE UP AGAINST\n\n10 PLAYERS\n\nAstrix Security\n\n, the leading purpose-built non-human identity platform, was acquired by Cisco for about $400M (deal announced May 4, 2026; completed June 29, 2026) and ended standalone sales of new licenses on June 30, 2026; prior pricing was ~$300K base plus $100K per platform monitored (Fortune 500 only).\n\nOasis Security\n\n, the other category leader in non-human identity, was acquired by Cyera for about $1B (agreement July 2026, closed September 2026) and now operates as \"Cyera Identity.\" Enterprise sales-led pricing, no public tiers, built for Fortune 1000 identity teams in regulated industries.\n\nArcade.dev\n\nA developer-first MCP authorization runtime for AI agents: Free at $0/mo (2,000 auth events + 2,000 tool calls), Team at $25/mo + $0.01 per tool call, Enterprise custom with VPC/air-gapped deployment.\n\nPermit.io\n\nSells fine-grained authorization (RBAC/ABAC/ReBAC) for apps, APIs, and AI agents, with an MCP Gateway and agent-identity interrogation.\n\nToken Security\n\nThe leading independent non-human identity vendor, positioned as \"identity-first AI agent security\" with 1,000+ integrations.\n\nNatoma\n\n, an MCP-native identity governance gateway for AI agents, signed a definitive agreement to be acquired by Snowflake on May 27, 2026 (~$110M reported).\n\nMicrosoft Entra Agent ID\n\nHit general availability April 30, 2026 and is bundled with Agent 365 at $15/user/month (or $99/user/month in the Microsoft 365 E7 Frontier Suite).\n\nDoppler\n\nINCUMBENT\n\nA secrets manager that explicitly bills per human seat and lets AI agents and other non-human identities ride free, with an MCP server and scoped service tokens.\n\nPEOPLE ARE ASKING FOR IT\n\nREDDIT\n\n\u201cI still don't know how it leaked. But putting a real key somewhere the agent can read it means it can also copy it somewhere else. And I want my...\u201d\n\nr/AI_Agents \u00b7 u/ (OP)\n\n\u201cI was checking the email and saw a google email from an hour ago, when i check my ai studio, saw 35K+ balance. Normal usage is $250 a month.\u201d\n\nr/googlecloud \u00b7 u/ (OP)\n\n\u201cGiving an agent access to an API isn't particularly difficult. The scary part is giving it permission to change things.\u201d\n\nr/AI_Agents \u00b7 u/ (commenter)\n\nTHE VERDICT\n\nShould you build this?\n\nREASONS TO BUILD\n\nThe pain is already costing builders money: one developer woke up to a $35,000 Gemini bill in three hours from a single compromised key, and r/AI_Agents has a 30-comment thread titled 'the agent leaked the keys, the bill hit the card'.\nThe startup tier is empty right now: Cisco bought Astrix ($400M, closed June), Cyera bought Oasis ($1B, closed September), Snowflake bought Natoma (~$110M, May), and Token Security sells $50K-$200K contracts through demo-only sales that no startup will swipe a card for.\nAn AI-leveraged solo founder can ship the dashboard in a quarter and fund year one with hand-sold $5K audits (18 of them = $90K) while the $49/mo Starter plan compounds from the free CLI funnel.\nTiming is unusually clean: Entra Agent ID went GA April 30, Auth0 for MCP went GA May 21, AWS IAM agent identity hit preview December 1, so the category is validated but the startup-priced slot is still open.\n\nREASONS TO NOT BUILD\n\nNobody searches for the product by name: 'AI agent IAM', 'agent IAM', and 'scoped API keys' all return zero monthly volume on Google Ads, so year one is a comments-first grind in 3 subreddits, not demand capture.\nDoppler already lets AI agents ride free at $21 per human seat and Auth0 for MCP starts at $35/mo with 25K MAU free; either can close the wedge with one pricing-page update.\nReddit is full of builders saying 'I know shared keys are bad' who still ship shared keys; the free audit has to scare them into paying within two sprints or the funnel stalls at services revenue.\nAWS IAM agent identity went to preview December 1, 2026; if the IAM team ships a usable per-agent dashboard before Series B, 'built for startups' becomes 'you already have it in your AWS console'.\nRoast it with your agent\n\nFOUNDER FIT\n\nNot every good idea is good for you.\n\nWHO IT\u2019S BEST FOR\n\nTechnical founders with security expertise\nTeams with SaaS and startup experience\nNon-technical founders unfamiliar with APIs\nAnyone lacking startup experience\n\nAn engineer who has shipped at least one production agent and knows OAuth, RBAC, and short-lived tokens cold. Bonus points if they already answer questions in r/AI_Agents or r/LangChain under a known handle. The AI coding agents can ship the product; what cannot be faked is the credibility to tell a CTO 'your three agents share a key and here is the one-hour fix'. A former platform or devrel engineer from Doppler, Infisical, Auth0, Okta, or a security startup fits perfectly. A security-only founder without agent-building scars will miss the specific pain and build another enterprise NHI tool.\n\nWHAT IT DEMANDS\n\nDistribution\n9\nDomain depth\n9\nSales\n5\nContent\n8\nCapital\n3\n\nTHE REALITY\n\nFIRST REVENUE\n\n60-120 days\n\nCAPITAL IN\n\n$10K-$30K\n\nDIFFICULTY\n\nModerate\n\nSo, is it good for you?\n\nA checklist can't answer that. It comes down to your skills, your hours, and your appetite for the grind. Jam it out with your agent.\n\nTest the fit with your agent\nTHE ORACLE\nSERIES 1\n+ THE DEALMAKER\nBUILDER\nRISK\nENERGY\nLEVER\nREV\nCREATOR-LED\nBET BIG\nMARATHON\nAUDIENCE\nHIGH-TICKET\nGREG ISENBERG\n#001\n\ud83d\udd2e THE ORACLE\n+ \ud83e\udd1d\n\u201cSee where the internet's going. Build the room before the crowd shows up.\u201d\nBUILDS\nTrend-Based Media\nCommunity Platforms\nAVOID\nFaceless Backend SaaS\nRegulated Slow-Burn Niches\nWINGS\nSTRESS\nTHRIVE\nThe Alchemist\nOver-researches to validate what he already knows\nThe Performer\nThe thesis becomes content, the audience becomes distribution\nOPTIMIZES FOR\nIMPACT\nwith a hint of Freedom\nBEST PARTNER\n\u2699\ufe0f\nOperator: Executes the vision while you spot the next one\nIdeaBrowser \u00b7 Founder Series 1\n#001 / 500\n\nFOUNDER ARCHETYPE\n\nSee if you match this idea.\n\nSee the fit here. Filter every idea after.\n\nGet your card\n\nWHAT YOU'D SELL\n\nThe value ladder.\n\nLead with a free Shared Key Audit CLI: scans a repo plus a connected API provider (OpenAI, Stripe, Postgres) and returns a report naming each shared key, the agents sharing it, and the blast radius if it leaks. Starter plan $49 per month flat for the first 5 agents: per-agent identities, scoped permissions for the top 10 APIs (OpenAI, Anthropic, Stripe, GitHub, Postgres, Slack, Gmail, HubSpot, Supabase, Linear), 30-day audit log. Core plan $20 per agent per month (volume discount above 25 agents): all providers, full RBAC and tool-level scopes, 1 year audit log, kill switch, Slack alerts on anomalous agent behavior.\n\n1\n\nLEAD MAGNET\n\nShared Key Audit CLI(Free)\n\nOpen-source CLI scans your repo and API providers, returns a report of every shared key, which agents touch it, and the blast radius if leaked.\n\n2\n\nFRONTEND\n\nStarter (5 agents)($49/mo flat)\n\nPer-agent identities, scoped permissions for top 10 providers, 30-day audit log, Slack alerts. A swipe-the-card price for a 2-person team.\n\n3\n\nCORE\n\nAgent Control Plane($20/agent/mo)\n\nFull RBAC, tool-level scopes, kill switch, 1-year audit log, anomaly detection. Matched to Infisical's per-identity price, below Auth0 Pro.\n\n4\n\nCONTINUITY\n\nCompliance Plus($500/mo + $15/agent)\n\nView the full value ladder\n\nTHE PLAN\n\nIf you started today.\nFirst up.\n\nSearch is dead for the product name. 'AI agent IAM', 'agent IAM', and 'scoped API keys' all show zero monthly volume on Google Ads. The pain is loud but buyers do not search for the fix by name. The first 100 customers come from the builder communities where the pain gets posted every week: r/AI_Agents (513K followers), r/LangChain, r/mlops, and the MCP developer threads on X. One at a time, by showing up with a free tool and a specific answer.\n\nSee the detailed plan\nYear one, on a napkin.\nNAPKIN MATH\n\nWhat the first push looks like if the assumptions hold. The ceiling below is the different question: what this becomes at scale.\n\nr/AI_Agents thread reach (community size)\n513K followers\nPosts + comments driving CLI installs (90 days)\n30 posts\nCLI installs from community + Show HN\n2,000\nInstall to free-account signup (assumption, 10%)\n200 signups\nFree to paid Starter conversion (assumption, 20%)\n40 paid teams\nStarter price per team\n$49/mo\nStarter MRR at month 12\n$1,960\nPaid agent audits (hand-sold, assumption)\n18 at $5K\nAudit revenue year one\n$90,000\nUpgrades to Core at avg 15 agents ($300/mo) assumed 8 teams\n$2,400 MRR\nTotal MRR exiting year one\n$4,360\nYear one booked revenue (subs + services)\n~$115K\n\nMost rows above the install number are assumptions. Conversion rates (10% install-to-signup, 20% free-to-paid) are informed guesses, not evidence from this niche. The audit services line is the only cash that does not depend on a funnel working; it also caps at how many weeks the founder can personally deliver.\n\nTHE CEILING IF IT COMPOUNDS\n$3M-$4M ARR\nRun the model on your numbers\n\nTHE AGENTS\n\nJam on it with your agent.\n\nYour agent runs these on this idea with everything behind this brief, live, in your chat, in your words. Start with the build plan.\n\nSTART HERE\n\nGet the build plan.\n\nMVP scope, stack, what to ship in week one, and how to validate it, so you can decide if it\u2019s yours and go build.\n\n15\u201325 MIN\n\nRoast This Idea\n\nCustomer, competitor, investor, mentor. No mercy.\n\n5\u201315 MIN\n\nMaster Money Model\n\nPricing, revenue streams, and the napkin math.\n\n30\u201360 MIN\n\nShow more agents\nCONNECTOR\n\nYour agent finally says NO.\n\nPushback with market truth and expert frameworks, before you waste 6 months building the wrong thing.\n\nUpgrade\n\nRevenue estimates, scores, and market data are illustrative. Results vary. Not investment advice.\n\nAGENT NOT CONNECTED\n\nThe plugin that briefs your \nCursor\n on this idea\n\nTRY ASKING\n\nCopy\n\n\u201cPain scored 8/10 for \"Scoped API key and permission dashboard for A\u2026\" \u2014 argue the other side.\u201d\n\nClaude\nCodex\nHermes\nCursor\nGemini\nGrok Bot\nUpgrade\nWhat'd you think of this idea?\nChef's kiss\nPretty interesting\nYou didn't bring the heat\nSend us feedback\n\nWHAT KIND OF FEEDBACK?\n\nShare a win\nSomething I love\nFeature request\nProblem\nI'd like a reply\nSend feedback\nHide this widget on this device\nFeedback",
+  "status": "not_started",
+  "notes": "",
+  "_source_url": "https://www.ideabrowser.com/hub/ideas/today",
+  "_scraped_at": "2026-12-30T14:46:33.921079+00:00",
+  "_crawl_had_errors": true
+}
