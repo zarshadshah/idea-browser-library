@@ -1,6 +1,12 @@
 {
   "ideas": [
     {
+      "id": "2026-12-31",
+      "title": "Ticketed race league platform for local run clubs",
+      "path": "library/2026/2026-12-31.json",
+      "had_errors": true
+    },
+    {
       "id": "2026-12-30",
       "title": "Scoped API key and permission dashboard for AI agents",
       "path": "library/2026/2026-12-30.json",
